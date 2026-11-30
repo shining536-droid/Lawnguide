@@ -1,0 +1,4 @@
+web/src/data/rich-hub-guides.ts:982:STALE_IC70_2  # 오탐 — 형법 제307조① 벌금 500만원이 '5…만 원' 패턴에 걸림. 정통망법 70조 서술은 징역형(사실 3년/허위 7년)만 있고 벌금액 없음 → 유지
+web/src/data/spoke/spokes-batch17-part1.ts:369:STALE_WAGE_PENALTY  # 남녀고용평등법 제37조②2호(제14조⑥ 성희롱 신고·피해 근로자 불리한 처우) 3년/3천만원 현행 확인(MST 286255, 2026-11-27 시행). 조사 미실시 과태료 500만원(제39조③)도 병기돼 있어 정확 → 유지
+web/src/data/spoke/spokes-batch18-21to25.ts:369:STALE_WAGE_PENALTY  # 남녀고용평등법 제14조⑥ 위반 → 제37조②2호 3년/3천만원 현행 확인 → 유지
+web/src/data/spoke/spokes-batch29-dismissal-pogual.ts:102:STALE_WAGE_PENALTY  # 남녀고용평등법 제19조③(육아휴직 이유 해고·불리한 처우) 위반 → 제37조②3호 3년/3천만원 현행 확인 → 유지

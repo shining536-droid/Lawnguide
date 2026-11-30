@@ -1,0 +1,20 @@
+# check_legal_citations.py 허용 목록 — 검토 후 "정답" 으로 판정한 줄만. 형식: 경로:줄번호:RULE  # 사유 (줄번호가 바뀌면 갱신)
+# 예: web/src/data/spoke/spokes-batch32-dismissal-fraud.ts:115:STALE_WAGE_PENALTY  # 직장 내 괴롭힘 보복(76조의3⑥) → 109조 3년/3천만 현행 정답
+web/src/data/rich-hub-guides.ts:982:STALE_IC70_2  # 오탐 — 형법 제307조① 벌금 500만원이 '5…만 원' 패턴에 걸림. 정통망법 70조 서술은 징역형(사실 3년/허위 7년)만 있고 벌금액 없음 → 유지
+web/src/data/spoke/spokes-batch17-part1.ts:369:STALE_WAGE_PENALTY  # 남녀고용평등법 제37조②2호(제14조⑥ 성희롱 신고·피해 근로자 불리한 처우) 3년/3천만원 현행 확인(MST 286255, 2026-11-27 시행). 조사 미실시 과태료 500만원(제39조③)도 병기돼 있어 정확 → 유지
+web/src/data/spoke/spokes-batch18-21to25.ts:369:STALE_WAGE_PENALTY  # 남녀고용평등법 제14조⑥ 위반 → 제37조②2호 3년/3천만원 현행 확인 → 유지
+web/src/data/spoke/spokes-batch29-dismissal-pogual.ts:102:STALE_WAGE_PENALTY  # 남녀고용평등법 제19조③(육아휴직 이유 해고·불리한 처우) 위반 → 제37조②3호 3년/3천만원 현행 확인 → 유지
+web/src/data/spoke/spokes-batch32-dismissal-fraud.ts:115:STALE_LSA109  # 직장 내 괴롭힘 신고 보복(근기법 제76조의3⑥) → 현행 제109조① 3년/3천만원 정답, 유지
+web/src/data/spoke/spokes-batch32-dismissal-fraud.ts:115:STALE_WAGE_PENALTY  # 동일 줄, 괴롭힘 보복 벌칙 3년/3천만원 정답(A-유지)
+web/src/data/spoke/spokes-batch60-dismissal.ts:405:STALE_WAGE_PENALTY  # 남녀고용평등법 제14조⑥ 성희롱 신고자 불리한 처우 → 제37조②2호 3년/3천만원 (법제처 API 2026-11-27 시행본 확인), 유지
+web/src/data/spoke/defamation.ts:241:STALE_IC70_2  # 사례 요약 "벌금 500만원 선고" — 선고형이지 법정형 아님. 정통망법 ② 수치 없음
+web/src/data/spoke/defamation.ts:428:STALE_IC70_2  # 형법 307조 ① 500만원 / ② 1,000만원(정답). 정통망법 70조는 조문만 언급, 수치 없음. reviewedAt 2026-11-30 스포크
+web/src/data/spoke/spokes-batch10-part1.ts:139:STALE_IC70_2  # 형법 307조① 500만 원(정답) + 정통망법 70조① 3,000만 원(정답). ② 수치 없음
+web/src/data/spoke/spokes-batch10-part1.ts:187:STALE_IC70_2  # 형법 307조① 500만 원(정답) + 정통망법 70조① 3,000만 원(정답). ② 수치 없음
+web/src/data/spoke/spokes-batch12-21to25.ts:21:STALE_IC70_2  # 잔존 매치는 "합의금 1,000만~5,000만 원" 실무 범위(법정형 아님). 70조② 법정형은 같은 줄에서 7,000만 원으로 정정 완료
+web/src/data/spoke/spokes-batch54-inheritance-defamation.ts:461:STALE_IC70_2  # "위자료 사례 300~1,500만원" 손해배상 범위 — 법정형 아님
+web/src/data/spoke/spokes-batch55-defamation.ts:112:STALE_IC70_2  # 형법 307조① 500만원(정답) + 정통망법 70조① 3천만원(정답). ② 수치 없음
+web/src/data/spoke/spokes-batch55-defamation.ts:117:STALE_IC70_2  # 형법 307조① 500만원(정답) + 정통망법 70조① 3천만원(정답). ② 수치 없음
+web/src/data/spoke/spokes-batch55-defamation.ts:204:STALE_IC70_2  # 형법 307조① 500만원(정답), 정통망법 70조는 징역 연수만(사실 3년/허위 7년, 정답). 벌금 수치 없음
+web/src/data/spoke/spokes-batch7-part2.ts:129:STALE_IC70_2  # 형법 307조 500만/1,000만(정답). 70조는 조문만 언급. 같은 스포크 L139·L166은 이미 7,000만(2026-07-07)로 정정된 reviewedAt 스포크
+web/src/data/rich-hub-guides.ts:982:STALE_IC70_2  # 형법 307조 500만/1천만(정답). 정통망법 70조는 "사실적시 3년 이하, 허위사실적시 7년 이하의 징역"만 서술(정답). 벌금 수치 없음

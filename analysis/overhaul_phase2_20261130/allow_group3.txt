@@ -1,0 +1,12 @@
+# group3 유지 판정 (2026-11-30). 줄번호는 sources 삽입 후 현재 기준.
+web/src/data/spoke/defamation.ts:241:STALE_IC70_2  # 사례 요약 "벌금 500만원 선고" — 선고형이지 법정형 아님. 정통망법 ② 수치 없음
+web/src/data/spoke/defamation.ts:428:STALE_IC70_2  # 형법 307조 ① 500만원 / ② 1,000만원(정답). 정통망법 70조는 조문만 언급, 수치 없음. reviewedAt 2026-11-30 스포크
+web/src/data/spoke/spokes-batch10-part1.ts:139:STALE_IC70_2  # 형법 307조① 500만 원(정답) + 정통망법 70조① 3,000만 원(정답). ② 수치 없음
+web/src/data/spoke/spokes-batch10-part1.ts:187:STALE_IC70_2  # 형법 307조① 500만 원(정답) + 정통망법 70조① 3,000만 원(정답). ② 수치 없음
+web/src/data/spoke/spokes-batch12-21to25.ts:21:STALE_IC70_2  # 잔존 매치는 "합의금 1,000만~5,000만 원" 실무 범위(법정형 아님). 70조② 법정형은 같은 줄에서 7,000만 원으로 정정 완료
+web/src/data/spoke/spokes-batch54-inheritance-defamation.ts:461:STALE_IC70_2  # "위자료 사례 300~1,500만원" 손해배상 범위 — 법정형 아님
+web/src/data/spoke/spokes-batch55-defamation.ts:112:STALE_IC70_2  # 형법 307조① 500만원(정답) + 정통망법 70조① 3천만원(정답). ② 수치 없음
+web/src/data/spoke/spokes-batch55-defamation.ts:117:STALE_IC70_2  # 형법 307조① 500만원(정답) + 정통망법 70조① 3천만원(정답). ② 수치 없음
+web/src/data/spoke/spokes-batch55-defamation.ts:204:STALE_IC70_2  # 형법 307조① 500만원(정답), 정통망법 70조는 징역 연수만(사실 3년/허위 7년, 정답). 벌금 수치 없음
+web/src/data/spoke/spokes-batch7-part2.ts:129:STALE_IC70_2  # 형법 307조 500만/1,000만(정답). 70조는 조문만 언급. 같은 스포크 L139·L166은 이미 7,000만(2026-07-07)로 정정된 reviewedAt 스포크
+web/src/data/rich-hub-guides.ts:982:STALE_IC70_2  # 형법 307조 500만/1천만(정답). 정통망법 70조는 "사실적시 3년 이하, 허위사실적시 7년 이하의 징역"만 서술(정답). 벌금 수치 없음

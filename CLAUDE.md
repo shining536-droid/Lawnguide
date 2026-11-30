@@ -19,7 +19,8 @@
   2. web/ 내 untracked .ts 파일이 있으면 반드시 `git add` (특히 spokes-batch*.ts 파일은 반드시 확인)
   3. spoke-pages.ts에서 import하는 파일이 전부 staged/committed 상태인지 확인
   4. `cd web && npx next build` 성공 확인
-  5. 4단계 전부 통과 후에만 push
+  5. **법률정보 게이트**: `python -I -X utf8 scripts/check_legal_citations.py --files web/src/data/spoke/spokes-batch{N}-*.ts` 잔존 0 (구법 법정형·시행 예정 제도 현행 표기 검사, 2026-11-30 신설). 정답인 줄은 `scripts/legal_scan_allow.txt` 에 사유와 함께 등록. 매주 1회 `--verify-registry` 로 조문 변동 확인
+  6. 5단계 전부 통과 후에만 push
 - **push 후 필수: IndexNow ping (Vercel 배포 완료 후):**
   - 전체 흐름: 스포크 batch 생성 → `cd web && npx next build` → `git status` 확인 → main push → (Vercel 배포 완료 후) `python scripts/indexnow_ping.py`
   - 그날 최신 batch의 `/guide` URL을 Bing·네이버 IndexNow에 제출 (Google 미지원 — Search Console 색인요청과 별개)
