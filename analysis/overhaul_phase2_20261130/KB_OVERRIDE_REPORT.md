@@ -83,3 +83,23 @@ kb/{domain}/legal_facts.json, amounts.json, molab_procedure.json      ← 원본
 - Override 정합성: `legal_overrides.py check` 를 게이트가 호출 — 원본에 from 문자열이 있는지, `*_current.json` 이 최신인지, 생성 TS 에 override 가 반영됐는지.
 - **빌드 차단**: `web/next.config.js` 가 `next build` 단계에서 전체 게이트를 실행하고 exit≠0 이면 빌드를 중단한다(Vercel/CI 는 건너뜀, `LEGAL_GATE=skip` 임시 우회). 전체 스캔 소요 약 6초.
 - 한계(명시): 규칙 기반이라 '등록된 패턴'만 잡는다. 새 개정은 주 1회 `--verify-registry`(법제처 현행본 재대조)로 감지 → 규칙·회귀 케이스 추가가 운영 절차.
+
+## 6. D. 검증 결과 (2026-12-01)
+
+| 항목 | 결과 |
+|---|---|
+| Override 전/후 비교 | `KB_OVERRIDE_DIFF.md` — procedure 6곳(3파일×2), legal_facts/amounts 변경 54건·확인 8건 |
+| `procedure-data-generated.ts` 재생성 | 생성기 로그에 override 6건 적용 출력, diff 5줄(step 5 설명만) |
+| 진단 실제 완주 | /diagnosis/wage(10문항)·retirement(12)·dismissal(13)·defamation(13) 브라우저 클릭 완주 → 결과 카드에 구법 수치 0, 퇴직급여 결과에 43조 5년/5천만·시행일·구법 병기 표시. /chat?domain=wage 6단계 완주 → "이렇게 진행됩니다" 5단계에 107조① 문구 표시 |
+| 법률정보 게이트 | 886파일 findings 0, selftest 14/14, overrides check OK. `next build` 시작 시 자동 실행 확인(build 로그 1~5행) |
+| verify_routes.py | 에러 0 (스포크 5,188 / 라우트 5,188 / 내부링크 21,784) |
+| tsc / next build | 0 errors / exit 0, 5,262 페이지(변경 전과 동일) |
+| URL·canonical·sitemap | URL 5,221 변동 없음, 신규 404·리다이렉트 없음, non-www 0 |
+| lastmod | 2026-12-01 로 바뀐 URL 13개(문장을 직접 고친 스포크만). 절차블록 공용 문구(wage 334·retirement 263 페이지에 렌더)는 스포크 본문이 아니라 공용 데이터 변경이라 lastmod 를 일괄 갱신하지 않았다 — 필요하면 SPOKE_MODIFIED 에 두 도메인 슬러그를 추가하는 한 줄 스크립트로 바꿀 수 있음(판단 요청) |
+| 프로덕션 표본 | 배포 약 3.5분 후 13개 경로 전부 현행 문구 확인·구법 문구 없음, sitemap 5,221/13, 학폭 404 유지(301 없음) |
+| 커밋 | d22f8da(Override 계층·데이터 정정) · 5b7cbcd(게이트 확장·운영 규칙) |
+
+## 7. 남은 것 / 운영
+- 2027-04-22 스토킹 피해자보호명령 시행 시 `--verify-registry` 가 NOW_IN_FORCE 로 알림 → 스포크·`domains/stalking/results.json` '시행 예정' 문구 전환.
+- 2027-01-01 고용보험법 10조 항 번호 이동, 2027-04-14 도로교통법 개정본(레지스트리 note_pending) 주시.
+- KB 원본 재추출 시: override 의 from 이 안 맞으면 생성기가 멈추므로, 그때 레지스트리 overrides 를 재검토한다(원본에 현행값이 들어오면 override 를 삭제).
