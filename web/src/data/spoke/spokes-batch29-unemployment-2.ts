@@ -44,17 +44,17 @@ export const spokesBatch29Unemployment2: SpokePage[] = [
         '조기노령연금·노령연금·실업급여 동시 수급 가능성, 만 65세 이상 예외 사례를 함께 확인해보세요.',
     },
     intro:
-      '<p>노령연금(조기노령연금 포함)을 받고 있어도 구직급여(실업급여)를 신청하고 받을 수 있습니다. 고용보험법과 국민연금법 어디에도 두 급여의 중복 수급을 금지하는 조항이 없기 때문입니다. 실제로 갈리는 지점은 연금이 아니라 나이입니다. 고용보험법 제10조 제2항에 따라 65세 이후에 새로 고용된 사람은 실업급여 적용 대상이 아니고, 65세 전부터 피보험자격을 유지하다 65세 이후에도 계속 고용된 사람만 수급이 가능합니다. 아래에서 본인 사례를 분류해보세요.</p>',
+      '<p>노령연금(조기노령연금 포함)을 받고 있어도 구직급여(실업급여)를 신청하고 받을 수 있습니다. 고용보험법과 국민연금법 어디에도 두 급여의 중복 수급을 금지하는 조항이 없기 때문입니다. 실제로 갈리는 지점은 연금이 아니라 나이입니다. 고용보험법 제10조 제2항(2027년 1월 1일 시행 예정 개정법에서는 제3항으로 이동, 내용 동일)에 따라 65세 이후에 새로 고용된 사람은 실업급여 적용 대상이 아니고, 65세 전부터 피보험자격을 유지하다 65세 이후에도 계속 고용된 사람만 수급이 가능합니다. 아래에서 본인 사례를 분류해보세요.</p>',
     sections: [
       {
         title: '국민연금과 실업급여 동시 수급이 가능한 이유',
         content:
-          '<p><strong style="color:#1e3a5f">국민연금과 고용보험은 별개의 사회보험입니다.</strong></p>\n<p>국민연금은 국민연금법, 실업급여는 고용보험법에 근거하여 지급됩니다. 법률상 두 급여의 동시 수급을 금지하는 규정은 없습니다.</p>\n<ul>\n<li><strong>동시 수급 원칙 가능</strong> — 연금 수령액은 구직급여일액 산정에 반영되지 않습니다. 구직급여일액은 이직 전 평균임금으로 계산한 기초일액의 60%입니다(고용보험법 제46조).</li>\n<li><strong>산재보험과 차이</strong> — 산재보험 휴업급여를 받는 요양 기간은 취업할 수 없는 상태로 보아 구직급여와 함께 받기 어렵지만, 국민연금은 이런 제한이 없습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 국민연금 수급 자체는 실업급여 신청의 장애가 되지 않습니다. 수급 요건(이직 전 18개월 중 피보험단위기간 180일 이상, 비자발적 이직 등)은 별도로 충족해야 합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">국민연금과 고용보험은 별개의 사회보험입니다.</strong></p>\n<p>국민연금은 국민연금법, 실업급여는 고용보험법에 근거하여 지급됩니다. 법률상 두 급여의 동시 수급을 금지하는 규정은 없습니다.</p>\n<ul>\n<li><strong>동시 수급 원칙 가능</strong> — 연금 수령액은 구직급여일액 산정에 반영되지 않습니다. 구직급여일액은 이직 전 평균임금으로 계산한 기초일액의 60%입니다(고용보험법 제46조. 2028년 1월 1일 시행 예정 개정법은 산정 기초를 이직 전 1년간 월평균 보수로 바꿉니다).</li>\n<li><strong>산재보험과 차이</strong> — 산재보험 휴업급여를 받는 요양 기간은 취업할 수 없는 상태로 보아 구직급여와 함께 받기 어렵지만, 국민연금은 이런 제한이 없습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 국민연금 수급 자체는 실업급여 신청의 장애가 되지 않습니다. 수급 요건(이직 전 18개월 중 피보험단위기간 180일 이상, 비자발적 이직 등)은 별도로 충족해야 합니다.</blockquote>',
       },
       {
         title: '연금이 아니라 나이로 갈리는 경우 — 65세 기준',
         content:
-          '<p><strong style="color:#1e3a5f">65세 이후에 새로 고용된 사람은 실업급여 적용에서 제외됩니다(고용보험법 제10조 제2항).</strong></p>\n<p>국민연금 수급 자체로 실업급여가 감액되거나 제한되는 것은 아니지만, 나이에 따른 고용보험 적용 여부가 관건입니다.</p>\n<ul>\n<li><strong>65세 전부터 피보험자격 유지</strong> — 65세 전에 고용보험에 가입한 상태에서 같은 사업장에 계속 고용되다 퇴직하면, 65세 이후에도 실업급여 수급이 가능합니다.</li>\n<li><strong>65세 이후 신규 고용·자영업 개시</strong> — 65세 이후에 새로 고용되거나 자영업을 시작한 경우는 고용보험 실업급여(제4장) 적용에서 제외됩니다.</li>\n<li><strong>구직급여일액 상한·하한</strong> — 구직급여일액 상한(기초일액 상한 11만 원의 60%인 66,000원)과 하한은 연금 수령과 관계없이 동일하게 적용됩니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>국민연금+실업급여 동시 수급액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 연금액, 퇴직 전 급여를 입력하면 총 수급 가능 금액을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">65세 이후에 새로 고용된 사람은 실업급여 적용에서 제외됩니다(고용보험법 제10조 제2항).</strong></p>\n<p>국민연금 수급 자체로 실업급여가 감액되거나 제한되는 것은 아니지만, 나이에 따른 고용보험 적용 여부가 관건입니다.</p>\n<ul>\n<li><strong>65세 전부터 피보험자격 유지</strong> — 65세 전에 고용보험에 가입한 상태에서 같은 사업장에 계속 고용되다 퇴직하면, 65세 이후에도 실업급여 수급이 가능합니다.</li>\n<li><strong>65세 이후 신규 고용·자영업 개시</strong> — 65세 이후에 새로 고용되거나 자영업을 시작한 경우는 고용보험 실업급여(제4장) 적용에서 제외됩니다.</li>\n<li><strong>구직급여일액 상한·하한</strong> — 2026년 기준 구직급여일액 상한(기초일액 상한 11만3,500원의 60%인 68,100원, 고용보험법 시행령 제68조)과 하한은 연금 수령과 관계없이 동일하게 적용됩니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>국민연금+실업급여 동시 수급액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 연금액, 퇴직 전 급여를 입력하면 총 수급 가능 금액을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '연금 수급자의 실업급여 극대화 전략',
@@ -75,7 +75,7 @@ export const spokesBatch29Unemployment2: SpokePage[] = [
       {
         question: '조기노령연금을 받고 있어도 실업급여를 받을 수 있나요?',
         answer:
-          '<p>네, 조기노령연금과 실업급여는 별개의 제도이므로 동시 수급이 가능합니다. 연금 수령 사실이 실업급여 수급자격이나 금액에 영향을 주지 않습니다. 다만 조기노령연금은 소득이 있는 업무에 종사하면 연금 쪽 지급이 정지될 수 있으므로, 재취업 후 소득이 생기면 국민연금공단(1355)에 지급정지 기준을 확인하세요.</p>',
+          '<p>네, 조기노령연금과 실업급여는 별개의 제도이므로 동시 수급이 가능합니다. 연금 수령 사실이 실업급여 수급자격이나 금액에 영향을 주지 않습니다. 다만 60세 미만의 조기노령연금 수급자가 소득이 있는 업무에 종사하면 그 기간의 조기노령연금 지급이 정지되므로(국민연금법 제66조 제1항), 재취업 후 소득이 생기면 국민연금공단(1355)에 지급정지 기준을 확인하세요.</p>',
       },
       {
         question: '실업급여를 받으면 국민연금이 줄어드나요?',
@@ -107,6 +107,8 @@ export const spokesBatch29Unemployment2: SpokePage[] = [
       { label: '고용보험법 제46조 구직급여일액 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제46조' },
       { label: '고용보험법 제48조 수급기간 및 수급일수 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제48조' },
       { label: '고용보험법 시행령 제84조 조기재취업 수당의 지급기준 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법시행령/제84조' },
+      { label: '고용보험법 시행령 제68조 급여기초 임금일액의 상한액 — 11만3,500원 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법시행령/제68조' },
+      { label: '국민연금법 제66조 조기노령연금의 지급 정지 등 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/국민연금법/제66조' },
     ],
     reviewedAt: '2026-11-30',
   },

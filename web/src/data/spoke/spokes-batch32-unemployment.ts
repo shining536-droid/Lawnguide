@@ -130,6 +130,7 @@ export const spokesBatch32Unemployment: SpokePage[] = [
       { label: '근로기준법 제76조의2 직장 내 괴롭힘의 금지 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제76조의2' },
       { label: '고용보험법 제40조 구직급여의 수급 요건 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제40조' },
       { label: '고용보험법 제58조 이직 사유에 따른 수급자격의 제한 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제58조' },
+      { label: '고용보험법 시행규칙 제101조 제2항·별표 2 제3호의2 직장 내 괴롭힘 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법시행규칙/제101조' },
       { label: '고용24 (고용노동부 실업급여 신청)', url: 'https://www.work24.go.kr/' },
     ],
     reviewedAt: '2026-11-30',
@@ -545,12 +546,12 @@ export const spokesBatch32Unemployment: SpokePage[] = [
       {
         title: '군인의 고용보험 가입 여부 확인',
         content:
-          '<p><strong style="color:#1e3a5f">군인은 국가공무원법상 특정직 공무원으로 고용보험법 제10조 제1항 제3호에 따라 고용보험 적용이 제외되므로, 군 복무 기간은 피보험기간으로 잡히지 않는 것이 원칙입니다.</strong></p>\n<p>실업급여 수급 가능 여부는 결국 군 복무 밖에서 쌓은 고용보험 가입 이력에 달려 있습니다.</p>\n<ol>\n<li><strong>의무복무 병사</strong> — 고용보험 적용 대상이 아닙니다. 복무 기간만으로는 수급자격이 생기지 않으며, 대안 제도를 활용해야 합니다.</li>\n<li><strong>직업군인(장교·부사관)</strong> — 공무원으로서 고용보험 적용 제외 대상입니다. 다만 입대·임관 전 민간 직장에서 가입한 이력이 있다면 그 이력이 살아 있는지 확인해볼 필요가 있습니다.</li>\n<li><strong>군무원</strong> — 일반 군무원은 적용 제외이지만, 별정직·임기제 공무원은 고용보험법 제10조 제1항 제3호 단서에 따라 본인 의사로 실업급여에 가입할 수 있으므로 임기제 군무원은 임의가입 이력이 있는지 확인하세요.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 고용보험 가입 이력(피보험자격 취득·상실)을 고용24(www.work24.go.kr)에서 먼저 조회하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">군인은 국가공무원법상 특정직 공무원으로 고용보험법 제10조 제1항 제3호에 따라 고용보험 적용이 제외되므로, 군 복무 기간은 피보험기간으로 잡히지 않는 것이 원칙입니다.</strong></p>\n<p>실업급여 수급 가능 여부는 결국 군 복무 밖에서 쌓은 고용보험 가입 이력에 달려 있습니다.</p>\n<ol>\n<li><strong>의무복무 병사</strong> — 고용보험 적용 대상이 아닙니다. 복무 기간만으로는 수급자격이 생기지 않으며, 대안 제도를 활용해야 합니다.</li>\n<li><strong>직업군인(장교·부사관)</strong> — 공무원으로서 고용보험 적용 제외 대상입니다. 다만 입대·임관 전 민간 직장에서 가입한 이력이 있다면 그 이력이 살아 있는지 확인해볼 필요가 있습니다.</li>\n<li><strong>군무원</strong> — 일반 군무원은 적용 제외이지만, 별정직·임기제 공무원은 고용보험법 제10조 제1항 제3호 단서에 따라 본인 의사로 고용보험(실업급여)에 가입할 수 있으므로, 임기제로 임용됐던 군무원이라면 임의가입 이력이 있는지 확인하세요.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 고용보험 가입 이력(피보험자격 취득·상실)을 고용24(www.work24.go.kr)에서 먼저 조회하세요.</blockquote>',
       },
       {
         title: '전역 군인이 활용할 수 있는 대안 제도',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험 미가입 전역 군인도 국가보훈부와 고용노동부의 지원 제도를 활용할 수 있습니다.</strong></p>\n<ul>\n<li><strong>국민취업지원제도</strong> — 실업급여 수급자격이 없는 구직자도 신청 가능합니다. 요건을 충족하면 구직촉진수당(월 50만원, 최대 6개월)과 취업지원서비스를 제공합니다.</li>\n<li><strong>제대군인 전직지원</strong> — 국가보훈부 제대군인지원센터에서 직업상담, 취업교육, 일자리 알선 등을 무료로 제공합니다. 5년 이상 복무한 군인연금 비대상 중·장기복무 제대군인은 전역 후 6개월 이내 신청 시 전직지원금(제대군인지원에 관한 법률 제18조의2)이 최장 6개월 지급될 수 있습니다.</li>\n<li><strong>내일배움카드</strong> — 전역 군인도 내일배움카드를 발급받아 직업훈련을 받으면서 훈련장려금을 지급받을 수 있습니다. 5년간 기본 300만원, 요건 충족 시 최대 500만원 한도의 훈련비를 지원합니다.</li>\n<li><strong>군인공제회 전역지원금</strong> — 군 복무 중 불입한 공제금을 전역 시 일시금으로 수령할 수 있습니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>전역 후 실업급여·지원금 수급 가능 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">복무 유형과 전역 시기를 입력하면 받을 수 있는 지원 제도를 무료로 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용보험 미가입 전역 군인도 국가보훈부와 고용노동부의 지원 제도를 활용할 수 있습니다.</strong></p>\n<ul>\n<li><strong>국민취업지원제도</strong> — 실업급여 수급자격이 없는 구직자도 신청 가능합니다. 요건을 충족하면 구직촉진수당(2026년 기준 월 60만원 — 2026.1.1부터 50만원에서 인상 — 수급자격 인정일부터 6개월)과 취업지원서비스를 제공합니다.</li>\n<li><strong>제대군인 전직지원</strong> — 국가보훈부 제대군인지원센터에서 직업상담, 취업교육, 일자리 알선 등을 무료로 제공합니다. 5년 이상 복무한 군인연금 비대상 중·장기복무 제대군인은 전역 후 6개월 이내 신청 시 전직지원금(제대군인지원에 관한 법률 제18조의2)이 최장 6개월 지급될 수 있습니다.</li>\n<li><strong>내일배움카드</strong> — 전역 군인도 내일배움카드를 발급받아 직업훈련을 받으면서 훈련장려금을 지급받을 수 있습니다. 계좌 유효기간 5년 동안 기본 300만원, 요건 충족 시 200만원을 더해 최대 500만원 한도의 훈련비를 지원합니다(국민내일배움카드 운영규정 제14조·제16조).</li>\n<li><strong>군인공제회 회원 급여</strong> — 복무 중 군인공제회에 가입해 부담금을 냈다면 전역 시 지급되는 급여가 있는지 공제회에 확인하세요.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>전역 후 실업급여·지원금 수급 가능 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">복무 유형과 전역 시기를 입력하면 받을 수 있는 지원 제도를 무료로 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '전역 전 준비해야 할 사항',
@@ -602,7 +603,9 @@ export const spokesBatch32Unemployment: SpokePage[] = [
     sources: [
       { label: '고용보험법 제10조 적용 제외 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제10조' },
       { label: '고용보험법 제48조 수급기간 및 수급일수 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제48조' },
-      { label: '국가보훈부 제대군인지원센터', url: 'https://www.vnet.go.kr/' },
+      { label: '제대군인지원에 관한 법률 제18조의2 전직지원금 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/제대군인지원에관한법률/제18조의2' },
+      { label: '국가보훈부 전직지원금 안내 (제대군인지원센터)', url: 'https://mpva.go.kr/mpva/contents.do?key=139' },
+      { label: '고용노동부 — 국민취업지원제도 구직촉진수당 월 60만원 인상(2026.1.1~)', url: 'https://www.moel.go.kr/news/achievements/view.do?bbs_seq=20260201211' },
       { label: '고용24 (고용보험 가입이력 조회·국민취업지원제도)', url: 'https://www.work24.go.kr/' },
     ],
     reviewedAt: '2026-11-30',

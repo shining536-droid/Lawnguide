@@ -25,12 +25,12 @@ export const spokesBatch17GscDivorce: SpokePage[] = [
       {
         title: '첫째, 이혼의사 확인 신청서와 가족관계증명서를 준비하세요',
         content:
-          '<p><strong style="color:#1e3a5f">협의이혼의 출발은 가정법원에 이혼의사 확인 신청서를 제출하는 것입니다</strong></p>\n<p>이혼의사 확인 신청서는 가정법원 민원실에 비치되어 있고, <a href="https://help.scourt.go.kr" target="_blank" rel="noopener">대한민국 법원 전자민원센터</a>에서도 다운로드할 수 있습니다. 부부 <strong>양쪽이 함께 서명·날인</strong>해야 합니다.</p>\n<p>가족관계증명서(상세)는 주민센터, 구청, 또는 <strong>정부24</strong>에서 발급받으세요. 발급일 기준 <strong>3개월 이내</strong>인 것만 유효합니다. 혼인관계증명서(상세)도 함께 발급받아 두면 법원에서 보정 요청을 받을 일이 줄어듭니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 이혼의사확인 신청서(양측 서명) + 가족관계증명서(상세) + 혼인관계증명서(상세)</blockquote>',
+          '<p><strong style="color:#1e3a5f">협의이혼의 출발은 가정법원에 이혼의사 확인 신청서를 제출하는 것입니다</strong></p>\n<p>이혼의사 확인 신청서는 가정법원 민원실에 비치되어 있고, <a href="https://help.scourt.go.kr" target="_blank" rel="noopener">대한민국 법원 전자민원센터</a>에서도 다운로드할 수 있습니다. 부부 <strong>양쪽이 함께 서명 또는 기명날인</strong>해야 하고(가족관계의 등록 등에 관한 규칙 제73조 제3항), 이후 이혼신고서에는 성년자인 증인 2명의 연서도 필요합니다(민법 제836조 제2항).</p>\n<p>신청서에는 부부 양쪽의 <strong>가족관계증명서와 혼인관계증명서 각 1통</strong>을 첨부해야 합니다(같은 규칙 제73조 제4항). 주민센터, 구청, 또는 <strong>정부24</strong>에서 발급받되, 법원 제출용이므로 방문일에 가까운 최근 발급본을 준비하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 이혼의사확인 신청서(양측 서명) + 가족관계증명서 각 1통 + 혼인관계증명서 각 1통</blockquote>',
       },
       {
         title: '둘째, 미성년 자녀가 있다면 양육·친권 관련 서류가 추가됩니다',
         content:
-          '<p><strong style="color:#1e3a5f">미성년 자녀가 있는 부부는 양육에 관한 협의서를 가능한 한 첨부해야 합니다</strong></p>\n<p>양육자 지정, 양육비 부담, 면접교섭권 등을 기재한 <strong>자녀 양육에 관한 협의서</strong>를 작성하세요. 법원에서 제공하는 양식이 있으니 그대로 활용하면 됩니다.</p>\n<p>양육비 산정은 <strong>양육비 산정기준표</strong>(법원행정처 발간)를 참고하되, 부모 쌍방의 소득증빙(근로소득원천징수영수증 또는 소득금액증명원)을 첨부하면 심사가 빨라집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 양육·친권자 결정 협의서(법원 양식) + 소득증빙 + 기본증명서(자녀) — 양육비부담조서는 협의 내용을 확인해 법원이 작성(민법 제836조의2 제5항)</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">서류 누락 없이 준비하고 싶다면</strong><br/>\n<a href="/diagnosis/divorce" style="color:#1565c0;font-weight:600">내 상황에 맞는 필수 서류 확인하기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">미성년 자녀가 있는 부부는 양육에 관한 협의서를 가능한 한 첨부해야 합니다</strong></p>\n<p>양육자 지정, 양육비 부담, 면접교섭권 등을 기재한 <strong>자녀의 양육과 친권자결정에 관한 협의서</strong>를 작성하세요. 법원에서 제공하는 양식이 있으니 그대로 활용하면 되고, 협의서 1통과 사본 2통(협의가 안 되면 가정법원 심판정본과 확정증명서 각 3통)을 제출합니다(가족관계의 등록 등에 관한 규칙 제73조 제4항). 숙려기간 안에 성년이 되는 자녀는 제외됩니다.</p>\n<p>양육비 산정은 <strong>양육비 산정기준표</strong>(서울가정법원 2021.12.22 공표, 2022.3.1 시행)를 참고하되, 부모 쌍방의 소득증빙(근로소득원천징수영수증 또는 소득금액증명원)을 첨부하면 심사가 빨라집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 양육·친권자 결정 협의서(법원 양식) + 소득증빙 + 기본증명서(자녀) — 양육비부담조서는 협의 내용을 확인해 법원이 작성(민법 제836조의2 제5항)</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">서류 누락 없이 준비하고 싶다면</strong><br/>\n<a href="/diagnosis/divorce" style="color:#1565c0;font-weight:600">내 상황에 맞는 필수 서류 확인하기 &rarr;</a>\n</div>',
       },
       {
         title: '셋째, 재산분할 합의서와 위자료 약정서를 별도로 준비하세요',
@@ -40,12 +40,12 @@ export const spokesBatch17GscDivorce: SpokePage[] = [
       {
         title: '넷째, 주민등록등본과 신분증을 빠뜨리지 마세요',
         content:
-          '<p><strong style="color:#1e3a5f">신분증과 주민등록등본은 법원 방문 시 가능한 한 지참해야 합니다</strong></p>\n<p>부부 모두의 <strong>주민등록등본</strong>(주소지 동일 여부 확인용)과 <strong>신분증 원본</strong>(주민등록증, 운전면허증, 여권 중 택1)을 준비하세요. 대리인이 출석하는 경우 위임장과 인감증명서가 추가로 필요합니다.</p>\n<p>외국인 배우자가 있는 경우에는 <strong>외국인등록사실증명서</strong>와 해당 국가의 가족관계 서류(번역·공증 포함)가 필요합니다. 이 서류는 발급에 시간이 걸리니 최소 2주 전에 준비를 시작하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 주민등록등본 + 신분증 원본(양측) + (외국인) 등록사실증명·번역공증</blockquote>',
+          '<p><strong style="color:#1e3a5f">신분증과 주민등록등본은 법원 방문 시 가능한 한 지참해야 합니다</strong></p>\n<p><strong>주민등록등본</strong>은 등록기준지가 아니라 주소지 관할 가정법원에 신청하는 경우 1통을 제출하며(관할 확인용), <strong>신분증 원본</strong>(주민등록증, 운전면허증, 여권 중 택1)은 양쪽 모두 지참하세요. 협의이혼 의사확인 신청은 부부가 함께 출석하는 것이 원칙이고, 한쪽이 재외국민이거나 수감자여서 출석하기 어려운 경우에만 다른 쪽이 출석해 신청할 수 있습니다(가족관계의 등록 등에 관한 규칙 제73조 제1항·제2항).</p>\n<p>외국인 배우자가 있는 경우에는 <strong>외국인등록사실증명서</strong>와 해당 국가의 가족관계 서류(번역·공증 포함)가 필요합니다. 이 서류는 발급에 시간이 걸리니 최소 2주 전에 준비를 시작하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 주민등록등본(주소지 관할 신청 시) + 신분증 원본(양측) + (외국인) 등록사실증명·번역공증</blockquote>',
       },
       {
         title: '다섯째, 서류 발급처와 유효기간을 한눈에 정리합니다',
         content:
-          '<p><strong style="color:#1e3a5f">서류별 발급처가 다르므로 한 번에 준비할 수 있도록 계획을 세우세요</strong></p>\n<ul>\n<li><strong>이혼의사확인 신청서</strong>: 가정법원 민원실 또는 법원 전자민원센터</li>\n<li><strong>가족관계증명서(상세)</strong>: 주민센터·구청·정부24 (유효기간 3개월)</li>\n<li><strong>혼인관계증명서(상세)</strong>: 주민센터·구청·정부24 (유효기간 3개월)</li>\n<li><strong>주민등록등본</strong>: 주민센터·정부24 (유효기간 1개월 권장)</li>\n<li><strong>양육 협의서</strong>: 자체 작성(법원 양식 활용)</li>\n<li><strong>소득증빙</strong>: 국세청 홈택스 또는 회사 인사팀</li>\n<li><strong>재산증빙</strong>: 인터넷등기소(등기사항전부증명서), 은행(잔액증명서), 시·군·구청 차량등록사업소·정부24(자동차등록원부)</li>\n</ul>\n<p>모든 서류의 유효기간을 확인하고, 법원 방문일 기준으로 <strong>최대한 가까운 날짜에 일괄 발급</strong>받으세요. 특히 가족관계증명서는 3개월이 지나면 재발급해야 합니다.</p>',
+          '<p><strong style="color:#1e3a5f">서류별 발급처가 다르므로 한 번에 준비할 수 있도록 계획을 세우세요</strong></p>\n<ul>\n<li><strong>이혼의사확인 신청서</strong>: 가정법원 민원실 또는 법원 전자민원센터</li>\n<li><strong>가족관계증명서</strong>(부부 각 1통): 주민센터·구청·정부24</li>\n<li><strong>혼인관계증명서</strong>(부부 각 1통): 주민센터·구청·정부24</li>\n<li><strong>주민등록등본</strong>(주소지 관할 법원 신청 시 1통): 주민센터·정부24</li>\n<li><strong>양육·친권자결정 협의서</strong>(1통+사본 2통): 자체 작성(법원 양식 활용)</li>\n<li><strong>소득증빙</strong>: 국세청 홈택스 또는 회사 인사팀</li>\n<li><strong>재산증빙</strong>: 인터넷등기소(등기사항전부증명서), 은행(잔액증명서), 시·군·구청 차량등록사업소·정부24(자동차등록원부)</li>\n</ul>\n<p>법원 방문일 기준으로 <strong>최대한 가까운 날짜에 일괄 발급</strong>받으세요. 증명서 발급일 기준 제출 가능 기간은 접수 전 관할 가정법원 민원실에 확인해두면 보정 요청을 피할 수 있습니다.</p>',
       },
     ],
     cases: [
@@ -99,7 +99,9 @@ export const spokesBatch17GscDivorce: SpokePage[] = [
     sources: [
       { label: '민법 제836조의2 이혼의 절차 — 숙려기간·양육 협의서·양육비부담조서 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제836조의2' },
       { label: '민법 제839조의2 재산분할청구권 — 이혼 후 2년 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제839조의2' },
-      { label: '대한민국 법원 전자민원센터 — 협의이혼 안내·신청서 양식', url: 'https://help.scourt.go.kr' },
+      { label: '가족관계의 등록 등에 관한 규칙 제73조 이혼의사확인신청 — 첨부서류·출석 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/가족관계의등록등에관한규칙/제73조' },
+      { label: '민법 제836조 이혼의 성립과 신고방식 — 증인 2인 연서 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제836조' },
+      { label: '찾기쉬운 생활법령 「이혼」 — 협의이혼 절차·제출서류 (법제처)', url: 'https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldSeq=233' },
     ],
     reviewedAt: '2026-11-30',
   },

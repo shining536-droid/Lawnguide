@@ -196,7 +196,6 @@ export const assaultPages: SpokePage[] = [
     ],
     sources: [
       { label: '형법 제21조 정당방위 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제21조' },
-      { label: '형법 제20조 정당행위 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제20조' },
       { label: '형법 제260조 폭행 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제260조' },
     ],
     reviewedAt: '2026-11-30',
@@ -522,7 +521,7 @@ export const assaultPages: SpokePage[] = [
       {
         title: '상해죄는 반의사불벌죄가 아닙니다 — 합의의 실질적 효과',
         content:
-          '<p><strong style="color:#1e3a5f">합의해도 기소될 수 있지만 양형에 결정적 영향을 미칩니다</strong></p>\n<p><strong>상해죄(형법 제257조)</strong>는 반의사불벌죄가 아닙니다. 폭행죄와 달리 피해자와 합의하더라도 <strong>검찰이 기소할 수 있습니다</strong>. 그러나 실무에서 합의는 양형에 <strong>가장 큰 감경 요소</strong>로 작용합니다.</p>\n<p>피해자에게 치료비를 전액 배상하고 합의한 초범은 ①검찰 단계에서 <strong>기소유예</strong>가 검토될 수 있고, ②재판에서는 <strong>벌금형이나 집행유예</strong>가 선고된 사례가 많습니다. 양형위원회 폭력범죄 양형기준에서도 "처벌불원 또는 실질적 피해 회복"은 특별감경인자입니다. 합의 없이 재판에 가면 <strong>징역 실형</strong>까지 선고될 수 있으므로 합의 노력이 중요합니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 상해 사건의 합의금 산정 요소와 합의 순서, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">진단 주수·치료비·피해자 상황을 입력하면 합의서에 넣을 항목과 양형 자료 준비 순서를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/assault" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 바로 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 상해죄 합의 → 기소유예/벌금/집행유예 검토 가능 | 합의 없으면 실형 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">합의해도 기소될 수 있지만 양형에 결정적 영향을 미칩니다</strong></p>\n<p><strong>상해죄(형법 제257조)</strong>는 반의사불벌죄가 아닙니다. 폭행죄와 달리 피해자와 합의하더라도 <strong>검찰이 기소할 수 있습니다</strong>. 그러나 실무에서 합의는 양형에 <strong>가장 큰 감경 요소</strong>로 작용합니다.</p>\n<p>피해자에게 치료비를 전액 배상하고 합의한 초범은 ①검찰 단계에서 <strong>기소유예</strong>가 검토될 수 있고, ②재판에서는 <strong>벌금형이나 집행유예</strong>가 선고된 사례가 많습니다. 양형위원회 폭력범죄(상해) 양형기준에서도 "처벌불원 또는 실질적 피해 회복(공탁 포함)"은 특별감경인자입니다. 합의 없이 재판에 가면 <strong>징역 실형</strong>까지 선고될 수 있으므로 합의 노력이 중요합니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 상해 사건의 합의금 산정 요소와 합의 순서, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">진단 주수·치료비·피해자 상황을 입력하면 합의서에 넣을 항목과 양형 자료 준비 순서를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/assault" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 바로 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 상해죄 합의 → 기소유예/벌금/집행유예 검토 가능 | 합의 없으면 실형 가능</blockquote>',
       },
       {
         title: '합의서 작성 시 반드시 포함해야 할 내용',
@@ -532,7 +531,7 @@ export const assaultPages: SpokePage[] = [
       {
         title: '합의 절차와 양형 자료 제출을 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">기소 전 합의가 가장 유리하고, 변호사를 통한 교섭이 효과적입니다</strong></p>\n<p>합의 시기는 <strong>빠를수록 유리</strong>합니다. 기소 전에 합의하면 기소유예 가능성이 있고, 기소 후에도 재판 전 합의하면 양형에 크게 반영됩니다. 피해자와 직접 연락이 어렵거나 감정이 격해진 상태라면 <strong>변호사를 통한 합의 교섭</strong>이 효과적입니다.</p>\n<p>합의 후에는 ①<strong>합의서 사본</strong>, ②<strong>처벌불원서</strong>, ③<strong>반성문</strong>, ④<strong>탄원서</strong>(가족, 지인 등이 작성)를 수사기관 또는 법원에 양형 자료로 제출하세요. 피해자가 합의를 거부하는 경우 <strong>공탁</strong>(법원에 치료비 등을 맡기는 절차)으로 배상 의사를 증명할 수 있습니다. 피해자의 주소를 모르더라도 <strong>형사공탁 특례</strong>(공탁법 제5조의2)에 따라 사건번호와 법원만으로 공탁할 수 있고, 공탁서·피해자 주소 소명자료 등 서류는 공탁법 제4조와 공탁규칙에 따릅니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">순서: 변호사 교섭 → 합의서·처벌불원서 확보 → 양형 자료 제출 | 거부 시 형사공탁(공탁법 제5조의2)</blockquote>',
+          '<p><strong style="color:#1e3a5f">기소 전 합의가 가장 유리하고, 변호사를 통한 교섭이 효과적입니다</strong></p>\n<p>합의 시기는 <strong>빠를수록 유리</strong>합니다. 기소 전에 합의하면 기소유예 가능성이 있고, 기소 후에도 재판 전 합의하면 양형에 크게 반영됩니다. 피해자와 직접 연락이 어렵거나 감정이 격해진 상태라면 <strong>변호사를 통한 합의 교섭</strong>이 효과적입니다.</p>\n<p>합의 후에는 ①<strong>합의서 사본</strong>, ②<strong>처벌불원서</strong>, ③<strong>반성문</strong>, ④<strong>탄원서</strong>(가족, 지인 등이 작성)를 수사기관 또는 법원에 양형 자료로 제출하세요. 피해자가 합의를 거부하는 경우 <strong>공탁</strong>(법원에 치료비 등을 맡기는 절차)으로 배상 의사를 증명할 수 있습니다. 법령상 피해자의 인적사항을 알 수 없는 경우에는 <strong>형사공탁 특례</strong>(공탁법 제5조의2)에 따라 사건이 계속 중인 법원·사건번호 등으로 피해자를 특정해 공탁할 수 있고, 공탁서·피해자 주소 소명자료 등 서류는 공탁법 제4조와 공탁규칙에 따릅니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">순서: 변호사 교섭 → 합의서·처벌불원서 확보 → 양형 자료 제출 | 거부 시 형사공탁(공탁법 제5조의2)</blockquote>',
       },
     ],
     cases: [
@@ -601,7 +600,7 @@ export const assaultPages: SpokePage[] = [
       { label: '형법 제257조 상해 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제257조' },
       { label: '공탁법 제5조의2 형사공탁의 특례 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/공탁법/제5조의2' },
       { label: '형법 제51조 양형의 조건 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제51조' },
-      { label: '대법원 양형위원회 양형기준', url: 'https://sc.scourt.go.kr/sc/krsc/main/Main.work' },
+      { label: '대법원 양형위원회 2025 양형기준 (폭력범죄)', url: 'https://www.scourt.go.kr/sc/krsc/pdf/2025_sentencing_guidelines.pdf' },
     ],
     reviewedAt: '2026-11-30',
   },

@@ -600,12 +600,12 @@ export const fraudPages: SpokePage[] = [
       {
         title: '사기죄 처벌 수위를 먼저 확인하세요 — 형법 제347조',
         content:
-          '<p><strong style="color:#1e3a5f">사기죄 법정형은 20년 이하 징역 또는 5,000만원 이하 벌금입니다(2025.12.23 개정 형법, 법률 제21231호)</strong></p>\n<p><strong>형법 제347조</strong>에 따라 사람을 기망하여 재물의 교부를 받거나 재산상의 이익을 취득한 자는 <strong>20년 이하 징역 또는 5,000만원 이하 벌금</strong>에 처해집니다. 2025년 12월 개정 전 법정형은 10년 이하 징역 또는 2,000만원 이하 벌금이었고, 형법 제1조 제1항(행위시법)에 따라 <strong>개정법 시행 전에 저지른 범행에는 구법의 10년/2,000만원</strong>이 적용됩니다. 상습범은 <strong>형법 제351조</strong>에 의해 형의 2분의 1까지 가중됩니다.</p>\n<p>특정경제범죄 가중처벌 등에 관한 법률 제3조가 적용되는 경우 이득액에 따라 처벌이 더 무거워집니다. 이득액 <strong>5억원 이상</strong>이면 3년 이상 유기징역, <strong>50억원 이상</strong>이면 무기 또는 5년 이상 징역에 해당할 소지가 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">처벌 수위: 일반 사기 20년/5,000만원(시행 전 범행은 10년/2,000만원) | 5억 이상 3년 이상 | 50억 이상 5년 이상</blockquote>',
+          '<p><strong style="color:#1e3a5f">사기죄 법정형은 20년 이하 징역 또는 5,000만원 이하 벌금입니다(2025.12.23 개정 형법, 법률 제21231호)</strong></p>\n<p><strong>형법 제347조</strong>에 따라 사람을 기망하여 재물의 교부를 받거나 재산상의 이익을 취득한 자는 <strong>20년 이하 징역 또는 5,000만원 이하 벌금</strong>에 처해집니다. 이 개정 법률은 2025.12.23 공포와 동시에 시행되었고(부칙), 개정 전 법정형은 10년 이하 징역 또는 2,000만원 이하 벌금이었습니다. 형법 제1조 제1항(행위시법)에 따라 <strong>2025.12.23 전에 저지른 범행에는 구법의 10년/2,000만원</strong>이 적용됩니다. 상습범은 <strong>형법 제351조</strong>에 의해 형의 2분의 1까지 가중됩니다.</p>\n<p>특정경제범죄 가중처벌 등에 관한 법률 제3조가 적용되는 경우 이득액에 따라 처벌이 더 무거워집니다. 이득액 <strong>5억원 이상</strong>이면 3년 이상 유기징역, <strong>50억원 이상</strong>이면 무기 또는 5년 이상 징역에 해당할 소지가 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">처벌 수위: 일반 사기 20년/5,000만원(2025.12.23 전 범행은 10년/2,000만원) | 5억 이상 3년 이상 | 50억 이상 5년 이상</blockquote>',
       },
       {
         title: '양형 기준을 파악하세요 — 감경·가중 요소',
         content:
-          '<p><strong style="color:#1e3a5f">대법원 양형위원회 기준이 실제 형량을 결정합니다</strong></p>\n<p><strong>대법원 양형위원회</strong>는 사기죄의 양형기준을 이득액별로 구분합니다(2025.7.1 시행 개정 기준). 일반사기 1억원 미만은 기본 <strong>6월~1년6월</strong>, 감경 영역 <strong>1년 이하</strong>, 가중 영역 1년~2년6월이 권고 범위입니다. 1억원 이상~5억원 미만은 기본 <strong>1년~4년</strong>(감경 10월~2년6월)으로 올라갑니다.</p>\n<p>특별감경인자에는 ①<strong>처벌불원 또는 실질적 피해 회복</strong>, ②미필적 고의·기망 정도가 약한 경우, ③자수가 있고, 일반감경인자로 ④<strong>진지한 반성</strong>, ⑤<strong>형사처벌 전력 없음</strong>, ⑥상당한 피해 회복이 있습니다. 가중 요소로는 ①<strong>동종 누범</strong>, ②<strong>불특정·다수 피해자 또는 반복 범행</strong>, ③<strong>상습범</strong> 등이 있습니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 사건의 이득액 구간과 감경 요소가 무엇인지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">피해 금액·변제 상황·전과 여부를 입력하면 해당 양형기준 구간과 합의 전 준비할 자료를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 바로 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">특별감경: 처벌불원·실질적 피해 회복 | 일반감경: 진지한 반성, 처벌 전력 없음 | 가중: 동종 누범, 다수 피해자</blockquote>',
+          '<p><strong style="color:#1e3a5f">대법원 양형위원회 기준이 실제 형량을 결정합니다</strong></p>\n<p><strong>대법원 양형위원회</strong>는 사기죄의 양형기준을 이득액별로 구분합니다(양형위원회 2025.7.1 기준 양형기준). 일반사기 1억원 미만은 기본 <strong>6월~1년6월</strong>, 감경 영역 <strong>1년 이하</strong>, 가중 영역 1년~2년6월이 권고 범위입니다. 1억원 이상~5억원 미만은 기본 <strong>1년~4년</strong>(감경 10월~2년6월)으로 올라갑니다.</p>\n<p>특별감경인자에는 ①<strong>처벌불원 또는 실질적 피해 회복</strong>, ②미필적 고의·기망 정도가 약한 경우, ③자수가 있고, 일반감경인자로 ④<strong>진지한 반성</strong>, ⑤<strong>형사처벌 전력 없음</strong>, ⑥상당한 피해 회복이 있습니다. 가중 요소로는 ①<strong>동종 누범</strong>, ②<strong>불특정·다수 피해자 또는 반복 범행</strong>, ③<strong>상습범</strong> 등이 있습니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 사건의 이득액 구간과 감경 요소가 무엇인지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">피해 금액·변제 상황·전과 여부를 입력하면 해당 양형기준 구간과 합의 전 준비할 자료를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 바로 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">특별감경: 처벌불원·실질적 피해 회복 | 일반감경: 진지한 반성, 처벌 전력 없음 | 가중: 동종 누범, 다수 피해자</blockquote>',
       },
       {
         title: '합의 시 감형 범위를 확인하세요 — 기소유예부터 집행유예까지',
@@ -619,7 +619,7 @@ export const fraudPages: SpokePage[] = [
       },
     ],
     comparison: {
-      title: '사기죄 이득액별 양형기준 권고 형량 (일반사기, 2025.7.1 시행)',
+      title: '사기죄 이득액별 양형기준 권고 형량 (일반사기, 양형위원회 2025.7.1 기준)',
       headers: ['이득액', '기본 영역', '감경 영역', '가중 영역'],
       rows: [
         { label: '1억원 미만', values: ['징역 6월~1년6월', '1년 이하', '1년~2년6월'] },
@@ -698,7 +698,7 @@ export const fraudPages: SpokePage[] = [
       { label: '형법 제347조 사기 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제347조' },
       { label: '특정경제범죄 가중처벌 등에 관한 법률 제3조 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/특정경제범죄가중처벌등에관한법률/제3조' },
       { label: '대법원 양형위원회 2025 양형기준 (사기범죄)', url: 'https://www.scourt.go.kr/sc/krsc/pdf/2025_sentencing_guidelines.pdf' },
-      { label: '법무부 — 사기죄 등 법정형 상향 형법 개정 안내', url: 'https://www.moj.go.kr/bbs/moj/189/602643/artclView.do' },
+      { label: '형법 법률 제21231호 (2025.12.23 공포·시행, 제347조 개정) (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/(21231,20251223)' },
     ],
     reviewedAt: '2026-11-30',
   },

@@ -523,12 +523,12 @@ export const spokesBatch28Unemployment: SpokePage[] = [
       {
         title: '반복수급 감액 규정, 현행법에는 없습니다',
         content:
-          '<p><strong style="color:#1e3a5f">"5년 내 3회 이상이면 절반만 받는다"는 규정은 아직 법률이 아닙니다.</strong></p>\n<p>고용노동부는 이직일 전 5년 동안 구직급여를 3회 이상 받은 사람의 급여를 횟수에 따라 단계적으로 감액하는 고용보험법 개정안을 2021년 11월(21대 국회 임기 만료로 폐기)과 2024년 7월에 국회에 제출했습니다. 2026년 2월 12일 국회를 통과한 고용보험법 개정(적용 기준의 소득 전환, 2027년 1월 1일 시행)에는 이 내용이 포함되지 않았고, 2026년 11월 현재 시행 중인 고용보험법 본문에도 반복수급 감액 조항은 없습니다.</p>\n<ul>\n<li><strong>정부안 골자</strong> — 5년 내 3회 이상 수급 시 횟수별 단계 감액, 저임금·일용근로자 등은 횟수 산정에서 제외, 시행 이후 수급분부터 산정</li>\n<li><strong>현재 상태</strong> — 국회 통과·공포가 확인되지 않음. 시행되더라도 시행 이후 수급분부터 횟수를 세는 구조로 제안됨</li>\n<li><strong>확인 방법</strong> — 국가법령정보센터에서 고용보험법 제50조 부근과 부칙을 확인하거나 고용센터(국번 없이 1350)에 문의</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 2026년 11월 기준 반복수급을 이유로 소정급여일수를 줄이는 현행 규정은 없습니다. 수급 횟수 자체가 수급자격 제한 사유가 되지는 않습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">"5년 내 3회 이상이면 절반만 받는다"는 규정은 아직 법률이 아닙니다.</strong></p>\n<p>고용노동부는 이직일 전 5년 동안 구직급여를 3회 이상 받은 사람의 급여를 횟수에 따라 단계적으로 감액하는 고용보험법 개정안을 2021년 11월(21대 국회 임기 만료로 폐기)과 2024년 7월에 국회에 제출했습니다. 2026년 2월 12일 국회를 통과해 3월 17일 공포된 고용보험법 개정(법률 제21473호 — 적용 기준의 소득 전환은 2027년 1월 1일, 구직급여 산정 기준 변경은 2028년 1월 1일 시행 예정)에는 이 내용이 포함되지 않았고, 2026년 11월 현재 시행 중인 고용보험법 본문에도 반복수급 감액 조항은 없습니다.</p>\n<ul>\n<li><strong>정부안 골자</strong> — 5년 내 3회 이상 수급 시 횟수별 단계 감액, 저임금·일용근로자 등은 횟수 산정에서 제외, 시행 이후 수급분부터 산정</li>\n<li><strong>현재 상태</strong> — 국회 통과·공포가 확인되지 않음. 시행되더라도 시행 이후 수급분부터 횟수를 세는 구조로 제안됨</li>\n<li><strong>확인 방법</strong> — 국가법령정보센터에서 고용보험법 제50조 부근과 부칙을 확인하거나 고용센터(국번 없이 1350)에 문의</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 2026년 11월 기준 반복수급을 이유로 소정급여일수를 줄이는 현행 규정은 없습니다. 수급 횟수 자체가 수급자격 제한 사유가 되지는 않습니다.</blockquote>',
       },
       {
         title: '반복 수급자에게 실제로 적용되는 규정 3가지',
         content:
-          '<p><strong style="color:#1e3a5f">감액 규정은 없지만, 여러 번 받을수록 걸리는 규정은 따로 있습니다.</strong></p>\n<ol>\n<li><strong>피보험기간 합산 제한(고용보험법 제50조 제4항 제1호)</strong> — 이전 직장의 피보험자격 상실로 구직급여를 받았다면 그 직장의 피보험기간은 새 수급자격 계산에 합산되지 않습니다. 재취업 후 이직 전 18개월 중 피보험단위기간 180일(제40조 제1항)을 다시 채워야 하고, 소정급여일수도 새 직장 피보험기간 기준으로 정해집니다.</li>\n<li><strong>부정수급 반복자 지급 제한(제61조 제5항)</strong> — 거짓이나 부정한 방법으로 구직급여를 받아 지급 제한을 10년간 3회 이상 받은 사람은 3년 범위에서 새 수급자격에 따른 구직급여도 받지 못합니다. 정직하게 신고한 반복 수급과는 무관합니다.</li>\n<li><strong>개별연장급여 축소(제52조 제2항)</strong> — 소정급여일수를 모두 받은 뒤의 개별연장급여(최대 60일)는 반복 수급 정도를 고려해 60일 미만으로 정해질 수 있습니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>여러 번 받은 이력이 이번 신청에 걸리는지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">과거 수급 이력·새 직장 근무기간·이직 사유를 입력하면 피보험단위기간 180일 충족 여부와 챙길 서류를 AI가 정리해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">감액 규정은 없지만, 여러 번 받을수록 걸리는 규정은 따로 있습니다.</strong></p>\n<ol>\n<li><strong>피보험기간 합산 제한(고용보험법 제50조 제4항 제1호)</strong> — 이전 직장의 피보험자격 상실로 구직급여를 받았다면 그 직장의 피보험기간은 새 수급자격 계산에 합산되지 않습니다. 재취업 후 이직 전 18개월 중 피보험단위기간 180일(제40조 제1항)을 다시 채워야 하고, 소정급여일수도 새 직장 피보험기간 기준으로 정해집니다.</li>\n<li><strong>부정수급 반복자 지급 제한(제61조 제5항)</strong> — 거짓이나 부정한 방법으로 구직급여를 받아 지급 제한을 10년간 3회 이상 받은 사람은 3년 범위에서 새 수급자격에 따른 구직급여도 받지 못합니다. 정직하게 신고한 반복 수급과는 무관합니다.</li>\n<li><strong>개별연장급여 축소(제52조 제2항·시행령 제73조 제2항)</strong> — 소정급여일수를 모두 받은 뒤의 개별연장급여(최대 60일)는 반복 수급 정도를 고려해 60일 미만으로 정해질 수 있습니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>여러 번 받은 이력이 이번 신청에 걸리는지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">과거 수급 이력·새 직장 근무기간·이직 사유를 입력하면 피보험단위기간 180일 충족 여부와 챙길 서류를 AI가 정리해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '여러 번 신청할 때 확인할 것',
@@ -569,7 +569,7 @@ export const spokesBatch28Unemployment: SpokePage[] = [
       {
         question: '여러 번 받으면 1일 수급액이 줄어드나요?',
         answer:
-          '<p>아닙니다. 구직급여일액은 이직 전 평균임금으로 산정한 기초일액의 60%(고용보험법 제46조)이며, 수급 횟수는 산정에 반영되지 않습니다. 상한은 기초일액 상한 11만 원의 60%인 66,000원입니다.</p>',
+          '<p>아닙니다. 구직급여일액은 이직 전 평균임금으로 산정한 기초일액의 60%(고용보험법 제46조)이며, 수급 횟수는 산정에 반영되지 않습니다. 2026년 기준 상한은 기초일액 상한 11만3,500원의 60%인 68,100원입니다(고용보험법 시행령 제68조).</p>',
       },
     ],
     cta: { text: '반복수급 이력이 이번 신청에 걸리는지 AI로 즉시 확인하기', link: '/chat?domain=unemployment' },
@@ -585,6 +585,8 @@ export const spokesBatch28Unemployment: SpokePage[] = [
       { label: '고용보험법 제50조 소정급여일수 및 피보험기간 — 제4항 합산 제한 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제50조' },
       { label: '고용보험법 제40조 구직급여의 수급 요건 — 피보험단위기간 180일 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제40조' },
       { label: '고용보험법 제61조 부정행위에 따른 급여의 지급 제한 — 제5항 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제61조' },
+      { label: '고용보험법 시행령 제68조 급여기초 임금일액의 상한액 — 11만3,500원 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법시행령/제68조' },
+      { label: '고용보험법 시행령 제73조 개별연장급여의 지급 등 — 반복 수급 고려 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법시행령/제73조' },
       { label: '고용노동부 보도자료 2026-02-12 — 고용보험법 등 6개 법안 국회 통과(적용 기준 소득 전환)', url: 'https://moel.go.kr/news/enews/report/enewsView.do?news_seq=18968' },
     ],
     reviewedAt: '2026-11-30',

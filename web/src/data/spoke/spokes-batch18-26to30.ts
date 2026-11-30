@@ -183,7 +183,7 @@ export const spokesBatch18_26to30: SpokePage[] = [
       {
         title: '첫째, 교통사고 사실확인원을 가장 먼저 발급받으세요',
         content:
-          '<p><strong style="color:#1e3a5f">교통사고 사실확인원은 보험금 청구의 가장 기본적인 서류입니다</strong></p>\n<p>사고 후 경찰에 신고했다면 <strong>교통사고 사실확인원</strong>을 경찰서 또는 경찰청 교통민원포털(efine.go.kr)에서 발급받을 수 있습니다. 이 서류에는 사고 일시·장소, 차량 정보, 과실 관계 등이 기재됩니다.</p>\n<p>경찰 신고 없이 합의한 경우에는 <strong>상호합의서</strong>(보험사 양식)와 블랙박스 영상으로 대체할 수 있습니다. 다만 사고 규모가 크거나 상해가 있는 경우에는 가능한 한 경찰 신고 후 사실확인원을 발급받으세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">사실확인원: 경찰 신고 → efine.go.kr 발급 | 미신고 시 상호합의서+블랙박스</blockquote>',
+          '<p><strong style="color:#1e3a5f">교통사고 사실확인원은 보험금 청구의 가장 기본적인 서류입니다</strong></p>\n<p>사고 후 경찰에 신고했다면 <strong>교통사고 사실확인원</strong>을 사고를 접수한 경찰서에 신청해 발급받을 수 있습니다(도로교통법 시행규칙 제129조의3). 사고 당사자 본인이 신분증을 제시해 신청하고, 대리인이 신청할 때는 위임장과 당사자 신분증 사본이 필요합니다. 경찰 조사가 종결된 뒤 교통사고보고서 기재사항을 기준으로 발급되므로 사고 직후에는 바로 나오지 않을 수 있습니다. 이 서류에는 사고 일시·장소, 차량 정보 등이 기재됩니다.</p>\n<p>경찰 신고 없이 합의한 경우에는 <strong>상호합의서</strong>(보험사 양식)와 블랙박스 영상으로 대체할 수 있습니다. 다만 사고 규모가 크거나 상해가 있는 경우에는 가능한 한 경찰 신고 후 사실확인원을 발급받으세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">사실확인원: 경찰 신고 → 조사 종결 후 경찰서 발급(본인 신분증, 대리인은 위임장) | 미신고 시 상호합의서+블랙박스</blockquote>',
       },
       {
         title: '둘째, 진단서와 진료비 세부내역서를 발급받으세요',
@@ -218,7 +218,7 @@ export const spokesBatch18_26to30: SpokePage[] = [
     faq: [
       {
         question: '교통사고 보험금 청구에 필요한 기본 서류는 무엇인가요?',
-        answer: '기본 서류는 <strong>교통사고 사실확인원</strong>(경찰서·교통민원24), <strong>진단서와 진료비 세부내역서</strong>(치료받은 병원별), <strong>차량 수리비 견적서와 파손 사진</strong>, <strong>소득 증빙</strong>(재직증명서·급여명세서 또는 사업자등록증·소득금액증명원), <strong>보험금 청구서·통장 사본·신분증 사본</strong>입니다. 교통비·간병비 영수증은 있는 경우에만 추가합니다.',
+        answer: '기본 서류는 <strong>교통사고 사실확인원</strong>(사고 접수 경찰서),<strong>진단서와 진료비 세부내역서</strong>(치료받은 병원별), <strong>차량 수리비 견적서와 파손 사진</strong>, <strong>소득 증빙</strong>(재직증명서·급여명세서 또는 사업자등록증·소득금액증명원), <strong>보험금 청구서·통장 사본·신분증 사본</strong>입니다. 교통비·간병비 영수증은 있는 경우에만 추가합니다.',
       },
       {
         question: '보험금 청구는 언제까지 해야 하나요?',
@@ -251,7 +251,7 @@ export const spokesBatch18_26to30: SpokePage[] = [
     sources: [
       { label: '자동차손해배상 보장법 제10조 보험금등의 청구 — 피해자 직접청구 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/자동차손해배상보장법/제10조' },
       { label: '상법 제662조 소멸시효 — 보험금청구권 3년 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/상법/제662조' },
-      { label: '경찰청 교통민원24(이파인) — 교통사고 사실확인원 발급', url: 'https://www.efine.go.kr' },
+      { label: '도로교통법 시행규칙 제129조의3 교통사고사실의 확인 등 — 경찰서장 발급·대리인 위임장 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/도로교통법시행규칙/제129조의3' },
     ],
     reviewedAt: '2026-11-30',
   },

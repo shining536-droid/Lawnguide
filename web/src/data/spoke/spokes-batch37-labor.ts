@@ -838,6 +838,7 @@ export const spokesBatch37Labor: SpokePage[] = [
       { label: '근로기준법 제27조 해고사유 등의 서면통지 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제27조' },
       { label: '근로기준법 제28조 부당해고등의 구제신청 — 3개월 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제28조' },
       { label: '근로기준법 제31조 구제명령 등의 확정 — 재심 10일·행정소송 15일 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제31조' },
+      { label: '근로기준법 시행령 제7조·별표 1 상시 4명 이하 사업장 적용 규정 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법시행령/제7조' },
     ],
     reviewedAt: '2026-11-30',
   },

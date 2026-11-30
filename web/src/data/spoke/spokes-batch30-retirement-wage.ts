@@ -46,17 +46,17 @@ export const spokesBatch30RetirementWage: SpokePage[] = [
       {
         title: 'IRP 의무이전이 필요한 경우',
         content:
-          '<p><strong style="color:#1e3a5f">55세 미만 퇴직자는 퇴직금을 IRP 계좌로 의무 이전해야 합니다.</strong></p>\n<p>2022년 4월 14일부터 퇴직급여를 받는 55세 미만 근로자는 퇴직금을 IRP(개인형 퇴직연금) 계좌로 이전해야 합니다. 이는 노후소득 보장을 위한 제도입니다.</p>\n<ul>\n<li><strong>DB형(확정급여형) 퇴직연금</strong> — 퇴직 시 회사가 IRP 계좌로 이전합니다.</li>\n<li><strong>DC형(확정기여형) 퇴직연금</strong> — 기존 DC 계좌의 적립금을 IRP로 이전합니다.</li>\n<li><strong>퇴직금 제도(퇴직일시금)</strong> — 회사가 IRP 계좌로 입금합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: IRP로 이전된 퇴직금은 바로 인출할 수 있습니다. 다만 퇴직소득세가 즉시 부과되므로, 연금 수령 시보다 세금이 많아질 수 있습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">55세 미만 퇴직자는 퇴직금을 IRP 계좌로 의무 이전해야 합니다.</strong></p>\n<p>2022년 4월 14일(법률 제18038호 시행일)부터 퇴직급여를 받는 55세 미만 근로자는 퇴직금을 IRP(개인형 퇴직연금) 계좌로 이전하는 방식으로 받아야 합니다(근로자퇴직급여 보장법 제9조 제2항). 이는 노후소득 보장을 위한 제도입니다.</p>\n<ul>\n<li><strong>DB형(확정급여형) 퇴직연금</strong> — 퇴직 시 회사가 IRP 계좌로 이전합니다.</li>\n<li><strong>DC형(확정기여형) 퇴직연금</strong> — 기존 DC 계좌의 적립금을 IRP로 이전합니다.</li>\n<li><strong>퇴직금 제도(퇴직일시금)</strong> — 회사가 IRP 계좌로 입금합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: IRP로 이전된 퇴직금은 바로 인출할 수 있습니다. 다만 퇴직소득세가 즉시 부과되므로, 연금 수령 시보다 세금이 많아질 수 있습니다.</blockquote>',
       },
       {
         title: 'IRP 이전 없이 즉시 수령 가능한 예외 5가지',
         content:
-          '<p><strong style="color:#1e3a5f">근로자퇴직급여 보장법 시행령 제3조의2에 따라 아래 5가지 경우에는 IRP 이전 없이 퇴직금을 바로 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>55세 이후 퇴직</strong> — 55세 이후에 퇴직하여 급여를 받는 경우 IRP 이전 의무가 없습니다. 일시금으로 바로 수령 가능합니다.</li>\n<li><strong>퇴직급여 300만원 이하</strong> — 급여가 고용노동부장관 고시 금액(300만원) 이하이면 즉시 수령할 수 있습니다.</li>\n<li><strong>사망 퇴직</strong> — 근로자 사망으로 퇴직하면 유족이 일시금으로 받습니다.</li>\n<li><strong>외국인 근로자의 퇴직 후 출국</strong> — 취업활동이 가능한 체류자격으로 국내에서 근로하고 퇴직한 외국인 근로자가 출국하는 경우입니다. 내국인의 해외 이주는 이 예외에 해당하지 않습니다.</li>\n<li><strong>다른 법령에 따른 공제</strong> — 담보대출 상환 등 다른 법령에서 급여의 전부·일부를 공제하도록 한 경우이며, 공제 후 남은 금액은 IRP로 이전해야 합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>IRP 이전 의무 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 퇴직금 액수, 퇴직 사유를 입력하면 IRP 이전 필요 여부를 무료로 확인하세요.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">근로자퇴직급여 보장법 시행령 제3조의2에 따라 아래 5가지 경우에는 IRP 이전 없이 퇴직금을 바로 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>55세 이후 퇴직</strong> — 55세 이후에 퇴직하여 급여를 받는 경우 IRP 이전 의무가 없습니다. 일시금으로 바로 수령 가능합니다.</li>\n<li><strong>퇴직급여 300만원 이하</strong> — 급여가 고용노동부장관 고시 금액(300만원 이하, 「개인형퇴직연금제도로의 이전 예외사유 해당금액 고시」 고용노동부 고시 제2026-65호, 2026.9.1 시행) 이하이면 즉시 수령할 수 있습니다.</li>\n<li><strong>사망 퇴직</strong> — 근로자 사망으로 퇴직하면 유족이 일시금으로 받습니다.</li>\n<li><strong>외국인 근로자의 퇴직 후 출국</strong> — 취업활동이 가능한 체류자격으로 국내에서 근로하고 퇴직한 외국인 근로자가 출국하는 경우입니다. 내국인의 해외 이주는 이 예외에 해당하지 않습니다.</li>\n<li><strong>다른 법령에 따른 공제</strong> — 담보대출 상환 등 다른 법령에서 급여의 전부·일부를 공제하도록 한 경우이며, 공제 후 남은 금액은 IRP로 이전해야 합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>IRP 이전 의무 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 퇴직금 액수, 퇴직 사유를 입력하면 IRP 이전 필요 여부를 무료로 확인하세요.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: 'IRP 이전 후 인출 절차',
         content:
-          '<p><strong style="color:#1e3a5f">IRP에 입금된 퇴직금은 일시금 인출이 가능하지만, 퇴직소득세가 부과됩니다.</strong></p>\n<ul>\n<li><strong>즉시 인출</strong> — IRP 계좌에서 퇴직금 전액을 인출할 수 있습니다. 이 경우 퇴직소득세가 원천징수됩니다.</li>\n<li><strong>연금 수령</strong> — 만 55세 이후 연금으로 수령하면 퇴직소득세의 60~70%만 부과됩니다. 10년 이상 수령 시 추가 절세 효과가 있습니다.</li>\n<li><strong>중도인출 사유</strong> — 무주택자 주택 구입, 6개월 이상 요양, 파산·개인회생 등의 사유가 있으면 중간에도 인출할 수 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: IRP 이전은 "묶이는 것"이 아닙니다. 세금 부담만 감수하면 언제든 인출 가능합니다. 다만 연금 수령이 세금상 가장 유리합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">IRP에 입금된 퇴직금은 일시금 인출이 가능하지만, 퇴직소득세가 부과됩니다.</strong></p>\n<ul>\n<li><strong>즉시 인출</strong> — IRP 계좌에서 퇴직금 전액을 인출할 수 있습니다. 이 경우 퇴직소득세가 원천징수됩니다.</li>\n<li><strong>연금 수령</strong> — 만 55세 이후 연금으로 수령하면(지급기간 5년 이상) 퇴직소득세가 연금 실제 수령연차에 따라 10년 이하 70%, 10년 초과~20년 60%, 20년 초과 50%로 줄어듭니다(소득세법 제129조 제1항 제5호의3, 2026.1.1 시행 기준).</li>\n<li><strong>중도인출 사유</strong> — 무주택자의 본인 명의 주택 구입·전세보증금 부담, 본인·배우자·부양가족의 6개월 이상 요양 의료비(연간 임금총액의 12.5% 초과 부담 시), 5년 이내 파산선고·개인회생절차개시 결정, 재난 피해 등 시행령 제18조 제2항의 사유가 있으면 중간에도 인출할 수 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: IRP 이전은 "묶이는 것"이 아닙니다. 세금 부담만 감수하면 언제든 인출 가능합니다. 다만 연금 수령이 세금상 가장 유리합니다.</blockquote>',
       },
     ],
     cases: [
@@ -77,17 +77,17 @@ export const spokesBatch30RetirementWage: SpokePage[] = [
       {
         question: 'IRP로 이전한 퇴직금을 바로 인출하면 불이익이 있나요?',
         answer:
-          '<p>불이익은 없지만, 퇴직소득세가 전액 부과됩니다. 연금으로 수령하면 퇴직소득세가 30~40% 절감되므로, 당장 자금이 필요하지 않다면 유지하는 것이 유리합니다.</p>',
+          '<p>불이익은 없지만, 퇴직소득세가 전액 부과됩니다. 55세 이후 연금으로 수령하면 수령연차에 따라 퇴직소득세가 30%(10년 이하)·40%(10년 초과)·50%(20년 초과) 절감되므로(소득세법 제129조 제1항 제5호의3), 당장 자금이 필요하지 않다면 유지하는 것이 유리합니다.</p>',
       },
       {
         question: '퇴직금이 300만원 이하인지는 어떻게 확인하나요?',
         answer:
-          '<p>퇴직금 총액(세전)이 300만원 이하이면 IRP 이전 없이 바로 수령 가능합니다. 퇴직금은 "1일 평균임금(퇴직 전 3개월 임금 총액 ÷ 그 기간의 일수) × 30일 × 재직일수 ÷ 365"로 직접 산정하거나 회사에 확인하세요.</p>',
+          '<p>퇴직금 총액(세전)이 300만원 이하이면 IRP 이전 없이 바로 수령 가능합니다. 법정 퇴직금은 계속근로기간 1년에 대해 30일분 이상의 평균임금(근로자퇴직급여 보장법 제8조 제1항)이므로 "1일 평균임금(퇴직 전 3개월 임금 총액 ÷ 그 기간의 총일수, 근로기준법 제2조 제1항 제6호) × 30일 × 재직일수 ÷ 365"로 직접 산정하거나 회사에 확인하세요.</p>',
       },
       {
         question: '기존 직장의 DC형 퇴직연금도 IRP로 옮겨야 하나요?',
         answer:
-          '<p>네. 55세 미만이면 DC형 적립금도 IRP로 이전해야 합니다. 새 직장에 DC형이 있으면 새 직장 DC 계좌로 이전하는 것도 가능합니다.</p>',
+          '<p>네. DC형 가입자는 퇴직할 때 받을 급여를 갈음해 운용 중인 자산을 본인 IRP 계정으로 이전해 달라고 퇴직연금사업자에게 요청할 수 있고(근로자퇴직급여 보장법 제20조 제6항·제7항), 55세 미만이면 IRP 이전 방식이 원칙입니다. 새 직장에 DC형이 있으면 새 직장 DC 계좌로 이전하는 것도 가능합니다.</p>',
       },
     ],
     cta: { text: 'IRP 이전 의무 여부 AI로 즉시 확인하기', link: '/chat?domain=retirement' },
@@ -102,6 +102,8 @@ export const spokesBatch30RetirementWage: SpokePage[] = [
     sources: [
       { label: '근로자퇴직급여 보장법 제9조 퇴직금의 지급 등 — IRP 계정 이전 원칙 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제9조' },
       { label: '근로자퇴직급여 보장법 시행령 제3조의2 IRP 이전 예외 사유 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법시행령/제3조의2' },
+      { label: '개인형퇴직연금제도로의 이전 예외사유 해당금액 고시 — 300만원 이하 (고용노동부 고시 제2026-65호)', url: 'https://www.law.go.kr/DRF/lawService.do?OC=lawnguide2026&target=admrul&ID=2100000284960&type=HTML' },
+      { label: '소득세법 제129조 제1항 제5호의3 퇴직소득 연금수령 원천징수세율 70%·60%·50% (국가법령정보센터)', url: 'https://www.law.go.kr/법령/소득세법/제129조' },
     ],
     reviewedAt: '2026-11-30',
   },

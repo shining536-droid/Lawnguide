@@ -228,7 +228,7 @@ export const trafficAccidentPages: SpokePage[] = [
       {
         title: '후유장해 등급이 인정되면 보상금이 크게 달라집니다',
         content:
-          '<p><strong style="color:#1e3a5f">후유장해가 남으면 일실수입과 장해위자료가 추가됩니다</strong></p>\n<p>치료가 끝난 후에도 통증, 운동 제한, 신경 증상 등이 남으면 <strong>후유장해</strong>에 해당할 소지가 있습니다. <strong>자동차손해배상보장법 시행령</strong>은 후유장해를 1~14급으로 분류하며, 등급에 따라 보상 금액이 크게 달라집니다.</p>\n<p>후유장해가 인정되면 ①<strong>일실수입</strong>(노동능력상실률에 따른 미래 소득 손실)과 ②<strong>장해위자료</strong>가 추가됩니다. 예를 들어 30대 직장인이 노동능력상실률 15%를 인정받으면 일실수입만 수천만원에 달할 수 있습니다. 보험사 자체 감정과 별도로 <strong>독립적인 의료 감정</strong>을 받아보는 것이 좋습니다.</p>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">교통사고 보상금이 적절한지 확신이 없다면, 지금 상황에 맞는 보상 항목을 <a href="/diagnosis/traffic-accident" style="color:#2563eb;font-weight:600">무료 진단</a>으로 확인해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">후유장해: 1~14급 분류 → 일실수입 + 장해위자료 추가 | 독립 의료 감정 권장</blockquote>',
+          '<p><strong style="color:#1e3a5f">후유장해가 남으면 일실수입과 장해위자료가 추가됩니다</strong></p>\n<p>치료가 끝난 후에도 통증, 운동 제한, 신경 증상 등이 남으면 <strong>후유장해</strong>에 해당할 소지가 있습니다. <strong>자동차손해배상 보장법 시행령 별표2</strong>는 후유장애를 1급~14급으로 구분하고 급별 책임보험금 한도(1급 1억5천만원~14급 1천만원)를 정하고 있으며, 등급에 따라 보상 금액이 크게 달라집니다.</p>\n<p>후유장해가 인정되면 ①<strong>일실수입</strong>(노동능력상실률에 따른 미래 소득 손실)과 ②<strong>장해위자료</strong>가 추가됩니다. 예를 들어 30대 직장인이 노동능력상실률 15%를 인정받으면 일실수입만 수천만원에 달할 수 있습니다. 보험사 자체 감정과 별도로 <strong>독립적인 의료 감정</strong>을 받아보는 것이 좋습니다.</p>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">교통사고 보상금이 적절한지 확신이 없다면, 지금 상황에 맞는 보상 항목을 <a href="/diagnosis/traffic-accident" style="color:#2563eb;font-weight:600">무료 진단</a>으로 확인해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">후유장해: 1~14급 분류 → 일실수입 + 장해위자료 추가 | 독립 의료 감정 권장</blockquote>',
       },
       {
         title: '보험사 합의 전에 반드시 확인해야 할 3가지',
@@ -238,7 +238,7 @@ export const trafficAccidentPages: SpokePage[] = [
       {
         title: '합의가 안 되면 소송이나 분쟁조정을 활용하세요',
         content:
-          '<p><strong style="color:#1e3a5f">보험사 합의금이 부당하면 민사소송이나 분쟁조정으로 적정 보상을 받을 수 있습니다</strong></p>\n<p>보험사와 합의가 되지 않으면 <strong>민사소송</strong>으로 손해배상을 청구할 수 있습니다. <strong>자동차손해배상보장법 제3조</strong>에 따라 운행자는 운행으로 인한 손해를 배상할 책임이 있습니다. 소송에서 법원은 실제 손해액을 산정하여 판결합니다.</p>\n<p>소송 전에 <strong>손해보험협회 교통사고 분쟁조정위원회</strong>에 무료로 조정을 신청할 수 있습니다. 1~2개월 내에 조정 결과가 나오며, 양 당사자가 동의하면 재판상 화해와 동일한 효력이 있습니다. <strong>금융감독원 분쟁조정</strong>도 가능합니다. 소멸시효는 손해 및 가해자를 안 날부터 <strong>3년</strong>, 사고일부터 <strong>10년</strong>이므로 기한 내에 청구하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 분쟁조정위원회(무료, 1~2개월) | 민사소송(6개월~1년) | 소멸시효 3년/10년</blockquote>',
+          '<p><strong style="color:#1e3a5f">보험사 합의금이 부당하면 민사소송이나 분쟁조정으로 적정 보상을 받을 수 있습니다</strong></p>\n<p>보험사와 합의가 되지 않으면 <strong>민사소송</strong>으로 손해배상을 청구할 수 있습니다. <strong>자동차손해배상보장법 제3조</strong>에 따라 운행자는 운행으로 인한 손해를 배상할 책임이 있습니다. 소송에서 법원은 실제 손해액을 산정하여 판결합니다.</p>\n<p>소송 전에 보험사를 상대로 <strong>금융감독원 금융분쟁조정</strong>(1332)을 신청할 수 있습니다. 금융소비자보호법 제36조에 따라 접수 후 30일 안에 합의가 되지 않으면 분쟁조정위원회에 회부되어 60일 이내에 조정안이 작성되고, 양 당사자가 수락하면 재판상 화해와 동일한 효력이 있습니다(같은 법 제39조). 과실비율 자체를 다투는 경우에는 손해보험협회 과실비율분쟁심의위원회 경로가 있으며 가입 보험사를 통해 접수됩니다. 소멸시효는 손해 및 가해자를 안 날부터 <strong>3년</strong>, 사고일부터 <strong>10년</strong>(민법 제766조)이므로 기한 내에 청구하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 금감원 분쟁조정(합의권고 30일 → 조정안 60일) | 민사소송(6개월~1년) | 소멸시효 3년/10년</blockquote>',
       },
     ],
     cases: [
@@ -291,12 +291,12 @@ export const trafficAccidentPages: SpokePage[] = [
       {
         question: '교통사고 손해배상 소멸시효는 얼마인가요?',
         answer:
-          '손해 및 가해자를 안 날부터 <strong>3년</strong>, 사고일부터 10년입니다.',
+          '손해 및 가해자를 안 날부터 <strong>3년</strong>, 사고일부터 10년입니다(민법 제766조).',
       },
       {
         question: '무료 법률상담은 어디서 받나요?',
         answer:
-          '<strong>대한법률구조공단</strong>(전화 132)과 대한변호사협회 교통사고 상담센터를 활용해보세요.',
+          '<strong>대한법률구조공단</strong>(전화 132)에서 무료 법률상담을 받아볼 수 있고, 보험사와의 보험금 분쟁은 <strong>금융감독원</strong>(전화 1332) 분쟁조정을 활용해보세요.',
       },
     ],
     cta: {
@@ -315,6 +315,8 @@ export const trafficAccidentPages: SpokePage[] = [
       { label: '자동차손해배상 보장법 제3조 자동차손해배상책임 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/자동차손해배상보장법/제3조' },
       { label: '민법 제766조 손해배상청구권의 소멸시효 — 3년·10년 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제766조' },
       { label: '자동차손해배상 보장법 제10조 보험금등의 청구 — 피해자 직접청구 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/자동차손해배상보장법/제10조' },
+      { label: '자동차손해배상 보장법 시행령 제3조·별표2 후유장애 1~14급 책임보험금 한도 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/자동차손해배상보장법시행령/제3조' },
+      { label: '금융소비자 보호에 관한 법률 제36조·제39조 분쟁조정 절차와 재판상 화해 효력 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/금융소비자보호에관한법률/제36조' },
     ],
     reviewedAt: '2026-11-30',
   },

@@ -402,7 +402,7 @@ export const rehabilitationPages: SpokePage[] = [
       {
         title: '변제 기간 — 원칙 3년, 특별한 사정이 있으면 최장 5년입니다',
         content:
-          '<p><strong style="color:#1e3a5f">변제 기간은 소득 유형이 아니라 법률로 상한이 정해져 있습니다</strong></p>\n<p>개인회생이 인가되면 법원이 정한 <strong>변제계획</strong>에 따라 매달 일정 금액을 납부해야 합니다. 변제 기간은 채무자회생법 제611조 제5항에 따라 변제개시일부터 <strong>3년(36개월)을 초과할 수 없는 것이 원칙</strong>이며, 청산가치 보장 등 특별한 사정이 있는 경우에만 <strong>최장 5년(60개월)</strong>까지 정할 수 있습니다. 급여소득자와 영업소득자 모두 같은 기준이 적용됩니다.</p>\n<p>매달 납부하는 <strong>변제금</strong>은 월 소득에서 생계비(<strong>기준 중위소득의 60%</strong>, 제579조 제4호)를 뺀 <strong>가용소득</strong>으로 정해집니다. 부양가족이 많으면 생계비가 올라가서 변제금이 줄어들 수 있습니다. 또한 <strong>청산가치보장원칙</strong>에 따라 변제금 총액이 파산 시 채권자가 받을 금액보다 많아야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">변제 기간: 원칙 3년, 특별한 사정 시 최장 5년(제611조 제5항) | 변제금 = 소득 - 생계비(중위소득 60%)</blockquote>',
+          '<p><strong style="color:#1e3a5f">변제 기간은 소득 유형이 아니라 법률로 상한이 정해져 있습니다</strong></p>\n<p>개인회생이 인가되면 법원이 정한 <strong>변제계획</strong>에 따라 매달 일정 금액을 납부해야 합니다. 변제 기간은 채무자회생법 제611조 제5항에 따라 변제개시일부터 <strong>3년(36개월)을 초과할 수 없는 것이 원칙</strong>이며, 청산가치 보장 등 특별한 사정이 있는 경우에만 <strong>최장 5년(60개월)</strong>까지 정할 수 있습니다. 급여소득자와 영업소득자 모두 같은 기준이 적용됩니다.</p>\n<p>매달 납부하는 <strong>변제금</strong>은 월 소득에서 세금·건강보험료와 법원이 정하는 생계비(제579조 제4호)를 뺀 <strong>가용소득</strong>으로 정해집니다. 서울회생법원은 <strong>기준 중위소득의 60%</strong>를 기본 생계비로 하고, 주거비·의료비·자녀 교육비 등은 추가 생계비로 별도 심사합니다(2026년 생계비 검토위원회 안내). 부양가족이 많으면 생계비가 올라가서 변제금이 줄어들 수 있습니다. 또한 <strong>청산가치보장원칙</strong>에 따라 변제금 총액이 파산 시 채권자가 받을 금액보다 많아야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">변제 기간: 원칙 3년, 특별한 사정 시 최장 5년(제611조 제5항) | 변제금 = 소득 - 세금·보험료 - 법원 인정 생계비(서울회생법원 기준 중위소득 60% 기본)</blockquote>',
       },
       {
         title: '면책까지의 절차와 비용을 확인하세요',
@@ -484,6 +484,7 @@ export const rehabilitationPages: SpokePage[] = [
     sources: [
       { label: '채무자 회생 및 파산에 관한 법률 제579조 용어의 정의(채무 한도·생계비) (국가법령정보센터)', url: 'https://www.law.go.kr/법령/채무자회생및파산에관한법률/제579조' },
       { label: '채무자 회생 및 파산에 관한 법률 제611조 변제계획의 내용(변제기간) (국가법령정보센터)', url: 'https://www.law.go.kr/법령/채무자회생및파산에관한법률/제611조' },
+      { label: '서울회생법원 2026년도 생계비 검토 위원회 의결사항 안내 (기준 중위소득 60% 초과 추가 생계비 기준)', url: 'https://slb.scourt.go.kr/dcboard/new/DcNewsViewAction.work?seqnum=19158&gubun=41&cbub_code=000221' },
       { label: '대한법률구조공단 (개인회생 무료 법률구조 안내)', url: 'https://www.klac.or.kr/' },
     ],
     reviewedAt: '2026-11-30',

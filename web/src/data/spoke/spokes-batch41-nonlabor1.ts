@@ -1072,12 +1072,12 @@ export const spokesBatch41Nonlabor1: SpokePage[] = [
       {
         title: '계약갱신요구권 — 임차인의 권리',
         content:
-          '<p><strong style="color:#1e3a5f">주임법 제6조의3에 따라 임차인은 1회에 한해 2년 계약갱신을 요구할 수 있고 이 경우 5% 상한이 적용됩니다.</strong></p>\n<ul>\n<li><strong>갱신요구 기간</strong> — 만기 6개월~2개월 전 서면·문자로 갱신요구.</li>\n<li><strong>증액 한도</strong> — 기존 보증금 대비 최대 5%.</li>\n<li><strong>임대인 거절 사유</strong> — 실거주·주택 멸실·차임 연체 등 법정 사유.</li>\n<li><strong>거절 불가 원칙</strong> — 정당 사유 없는 거절은 효력 없음.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 임대료 증액 분쟁·갱신 대응을 분석해드립니다.</p>\n<a href="/chat?domain=jeonse" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">주임법 제6조의3에 따라 임차인은 1회에 한해 2년 계약갱신을 요구할 수 있고 이 경우 5% 상한이 적용됩니다.</strong></p>\n<ul>\n<li><strong>갱신요구 기간</strong> — 임대차기간이 끝나기 6개월 전부터 2개월 전까지(주임법 제6조 제1항) 서면·문자로 갱신요구.</li>\n<li><strong>증액 한도</strong> — 기존 보증금 대비 최대 5%.</li>\n<li><strong>임대인 거절 사유</strong> — 실거주·주택 멸실·차임 연체 등 법정 사유.</li>\n<li><strong>거절 불가 원칙</strong> — 정당 사유 없는 거절은 효력 없음.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 임대료 증액 분쟁·갱신 대응을 분석해드립니다.</p>\n<a href="/chat?domain=jeonse" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '증액 거부·조정 — 임차인의 대응',
         content:
-          '<p><strong style="color:#1e3a5f">5% 초과 증액 요구를 거부하려면 서면으로 의사를 명확히 하고 분쟁조정 절차를 활용합니다.</strong></p>\n<ul>\n<li><strong>서면 거부</strong> — 내용증명으로 5% 초과 부분 거부 통지.</li>\n<li><strong>분쟁조정위원회</strong> — 대한법률구조공단·LH·한국부동산원 주택임대차분쟁조정위원회에 조정 신청(수수료는 조정가액 1억원 미만 1만원부터 조정가액별로 차등).</li>\n<li><strong>차임증감청구 소송</strong> — 민사소송으로 법원 판단.</li>\n<li><strong>공탁</strong> — 임대인이 수령 거부 시 법원에 차임 공탁.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 분쟁조정은 소송보다 빠르고 비용이 적으므로 1차 대응으로 우선 검토하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">5% 초과 증액 요구를 거부하려면 서면으로 의사를 명확히 하고 분쟁조정 절차를 활용합니다.</strong></p>\n<ul>\n<li><strong>서면 거부</strong> — 내용증명으로 5% 초과 부분 거부 통지.</li>\n<li><strong>분쟁조정위원회</strong> — 대한법률구조공단·LH·한국부동산원 주택임대차분쟁조정위원회에 조정 신청(수수료는 주임법 제21조·시행령 제33조 별표 2에 따라 조정가액 1억원 미만 1만원, 1억~3억원 미만 2만원, 3억~5억원 미만 3만원, 5억~10억원 미만 5만원, 10억원 이상 10만원).</li>\n<li><strong>차임증감청구 소송</strong> — 민사소송으로 법원 판단.</li>\n<li><strong>공탁</strong> — 임대인이 수령 거부 시 법원에 차임 공탁.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 분쟁조정은 소송보다 빠르고 비용이 적으므로 1차 대응으로 우선 검토하세요.</blockquote>',
       },
       {
         title: '갱신 후 재조정 — 사정변경 청구',
@@ -1136,7 +1136,9 @@ export const spokesBatch41Nonlabor1: SpokePage[] = [
     sources: [
       { label: '주택임대차보호법 제7조 차임 등의 증감청구권 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/주택임대차보호법/제7조' },
       { label: '주택임대차보호법 제6조의3 계약갱신 요구 등 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/주택임대차보호법/제6조의3' },
-      { label: '주택임대차분쟁조정위원회 (대한법률구조공단)', url: 'https://www.hldcc.or.kr/' },
+      { label: '주택임대차보호법 제10조 강행규정 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/주택임대차보호법/제10조' },
+      { label: '주택임대차보호법 시행령 제33조 조정 수수료·별표 2 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/주택임대차보호법시행령/제33조' },
+      { label: '주택임대차분쟁조정위원회 수수료 안내 (대한법률구조공단)', url: 'https://www.hldcc.or.kr/hp/li/feeGuidanceExemptRetunDetail.do' },
     ],
     reviewedAt: '2026-11-30',
   },
