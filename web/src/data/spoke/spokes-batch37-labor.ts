@@ -706,7 +706,7 @@ export const spokesBatch37Labor: SpokePage[] = [
         '지각·결근이 반복됐다고 갑자기 해고되셨나요? 지각 누적 해고가 정당한지 다투는 4가지 요건과 노동위 구제신청 절차를 지금 확인하세요.',
     },
     intro:
-      '<p>몇 번 지각하고 몇 번 결근했더니 회사가 "상습적 근태 불량"이라며 해고 통보를 했습니다. 근태 관리가 중요한 건 알지만 바로 해고가 정당한지 의문이 듭니다. 실제로 판례는 근태 불량을 이유로 한 해고에 반복성·상당성·개선 기회 부여의 세 가지 요건을 요구합니다. 부당해고 주장 기준과 구제 절차를 정리합니다.</p>',
+      '<p>몇 번 지각하고 몇 번 결근했더니 회사가 "상습적 근태 불량"이라며 해고 통보를 했습니다. 근태 관리가 중요한 건 알지만 바로 해고가 정당한지 의문이 듭니다. 판례는 근태 불량을 이유로 한 해고의 정당성을 반복성·상당성·개선 기회 부여 여부를 중심으로 종합적으로 살핍니다. 부당해고 주장 기준과 구제 절차를 정리합니다.</p>',
     sections: [
       {
         title: '근태 불량 해고의 법적 요건',
@@ -716,7 +716,7 @@ export const spokesBatch37Labor: SpokePage[] = [
       {
         title: '정당한 지각·결근 사유의 인정',
         content:
-          '<p><strong style="color:#1e3a5f">지각·결근에 정당한 사유가 있고 적절히 통보했다면 근태 불량으로 보기 어렵습니다.</strong></p>\n<ul>\n<li><strong>질병·부상</strong> — 병원 진료·입원으로 근무가 불가능한 경우 진단서로 소명하면 공가 또는 병가로 처리됩니다.</li>\n<li><strong>가족 돌봄</strong> — 가족 돌봄 휴가(남녀고용평등법), 가족 사망·긴급 간병 등은 정당한 사유입니다.</li>\n<li><strong>교통사고·천재지변</strong> — 교통사고·폭설·홍수 등 불가항력 사유는 지각·결근으로 보지 않습니다.</li>\n<li><strong>연차 사용</strong> — 사전 신청한 연차는 결근이 아니며, 회사의 시기변경권 행사가 위법이면 연차 취소가 불가합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 본인 근태 해고의 정당성 여부를 분석해드립니다.</p>\n<a href="/chat?domain=dismissal" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">지각·결근에 정당한 사유가 있고 적절히 통보했다면 근태 불량으로 보기 어렵습니다.</strong></p>\n<ul>\n<li><strong>질병·부상</strong> — 병원 진료·입원으로 근무가 불가능한 경우 진단서로 소명하면 취업규칙에 따라 병가 등으로 처리되는 것이 일반적입니다.</li>\n<li><strong>가족 돌봄</strong> — 가족돌봄휴가(남녀고용평등법 제22조의2), 가족 사망·긴급 간병 등은 정당한 사유로 인정될 수 있습니다.</li>\n<li><strong>교통사고·천재지변</strong> — 교통사고·폭설·홍수 등 불가항력 사유는 근태 불량으로 평가되지 않는 사례가 많습니다.</li>\n<li><strong>연차 사용</strong> — 사전 신청한 연차는 결근이 아니며, 회사의 시기변경권 행사가 위법이면 연차 취소가 불가합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 본인 근태 해고의 정당성 여부를 분석해드립니다.</p>\n<a href="/chat?domain=dismissal" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '절차 하자가 있는 해고의 무효',
@@ -726,7 +726,7 @@ export const spokesBatch37Labor: SpokePage[] = [
       {
         title: '구제 절차 — 3개월 이내 노동위원회',
         content:
-          '<p><strong style="color:#1e3a5f">해고가 부당하다고 판단되면 해고 통지일로부터 3개월 이내에 지방노동위원회에 구제신청을 해야 합니다.</strong></p>\n<ul>\n<li><strong>기한 엄격</strong> — 3개월 기한은 제척기간으로, 하루라도 넘기면 구제신청이 불가능합니다.</li>\n<li><strong>증거 확보</strong> — 근태 기록, 사전 경고 여부, 해고 통지서, 소명 기회 부여 기록, 정당한 사유 입증 자료를 정리합니다.</li>\n<li><strong>구제 신청서 제출</strong> — 관할 지방노동위원회(사업장 소재지 기준)에 서면 또는 온라인으로 접수합니다.</li>\n<li><strong>인용 효과</strong> — 구제 인용 시 원직복직 + 해고 기간 임금 상당액 지급이 원칙입니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 노동위원회 심판 결과에 불복하면 중앙노동위원회 재심 → 행정소송으로 다툴 수 있습니다.</blockquote><p style="margin-top:14px;font-size:0.92em;color:#555"><strong>공식 확인처</strong> — <a href="https://www.law.go.kr/법령/근로기준법" target="_blank" rel="noopener">국가법령정보센터 「근로기준법」(제23조·제27조·제28조)</a> · <a href="https://www.nlrc.go.kr/" target="_blank" rel="noopener">노동위원회 구제신청 안내</a> · <a href="https://www.klac.or.kr/" target="_blank" rel="noopener">대한법률구조공단 무료 법률상담(132)</a></p>',
+          '<p><strong style="color:#1e3a5f">해고가 부당하다고 판단되면 해고 통지일로부터 3개월 이내에 지방노동위원회에 구제신청을 해야 합니다.</strong></p>\n<ul>\n<li><strong>기한 엄격</strong> — 3개월 기한은 제척기간으로, 하루라도 넘기면 구제신청이 불가능합니다.</li>\n<li><strong>증거 확보</strong> — 근태 기록, 사전 경고 여부, 해고 통지서, 소명 기회 부여 기록, 정당한 사유 입증 자료를 정리합니다.</li>\n<li><strong>구제 신청서 제출</strong> — 관할 지방노동위원회(사업장 소재지 기준)에 서면 또는 온라인으로 접수합니다.</li>\n<li><strong>인용 효과</strong> — 구제 인용 시 원직복직 + 해고 기간 임금 상당액 지급이 원칙입니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 지방노동위원회 판정에 불복하면 판정서를 받은 날부터 10일 이내 중앙노동위원회 재심 신청 → 재심판정서를 받은 날부터 15일 이내 행정소송으로 다툴 수 있습니다(근로기준법 제31조).</blockquote><p style="margin-top:14px;font-size:0.92em;color:#555"><strong>공식 확인처</strong> — <a href="https://www.law.go.kr/법령/근로기준법" target="_blank" rel="noopener">국가법령정보센터 「근로기준법」(제23조·제27조·제28조)</a> · <a href="https://www.nlrc.go.kr/" target="_blank" rel="noopener">노동위원회 구제신청 안내</a> · <a href="https://www.klac.or.kr/" target="_blank" rel="noopener">대한법률구조공단 무료 법률상담(132)</a></p>',
       },
     ],
     comparison: {
@@ -798,7 +798,7 @@ export const spokesBatch37Labor: SpokePage[] = [
       {
         question: '사전 경고 없이 바로 해고하면 부당해고인가요?',
         answer:
-          '<strong>절차적 정당성이 부족해 부당해고로 판단될 가능성이 높습니다.</strong> 개선 기회를 주지 않은 해고는 비례의 원칙에 어긋나며, 사내 징계 규정 위반이 되면 무효입니다.',
+          '<strong>절차적 정당성이 부족해 부당해고로 판단될 가능성이 높습니다.</strong> 개선 기회를 주지 않은 해고는 비례의 원칙에 어긋나며, 사내 징계 규정을 위반한 경우 무효로 판단될 수 있습니다.',
       },
       {
         question: '진단서 제출로 소명한 지각도 결근으로 처리될 수 있나요?',
@@ -813,7 +813,7 @@ export const spokesBatch37Labor: SpokePage[] = [
       {
         question: '5인 미만 사업장도 부당해고 구제가 가능한가요?',
         answer:
-          '<strong>5인 미만 사업장은 부당해고 구제신청 대상에서 제외됩니다.</strong> 다만 해고 예고 의무, 서면통지 의무는 일부 적용되며, 민사상 손해배상 청구는 가능합니다.',
+          '<strong>상시 4인 이하 사업장에는 부당해고 금지(제23조 제1항)·해고 서면통지(제27조)·노동위원회 구제신청(제28조~제33조) 규정이 적용되지 않습니다</strong>(근로기준법 시행령 별표 1). 다만 해고예고(제26조)는 적용되므로 30일 전 예고 또는 해고예고수당은 요구할 수 있고, 민사상 해고무효확인·손해배상 청구는 별도로 검토할 수 있습니다.',
       },
       {
         question: '구제신청 기한을 놓치면 방법이 없나요?',
@@ -826,11 +826,19 @@ export const spokesBatch37Labor: SpokePage[] = [
       link: '/chat?domain=dismissal',
     },
     internalLinks: [
+      { label: '부당해고 가이드', href: '/guide/dismissal' },
       { label: '부당해고 구제신청 종합 가이드', href: '/guide/dismissal/dismissal-relief-procedure-comprehensive' },
       { label: '해고 서면통지 필수 요건', href: '/guide/dismissal/dismissal-nonface-notification-validity' },
       { label: '징계 절차 하자 부당해고', href: '/guide/dismissal/dismissal-disciplinary-hearing-rights' },
       { label: '해고예고수당 계산법', href: '/guide/dismissal/dismissal-notice-pay-calculation' },
       { label: '5인 미만 사업장 해고 옵션', href: '/guide/dismissal/dismissal-small-business-under5-options' },
     ],
+    sources: [
+      { label: '근로기준법 제23조 해고 등의 제한 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제23조' },
+      { label: '근로기준법 제27조 해고사유 등의 서면통지 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제27조' },
+      { label: '근로기준법 제28조 부당해고등의 구제신청 — 3개월 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제28조' },
+      { label: '근로기준법 제31조 구제명령 등의 확정 — 재심 10일·행정소송 15일 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제31조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 ];

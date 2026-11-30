@@ -121,22 +121,22 @@ export const batch7Part2Pages: SpokePage[] = [
         '사실을 말했을 뿐인데 명예훼손 고소를 당했나요? 형법 제307조 사실 적시와 허위사실의 처벌·방어 전략 차이를 지금 확인하세요.',
     },
     intro:
-      '거래처 사장이 횡령한 사실을 블로그에 적었습니다. 증거도 있고 전부 사실이었습니다. 그런데 2주 뒤 경찰서에서 출석 요구서가 왔습니다. 죄명은 명예훼손. "사실인데 왜?"라는 의문이 들었지만, 한국 형법은 <strong>진실을 말해도 명예훼손이 성립</strong>하는 나라입니다. 사실 적시와 허위사실은 법정형·방어 논리·위법성 조각 여부가 완전히 다릅니다. 내 발언이 어느 쪽에 해당하는지, 어떤 방어가 가능한지 구분해봅니다.',
+      '거래처 사장이 횡령한 사실을 블로그에 적었습니다. 증거도 있고 전부 사실이었습니다. 그런데 2주 뒤 경찰서에서 출석 요구서가 왔습니다. 죄명은 명예훼손. "사실인데 왜?"라는 의문이 들었지만, 한국 형법은 <strong>진실한 사실을 말해도 명예훼손이 성립할 수 있는</strong> 구조입니다(형법 제307조 제1항). 사실 적시와 허위사실은 법정형·방어 논리·위법성 조각 여부가 완전히 다릅니다. 명예훼손 혐의를 받고 있다면 내 발언이 어느 쪽에 해당할 소지가 있는지, 어떤 방어가 가능한지 구분해봅니다.',
     sections: [
       {
         title: '사실 적시도 명예훼손이 됩니다 — 한국법의 특징',
         content:
-          '<p><strong style="color:#1e3a5f">한국 형법은 진실한 사실을 말해도 명예훼손죄로 처벌합니다</strong></p>\n<p>형법 제307조 제1항은 "공연히 사실을 적시하여 사람의 명예를 훼손한 자"를 처벌합니다. 즉 <strong>사실 여부에 관계없이</strong> 공연성(불특정 다수에게 전파될 가능성)이 있고 상대방의 명예를 훼손했다면 처벌 대상이 됩니다.</p>\n<p>사실 적시 명예훼손의 법정형은 <strong>2년 이하 징역 또는 500만원 이하 벌금</strong>입니다. 허위사실 명예훼손은 제307조 제2항에 따라 <strong>5년 이하 징역 또는 10년 이하 자격정지 또는 1,000만원 이하 벌금</strong>으로 더 무겁습니다. 인터넷·SNS 등 정보통신망을 이용한 경우에는 정보통신망법이 적용되어 처벌이 가중됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">사실 적시: 2년·500만원 | 허위사실: 5년·1,000만원 | 온라인: 정보통신망법 가중</blockquote>',
+          '<p><strong style="color:#1e3a5f">한국 형법은 진실한 사실을 말해도 명예훼손죄가 성립할 수 있다고 규정합니다</strong></p>\n<p>형법 제307조 제1항은 "공연히 사실을 적시하여 사람의 명예를 훼손한 자"를 처벌 대상으로 정합니다. 즉 <strong>진실 여부에 관계없이</strong> 공연성(불특정 다수에게 전파될 가능성)이 있고 상대방의 사회적 평가를 떨어뜨리는 구체적 사실을 적시했다면 명예훼손에 해당할 소지가 있습니다.</p>\n<p>사실 적시 명예훼손의 법정형은 <strong>2년 이하 징역·금고 또는 500만원 이하 벌금</strong>입니다. 허위사실 명예훼손은 제307조 제2항에 따라 <strong>5년 이하 징역, 10년 이하 자격정지 또는 1,000만원 이하 벌금</strong>으로 더 무겁습니다. 인터넷·SNS 등 정보통신망을 이용해 <strong>"비방할 목적"</strong>으로 사실·허위사실을 드러낸 경우에는 정보통신망법 제70조가 적용되어 법정형이 더 높습니다. 두 죄 모두 피해자가 처벌을 원하지 않는다는 의사를 명백히 밝히면 공소를 제기할 수 없는 반의사불벌죄입니다(형법 제312조 제2항, 정보통신망법 제70조 제3항).</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">사실 적시: 2년·500만원 | 허위사실: 5년·1,000만원 | 온라인(비방 목적): 정보통신망법 제70조 가중 | 반의사불벌죄</blockquote>',
       },
       {
         title: '"공익 목적"이 있으면 위법성이 조각될 수 있습니다',
         content:
-          '<p><strong style="color:#1e3a5f">형법 제310조: 진실하고 공공 이익을 위한 것이면 처벌하지 않습니다</strong></p>\n<p>사실 적시 명예훼손은 <strong>형법 제310조</strong>의 위법성 조각 사유가 적용될 수 있습니다. "진실한 사실로서 오로지 공공의 이익에 관한 때에는 처벌하지 않는다"는 규정입니다. 두 가지 요건이 모두 충족되어야 합니다: ①사실이 진실할 것, ②공공의 이익을 위한 것일 것.</p>\n<p>여기서 <strong>공공의 이익</strong>은 특정 개인에 대한 비난이 아니라, 그 사실을 알리는 것이 사회 전체적으로 유익한 경우를 말합니다. 소비자 피해 고발, 공직자 부패 폭로, 공인의 공적 행위에 대한 비판 등이 해당될 수 있습니다. 직장 내 갑질 고발도 직장 내 문화 개선이라는 공익 목적이 인정될 여지가 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심 방어: 사실임 + 공공 이익 → 형법 310조 위법성 조각 주장</blockquote>',
+          '<p><strong style="color:#1e3a5f">형법 제310조: 진실하고 공공 이익을 위한 것이면 처벌하지 않습니다</strong></p>\n<p>사실 적시 명예훼손은 <strong>형법 제310조</strong>의 위법성 조각 사유가 적용될 수 있습니다. "진실한 사실로서 오로지 공공의 이익에 관한 때에는 처벌하지 않는다"는 규정입니다. 두 가지 요건이 모두 충족되어야 합니다: ①사실이 진실할 것, ②공공의 이익을 위한 것일 것.</p>\n<p>여기서 <strong>공공의 이익</strong>은 특정 개인에 대한 비난이 아니라, 그 사실을 알리는 것이 사회 전체적으로 유익한 경우를 말합니다. 소비자 피해 고발, 공직자 부패 폭로, 공인의 공적 행위에 대한 비판 등이 해당될 수 있습니다. 직장 내 갑질 고발도 직장 내 문화 개선이라는 공익 목적이 인정될 여지가 있습니다. 온라인 게시로 정보통신망법 제70조 제1항이 문제되는 경우에도, 공공의 이익을 위한 것이면 "비방할 목적"이 부정되어 처벌이 어려워질 수 있다는 것이 판례의 입장입니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 내 발언이 사실 적시인지 허위사실인지, 공익 목적 방어가 가능한지 정리해드립니다.</p>\n<a href="/chat?domain=defamation" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심 방어: 사실임 + 공공 이익 → 형법 310조 위법성 조각 주장(온라인은 비방 목적 부정)</blockquote>',
       },
       {
         title: '허위사실이라면 — 더 무거운 처벌과 민사책임',
         content:
-          '<p><strong style="color:#1e3a5f">허위사실 적시는 형사처벌에 더해 민사 손해배상까지 따라옵니다</strong></p>\n<p>허위사실 명예훼손은 <strong>고의로 거짓 내용을 퍼뜨려</strong> 상대방의 명예를 훼손하는 행위입니다. 형사처벌뿐 아니라 민사상 불법행위로 손해배상 책임도 지게 됩니다. 온라인에서 허위사실을 유포한 경우 정보통신망법 제70조 제2항에 따라 <strong>7년 이하 징역 또는 5,000만원 이하 벌금</strong>으로 가중처벌 대상으로 검토될 수 있습니다.</p>\n<p>피고소인(내가 고소를 당한 경우) 입장에서는 자신이 적시한 내용이 <strong>진실</strong>임을 입증하거나, 진실이라고 믿을 만한 합리적인 이유(상당한 이유)가 있었음을 주장하는 것이 방어의 핵심입니다. 온라인에서 이미 유포된 내용이라면 즉시 삭제 요청을 하는 것도 피해 최소화에 도움됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">허위사실 온라인: 7년 이하 징역 또는 5,000만원 이하 벌금 (정보통신망법)</blockquote>',
+          '<p><strong style="color:#1e3a5f">허위사실 적시는 형사처벌에 더해 민사 손해배상까지 따라옵니다</strong></p>\n<p>허위사실 명예훼손은 <strong>허위임을 알면서 거짓 내용을 퍼뜨려</strong> 상대방의 명예를 훼손하는 행위입니다. 형사처벌뿐 아니라 민사상 불법행위로 손해배상 책임도 질 수 있습니다. 온라인에서 비방할 목적으로 허위사실을 유포한 경우 정보통신망법 제70조 제2항에 따라 <strong>7년 이하 징역, 10년 이하 자격정지 또는 5,000만원 이하 벌금</strong>으로 가중처벌 대상으로 검토될 수 있습니다.</p>\n<p>피고소인(내가 고소를 당한 경우) 입장에서는 자신이 적시한 내용이 <strong>진실</strong>임을 입증하거나, 진실이라고 믿을 만한 합리적인 이유(상당한 이유)가 있었음을 주장하는 것이 방어의 핵심입니다. 온라인에서 이미 유포된 내용이라면 즉시 삭제 요청을 하는 것도 피해 최소화에 도움됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">허위사실 온라인: 7년 이하 징역 또는 5,000만원 이하 벌금 (정보통신망법)</blockquote>',
       },
       {
         title: '고소를 당했을 때 대응 전략',
@@ -162,8 +162,8 @@ export const batch7Part2Pages: SpokePage[] = [
         {
           label: '온라인 이용 시',
           values: [
-            '정보통신망법: 3년 이하 징역 또는 3,000만원 이하 벌금',
-            '정보통신망법: 7년 이하 징역 또는 5,000만원 이하 벌금',
+            '정보통신망법 제70조 제1항(비방 목적): 3년 이하 징역 또는 3,000만원 이하 벌금',
+            '정보통신망법 제70조 제2항(비방 목적): 7년 이하 징역, 10년 이하 자격정지 또는 5,000만원 이하 벌금',
           ],
         },
         {
@@ -175,7 +175,7 @@ export const batch7Part2Pages: SpokePage[] = [
         },
         {
           label: '민사 책임',
-          values: ['불법행위 손해배상 청구 가능', '불법행위 손해배상 청구 가능 (통상 더 큰 금액)'],
+          values: ['불법행위 손해배상 청구 가능', '불법행위 손해배상 청구 가능 (더 높게 인정되는 사례가 많음)'],
         },
       ],
     },
@@ -199,7 +199,7 @@ export const batch7Part2Pages: SpokePage[] = [
       {
         question: '사실을 말했는데 왜 형법 제307조 제1항으로 처벌받나요?',
         answer:
-          '한국 형법은 <strong>진실 여부와 관계없이</strong> 공연히 사실을 적시해 타인의 사회적 평가를 떨어뜨리면 처벌합니다. "사실이면 괜찮다"는 것은 한국법에서는 통하지 않습니다.',
+          '한국 형법은 <strong>진실 여부와 관계없이</strong> 공연히 사실을 적시해 타인의 사회적 평가를 떨어뜨리면 명예훼손죄가 성립할 수 있다고 정합니다. "사실이면 괜찮다"가 아니라, 형법 제310조의 진실성 + 공익성이 인정될 때 위법성이 조각됩니다.',
       },
       {
         question: '형법 제310조 위법성 조각, 실제로 인정받기 어렵나요?',
@@ -209,7 +209,7 @@ export const batch7Part2Pages: SpokePage[] = [
       {
         question: '사실 적시와 허위사실, 수사기관은 어떻게 구별하나요?',
         answer:
-          '수사기관은 적시된 내용의 <strong>진위를 객관적 증거로 확인</strong>합니다. 진실이면 제307조 제1항, 거짓이면 제2항이 적용됩니다. 입증 책임은 고소인 측에 있지만, 피고소인도 사실 근거를 준비해야 유리합니다.',
+          '수사기관은 적시된 내용의 <strong>진위를 객관적 증거로 확인</strong>합니다. 진실이면 제307조 제1항, 거짓이면 제2항이 적용됩니다. 허위성과 고의의 입증 책임은 검사에게 있지만, 피고소인도 사실 근거를 준비해야 유리합니다.',
       },
       {
         question: '사실 적시 명예훼손으로 기소되면 민사 손해배상도 별도로 청구되나요?',
@@ -232,8 +232,18 @@ export const batch7Part2Pages: SpokePage[] = [
       link: '/diagnosis/defamation',
     },
     internalLinks: [
-      { label: '홈', href: '/' },
+      { label: '명예훼손 가이드', href: '/guide/defamation' },
+      { label: '사실 적시 명예훼손 피의자 대응', href: '/guide/defamation/truth-defamation-accused-response' },
+      { label: '공익 목적 명예훼손 방어', href: '/guide/defamation/public-interest-defamation-defense' },
+      { label: '명예훼손 성립 요건 체크리스트', href: '/guide/defamation/defamation-requirements-checklist' },
+      { label: '명예훼손 고소당했을 때 대응', href: '/guide/defamation/defamation-accused-response' },
       { label: '명예훼손 진단', href: '/diagnosis/defamation' },
     ],
+    sources: [
+      { label: '형법 제307조 명예훼손 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제307조' },
+      { label: '형법 제310조 위법성의 조각 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제310조' },
+      { label: '정보통신망 이용촉진 및 정보보호 등에 관한 법률 제70조 벌칙 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 ];

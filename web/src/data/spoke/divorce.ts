@@ -937,12 +937,12 @@ export const divorcePages: SpokePage[] = [
       {
         title: '양육비 산정기준표를 확인하세요 — 서울가정법원 기준',
         content:
-          '<p><strong style="color:#1e3a5f">서울가정법원 양육비 산정기준표가 실무 기준입니다</strong></p>\n<p><strong>서울가정법원</strong>이 발표하는 양육비 산정기준표는 법원이 양육비를 결정할 때 사용하는 핵심 자료입니다. 2024년 개정판 기준으로, 부모 합산 소득과 자녀 나이에 따라 표준 양육비가 제시됩니다.</p>\n<p>산정기준표는 부모 합산 월 소득을 <strong>구간별</strong>(199만원 이하, 200~299만원, 300~399만원, 400~499만원, 500~599만원, 600~699만원, 700만원 이상)로 나누고, 자녀 나이를 <strong>0~2세, 3~5세, 6~11세, 12~14세, 15세 이상</strong>으로 구분합니다.</p>\n<p>예를 들어 부모 합산 소득 <strong>500만원</strong>, 자녀 나이 <strong>10세</strong>(6~11세 구간)인 경우 표준 양육비는 약 <strong>월 120만원</strong> 수준입니다. 이 금액에서 비양육 부모의 부담 비율을 산정합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기준: 서울가정법원 양육비 산정기준표 | 부모 합산 소득 + 자녀 나이 → 표준 양육비</blockquote>',
+          '<p><strong style="color:#1e3a5f">서울가정법원 양육비 산정기준표가 실무 기준입니다</strong></p>\n<p><strong>서울가정법원</strong>이 발표하는 양육비 산정기준표는 법원이 양육비를 결정할 때 참고하는 핵심 자료입니다. 현재 적용되는 것은 <strong>2021년 양육비 산정기준표</strong>(2021. 12. 22. 공표, 2022. 3. 1. 시행)로, 부모 합산 소득과 자녀 나이에 따라 표준 양육비(자녀 1인 기준)가 제시됩니다.</p>\n<p>산정기준표는 부모 합산 월 소득(세전)을 <strong>199만원 이하부터 1,200만원 이상까지 100만~200만원 단위 11개 구간</strong>으로 나누고, 자녀 나이를 <strong>0~2세, 3~5세, 6~8세, 9~11세, 12~14세, 15~18세</strong>로 구분합니다. 2021년 개정에서 6~11세 구간이 둘로 나뉘고 900만원 이상 고소득 구간이 세분화되었습니다.</p>\n<p>표에서 소득 구간(가로)과 자녀 나이(세로)가 만나는 칸의 금액이 <strong>표준 양육비</strong>입니다. 정확한 금액은 서울가정법원 홈페이지의 기준표 원문과 해설서에서 확인하고, 이 금액을 기준으로 비양육 부모의 부담 비율을 산정합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기준: 서울가정법원 2021년 양육비 산정기준표(2022. 3. 1. 시행) | 부모 합산 소득 + 자녀 나이 → 표준 양육비</blockquote>',
       },
       {
         title: '비양육 부모의 양육비 부담 비율을 계산하세요',
         content:
-          '<p><strong style="color:#1e3a5f">부모 각자의 소득 비율에 따라 분담합니다</strong></p>\n<p>표준 양육비가 정해지면 부모 각자의 <strong>소득 비율</strong>에 따라 부담 비율이 산정됩니다. 예를 들어 부(父) 소득 <strong>350만원</strong>, 모(母) 소득 <strong>150만원</strong>이면 부의 부담 비율은 <strong>70%</strong>(350/500)입니다.</p>\n<p>표준 양육비가 120만원이고 비양육 부모의 부담 비율이 70%라면, 비양육 부모가 지급할 양육비는 약 <strong>월 84만원</strong>입니다.</p>\n<p>소득이 없는 전업주부라도 <strong>잠재적 소득</strong>(일할 수 있는 능력)을 기준으로 일정 소득을 인정하는 경우가 있습니다. 최저임금 수준이 기준이 되는 경우가 많습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">계산: 표준 양육비 × 비양육 부모 소득 비율 = 월 양육비 | 전업주부도 잠재 소득 인정</blockquote>',
+          '<p><strong style="color:#1e3a5f">부모 각자의 소득 비율에 따라 분담합니다</strong></p>\n<p>표준 양육비가 정해지면 부모 각자의 <strong>소득 비율</strong>에 따라 부담 비율이 산정됩니다. 예를 들어 부(父) 소득 <strong>350만원</strong>, 모(母) 소득 <strong>150만원</strong>이면 부의 부담 비율은 <strong>70%</strong>(350/500)입니다.</p>\n<p>계산 방식만 예로 들면, 표준 양육비가 100만원이고 비양육 부모의 부담 비율이 70%라면 비양육 부모가 지급할 양육비는 <strong>월 70만원</strong>이 됩니다. 실제 표준 양육비 금액은 기준표 원문을 확인하세요.</p>\n<p>소득이 없는 전업주부라도 <strong>잠재적 소득</strong>(일할 수 있는 능력)을 기준으로 일정 소득을 인정하는 경우가 있습니다. 최저임금 수준이 기준이 되는 사례가 많습니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 내 소득·자녀 상황에 맞는 양육비 계산 순서를 정리해드립니다.</p>\n<a href="/chat?domain=divorce" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">계산: 표준 양육비 × 비양육 부모 소득 비율 = 월 양육비 | 전업주부도 잠재 소득 인정 가능</blockquote>',
       },
       {
         title: '가산·감산 요소를 반영하세요',
@@ -952,7 +952,7 @@ export const divorcePages: SpokePage[] = [
       {
         title: '양육비를 청구하고 이행을 확보하세요',
         content:
-          '<p><strong style="color:#1e3a5f">양육비이행확보원을 통해 미지급 양육비를 추심할 수 있습니다</strong></p>\n<p>양육비 합의가 안 되면 <strong>가정법원</strong>에 양육비 청구 심판을 신청하세요. 협의이혼 시에는 양육비부담조서를 작성하면 법적 효력이 있습니다.</p>\n<p>상대방이 양육비를 지급하지 않으면 <strong>양육비이행확보원</strong>(전화 1644-6621)에 이행명령, 감치명령, 재산 압류 등을 신청할 수 있습니다. 양육비이행확보원은 <strong>무료</strong>로 양육비 이행 지원 서비스를 제공합니다.</p>\n<p>2024년부터 양육비 미지급 시 <strong>운전면허 정지</strong>, <strong>출국금지</strong>, <strong>명단 공개</strong> 등 제재가 강화되었습니다. 이행명령 불이행 시 <strong>1,000만원 이하 과태료</strong>와 <strong>30일 이내 감치</strong>도 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">이행확보: 양육비이행확보원(1644-6621) | 이행명령, 감치, 재산 압류, 운전면허 정지, 출국금지</blockquote>',
+          '<p><strong style="color:#1e3a5f">양육비이행관리원을 통해 미지급 양육비 추심 절차를 검토할 수 있습니다</strong></p>\n<p>양육비 합의가 안 되면 <strong>가정법원</strong>에 양육비 청구 심판을 신청하세요. 협의이혼 시에는 양육비부담조서가 작성되어 집행권원으로서 법적 효력이 있습니다.</p>\n<p>상대방이 양육비를 지급하지 않으면 <strong>양육비이행관리원</strong>(상담센터 1644-6621)에 이행명령·감치명령 신청, 재산 압류 등 추심 지원을 신청할 수 있습니다. 양육비이행관리원은 <strong>무료</strong>로 양육비 이행 지원 서비스를 제공하며, 2025년 7월부터는 <strong>양육비 선지급제</strong>도 운영하고 있습니다.</p>\n<p>2024년 9월 27일 시행된 개정 양육비이행법에 따라 감치명령 없이도 <strong>이행명령(또는 일시금 지급명령) 결정을 받고 양육비를 이행하지 않으면</strong> 운전면허 정지·출국금지·명단 공개 요청 대상이 될 수 있습니다(제21조의3~제21조의5). 이행명령 불이행 시 <strong>1,000만원 이하 과태료</strong>(가사소송법 제67조)와 3기 이상 미이행 시 <strong>30일 이내 감치</strong>(제68조)도 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">이행확보: 양육비이행관리원(1644-6621) | 이행명령 → 과태료·감치, 재산 압류, 운전면허 정지, 출국금지, 명단 공개</blockquote>',
       },
     ],
     cases: [
@@ -989,8 +989,8 @@ export const divorcePages: SpokePage[] = [
         answer: '<strong>이행명령, 감치(30일), 재산 압류, 운전면허 정지, 출국금지, 명단 공개</strong> 등이 가능합니다.',
       },
       {
-        question: '양육비이행확보원은 무료인가요?',
-        answer: '네, <strong>양육비이행확보원</strong>(1644-6621)은 무료로 양육비 이행 지원 서비스를 제공합니다.',
+        question: '양육비이행관리원은 무료인가요?',
+        answer: '네, <strong>양육비이행관리원</strong>(1644-6621)은 상담, 협의 성립 지원, 소송·추심 지원을 무료로 제공합니다.',
       },
       {
         question: '과거 미지급 양육비도 받을 수 있나요?',
@@ -1002,7 +1002,7 @@ export const divorcePages: SpokePage[] = [
       },
       {
         question: '무료 법률상담은 어디서 받을 수 있나요?',
-        answer: '<strong>대한법률구조공단(전화 132)</strong>과 양육비이행확보원(1644-6621)에서 무료 상담을 받을 수 있습니다.',
+        answer: '<strong>대한법률구조공단(전화 132)</strong>과 양육비이행관리원(1644-6621)에서 무료 상담을 받을 수 있습니다.',
       },
     ],
     cta: {
@@ -1017,6 +1017,13 @@ export const divorcePages: SpokePage[] = [
       { label: '양육비 변경 신청 — 소득 변동 시 대응', href: '/guide/child-support/child-support-modification-income-change' },
       { label: '이혼 준비 종합 가이드', href: '/guide/divorce/divorce-preparation-guide' },
     ],
+    sources: [
+      { label: '서울가정법원 (2021년 양육비 산정기준표·해설서 게시)', url: 'https://slfamily.scourt.go.kr/' },
+      { label: '양육비이행관리원 (상담센터 1644-6621)', url: 'https://www.childsupport.or.kr/' },
+      { label: '양육비 이행확보 및 지원에 관한 법률 제21조의3 운전면허 정지처분 요청 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/양육비이행확보및지원에관한법률/제21조의3' },
+      { label: '가사소송법 제68조 감치 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/가사소송법/제68조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'divorce',
@@ -1026,7 +1033,7 @@ export const divorcePages: SpokePage[] = [
     ctaKeyword: '협의이혼 절차',
     type: '절차타임라인형',
     meta: {
-      title: '협의이혼 절차·기간·서류 — 자녀 유무별 총정리 | 로앤가이드',
+      title: '협의이혼 절차 4단계 — 자녀 유무별 기간 1·3개월과 서류 | 로앤가이드',
       description: '협의이혼은 자녀 없으면 숙려기간 1개월, 자녀 있으면 3개월입니다. 이혼의사확인 신청서부터 이혼신고까지 단계별 절차와 준비 서류를 총정리했습니다. 바로 정리해보세요.',
     },
     intro: '배우자와 이혼에 합의했는데 법원에서 어떤 절차를 밟아야 하는지, 서류는 뭘 준비해야 하는지 잘 모르겠습니다. 자녀가 있으면 기간이 더 걸린다고 하는데 정확히 얼마나 걸리는 건지 궁금합니다. 협의이혼 절차와 기간을 정리했습니다.',
@@ -1035,22 +1042,22 @@ export const divorcePages: SpokePage[] = [
       {
         title: '1단계: 가정법원에 이혼의사확인 신청서를 제출하세요',
         content:
-          '<p><strong style="color:#1e3a5f">관할 가정법원에 부부가 함께 신청서를 제출합니다</strong></p>\n<p>협의이혼은 <strong>가정법원</strong>에 이혼의사확인 신청서를 제출하는 것으로 시작됩니다. 부부 중 한 명의 주소지를 관할하는 가정법원에 신청합니다.</p>\n<p>필요 서류: ①<strong>이혼의사확인 신청서</strong>(법원 비치 양식), ②부부 각각의 <strong>혼인관계증명서</strong>, ③<strong>가족관계증명서</strong>, ④<strong>주민등록등본</strong>, ⑤신분증. 미성년 자녀가 있으면 ⑥<strong>양육사항 협의서</strong>도 제출해야 합니다.</p>\n<p>신청서 제출 시 법원에서 <strong>이혼 안내</strong>(이혼의 효과, 자녀 양육 등)를 받게 됩니다. 안내는 부부가 함께 참석해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">서류: 이혼의사확인 신청서, 혼인관계증명서, 가족관계증명서, 주민등록등본, 양육사항 협의서(자녀 있는 경우)</blockquote>',
+          '<p><strong style="color:#1e3a5f">관할 가정법원에 부부가 함께 출석해 신청서를 제출합니다</strong></p>\n<p>협의이혼은 <strong>가정법원</strong>에 협의이혼의사확인 신청서를 제출하는 것으로 시작됩니다. 부부의 <strong>등록기준지 또는 주소지</strong>를 관할하는 가정법원에 부부가 함께 출석해 신청합니다(가족관계등록법 제75조).</p>\n<p>필요 서류: ①<strong>협의이혼의사확인 신청서</strong>(법원 비치 양식), ②부부 각각의 <strong>혼인관계증명서</strong>, ③부부 각각의 <strong>가족관계증명서</strong>, ④<strong>주민등록등본</strong>(주소지 관할 법원에 신청하는 경우), ⑤신분증. 미성년 자녀가 있으면 ⑥<strong>자녀의 양육과 친권자결정에 관한 협의서</strong>(민법 제836조의2 제4항) 또는 가정법원 심판정본도 제출합니다.</p>\n<p>신청서 제출 시 법원에서 <strong>이혼 안내</strong>(이혼의 효과, 자녀 양육 등)를 받게 됩니다. 안내는 부부가 함께 참석해야 하며, 숙려기간은 이 안내를 받은 날부터 계산됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">서류: 협의이혼의사확인 신청서, 혼인관계증명서·가족관계증명서(각자), 주민등록등본, 신분증, 양육·친권자결정 협의서(미성년 자녀 있는 경우)</blockquote>',
       },
       {
         title: '2단계: 숙려기간을 거치세요 — 자녀 유무에 따라 1개월 또는 3개월',
         content:
-          '<p><strong style="color:#1e3a5f">미성년 자녀가 있으면 3개월, 없으면 1개월의 숙려기간이 있습니다</strong></p>\n<p><strong>민법 제836조의2</strong>에 따라, 이혼 안내를 받은 후 숙려기간을 거쳐야 합니다. 양육할 <strong>미성년 자녀가 있으면 3개월</strong>, <strong>없으면 1개월</strong>입니다.</p>\n<p>숙려기간은 <strong>법정 최소 기간</strong>으로, 이보다 짧게 진행할 수는 없습니다. 다만 가정폭력 등 <strong>급박한 사정</strong>이 있으면 법원에 숙려기간 단축을 신청할 수 있습니다(법원 판단에 따라 결정).</p>\n<p>숙려기간 동안 <strong>재산분할, 양육비, 위자료</strong> 등의 합의를 진행하는 것이 좋습니다. 합의가 안 되면 이혼 자체는 진행하고 나머지는 별도 소송으로 해결할 수도 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">숙려기간: 미성년 자녀 있음 → 3개월 | 미성년 자녀 없음 → 1개월 | 가정폭력 등 → 단축 신청 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">미성년 자녀가 있으면 3개월, 없으면 1개월의 숙려기간이 있습니다</strong></p>\n<p><strong>민법 제836조의2</strong>에 따라, 이혼 안내를 받은 후 숙려기간을 거쳐야 합니다. 양육할 <strong>미성년 자녀가 있으면 3개월</strong>, <strong>없으면 1개월</strong>입니다.</p>\n<p>숙려기간은 <strong>법정 최소 기간</strong>으로, 이보다 짧게 진행할 수는 없습니다. 다만 가정폭력으로 참을 수 없는 고통이 예상되는 등 <strong>급박한 사정</strong>이 있으면 법원이 숙려기간을 단축 또는 면제할 수 있습니다(민법 제836조의2 제3항, 법원 판단에 따라 결정).</p>\n<p>숙려기간 동안 <strong>재산분할, 양육비, 위자료</strong> 등의 합의를 진행하는 것이 좋습니다. 합의가 안 되면 이혼 자체는 진행하고 나머지는 별도 소송으로 해결할 수도 있습니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 내 상황의 협의이혼 절차와 준비서류를 정리해드립니다.</p>\n<a href="/chat?domain=divorce" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">숙려기간: 미성년 자녀 있음 → 3개월 | 미성년 자녀 없음 → 1개월 | 가정폭력 등 → 단축·면제 가능</blockquote>',
       },
       {
         title: '3단계: 이혼의사 확인을 받으세요 — 부부 동시 출석이 원칙',
         content:
-          '<p><strong style="color:#1e3a5f">숙려기간 경과 후 법원에서 이혼의사를 최종 확인합니다</strong></p>\n<p>숙려기간이 지나면 <strong>3개월 이내</strong>에 법원에 출석하여 이혼의사 확인을 받아야 합니다. 이 기한을 넘기면 절차를 처음부터 다시 해야 합니다.</p>\n<p><strong>부부 동시 출석</strong>이 원칙입니다. 판사 앞에서 이혼 의사가 진정한 것인지를 확인받습니다. 미성년 자녀가 있는 경우 <strong>양육사항 협의서</strong>(양육자, 양육비, 면접교섭)가 작성되었는지도 확인합니다.</p>\n<p>확인이 완료되면 <strong>이혼의사확인서</strong>가 교부됩니다. 이 확인서를 가지고 이혼신고를 하면 이혼이 완료됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">확인: 부부 동시 출석 → 판사 앞 이혼의사 확인 → 확인서 교부 | 기한: 숙려기간 후 3개월 이내</blockquote>',
+          '<p><strong style="color:#1e3a5f">숙려기간 경과 후 법원이 지정한 확인기일에 이혼의사를 최종 확인합니다</strong></p>\n<p>신청 시 법원이 숙려기간이 지난 뒤의 <strong>확인기일</strong>을 지정해 알려줍니다. 출석 통지를 받고도 부부 일방 또는 쌍방이 <strong>2회에 걸쳐 출석하지 않으면</strong> 신청을 취하한 것으로 보아 절차를 처음부터 다시 해야 합니다(가족관계등록규칙 제77조).</p>\n<p><strong>부부 동시 출석</strong>이 원칙이며 대리 출석은 안 됩니다. 판사 앞에서 이혼 의사가 진정한 것인지를 확인받습니다. 미성년 자녀가 있는 경우 <strong>양육과 친권자결정에 관한 협의서</strong>(양육자, 양육비, 면접교섭)가 작성되었는지도 확인합니다.</p>\n<p>확인이 완료되면 <strong>이혼의사확인서 등본</strong>이 교부됩니다. 이 확인서를 가지고 이혼신고를 하면 이혼이 완료됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">확인: 지정된 확인기일에 부부 동시 출석 → 판사 앞 이혼의사 확인 → 확인서 등본 교부 | 2회 불출석 → 취하 간주</blockquote>',
       },
       {
         title: '4단계: 이혼신고를 하면 이혼이 완료됩니다',
         content:
-          '<p><strong style="color:#1e3a5f">확인서 교부 후 3개월 이내에 이혼신고를 해야 합니다</strong></p>\n<p>이혼의사확인서를 받은 후 <strong>3개월 이내</strong>에 시·구·읍·면사무소에 <strong>이혼신고서</strong>를 제출해야 합니다. 3개월을 넘기면 확인서 효력이 상실되어 처음부터 다시 진행해야 합니다.</p>\n<p>이혼신고 시 필요 서류: ①<strong>이혼신고서</strong>, ②<strong>이혼의사확인서 등본</strong>, ③<strong>혼인관계증명서</strong>, ④신분증. 부부 중 한 명이 신고하면 됩니다(양쪽 다 올 필요 없음).</p>\n<p>이혼신고가 수리되면 <strong>법적으로 이혼이 완료</strong>됩니다. 재산분할, 양육비 등 합의 사항은 별도 공정증서로 작성해두면 나중에 다툼을 줄일 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">신고: 확인서 교부 후 3개월 이내 | 서류: 이혼신고서, 확인서 등본, 혼인관계증명서 | 한 명이 신고 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">확인서 교부 후 3개월 이내에 이혼신고를 해야 합니다</strong></p>\n<p>이혼의사확인서 등본을 교부·송달받은 날부터 <strong>3개월 이내</strong>에 시·구·읍·면사무소에 <strong>이혼신고서</strong>를 제출해야 합니다. 3개월을 넘기면 가정법원의 확인은 효력을 잃어 처음부터 다시 진행해야 합니다(가족관계등록법 제75조 제2항·제3항).</p>\n<p>이혼신고 시 필요 서류: ①<strong>이혼신고서</strong>, ②<strong>이혼의사확인서 등본</strong>, ③<strong>혼인관계증명서</strong>, ④신분증. 부부 중 한 명이 신고하면 됩니다(양쪽 다 올 필요 없음).</p>\n<p>이혼신고가 수리되면 <strong>법적으로 이혼이 완료</strong>됩니다. 재산분할, 양육비 등 합의 사항은 별도 공정증서로 작성해두면 나중에 다툼을 줄일 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">신고: 확인서 교부 후 3개월 이내 | 서류: 이혼신고서, 확인서 등본, 혼인관계증명서 | 한 명이 신고 가능</blockquote>',
       },
     ],
     cases: [
@@ -1080,10 +1087,10 @@ export const divorcePages: SpokePage[] = [
       },
       {
         question: '법원에 꼭 같이 가야 하나요?',
-        answer: '이혼의사 확인 시 <strong>부부 동시 출석</strong>이 원칙입니다. 예외적인 경우 법원에 문의하세요.',
+        answer: '이혼의사 확인 시 <strong>부부 동시 출석</strong>이 원칙이며 대리 출석은 허용되지 않습니다. 출석 통지를 받고도 2회 불출석하면 신청이 취하된 것으로 봅니다. 재외국민 등 예외적인 경우는 법원에 문의하세요.',
       },
       {
-        question: '양육사항 협의서에 무엇을 적나요?',
+        question: '양육과 친권자결정에 관한 협의서에 무엇을 적나요?',
         answer: '<strong>양육자 지정, 양육비 금액·지급일, 면접교섭 방법·빈도</strong>를 구체적으로 기재합니다.',
       },
       {
@@ -1115,6 +1122,12 @@ export const divorcePages: SpokePage[] = [
       { label: '양육비 산정 기준표와 계산 방법', href: '/guide/divorce/child-support-calculation-standard' },
       { label: '이혼 준비 종합 가이드', href: '/guide/divorce/divorce-preparation-guide' },
     ],
+    sources: [
+      { label: '민법 제836조의2 이혼의 절차·숙려기간 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제836조의2' },
+      { label: '가족관계의 등록 등에 관한 법률 제75조 협의상 이혼의 확인 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/가족관계의등록등에관한법률/제75조' },
+      { label: '가족관계의 등록 등에 관한 규칙 제77조 확인신청의 취하 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/가족관계의등록등에관한규칙/제77조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'divorce',

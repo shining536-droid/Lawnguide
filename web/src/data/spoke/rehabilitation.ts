@@ -397,12 +397,12 @@ export const rehabilitationPages: SpokePage[] = [
       {
         title: '채무 한도 — 담보 15억원, 무담보 10억원 이내여야 합니다',
         content:
-          '<p><strong style="color:#1e3a5f">채무 금액에 상한이 있으므로 총 채무액을 먼저 확인하세요</strong></p>\n<p>개인회생을 신청하려면 채무 총액이 일정 한도 이내여야 합니다. <strong>담보채무</strong>(주택담보대출 등)는 <strong>15억원 이내</strong>, <strong>무담보채무</strong>(카드빚, 신용대출, 사채 등)는 <strong>10억원 이내</strong>여야 합니다.</p>\n<p>채무를 계산할 때는 원금뿐만 아니라 <strong>이자, 연체료, 보증채무</strong>까지 전부 포함해야 합니다. <strong>신용정보원</strong>에서 채무 조회를 하면 금융기관 채무를 일괄 확인할 수 있습니다. 사채나 개인 간 차용증은 별도로 정리하세요. 이 한도를 초과하면 <strong>일반회생</strong> 절차를 검토해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">한도: 담보 15억원, 무담보 10억원 | 이자·연체료·보증채무 합산 | 초과 시 일반회생</blockquote>',
+          '<p><strong style="color:#1e3a5f">채무 금액에 상한이 있으므로 총 채무액을 먼저 확인하세요</strong></p>\n<p>개인회생을 신청하려면 채무 총액이 일정 한도 이내여야 합니다. <strong>담보채무</strong>(주택담보대출 등)는 <strong>15억원 이내</strong>, <strong>무담보채무</strong>(카드빚, 신용대출, 사채 등)는 <strong>10억원 이내</strong>여야 합니다.</p>\n<p>채무를 계산할 때는 원금뿐만 아니라 <strong>이자, 연체료, 보증채무</strong>까지 전부 포함해야 합니다. <strong>한국신용정보원</strong>(크레딧포유)에서 채무 조회를 하면 금융기관 채무를 일괄 확인할 수 있습니다. 사채나 개인 간 차용증은 별도로 정리하세요. 이 한도를 초과하면 <strong>일반회생</strong> 절차를 검토해야 합니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 내 채무 규모·소득 상황에서 개인회생 자격 요건을 점검해드립니다.</p>\n<a href="/chat?domain=rehabilitation" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">한도: 담보 15억원, 무담보 10억원(채무자회생법 제579조) | 이자·연체료·보증채무 합산 | 초과 시 일반회생</blockquote>',
       },
       {
-        title: '변제 기간 — 급여소득자 5년, 영업소득자 3년이 기본입니다',
+        title: '변제 기간 — 원칙 3년, 특별한 사정이 있으면 최장 5년입니다',
         content:
-          '<p><strong style="color:#1e3a5f">소득 유형에 따라 변제 기간이 달라집니다</strong></p>\n<p>개인회생이 인가되면 법원이 정한 <strong>변제계획</strong>에 따라 매달 일정 금액을 납부해야 합니다. 변제 기간은 <strong>급여소득자</strong>의 경우 <strong>5년(60개월)</strong>, <strong>영업소득자</strong>의 경우 <strong>3년(36개월)</strong>이 기본입니다.</p>\n<p>매달 납부하는 <strong>변제금</strong>은 월 소득에서 생계비(<strong>중위소득 60%</strong> 기준)를 뺀 <strong>가용소득</strong>으로 정해집니다. 부양가족이 많으면 생계비가 올라가서 변제금이 줄어들 수 있습니다. 또한 <strong>청산가치보장원칙</strong>에 따라 변제금 총액이 파산 시 채권자가 받을 금액보다 많아야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">변제 기간: 급여 5년, 영업 3년 | 변제금 = 소득 - 생계비(중위소득 60%)</blockquote>',
+          '<p><strong style="color:#1e3a5f">변제 기간은 소득 유형이 아니라 법률로 상한이 정해져 있습니다</strong></p>\n<p>개인회생이 인가되면 법원이 정한 <strong>변제계획</strong>에 따라 매달 일정 금액을 납부해야 합니다. 변제 기간은 채무자회생법 제611조 제5항에 따라 변제개시일부터 <strong>3년(36개월)을 초과할 수 없는 것이 원칙</strong>이며, 청산가치 보장 등 특별한 사정이 있는 경우에만 <strong>최장 5년(60개월)</strong>까지 정할 수 있습니다. 급여소득자와 영업소득자 모두 같은 기준이 적용됩니다.</p>\n<p>매달 납부하는 <strong>변제금</strong>은 월 소득에서 생계비(<strong>기준 중위소득의 60%</strong>, 제579조 제4호)를 뺀 <strong>가용소득</strong>으로 정해집니다. 부양가족이 많으면 생계비가 올라가서 변제금이 줄어들 수 있습니다. 또한 <strong>청산가치보장원칙</strong>에 따라 변제금 총액이 파산 시 채권자가 받을 금액보다 많아야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">변제 기간: 원칙 3년, 특별한 사정 시 최장 5년(제611조 제5항) | 변제금 = 소득 - 생계비(중위소득 60%)</blockquote>',
       },
       {
         title: '면책까지의 절차와 비용을 확인하세요',
@@ -460,7 +460,7 @@ export const rehabilitationPages: SpokePage[] = [
       {
         question: '변제금을 2회 이상 미납하면 어떻게 되나요?',
         answer:
-          '<strong>2회 이상</strong> 지체하면 폐지 사유가 됩니다. 납부가 어려우면 미납 전에 법원에 변제계획 변경을 신청하세요.',
+          '변제금을 계속 납부하지 못해 인가된 변제계획을 이행할 수 없음이 명백해지면 법원이 개인회생절차를 폐지할 수 있습니다(채무자회생법 제621조). 실무상 <strong>2회 이상</strong> 지체부터 폐지 위험이 커지는 것으로 안내되므로, 납부가 어려우면 미납 전에 법원에 변제계획 변경을 신청하세요.',
       },
       {
         question: '무료 법률상담은 어디서 받나요?',
@@ -478,7 +478,15 @@ export const rehabilitationPages: SpokePage[] = [
       { label: '개인회생 신청 전 확인할 것 5가지', href: '/guide/rehabilitation/rehabilitation-pre-check' },
       { label: '개인회생 vs 개인파산 비교', href: '/guide/rehabilitation/rehabilitation-vs-bankruptcy' },
       { label: '개인회생 변제금 계산 기준', href: '/guide/rehabilitation/rehabilitation-payment-calculation' },
+      { label: '개인회생 신청 절차 A to Z', href: '/guide/rehabilitation/rehabilitation-application-procedure-atoz' },
+      { label: '개인회생 가이드', href: '/guide/rehabilitation' },
     ],
+    sources: [
+      { label: '채무자 회생 및 파산에 관한 법률 제579조 용어의 정의(채무 한도·생계비) (국가법령정보센터)', url: 'https://www.law.go.kr/법령/채무자회생및파산에관한법률/제579조' },
+      { label: '채무자 회생 및 파산에 관한 법률 제611조 변제계획의 내용(변제기간) (국가법령정보센터)', url: 'https://www.law.go.kr/법령/채무자회생및파산에관한법률/제611조' },
+      { label: '대한법률구조공단 (개인회생 무료 법률구조 안내)', url: 'https://www.klac.or.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'rehabilitation',

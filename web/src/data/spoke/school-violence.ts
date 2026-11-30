@@ -369,40 +369,40 @@ export const schoolViolencePages: SpokePage[] = [
       {
         title: '사실관계 파악 — 아이의 이야기를 먼저 들으세요',
         content:
-          '<p><strong style="color:#1e3a5f">학폭위에 출석하기 전에 사건의 전후 맥락을 정확히 파악해야 합니다</strong></p>\n<p>아이에게 <strong>비난이 아닌 대화</strong>로 접근하세요. "왜 그랬어"가 아니라 "무슨 일이 있었는지 이야기해줄래?"라고 물어야 사실관계가 드러납니다. 가해 사실이 맞는지, 쌍방 다툼이었는지, 오해에 의한 지목인지에 따라 대응 방향이 완전히 달라집니다.</p>\n<p>아이의 진술을 바탕으로 <strong>관련 증거(카카오톡 대화, 목격자, CCTV 유무)</strong>를 확인하세요. 학교폭력예방법 제17조에 따라 학폭위는 피해학생·가해학생 양측의 진술을 듣고 조치를 결정합니다. 가해학생 측의 충분한 소명이 이루어지지 않으면 일방적으로 무거운 조치가 내려질 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크리스트: ①사건 경위 파악 ②관련 대화 기록 확보 ③목격자 확인 ④쌍방 과실 여부 점검</blockquote>',
+          '<p><strong style="color:#1e3a5f">학폭위에 출석하기 전에 사건의 전후 맥락을 정확히 파악해야 합니다</strong></p>\n<p>아이에게 <strong>비난이 아닌 대화</strong>로 접근하세요. "왜 그랬어"가 아니라 "무슨 일이 있었는지 이야기해줄래?"라고 물어야 사실관계가 드러납니다. 가해 사실이 맞는지, 쌍방 다툼이었는지, 오해에 의한 지목인지에 따라 대응 방향이 완전히 달라집니다.</p>\n<p>아이의 진술을 바탕으로 <strong>관련 증거(카카오톡 대화, 목격자, CCTV 유무)</strong>를 확인하세요. 학교폭력예방법 제17조 제8항에 따라 심의위원회는 조치를 요청하기 전에 가해학생과 보호자에게 <strong>의견진술 기회</strong>를 부여해야 합니다. 이 기회에 충분히 소명하지 못하면 피해학생 측 진술만을 토대로 무거운 조치가 내려질 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크리스트: ①사건 경위 파악 ②관련 대화 기록 확보 ③목격자 확인 ④쌍방 과실 여부 점검</blockquote>',
       },
       {
         title: '학폭위 출석 준비 — 서면 의견서와 증거 자료 제출',
         content:
-          '<p><strong style="color:#1e3a5f">학폭위 출석 전에 서면 의견서를 작성하고 증거 자료를 준비하세요</strong></p>\n<p>학폭위에서는 보호자가 출석하여 <strong>의견을 진술</strong>할 수 있습니다. 이때 구두 진술만으로는 부족합니다. <strong>서면 의견서</strong>에 사건 경위, 가해학생의 반성 정도, 피해학생과의 관계 개선 노력 등을 구체적으로 기재하세요.</p>\n<p>변호사를 <strong>대리인으로 동반</strong>할 수 있습니다. 학교폭력 사건에 경험이 있는 변호사라면 학폭위 진행 절차와 조치 기준을 숙지하고 있어 효과적인 소명이 가능합니다. 피해학생 측에 <strong>진심 어린 사과</strong>를 했다면 사과문, 합의서 등도 증거로 제출하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비 서류: 서면 의견서, 반성문, 사과문(사본), 합의서(있는 경우), 상담 기록, 목격자 진술서</blockquote>',
+          '<p><strong style="color:#1e3a5f">학폭위 출석 전에 서면 의견서를 작성하고 증거 자료를 준비하세요</strong></p>\n<p>학폭위에서는 보호자가 출석하여 <strong>의견을 진술</strong>할 수 있습니다. 이때 구두 진술만으로는 부족합니다. <strong>서면 의견서</strong>에 사건 경위, 가해학생의 반성 정도, 피해학생과의 관계 개선 노력 등을 구체적으로 기재하세요.</p>\n<p>변호사를 <strong>대리인으로 동반</strong>할 수 있습니다. 학교폭력 사건에 경험이 있는 변호사라면 학폭위 진행 절차와 조치 기준을 숙지하고 있어 효과적인 소명이 가능합니다. 피해학생 측에 <strong>진심 어린 사과</strong>를 했다면 사과문, 합의서 등도 증거로 제출하세요.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>심의위원회 출석 전 빠진 자료가 없는지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">사건 경위·아이의 진술·확보한 자료를 입력하면 서면 의견서에 넣을 소명 포인트와 준비 서류를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/school-violence" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">가해학생 조치 대응 순서 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비 서류: 서면 의견서, 반성문, 사과문(사본), 합의서(있는 경우), 상담 기록, 목격자 진술서</blockquote>',
       },
       {
         title: '조치의 종류와 감경 — 학교폭력예방법 제17조',
         content:
-          '<p><strong style="color:#1e3a5f">가해학생에 대한 조치는 1호(서면사과)부터 9호(퇴학)까지 9단계입니다</strong></p>\n<p>학교폭력예방법 제17조에 따라 학폭위는 다음 조치를 내릴 수 있습니다: <strong>1호 서면사과, 2호 접촉·협박·보복행위 금지, 3호 교내봉사, 4호 사회봉사, 5호 학내외 전문가 특별교육·심리치료, 6호 출석정지, 7호 학급교체, 8호 전학, 9호 퇴학(고등학생만)</strong>. 중복 부과도 가능합니다.</p>\n<p>조치 결정 시 고려되는 요소는 <strong>①사안의 경중, ②가해학생의 반성 정도, ③피해학생과의 화해 여부, ④가해학생의 선도 가능성</strong>입니다. 초범이고 사안이 경미하며 반성과 합의가 이루어진 경우 1~3호의 가벼운 조치를 받을 가능성이 높습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">감경 포인트: 반성문 + 피해학생 사과 및 합의 + 상담 프로그램 수강 + 재발 방지 계획서 제출</blockquote>',
+          '<p><strong style="color:#1e3a5f">가해학생에 대한 조치는 1호(서면사과)부터 9호(퇴학)까지 9단계입니다</strong></p>\n<p>학교폭력예방법 제17조에 따라 학폭위는 다음 조치를 내릴 수 있습니다: <strong>1호 서면사과, 2호 접촉·협박·보복행위 금지, 3호 교내봉사, 4호 사회봉사, 5호 학내외 전문가 특별교육·심리치료, 6호 출석정지, 7호 학급교체, 8호 전학, 9호 퇴학(고등학생만)</strong>. 중복 부과도 가능하며, 심의위원회의 요청이 있으면 교육장은 14일 이내에 조치를 해야 합니다(제17조 제9항).</p>\n<p>조치 결정 시 고려되는 요소는 학교폭력예방법 시행령 제19조에 따라 <strong>①학교폭력의 심각성·지속성·고의성, ②가해학생의 반성 정도, ③해당 조치로 인한 선도 가능성, ④가해학생·피해학생 측의 화해 정도, ⑤피해학생이 장애학생인지 여부</strong>입니다. 사안이 경미하고 반성과 화해가 이루어진 경우 1~3호의 가벼운 조치로 결정된 사례가 많습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">감경 포인트: 반성문 + 피해학생 사과 및 합의 + 상담 프로그램 수강 + 재발 방지 계획서 제출</blockquote>',
       },
       {
         title: '불복 절차 — 행정심판과 행정소송',
         content:
-          '<p><strong style="color:#1e3a5f">조치 결과에 불복하면 행정심판 또는 행정소송으로 다툴 수 있습니다</strong></p>\n<p>학폭위 조치에 이의가 있으면 <strong>조치 통보를 받은 날로부터 15일 이내에 시·도 학생징계조정위원회에 재심</strong>을 청구할 수 있습니다. 재심 결과에도 불복하면 <strong>행정심판(90일 이내) 또는 행정소송(90일 이내)</strong>을 제기할 수 있습니다.</p>\n<p>행정소송에서는 <strong>학폭위 절차의 적법성(양측 진술 기회 보장 여부, 증거 조사 충실성)</strong>과 <strong>조치의 비례성(사안 대비 과도한 조치인지)</strong>이 쟁점이 됩니다. 법원이 조치가 과도하다고 판단하면 조치를 취소하거나 변경할 수 있습니다. 특히 전학(8호)이나 퇴학(9호) 같은 중한 조치는 법원에서 비례성 심사가 엄격하게 이루어집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">불복 절차: 조치 통보 → 15일 내 재심 청구 → 재심 결과 불복 시 90일 내 행정심판 또는 행정소송</blockquote>',
+          '<p><strong style="color:#1e3a5f">조치 결과에 불복하면 행정심판 또는 행정소송으로 다툴 수 있습니다</strong></p>\n<p>과거의 시·도 학생징계조정위원회 재심 제도는 폐지되었고, 현재는 학교폭력예방법 제17조의2 제2항에 따라 가해학생 또는 보호자가 교육장의 조치에 대해 <strong>행정심판법에 따른 행정심판</strong>을 청구할 수 있습니다. 행정심판은 <strong>처분이 있음을 알게 된 날부터 90일 이내</strong>(처분이 있었던 날부터 180일 이내)에 해당 교육청 행정심판위원회에 청구합니다. 행정심판을 거치지 않고 바로 <strong>행정소송(처분을 안 날부터 90일 이내)</strong>을 제기하는 것도 가능하며, 조치의 효력을 멈추려면 집행정지를 별도로 신청해야 합니다.</p>\n<p>행정소송에서는 <strong>학폭위 절차의 적법성(양측 진술 기회 보장 여부, 증거 조사 충실성)</strong>과 <strong>조치의 비례성(사안 대비 과도한 조치인지)</strong>이 쟁점이 됩니다. 법원이 조치가 과도하다고 판단하면 조치를 취소할 수 있습니다. 특히 전학(8호)이나 퇴학(9호) 같은 중한 조치는 비례성 심사가 엄격하게 이루어진 사례가 많습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">불복 절차: 조치 통보 → 안 날부터 90일 내 교육청 행정심판위원회 행정심판 또는 90일 내 행정소송 → 필요 시 집행정지 신청</blockquote>',
       },
     ],
     cases: [
       {
         title: '학폭위 전학 조치 취소 — 비례의 원칙 위반',
         summary: '언어폭력으로 8호(전학) 조치를 받은 학생의 보호자가 행정소송을 제기한 사안입니다. 법원은 초범이고 폭행이 수반되지 않은 언어폭력에 대해 전학 조치는 비례의 원칙에 반한다며 조치를 취소했습니다.',
-        takeaway: '사안 대비 과도한 조치를 받았다면 재심 청구와 행정소송을 적극적으로 검토하세요.',
+        takeaway: '사안 대비 과도한 조치를 받았다면 행정심판 청구와 행정소송을 적극적으로 검토하세요.',
       },
       {
         title: '학폭위 절차 하자로 조치 취소 사례',
         summary: '가해학생 측에 충분한 소명 기회를 부여하지 않은 채 조치를 결정한 학폭위의 절차적 하자가 인정되어 법원이 조치를 취소한 사례입니다.',
-        takeaway: '학폭위에서 진술 기회가 제한되었다면 절차 위반을 근거로 불복할 수 있습니다.',
+        takeaway: '학폭위에서 진술 기회가 제한되었다면 절차 위반(학교폭력예방법 제17조 제8항)을 근거로 불복할 수 있습니다.',
       },
     ],
     faq: [
       {
         question: '학폭위 조치가 학생부에 기재되나요?',
-        answer: '1~3호는 <strong>졸업과 동시에 삭제</strong>되고, 4~9호는 졸업 후 2년 뒤 심의를 거쳐 삭제됩니다.',
+        answer: '교육부 학교생활기록 작성·관리지침에 따라 1~3호는 <strong>졸업과 동시에 삭제</strong>되고, 4·5호는 졸업 후 2년, 6호(2024학년도 이후 처분)·7호·8호는 <strong>졸업 후 4년</strong>이 지나야 삭제됩니다. 4~7호는 졸업 직전 심의를 거쳐 졸업과 동시에 삭제될 수 있으나, 재학 중 조치를 2건 이상 받은 경우 등은 심의 대상에서 제외됩니다.',
       },
       {
         question: '대학 입시에 영향이 있나요?',
@@ -410,19 +410,19 @@ export const schoolViolencePages: SpokePage[] = [
       },
       {
         question: '학폭위에 변호사를 데려갈 수 있나요?',
-        answer: '네, 보호자 출석 시 <strong>변호사 등 대리인을 동반</strong>할 수 있습니다. 학교폭력 전문 변호사를 추천합니다.',
+        answer: '네, 보호자 출석 시 <strong>변호사 등 대리인을 동반</strong>할 수 있습니다. 학교폭력 사건 경험이 있는 변호사의 조력을 검토해보세요.',
       },
       {
         question: '피해학생과 합의하면 조치가 가벼워지나요?',
-        answer: '합의는 <strong>정상참작 요소</strong>이지 필수 감경 사유는 아닙니다. 다만 실무적으로 합의는 경감에 크게 도움이 됩니다.',
+        answer: '화해의 정도는 시행령 제19조가 정한 <strong>고려 요소 중 하나</strong>이지 필수 감경 사유는 아닙니다. 다만 실무적으로 진정성 있는 사과와 화해는 경감에 참작된 사례가 많습니다.',
       },
       {
         question: '쌍방 폭력인데 우리 아이만 가해자로 지목됐어요.',
-        answer: '쌍방 과실이 있다면 <strong>증거(대화 기록, 목격자 진술)</strong>를 확보하여 학폭위에서 소명하세요. 피해학생도 조치를 받을 수 있습니다.',
+        answer: '쌍방 과실이 있다면 <strong>증거(대화 기록, 목격자 진술)</strong>를 확보하여 학폭위에서 소명하세요. 상대 학생도 가해학생으로 조치를 받을 수 있습니다.',
       },
       {
-        question: '재심 청구 기한은 언제까지인가요?',
-        answer: '조치 통보를 받은 날로부터 <strong>15일 이내</strong>에 시·도 학생징계조정위원회에 재심을 청구해야 합니다.',
+        question: '불복 기한은 언제까지인가요?',
+        answer: '행정심판은 조치가 있음을 <strong>알게 된 날부터 90일 이내</strong>(처분이 있었던 날부터 180일 이내), 행정소송도 처분을 안 날부터 90일 이내입니다. 과거의 15일 재심 제도는 폐지되었습니다.',
       },
       {
         question: '조치를 받으면 경찰 수사도 받나요?',
@@ -440,10 +440,19 @@ export const schoolViolencePages: SpokePage[] = [
     internalLinks: [
       { label: '홈', href: '/' },
       { label: '학교폭력 가이드', href: '/guide/school-violence' },
-      { label: '학교폭력 피해 신고 후 절차', href: '/guide/school-violence/school-violence-committee-procedure' },
       { label: '학폭위 가해자 지목 시 부모 대응법', href: '/guide/school-violence/school-violence-accused-parent-response' },
+      { label: '가해학생 심의위원회 준비 가이드', href: '/guide/school-violence/perpetrator-committee-preparation' },
+      { label: '학폭 조치 불복 행정심판 절차', href: '/guide/school-violence/school-violence-sanction-appeal-process' },
+      { label: '가해학생 생기부 기록 삭제 조건', href: '/guide/school-violence/perpetrator-school-record-deletion' },
       { label: '학교폭력 진단', href: '/diagnosis/school-violence' },
     ],
+    sources: [
+      { label: '학교폭력예방 및 대책에 관한 법률 제17조 가해학생에 대한 조치 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/학교폭력예방및대책에관한법률/제17조' },
+      { label: '학교폭력예방 및 대책에 관한 법률 제17조의2 행정심판 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/학교폭력예방및대책에관한법률/제17조의2' },
+      { label: '학교폭력예방 및 대책에 관한 법률 시행령 제19조 조치별 적용 기준 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/학교폭력예방및대책에관한법률시행령/제19조' },
+      { label: '교육부 학교생활기록부 종합지원포털 — 학교폭력 조치사항 기재·삭제 Q&A', url: 'https://star.moe.go.kr/web/contents/m30103.do?id=100197&schM=view' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'school-violence',
@@ -468,17 +477,17 @@ export const schoolViolencePages: SpokePage[] = [
       {
         title: '학폭위 심의에서 효과적으로 방어하세요',
         content:
-          '<p><strong style="color:#1e3a5f">심의위원회 출석 전에 반박 자료를 체계적으로 정리하는 것이 핵심입니다</strong></p>\n<p><strong>교육지원청 학교폭력대책심의위원회</strong>에서는 양측 의견을 듣고 조치를 결정합니다. 보호자는 출석하여 <strong>의견 진술권</strong>을 행사할 수 있으며, 이때 수집한 증거를 시간순으로 정리한 <strong>반박 경위서</strong>를 제출하세요. 구두 진술만으로는 부족합니다.</p>\n<p>심의위원에게 전달할 자료는 ①<strong>사건 경위 요약서</strong>(A4 1~2장), ②<strong>증거 목록과 원본</strong>, ③<strong>아이의 평소 학교생활 기록</strong>(교사 소견, 상담 기록)으로 구성하세요. 변호사 동행도 가능하므로 사안이 심각하면 법률 전문가의 조력을 받는 것이 좋습니다.</p>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">아이가 사실과 다르게 학교폭력으로 신고되었다면, 지금 상황에 맞는 대응 방법을 <a href="/diagnosis/school-violence" style="color:#2563eb;font-weight:600">무료 진단</a>으로 확인해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">심의 준비: 반박 경위서 · 증거 목록 · 학교생활 기록 | 변호사 동행 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">심의위원회 출석 전에 반박 자료를 체계적으로 정리하는 것이 핵심입니다</strong></p>\n<p><strong>교육지원청 학교폭력대책심의위원회</strong>에서는 양측 의견을 듣고 조치를 결정합니다. 보호자는 출석하여 <strong>의견 진술권</strong>을 행사할 수 있으며, 이때 수집한 증거를 시간순으로 정리한 <strong>반박 경위서</strong>를 제출하세요. 구두 진술만으로는 부족합니다.</p>\n<p>심의위원에게 전달할 자료는 ①<strong>사건 경위 요약서</strong>(A4 1~2장), ②<strong>증거 목록과 원본</strong>, ③<strong>아이의 평소 학교생활 기록</strong>(교사 소견, 상담 기록)으로 구성하세요. 변호사 동행도 가능하므로 사안이 심각하면 법률 전문가의 조력을 받는 것이 좋습니다. 심의위원회는 조치를 요청하기 전에 가해학생으로 지목된 학생과 보호자에게 의견진술 기회를 부여해야 하므로(학교폭력예방법 제17조 제8항), 이 기회를 서면과 구두로 모두 활용하세요.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>사실과 다른 신고에 맞설 반박 자료가 빠지지 않았는지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">신고 내용·아이의 동선·확보한 증거를 입력하면 심의위원회 제출용 반박 경위서 구성과 추가로 챙길 자료를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/school-violence" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">허위 신고 대응 순서 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">심의 준비: 반박 경위서 · 증거 목록 · 학교생활 기록 | 변호사 동행 가능</blockquote>',
       },
       {
-        title: '조치에 불복하려면 재심과 행정소송을 활용하세요',
+        title: '조치에 불복하려면 행정심판과 행정소송을 활용하세요',
         content:
-          '<p><strong style="color:#1e3a5f">부당한 조치를 받았다면 15일 이내에 재심을 청구할 수 있습니다</strong></p>\n<p>심의위원회의 조치 결과에 불복하는 경우 <strong>조치 통보를 받은 날로부터 15일 이내</strong>에 시·도 <strong>학생징계조정위원회</strong>에 재심을 청구해야 합니다. 재심에서도 기각되면 <strong>행정소송</strong>을 제기할 수 있으며, 소송 기한은 재심 결과 통보일로부터 <strong>90일 이내</strong>입니다.</p>\n<p>재심 청구 시에는 기존 심의에서 제출한 증거에 더해 <strong>새로운 증거</strong>(추가 목격자 진술, 전문가 소견 등)를 보강하는 것이 효과적입니다. 행정소송 단계에서는 가능한 한 변호사의 조력을 받으세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">불복: 재심 15일 이내(학생징계조정위원회) → 행정소송 90일 이내 | 새 증거 보강 필수</blockquote>',
+          '<p><strong style="color:#1e3a5f">부당한 조치를 받았다면 조치를 알게 된 날부터 90일 이내에 행정심판을 청구할 수 있습니다</strong></p>\n<p>과거의 시·도 학생징계조정위원회 재심 제도는 폐지되었습니다. 현재는 학교폭력예방법 제17조의2 제2항에 따라 교육장의 조치에 이의가 있는 학생 또는 보호자가 <strong>행정심판</strong>을 청구할 수 있으며, 기한은 <strong>처분이 있음을 알게 된 날부터 90일 이내</strong>(처분이 있었던 날부터 180일 이내)이고 해당 교육청 행정심판위원회에 청구합니다. 행정심판을 거치지 않고 바로 <strong>행정소송</strong>(처분을 안 날부터 90일 이내)을 제기할 수도 있습니다.</p>\n<p>행정심판·소송에서는 기존 심의에서 제출한 증거에 더해 <strong>새로운 증거</strong>(추가 목격자 진술, 전문가 소견 등)를 보강하는 것이 효과적입니다. 조치의 효력을 멈추려면 <strong>집행정지</strong>를 별도로 신청해야 하며, 행정소송 단계에서는 가능한 한 변호사의 조력을 받으세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">불복: 안 날부터 90일 내 행정심판(교육청 행정심판위원회) 또는 90일 내 행정소송 | 집행정지 별도 신청 | 새 증거 보강</blockquote>',
       },
       {
         title: '허위 신고자에 대한 법적 조치도 검토하세요',
         content:
-          '<p><strong style="color:#1e3a5f">고의로 허위 사실을 신고한 경우 형사·민사 책임을 물을 수 있습니다</strong></p>\n<p>상대 학생(또는 보호자)이 <strong>고의로 거짓 사실을 신고</strong>한 것이 밝혀지면 <strong>무고죄</strong>(형법 제156조, 10년 이하 징역 또는 1,500만 원 이하 벌금)로 형사 고소가 가능합니다. 다만 미성년자가 신고한 경우에는 보호자의 교사(교唆) 여부가 쟁점이 됩니다.</p>\n<p>형사 절차와 별도로 허위 신고로 인한 정신적 피해에 대해 <strong>손해배상 청구</strong>(민법 제750조)도 할 수 있습니다. 아이가 받은 심리적 고통, 학습권 침해, 치료비 등을 청구 근거로 삼을 수 있으므로 관련 <strong>진단서</strong>와 <strong>상담 기록</strong>을 보관하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">법적 조치: 무고죄(형법 제156조) 형사 고소 + 손해배상 청구(민법 제750조) | 진단서·상담 기록 보관</blockquote>',
+          '<p><strong style="color:#1e3a5f">고의로 허위 사실을 신고한 경우 형사·민사 책임을 검토할 수 있습니다</strong></p>\n<p>상대 학생(또는 보호자)이 <strong>고의로 거짓 사실을 신고</strong>한 것이 밝혀지면 <strong>무고죄</strong>(형법 제156조, 10년 이하 징역 또는 1,500만 원 이하 벌금)로 형사 고소를 검토할 수 있습니다. 다만 신고 학생이 14세 미만이면 형사처벌 대상이 아니고, 보호자가 거짓 신고를 주도했는지가 쟁점이 됩니다.</p>\n<p>형사 절차와 별도로 허위 신고로 인한 정신적 피해에 대해 <strong>손해배상 청구</strong>(민법 제750조)도 검토할 수 있습니다. 아이가 받은 심리적 고통, 학습권 침해, 치료비 등을 청구 근거로 삼을 수 있으므로 관련 <strong>진단서</strong>와 <strong>상담 기록</strong>을 보관하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">법적 조치: 무고죄(형법 제156조) 형사 고소 + 손해배상 청구(민법 제750조) | 진단서·상담 기록 보관</blockquote>',
       },
     ],
     cases: [
@@ -490,11 +499,11 @@ export const schoolViolencePages: SpokePage[] = [
           '비슷한 상황이라면 CCTV 영상은 학교에 서면으로 열람·보존을 요청하고, 시간·장소를 명확히 입증할 수 있는 자료를 신속히 확보하세요.',
       },
       {
-        title: '재심 청구로 부당한 전학 조치가 취소된 사례',
+        title: '행정심판으로 부당한 전학 조치가 취소된 사례',
         summary:
-          '심의위원회에서 8호(전학) 조치를 받은 학생의 보호자가 추가 목격자 진술과 교사 소견서를 확보하여 재심을 청구했고, 학생징계조정위원회는 신고 내용의 신빙성이 부족하다고 판단하여 조치를 취소했습니다.',
+          '심의위원회를 거쳐 8호(전학) 조치를 받은 학생의 보호자가 추가 목격자 진술과 교사 소견서를 확보하여 행정심판을 청구했고, 행정심판위원회는 신고 내용의 신빙성이 부족하다고 판단하여 조치를 취소했습니다.',
         takeaway:
-          '재심 단계에서는 기존 증거에 더해 새로운 증거를 보강하는 것이 중요합니다. 15일 기한을 놓치지 마세요.',
+          '불복 단계에서는 기존 증거에 더해 새로운 증거를 보강하는 것이 중요합니다. 조치를 안 날부터 90일 기한을 놓치지 마세요.',
       },
     ],
     faq: [
@@ -515,12 +524,12 @@ export const schoolViolencePages: SpokePage[] = [
         answer: '고의로 거짓 사실을 신고한 것이 입증되면 <strong>무고죄(형법 제156조)</strong>로 고소할 수 있습니다. 다만 미성년자의 경우 형사미성년자(14세 미만) 여부를 확인해야 합니다.',
       },
       {
-        question: '재심 청구 기한을 놓치면 어떻게 되나요?',
-        answer: '조치 통보 후 <strong>15일 이내</strong>에 재심을 청구하지 않으면 재심 기회를 잃습니다. 다만 <strong>행정소송</strong>은 조치 확정일로부터 90일 이내에 별도로 제기할 수 있습니다.',
+        question: '불복 기한을 놓치면 어떻게 되나요?',
+        answer: '행정심판은 조치가 있음을 <strong>알게 된 날부터 90일</strong>(처분이 있었던 날부터 180일)을 넘기면 청구할 수 없고, 행정소송도 처분을 안 날부터 90일이 기한입니다. 둘 중 하나라도 기한 안에 시작해야 하므로 조치 통지서를 받은 날짜를 바로 기록해두세요.',
       },
       {
         question: '학폭위 조치가 학생부에 기록되나요?',
-        answer: '1~3호 조치는 졸업과 동시에 삭제되고, 4호 이상은 <strong>졸업 후 2~4년간 보존</strong>됩니다. 조치가 철회되면 기록도 삭제됩니다.',
+        answer: '교육부 지침상 1~3호 조치는 졸업과 동시에 삭제되고, 4·5호는 졸업 후 2년, 6호(2024학년도 이후)·7호·8호는 <strong>졸업 후 4년</strong>간 보존됩니다. 행정심판·소송으로 조치가 취소되면 기록도 삭제됩니다.',
       },
       {
         question: '허위 신고로 아이가 심리 치료를 받으면 비용 청구가 가능한가요?',
@@ -540,8 +549,17 @@ export const schoolViolencePages: SpokePage[] = [
       { label: '학교폭력 가이드', href: '/guide/school-violence' },
       { label: '학폭위 가해자 지목 시 부모 대응법', href: '/guide/school-violence/school-violence-accused-parent-response' },
       { label: '학교폭력 조치 불복 방법', href: '/guide/school-violence/school-violence-measures-appeal' },
+      { label: '학교폭력 허위신고 반박 증거 정리', href: '/guide/school-violence/school-violence-false-report-evidence' },
+      { label: '학교폭력 허위신고 방어 전략', href: '/guide/school-violence/wrongful-report-defense' },
       { label: '학교폭력 진단', href: '/diagnosis/school-violence' },
     ],
+    sources: [
+      { label: '학교폭력예방 및 대책에 관한 법률 제17조의2 행정심판 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/학교폭력예방및대책에관한법률/제17조의2' },
+      { label: '학교폭력예방 및 대책에 관한 법률 제17조 가해학생에 대한 조치 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/학교폭력예방및대책에관한법률/제17조' },
+      { label: '형법 제156조 무고 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제156조' },
+      { label: '교육부 학교생활기록부 종합지원포털 — 학교폭력 조치사항 기재·삭제 Q&A', url: 'https://star.moe.go.kr/web/contents/m30103.do?id=100197&schM=view' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'school-violence',

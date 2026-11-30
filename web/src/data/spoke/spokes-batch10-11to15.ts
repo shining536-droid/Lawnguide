@@ -21,17 +21,17 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
       {
         title: '소액소송이란 — 3,000만 원 이하 분쟁의 간이재판',
         content:
-          '<p><strong style="color:#1e3a5f">소액소송은 청구금액 3,000만 원 이하인 금전 분쟁에 사용하는 간이재판 절차입니다</strong></p>\n<p><strong>소액사건심판법</strong>에 따라 청구금액이 3,000만 원 이하인 금전 청구 사건은 소액소송으로 진행할 수 있습니다. 일반 민사소송보다 절차가 간소화되어 있어 <strong>1회 변론으로 판결</strong>이 나오는 경우가 많고, 변호사 없이 본인이 직접 진행할 수 있습니다.</p>\n<p>소장은 관할 법원에 직접 제출하거나 <strong>전자소송(ecfs.scourt.go.kr)</strong>으로도 접수할 수 있습니다. 소장에는 청구 원인(돈을 빌려준 경위), 청구금액, 증거(차용증, 이체내역, 메시지) 등을 기재합니다. 인지대는 청구금액의 <strong>0.5%</strong> 수준이고, 송달료는 약 5만 원 내외입니다.</p>\n<p>피고가 다투지 않으면 <strong>첫 기일에 바로 판결</strong>이 선고됩니다. 피고가 답변서를 내고 다투더라도 증거가 명확하면 1~2회 기일 내 판결이 나옵니다. 판결 확정 후에는 <strong>강제집행</strong>(재산 압류, 급여 압류 등)이 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 3,000만 원 이하 | 1회 변론 가능 | 본인 소송 가능 | 판결 후 강제집행</blockquote>',
+          '<p><strong style="color:#1e3a5f">소액소송은 청구금액 3,000만 원 이하인 금전 분쟁에 사용하는 간이재판 절차입니다</strong></p>\n<p><strong>소액사건심판법 제2조·소액사건심판규칙 제1조의2</strong>에 따라 소를 제기할 때 청구금액이 3,000만 원을 넘지 않는 금전 청구 사건은 소액소송으로 진행할 수 있습니다. 일반 민사소송보다 절차가 간소화되어 있어 <strong>1회 변론으로 판결</strong>이 나오는 경우가 많고, 변호사 없이 본인이 직접 진행할 수 있습니다.</p>\n<p>소장은 관할 법원에 직접 제출하거나 <strong>전자소송(ecfs.scourt.go.kr)</strong>으로도 접수할 수 있습니다. 소장에는 청구 원인(돈을 빌려준 경위), 청구금액, 증거(차용증, 이체내역, 메시지) 등을 기재합니다. 인지대는 청구금액 1,000만 원 미만이면 청구금액의 <strong>0.5%</strong>(1,000만 원 이상~1억 원 미만은 0.45%+5,000원, 민사소송 등 인지법 제2조)이고, 송달료는 <strong>당사자 1인당 10회분</strong>을 미리 납부합니다(1회분 5,500원 기준 원고·피고 2인이면 110,000원).</p>\n<p>피고가 다투지 않으면 <strong>첫 기일에 바로 판결</strong>이 선고됩니다. 피고가 답변서를 내고 다투더라도 증거가 명확하면 1~2회 기일 내 판결이 나옵니다. 판결 확정 후에는 <strong>강제집행</strong>(재산 압류, 급여 압류 등)이 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 3,000만 원 이하 | 1회 변론 가능 | 본인 소송 가능 | 판결 후 강제집행</blockquote>',
       },
       {
         title: '지급명령이란 — 상대방이 다투지 않으면 가장 빠른 방법',
         content:
-          '<p><strong style="color:#1e3a5f">지급명령은 법원이 심문 없이 채무자에게 돈을 갚으라고 명령하는 제도입니다</strong></p>\n<p><strong>민사소송법 제462조</strong>에 따라 금전 지급을 목적으로 하는 청구는 법원에 지급명령을 신청할 수 있습니다. 소송과 달리 <strong>법정에 출석할 필요가 없고</strong>, 서면만으로 절차가 진행됩니다. 신청 비용도 소송의 <strong>1/10 수준</strong>(인지대 기준)으로 매우 저렴합니다.</p>\n<p>법원은 신청서를 심사한 뒤 채무자에게 <strong>지급명령서</strong>를 송달합니다. 채무자가 지급명령을 받은 날로부터 <strong>2주 이내에 이의를 제기하지 않으면</strong> 지급명령이 확정되고, 확정된 지급명령은 판결과 동일한 효력을 가집니다. 즉 바로 <strong>강제집행</strong>에 들어갈 수 있습니다.</p>\n<p>문제는 채무자가 이의를 제기하면 사건이 자동으로 <strong>소송 절차로 전환</strong>된다는 점입니다. 이 경우 처음부터 소송을 낸 것보다 시간이 더 걸릴 수 있습니다. 또한 채무자에게 송달이 되지 않으면(주소 불명 등) 지급명령 자체가 불가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 출석 불요 | 비용 1/10 | 2주 내 이의 없으면 확정 | 이의 시 소송 전환</blockquote>',
+          '<p><strong style="color:#1e3a5f">지급명령은 법원이 심문 없이 채무자에게 돈을 갚으라고 명령하는 제도입니다</strong></p>\n<p><strong>민사소송법 제462조</strong>에 따라 금전 지급을 목적으로 하는 청구는 법원에 지급명령을 신청할 수 있습니다. 소송과 달리 <strong>법정에 출석할 필요가 없고</strong>, 서면만으로 절차가 진행됩니다. 신청 비용도 소송의 <strong>1/10 수준</strong>(인지대 기준)으로 매우 저렴합니다.</p>\n<p>법원은 신청서를 심사한 뒤 채무자에게 <strong>지급명령서</strong>를 송달합니다. 채무자가 지급명령을 받은 날로부터 <strong>2주 이내에 이의를 제기하지 않으면</strong> 지급명령이 확정되고, 확정된 지급명령은 판결과 동일한 효력을 가집니다. 즉 바로 <strong>강제집행</strong>에 들어갈 수 있습니다.</p>\n<p>문제는 채무자가 이의를 제기하면 사건이 자동으로 <strong>소송 절차로 전환</strong>된다는 점입니다. 이 경우 처음부터 소송을 낸 것보다 시간이 더 걸릴 수 있습니다. 또한 채무자에게 송달이 되지 않으면(주소 불명 등) 지급명령 자체가 불가능합니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 채권이 지급명령에 맞는지 소액소송에 맞는지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">청구금액·증거 종류·상대방이 다툴 가능성을 입력하면 두 절차 중 먼저 밟을 순서와 준비서류를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/small-claims" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">소액소송·지급명령 선택 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 출석 불요 | 인지대 1/10 | 2주 내 이의 없으면 확정 | 이의 시 소송 전환</blockquote>',
       },
       {
         title: '항목별 비교 — 비용, 기간, 성공률, 강제집행',
         content:
-          '<p><strong style="color:#1e3a5f">비용은 지급명령이 압도적으로 저렴하고, 기간은 상대방의 대응에 따라 달라집니다</strong></p>\n<p><strong>비용 비교:</strong> 500만 원 청구 기준으로 소액소송은 인지대 약 25,000원 + 송달료 약 52,000원, 지급명령은 인지대 약 2,500원 + 송달료 약 26,000원입니다. 지급명령이 <strong>약 5만 원 이상 저렴</strong>합니다.</p>\n<p><strong>기간 비교:</strong> 지급명령은 신청 후 송달까지 약 2~3주, 이의 없이 확정까지 약 <strong>4~6주</strong>면 끝납니다. 소액소송은 소장 접수 후 첫 기일까지 약 1~2개월, 판결 확정까지 약 <strong>2~4개월</strong>이 소요됩니다. 단, 지급명령에 이의가 제기되면 소송으로 전환되어 <strong>총 5~6개월 이상</strong> 걸릴 수 있습니다.</p>\n<p><strong>강제집행:</strong> 두 절차 모두 확정되면 동일하게 강제집행이 가능합니다. 채무자의 예금, 부동산, 급여 등을 <strong>압류</strong>할 수 있습니다. 실무적으로는 지급명령 확정 후 바로 강제집행에 착수하는 것이 가장 효율적입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">지급명령: 비용 저렴 + 4~6주 | 소액소송: 비용 보통 + 2~4개월 | 강제집행 효력은 동일</blockquote>',
+          '<p><strong style="color:#1e3a5f">비용은 지급명령이 압도적으로 저렴하고, 기간은 상대방의 대응에 따라 달라집니다</strong></p>\n<p><strong>비용 비교:</strong> 500만 원 청구(원고·피고 각 1인) 기준으로 소액소송은 인지대 25,000원 + 송달료 110,000원(2인×10회분), 지급명령은 인지대 2,500원 + 송달료 66,000원(2인×6회분)입니다. 지급명령이 <strong>약 6만 5천 원 저렴</strong>합니다(1회분 송달료 5,500원 기준, 우편요금 변동 시 금액이 조정되므로 접수 전 전자소송 안내를 확인하세요).</p>\n<p><strong>기간 비교:</strong> 지급명령은 신청 후 송달까지 약 2~3주, 이의 없이 확정까지 약 <strong>4~6주</strong>면 끝납니다. 소액소송은 소장 접수 후 첫 기일까지 약 1~2개월, 판결 확정까지 약 <strong>2~4개월</strong>이 소요됩니다. 단, 지급명령에 이의가 제기되면 소송으로 전환되어 <strong>총 5~6개월 이상</strong> 걸릴 수 있습니다.</p>\n<p><strong>강제집행:</strong> 두 절차 모두 확정되면 동일하게 강제집행이 가능합니다. 채무자의 예금, 부동산, 급여 등을 <strong>압류</strong>할 수 있습니다. 실무적으로는 지급명령 확정 후 바로 강제집행에 착수하는 것이 가장 효율적입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">지급명령: 비용 저렴 + 4~6주 | 소액소송: 비용 보통 + 2~4개월 | 강제집행 효력은 동일</blockquote>',
       },
       {
         title: '내 상황에 맞는 선택 기준',
@@ -43,7 +43,7 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
       title: '소액소송 vs 지급명령 핵심 비교',
       headers: ['항목', '소액소송', '지급명령'],
       rows: [
-        { label: '비용(500만 원 기준)', values: ['약 77,000원', '약 28,500원'] },
+        { label: '비용(500만 원·당사자 2인 기준)', values: ['약 135,000원', '약 68,500원'] },
         { label: '소요 기간', values: ['2~4개월', '4~6주(이의 없을 시)'] },
         { label: '법정 출석', values: ['필요', '불필요'] },
         { label: '상대방 이의 시', values: ['정상 진행', '소송 전환'] },
@@ -64,7 +64,7 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
         summary:
           '관련 사례에서도 1,000만 원 지급명령에 대해 채무자가 "이미 갚았다"며 이의를 제기한 경우가 있습니다. 사건이 소액소송으로 전환되었고, 채권자가 이체내역과 카카오톡 대화 캡처를 증거로 제출하여 1회 변론 후 전액 승소 판결을 받았습니다.',
         takeaway:
-          '비슷한 상황이라면 지급명령에 이의가 제기되더라도 증거만 충분하면 소액소송에서 빠르게 승소할 수 있으니 증거를 미리 정리해두세요.',
+          '비슷한 상황이라면 지급명령에 이의가 제기되더라도 증거가 충분하면 소액소송에서 비교적 빠르게 결론이 난 사례가 많으니 증거를 미리 정리해두세요.',
       },
     ],
     faq: [
@@ -115,11 +115,21 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
     },
     internalLinks: [
       { label: '홈', href: '/' },
+      { label: '소액소송 가이드', href: '/guide/small-claims' },
       { label: '소액소송 진단', href: '/diagnosis/small-claims' },
       { label: '소액소송 절차 가이드', href: '/guide/small-claims/small-claims-faq-guide' },
       { label: '돈 빌려주고 못 받을 때 소송 방법', href: '/guide/small-claims/lending-money-not-returned-lawsuit' },
-      { label: '사기죄 고소장 작성법', href: '/guide/fraud/fraud-complaint-preparation' },
+      { label: '지급명령 신청 방법과 이의 시 대처법', href: '/guide/small-claims/payment-order-application-guide' },
+      { label: '소액소송 직접 하는 법', href: '/guide/small-claims/small-claims-self-filing-guide' },
+      { label: '돈 못 받았을 때 어디부터 시작', href: '/guide/small-claims/unpaid-money-where-to-start' },
     ],
+    sources: [
+      { label: '소액사건심판규칙 제1조의2 소액사건의 범위 — 3,000만원 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/소액사건심판규칙/제1조의2' },
+      { label: '민사소송 등 인지법 제2조 소장 인지액 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민사소송등인지법/제2조' },
+      { label: '민사소송법 제462조 지급명령의 요건 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민사소송법/제462조' },
+      { label: '민사소송법 제470조 이의신청의 효력 — 송달 후 2주 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민사소송법/제470조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   {
@@ -348,22 +358,22 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
       {
         title: '즉시 모든 접촉을 중단하세요 — 이것이 가장 먼저 할 일입니다',
         content:
-          '<p><strong style="color:#1e3a5f">고소 사실을 알게 된 순간부터 상대방에 대한 모든 접촉 시도를 완전히 중단해야 합니다</strong></p>\n<p>스토킹 혐의를 받고 있다면 가장 먼저 해야 할 일은 <strong>상대방과의 모든 접촉을 즉시 중단</strong>하는 것입니다. 전화, 문자, 카카오톡, SNS 메시지, 이메일은 물론 상대방의 주거지나 직장 근처에 가는 행위도 절대 해서는 안 됩니다.</p>\n<p>"고소를 취하해달라", "오해를 풀고 싶다"며 상대방에게 연락하는 것은 <strong>추가 스토킹 행위</strong>로 인정될 수 있습니다. <strong>스토킹처벌법 제2조</strong>에서 정의하는 스토킹 행위에는 정당한 이유 없이 연락하는 행위가 포함되어 있어, 연락 자체가 새로운 범죄 사실이 됩니다.</p>\n<p>특히 경찰이 <strong>긴급응급조치</strong>(스토킹처벌법 제4조)를 발령하면 100미터 이내 접근, 전화·문자·SNS 연락 등이 <strong>법적으로 금지</strong>됩니다. 이를 위반하면 <strong>2년 이하 징역 또는 2,000만 원 이하 벌금</strong>의 추가 처벌을 받습니다. 지인을 통한 간접 연락도 마찬가지입니다. 친구나 가족에게 "전해달라"고 부탁하는 것 역시 스토킹 행위로 인정될 수 있으므로 <strong>어떤 경로로든 상대방에게 닿는 행동</strong>을 하지 마세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 모든 접촉 즉시 중단 | 고소 취하 요청도 스토킹 | 간접 연락도 금지 | 긴급응급조치 위반 시 추가 처벌</blockquote>',
+          '<p><strong style="color:#1e3a5f">고소 사실을 알게 된 순간부터 상대방에 대한 모든 접촉 시도를 완전히 중단해야 합니다</strong></p>\n<p>스토킹 혐의를 받고 있다면 가장 먼저 해야 할 일은 <strong>상대방과의 모든 접촉을 즉시 중단</strong>하는 것입니다. 전화, 문자, 카카오톡, SNS 메시지, 이메일은 물론 상대방의 주거지나 직장 근처에 가는 행위도 절대 해서는 안 됩니다.</p>\n<p>"고소를 취하해달라", "오해를 풀고 싶다"며 상대방에게 연락하는 것은 <strong>추가 스토킹 행위</strong>로 인정될 수 있습니다. <strong>스토킹처벌법 제2조</strong>에서 정의하는 스토킹 행위에는 정당한 이유 없이 연락하는 행위가 포함되어 있어, 연락 자체가 새로운 스토킹행위로 평가될 수 있습니다.</p>\n<p>특히 경찰이 <strong>긴급응급조치</strong>(스토킹처벌법 제4조)를 하면 100미터 이내 접근, 전화·문자·SNS 연락 등이 <strong>법적으로 금지</strong>됩니다. 이를 이행하지 않으면 <strong>1년 이하 징역 또는 1,000만 원 이하 벌금</strong>(제20조 제3항)의 별도 처벌 대상이 될 수 있습니다. 지인을 통한 간접 연락도 마찬가지입니다. 친구나 가족에게 "전해달라"고 부탁하는 것 역시 스토킹 행위로 인정될 수 있으므로 <strong>어떤 경로로든 상대방에게 닿는 행동</strong>을 하지 마세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 모든 접촉 즉시 중단 | 고소 취하 요청도 스토킹 | 간접 연락도 금지 | 긴급응급조치 위반 시 추가 처벌</blockquote>',
       },
       {
         title: '변호사를 선임하고 경찰 조사에 대비하세요',
         content:
-          '<p><strong style="color:#1e3a5f">스토킹 사건은 진술 내용이 유·무죄를 좌우하므로 가능한 한 변호사와 함께 조사에 임하세요</strong></p>\n<p>경찰 출석 전에 <strong>형사 전문 변호사</strong>를 선임하세요. 스토킹처벌법은 2021년 시행된 비교적 새로운 법률이라 <strong>법 해석과 판례가 빠르게 변하고 있습니다</strong>. 전문 변호사의 조력을 받아 수사 방향을 파악하고 진술 전략을 세우는 것이 중요합니다.</p>\n<p>경찰 조사에서 주의할 점은 크게 세 가지입니다. 첫째, "그냥 안부 인사였다", "좋아하는 마음에 한 것이다"라는 <strong>동기 변명은 법적으로 의미가 없습니다</strong>. 스토킹죄는 행위자의 의도가 아닌 <strong>상대방의 의사에 반하는 반복 행위</strong>로 성립할 수 있습니다.</p>\n<p>둘째, 연락 횟수나 만남 시도 횟수를 실제보다 줄여서 말하면 안 됩니다. 상대방이 제출한 <strong>카카오톡 기록, 통화 내역</strong> 등으로 진술의 거짓이 드러나면 양형에 매우 불리하게 작용합니다. 셋째, 헌법이 보장하는 <strong>진술거부권</strong>(헌법 제12조)을 행사할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">변호사 선임 필수 | 동기 변명 무의미 | 연락 횟수 축소 금지 | 진술거부권 행사 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">스토킹 사건은 진술 내용이 유·무죄를 좌우하므로 가능한 한 변호사와 함께 조사에 임하세요</strong></p>\n<p>경찰 출석 전에 <strong>형사 전문 변호사</strong>를 선임하세요. 스토킹처벌법은 2021년 시행된 비교적 새로운 법률이라 <strong>법 해석과 판례가 빠르게 변하고 있습니다</strong>. 전문 변호사의 조력을 받아 수사 방향을 파악하고 진술 전략을 세우는 것이 중요합니다.</p>\n<p>경찰 조사에서 주의할 점은 크게 세 가지입니다. 첫째, "그냥 안부 인사였다", "좋아하는 마음에 한 것이다"라는 <strong>동기 변명은 법적으로 의미가 없습니다</strong>. 스토킹죄는 행위자의 의도가 아닌 <strong>상대방의 의사에 반하는 반복 행위</strong>로 성립할 수 있습니다.</p>\n<p>둘째, 연락 횟수나 만남 시도 횟수를 실제보다 줄여서 말하면 안 됩니다. 상대방이 제출한 <strong>카카오톡 기록, 통화 내역</strong> 등으로 진술의 거짓이 드러나면 양형에 매우 불리하게 작용합니다. 셋째, 헌법이 보장하는 <strong>진술거부권</strong>(헌법 제12조)을 행사할 수 있습니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>스토킹 혐의 조사 전 빠진 준비가 없는지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">연락 경위·횟수·현재 조치 상태를 입력하면 조사 전 정리할 자료와 피해야 할 행동을 AI가 순서대로 정리해드립니다.</p>\n<a href="/diagnosis/stalking" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">스토킹 고소 대응 순서 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">변호사 선임 권장 | 동기 변명 무의미 | 연락 횟수 축소 금지 | 진술거부권 행사 가능</blockquote>',
       },
       {
         title: '스토킹처벌법의 처벌 기준을 정확히 파악하세요',
         content:
-          '<p><strong style="color:#1e3a5f">스토킹죄는 3년 이하 징역 또는 3,000만 원 이하 벌금, 지속적 스토킹은 5년 이하 징역입니다</strong></p>\n<p><strong>스토킹처벌법 제18조</strong>에 따라 스토킹 행위를 한 자는 <strong>3년 이하의 징역 또는 3,000만 원 이하의 벌금</strong>에 처해집니다. 스토킹 행위를 <strong>지속적·반복적</strong>으로 한 경우(스토킹범죄)는 <strong>5년 이하의 징역 또는 5,000만 원 이하의 벌금</strong>으로 가중됩니다.</p>\n<p>스토킹처벌법은 <strong>2023년 7월 개정</strong>으로 반의사불벌죄 규정이 삭제되었습니다. 즉, 피해자가 처벌을 원하지 않더라도 검사가 <strong>직권으로 기소</strong>할 수 있습니다. 합의를 했더라도 기소가 이루어질 수 있으므로 합의에만 의존하는 것은 위험합니다.</p>\n<p>법원은 <strong>잠정조치</strong>(스토킹처벌법 제9조)로 접근금지, 전기통신 이용 접근금지, 100미터 이내 접근금지 등을 명할 수 있습니다. 잠정조치를 위반하면 <strong>2년 이하 징역 또는 2,000만 원 이하 벌금</strong>의 추가 처벌을 받습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">스토킹: 3년 이하 징역 | 지속적 스토킹: 5년 이하 징역 | 반의사불벌죄 폐지 | 잠정조치 위반 시 추가 처벌</blockquote>',
+          '<p><strong style="color:#1e3a5f">스토킹범죄는 3년 이하 징역 또는 3,000만 원 이하 벌금, 흉기 등 위험한 물건을 휴대·이용하면 5년 이하 징역 또는 5,000만 원 이하 벌금입니다</strong></p>\n<p><strong>스토킹처벌법 제18조 제1항</strong>은 스토킹행위를 <strong>지속적·반복적</strong>으로 한 \'스토킹범죄\'를 <strong>3년 이하의 징역 또는 3,000만 원 이하의 벌금</strong>으로 정하고 있습니다. 일회성 행위는 스토킹행위에는 해당해도 같은 조의 처벌 대상인 스토킹범죄로는 보지 않는 구조입니다. <strong>흉기나 그 밖의 위험한 물건을 휴대·이용</strong>한 경우에는 같은 조 제2항에 따라 <strong>5년 이하의 징역 또는 5,000만 원 이하의 벌금</strong>으로 가중됩니다.</p>\n<p>스토킹처벌법은 <strong>2023년 7월 11일 개정·시행</strong>으로 반의사불벌죄 규정(구 제18조 제3항)이 삭제되었습니다. 즉, 피해자가 처벌을 원하지 않더라도 검사가 <strong>직권으로 기소</strong>할 수 있습니다. 합의를 했더라도 기소가 이루어질 수 있으므로 합의에만 의존하는 것은 위험합니다.</p>\n<p>법원은 <strong>잠정조치</strong>(스토킹처벌법 제9조 제1항)로 서면 경고, 100미터 이내 접근금지, 전기통신 이용 접근금지, 위치추적 전자장치 부착, 유치장·구치소 유치를 명할 수 있습니다. 접근금지 잠정조치의 기간은 3개월 이내이며, 법원이 두 차례까지 각 3개월 범위에서 연장할 수 있어 최장 9개월에 이를 수 있습니다(제9조 제7항). 접근금지·전기통신 접근금지 잠정조치를 이행하지 않으면 <strong>2년 이하 징역 또는 2,000만 원 이하 벌금</strong>(제20조 제2항)의 별도 처벌 대상이 됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">스토킹범죄: 3년 이하 징역·3,000만 원 이하 벌금 | 흉기 등 이용: 5년 이하 | 2023.7.11 반의사불벌죄 폐지 | 잠정조치 위반 시 별도 처벌</blockquote>',
       },
       {
         title: '양형에 유리한 요소를 적극적으로 준비하세요',
         content:
-          '<p><strong style="color:#1e3a5f">초범 여부, 반성 태도, 재범 방지 노력이 양형에 큰 영향을 미칩니다</strong></p>\n<p>스토킹 혐의를 받고 있다면 양형에 유리한 요소를 체계적으로 준비해야 합니다. <strong>초범</strong>이라면 그 자체가 유리한 양형 인자입니다. 여기에 진지한 <strong>반성문</strong>, 재범 방지를 위한 구체적 노력(상담 프로그램 참여, 주거지 이전 등)을 증거로 제출하면 집행유예 가능성이 높아집니다.</p>\n<p><strong>심리상담·치료</strong>를 자발적으로 받는 것이 효과적입니다. 스토킹 행위의 근본 원인(집착, 분리불안 등)을 전문 상담을 통해 치료하고 있음을 보여주면 법원이 재범 위험성이 낮다고 판단하는 데 도움이 됩니다. 상담 영수증과 상담사 소견서를 가능한 한 확보하세요.</p>\n<p>피해자와의 <strong>합의</strong>도 양형에 유리하게 작용합니다. 다만 합의 과정에서 <strong>직접 연락하면 안 되고</strong>, 가능한 한 변호사를 통해 진행해야 합니다. 합의서에는 피해자의 처벌불원 의사가 명시되어야 하지만, 앞서 설명한 대로 반의사불벌죄가 아니므로 합의만으로 기소가 면제되지는 않습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">초범 + 반성문 + 심리상담 수료 | 합의는 변호사 통해 진행 | 합의해도 기소 가능 주의</blockquote>',
+          '<p><strong style="color:#1e3a5f">초범 여부, 반성 태도, 재범 방지 노력이 양형에 큰 영향을 미칩니다</strong></p>\n<p>스토킹 혐의를 받고 있다면 양형에 유리한 요소를 체계적으로 준비해야 합니다. <strong>초범</strong>이라면 그 자체가 유리한 양형 인자입니다. 여기에 진지한 <strong>반성문</strong>, 재범 방지를 위한 구체적 노력(상담 프로그램 참여, 주거지 이전 등)을 자료로 제출하면 양형에 유리하게 참작된 사례가 많습니다.</p>\n<p><strong>심리상담·치료</strong>를 자발적으로 받는 것이 효과적입니다. 스토킹 행위의 근본 원인(집착, 분리불안 등)을 전문 상담을 통해 치료하고 있음을 보여주면 법원이 재범 위험성이 낮다고 판단하는 데 도움이 됩니다. 상담 영수증과 상담사 소견서를 가능한 한 확보하세요.</p>\n<p>피해자와의 <strong>합의</strong>도 양형에 유리하게 작용합니다. 다만 합의 과정에서 <strong>직접 연락하면 안 되고</strong>, 가능한 한 변호사를 통해 진행해야 합니다. 합의서에는 피해자의 처벌불원 의사가 명시되어야 하지만, 앞서 설명한 대로 반의사불벌죄가 아니므로 합의만으로 기소가 면제되지는 않습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">초범 + 반성문 + 심리상담 수료 | 합의는 변호사 통해 진행 | 합의해도 기소 가능 주의</blockquote>',
       },
     ],
     cases: [
@@ -386,27 +396,27 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
       {
         question: '스토킹으로 고소당하면 가장 먼저 해야 할 일은 무엇인가요?',
         answer:
-          '<strong>스토킹처벌법 제2조</strong>에 따라 상대방의 의사에 반하여 정당한 이유 없이 연락하는 행위가 <strong>반복</strong>되면 스토킹에 해당할 수 있습니다. 횟수에 대한 구체적 기준은 없으며, 상대방이 거부 의사를 표시한 후에도 계속 연락하면 2~3회만으로도 인정될 수 있습니다.',
+          '<strong>상대방과의 모든 접촉을 즉시 끊는 것</strong>입니다. 전화·문자·SNS는 물론 지인을 통한 간접 연락도 중단하고, 출석요구서에 적힌 혐의 내용과 출석 일시를 확인한 뒤 변호인 조력을 검토하세요. 참고로 <strong>스토킹처벌법 제2조</strong>는 횟수 기준을 두지 않으며, 상대방이 거부 의사를 밝힌 뒤 이어진 연락은 2~3회만으로도 반복성이 인정된 사례가 있습니다.',
       },
       {
         question: '고소를 취하해달라고 연락하면 안 되나요?',
         answer:
-          '<strong>절대 안 됩니다.</strong> 고소 취하를 요청하는 연락 자체가 스토킹처벌법상 <strong>추가 스토킹 행위</strong>에 해당하며, 별도의 범죄 사실로 추가 기소될 수 있습니다. 합의는 가능한 한 변호사를 통해서만 진행해야 합니다.',
+          '<strong>하지 않는 것이 안전합니다.</strong> 고소 취하를 요청하는 연락 자체가 스토킹처벌법상 <strong>추가 스토킹행위</strong>로 평가될 여지가 크고, 별도의 범죄 사실로 추가 기소될 수 있습니다. 합의는 가능한 한 변호사를 통해서만 진행해야 합니다.',
       },
       {
         question: '스토킹 혐의로 구속될 수도 있나요?',
         answer:
-          '스토킹범죄(지속적·반복적 스토킹)는 5년 이하 징역에 해당하므로 <strong>구속영장 청구가 가능</strong>합니다. 특히 긴급응급조치나 잠정조치를 위반한 경우, 피해자에 대한 위험이 크다고 판단되면 구속 가능성이 높아집니다.',
+          '스토킹범죄는 3년 이하 징역(흉기 등 이용 시 5년 이하)에 해당하는 범죄로 <strong>구속영장 청구가 가능</strong>합니다. 특히 긴급응급조치나 잠정조치를 위반한 경우, 피해자에 대한 위험이 크다고 판단되면 구속 가능성이 높아집니다.',
       },
       {
         question: '긴급응급조치는 어떻게 내려지나요?',
         answer:
-          '경찰이 스토킹 신고를 받고 현장에 출동하면 <strong>직권으로 긴급응급조치</strong>를 할 수 있습니다. 접근금지, 전기통신 이용 접근금지 등이 포함되며, 이후 법원의 잠정조치로 전환될 수 있습니다. 조치 기간은 보통 <strong>2개월</strong>이며 연장 가능합니다.',
+          '경찰이 스토킹 신고를 받고 현장에 출동하면 <strong>직권으로 긴급응급조치</strong>(100미터 이내 접근금지, 전기통신 이용 접근금지)를 할 수 있습니다. 긴급응급조치 기간은 <strong>1개월을 초과할 수 없고</strong>(스토킹처벌법 제5조 제5항), 검사는 조치 후 48시간 이내에 법원에 사후승인을 청구합니다. 그 이후의 보호는 법원의 잠정조치(기본 3개월, 두 차례 연장 가능)로 이어질 수 있습니다.',
       },
       {
         question: '합의하면 기소가 안 되나요?',
         answer:
-          '2023년 7월 법 개정으로 <strong>반의사불벌죄 규정이 삭제</strong>되었습니다. 따라서 피해자가 처벌을 원하지 않더라도 검사가 직권으로 기소할 수 있습니다. 다만 합의는 양형에 유리한 요소로 작용하므로 변호사를 통해 진행하는 것이 좋습니다.',
+          '2023년 7월 11일 시행된 개정법으로 <strong>반의사불벌죄 규정이 삭제</strong>되었습니다. 따라서 피해자가 처벌을 원하지 않더라도 검사가 직권으로 기소할 수 있습니다. 다만 합의는 양형에 유리한 요소로 작용하므로 변호사를 통해 진행하는 것이 좋습니다.',
       },
       {
         question: '스토킹죄 전과가 남으면 어떤 불이익이 있나요?',
@@ -421,7 +431,7 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
       {
         question: '스토킹처벌법 위반의 공소시효는 얼마인가요?',
         answer:
-          '스토킹 행위(3년 이하 징역)의 공소시효는 <strong>5년</strong>, 스토킹범죄(5년 이하 징역)의 공소시효는 <strong>7년</strong>입니다. 공소시효 기간 내에 기소되지 않으면 형사 처벌이 불가능합니다.',
+          '스토킹범죄(법정형 3년 이하 징역)의 공소시효는 <strong>5년</strong>, 흉기 등 위험한 물건을 이용한 스토킹범죄(5년 이하 징역)는 <strong>7년</strong>입니다(형사소송법 제249조 제1항). 공소시효 기간 내에 기소되지 않으면 형사 처벌이 불가능합니다.',
       },
     ],
     cta: {
@@ -430,11 +440,18 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
     },
     internalLinks: [
       { label: '스토킹 가이드', href: '/guide/stalking' },
-      { label: '명예훼손 가이드', href: '/guide/defamation' },
+      { label: '헤어진 연인 연락, 스토킹 해당 기준', href: '/guide/stalking/ex-keeps-contacting-is-it-stalking' },
       { label: '스토킹 처벌 기준과 접근금지 신청 방법', href: '/guide/stalking/stalking-penalty-restraining-order' },
       { label: '스토킹 허위신고 무고 방어 전략', href: '/guide/stalking/stalking-false-report-defense' },
       { label: '초범 스토킹 수사 대비 방법', href: '/guide/stalking/stalking-first-offense-investigation-prep' },
     ],
+    sources: [
+      { label: '스토킹범죄의 처벌 등에 관한 법률 제18조 스토킹범죄 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제18조' },
+      { label: '스토킹범죄의 처벌 등에 관한 법률 제20조 벌칙 — 잠정조치·긴급응급조치 불이행 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제20조' },
+      { label: '스토킹범죄의 처벌 등에 관한 법률 제9조 잠정조치 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제9조' },
+      { label: '스토킹범죄의 처벌 등에 관한 법률 제5조 긴급응급조치의 승인 신청 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제5조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   {

@@ -219,7 +219,7 @@ export const inheritancePages: SpokePage[] = [
       {
         title: '필요서류를 준비하고 상속재산을 조회하세요',
         content:
-          '<p><strong style="color:#1e3a5f">상속재산 목록이 한정승인의 핵심 서류입니다</strong></p>\n<p>한정승인에 필요한 서류: ①<strong>한정승인 심판청구서</strong>, ②<strong>상속재산 목록</strong>(재산과 부채를 빠짐없이 기재), ③피상속인 기본증명서(사망 기재), ④피상속인 가족관계증명서, ⑤상속인 기본증명서·가족관계증명서, ⑥주민등록등본입니다.</p>\n<p>상속재산 조회는 <strong>안심상속 원스톱 서비스</strong>(정부24)를 이용하면 금융·부동산·세금·자동차·연금을 일괄 조회할 수 있습니다. <strong>금융감독원</strong> 상속인 금융거래 조회도 활용하세요. 상속재산 목록에 <strong>고의로 재산을 빠뜨리면</strong> 한정승인이 취소되고 단순승인으로 간주될 수 있으니 빠짐없이 기재해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">서류: 심판청구서 + 상속재산 목록(핵심) | 조회: 정부24 안심상속, 금융감독원</blockquote>',
+          '<p><strong style="color:#1e3a5f">상속재산 목록이 한정승인의 핵심 서류입니다</strong></p>\n<p>한정승인에 필요한 서류: ①<strong>한정승인 심판청구서</strong>(법원 양식), ②<strong>상속재산 목록</strong>(재산과 부채를 빠짐없이 기재, 등기사항증명서·잔액증명 등 소명자료 첨부), ③피상속인 기본증명서(사망 기재)·가족관계증명서·주민등록말소자초본, ④상속인 기본증명서·가족관계증명서·주민등록등본, ⑤상속인 인감증명서(또는 본인서명사실확인서)와 청구인 날인입니다. 증명서류는 주민센터 또는 정부24·대법원 전자가족관계등록시스템에서 발급받을 수 있습니다.</p>\n<p>상속재산 조회는 <strong>안심상속 원스톱 서비스</strong>(정부24 또는 주민센터 신청)를 이용하면 금융·부동산·세금·자동차·연금을 일괄 조회할 수 있습니다. <strong>금융감독원</strong> 상속인 금융거래 조회도 활용하세요. 상속재산 목록에 <strong>고의로 재산을 빠뜨리면</strong> 민법 제1026조 제3호에 따라 단순승인으로 간주될 수 있으니 빠짐없이 기재해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">서류: 심판청구서 + 상속재산 목록(핵심) + 피상속인·상속인 신분서류 | 조회: 정부24 안심상속, 금융감독원</blockquote>\n<p style="margin-top:12px;padding:10px 14px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-radius:8px;font-size:0.95em"><strong style="color:#d4a017">💬 내 기한(3개월)이 얼마나 남았는지, 빠진 서류가 없는지 정리하기</strong> → <a href="/diagnosis/inheritance" style="color:#1e3a5f;font-weight:bold">지금 바로 확인하세요</a></p>',
       },
       {
         title: '가정법원에 한정승인 심판청구서를 제출하세요',
@@ -296,11 +296,18 @@ export const inheritancePages: SpokePage[] = [
     },
     internalLinks: [
       { label: '상속 가이드', href: '/guide/inheritance' },
-      { label: '개인회생 가이드', href: '/guide/rehabilitation' },
       { label: '한정승인과 상속포기 차이점 비교', href: '/guide/inheritance/inheritance-limited-vs-renounce' },
       { label: '부모 사망 후 숨겨진 빚 발견했을 때', href: '/guide/inheritance/inheritance-hidden-debt-discovery' },
       { label: '상속포기 기한과 신고 절차', href: '/guide/inheritance/inheritance-renunciation-deadline' },
+      { label: '한정승인 준비 서류', href: '/guide/inheritance/inheritance-limited-acceptance-preparation' },
+      { label: '한정승인 청산 5단계', href: '/guide/inheritance/inheritance-limited-acceptance-liquidation-5steps' },
     ],
+    sources: [
+      { label: '민법 제1019조 승인, 포기의 기간 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제1019조' },
+      { label: '민법 제1028조 한정승인의 효과 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제1028조' },
+      { label: '민법 제1032조 채권자에 대한 공고, 최고 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제1032조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'inheritance',

@@ -18,22 +18,22 @@ export const spokesBatch40Labor2: SpokePage[] = [
         '저성과를 이유로 PIP 후 해고됐는데 다툴 수 있을까요? 평가 객관성·소명 기회·재배치 노력 4가지 요건과 노동위 구제신청 절차를 지금 확인하세요.',
     },
     intro:
-      '<p>PIP(성과향상프로그램) 대상이 되면 "이대로 해고당하는 것 아닌가" 불안감이 커집니다. 그러나 법원은 PIP를 거쳐도 객관적 평가·개선 기회·대체 배치 여부가 입증되지 않으면 해고를 무효로 본 사례가 많습니다. 통보 시점부터 기록과 증거를 확보해야 합니다.</p>',
+      '<p>PIP(성과향상프로그램) 대상이 되면 "이대로 해고당하는 것 아닌가" 불안감이 커집니다. 그러나 대법원은 저성과 해고가 정당하려면 공정·객관적 평가, 상당 기간의 현저한 부진, 교육·전환배치 등 개선 기회 부여가 종합적으로 인정되어야 한다고 보고 있어, 이 중 하나라도 미흡하면 해고를 다툴 여지가 있습니다. 통보 시점부터 기록과 증거를 확보해야 합니다.</p>',
     sections: [
       {
         title: 'PIP 해고 — 정당성 4요건',
         content:
-          '<p><strong style="color:#1e3a5f">저성과 해고가 인정되려면 평가 공정성·개선 기회·대체 배치·해고 최후 수단성이 모두 충족되어야 합니다.</strong></p>\n<ul>\n<li><strong>평가 객관성</strong> — 동일 직무 동료와 비교한 절대·상대 평가가 공정했는지 확인합니다.</li>\n<li><strong>개선 기회</strong> — PIP 기간·목표·교육 지원이 합리적이었는지가 핵심입니다.</li>\n<li><strong>대체 배치</strong> — 다른 직무·부서로의 전환 가능성을 검토했는지 확인합니다.</li>\n<li><strong>해고 최후성</strong> — 해고가 아닌 경고·감봉 등 경징계로 해결 가능했는지 판단합니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 네 가지 중 하나라도 미흡하면 부당해고로 다툴 수 있습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">저성과 해고가 인정되려면 평가 공정성·개선 기회·대체 배치·해고 최후 수단성이 모두 충족되어야 합니다.</strong></p>\n<ul>\n<li><strong>평가 객관성</strong> — 동일 직무 동료와 비교한 절대·상대 평가가 공정했는지 확인합니다.</li>\n<li><strong>개선 기회</strong> — PIP 기간·목표·교육 지원이 합리적이었는지가 핵심입니다.</li>\n<li><strong>대체 배치</strong> — 다른 직무·부서로의 전환 가능성을 검토했는지 확인합니다.</li>\n<li><strong>해고 최후성</strong> — 해고가 아닌 경고·감봉 등 경징계로 해결 가능했는지 판단합니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 네 가지 중 하나라도 미흡하면 부당해고로 다툴 여지가 있습니다(대법원 2018다253680 판결 기준).</blockquote>',
       },
       {
-        title: 'PIP 통보 직후 — 지금 할 일 3개',
+        title: 'PIP 통보 직후 — 지금 할 일 4개',
         content:
-          '<p><strong style="color:#1e3a5f">PIP 통보를 받은 즉시 3가지를 준비해야 이후 구제신청에서 유리합니다.</strong></p>\n<ul>\n<li><strong>통보 문서 확보</strong> — PIP 대상 선정 근거·평가 지표·개선 목표가 적힌 문서를 받아둡니다.</li>\n<li><strong>업무 기록 보관</strong> — 이메일·업무 결과·근태 자료 등 실적을 입증할 객관 증거를 수집합니다.</li>\n<li><strong>이의 제기</strong> — 평가 결과·PIP 사유에 이의가 있다면 서면으로 이의신청을 제출합니다.</li>\n<li><strong>상담 병행</strong> — 노무사·변호사 상담으로 PIP 과정 중 방어 포인트를 점검합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 PIP 절차의 부당성 여부를 분석해드립니다.</p>\n<a href="/chat?domain=dismissal" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">PIP 통보를 받은 즉시 4가지를 준비해야 이후 구제신청에서 유리합니다.</strong></p>\n<ul>\n<li><strong>통보 문서 확보</strong> — PIP 대상 선정 근거·평가 지표·개선 목표가 적힌 문서를 받아둡니다.</li>\n<li><strong>업무 기록 보관</strong> — 이메일·업무 결과·근태 자료 등 실적을 입증할 객관 증거를 수집합니다.</li>\n<li><strong>이의 제기</strong> — 평가 결과·PIP 사유에 이의가 있다면 서면으로 이의신청을 제출합니다.</li>\n<li><strong>상담 병행</strong> — 노무사·변호사 상담으로 PIP 과정 중 방어 포인트를 점검합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 PIP 절차의 부당성 여부를 분석해드립니다.</p>\n<a href="/chat?domain=dismissal" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '부당해고 구제신청 — 절차와 기한',
         content:
-          '<p><strong style="color:#1e3a5f">해고된 날부터 3개월 이내 지방노동위원회에 구제신청을 해야 합니다.</strong></p>\n<ul>\n<li><strong>신청 기한</strong> — 해고일 포함 3개월 이내. 초과 시 각하되므로 필수 준수.</li>\n<li><strong>관할 지노위</strong> — 회사 소재지 관할 지방노동위원회에 접수합니다.</li>\n<li><strong>입증 책임</strong> — 해고 정당성은 사용자(회사)가 입증해야 하므로 근로자는 반박 자료 중심.</li>\n<li><strong>결정 시 효과</strong> — 부당해고 인정 시 원직복귀·임금상당액 지급 명령이 내려집니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 3개월은 의외로 빨리 지나가므로 해고 통보 즉시 준비를 시작하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">해고가 있었던 날부터 3개월 이내 지방노동위원회에 구제신청을 해야 합니다(근로기준법 제28조).</strong></p>\n<ul>\n<li><strong>신청 기한</strong> — 해고가 있었던 날부터 3개월 이내. 초과 시 각하되므로 필수 준수.</li>\n<li><strong>관할 지노위</strong> — 회사 소재지 관할 지방노동위원회에 접수합니다.</li>\n<li><strong>입증 책임</strong> — 해고 정당성은 사용자(회사)가 입증해야 하므로 근로자는 반박 자료 중심.</li>\n<li><strong>결정 시 효과</strong> — 부당해고 인정 시 원직복귀·임금상당액 지급 명령이 내려집니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 3개월은 의외로 빨리 지나가므로 해고 통보 즉시 준비를 시작하세요.</blockquote>',
       },
       {
         title: 'PIP 방어 전략 — 실무 체크포인트',
@@ -43,18 +43,18 @@ export const spokesBatch40Labor2: SpokePage[] = [
     ],
     cases: [
       {
-        title: '판례 — PIP 거쳤어도 해고 무효',
+        title: '판례 — 저성과 해고 정당성의 판단 기준',
         summary:
-          '대법원 2022다252332 사건(대법원, 2023.06.15 선고)에서 법원은 저성과자 PIP를 시행했더라도 평가 공정성·개선 기회·대체 배치 검토가 미흡하면 해고의 정당성을 인정할 수 없다고 판시했습니다.',
+          '대법원 2018다253680 사건(대법원, 2021.02.25 선고)에서 법원은 근무성적 불량을 이유로 한 해고는 평가가 공정하고 객관적인 기준에 따라 이루어졌고, 부진이 상대적으로 낮은 정도를 넘어 상당한 기간 일반적으로 기대되는 최소한에도 미치지 못하며 개선 가능성도 인정하기 어려운 경우에 한하여 정당하다고 판시했습니다. 이때 교육·전환배치 등 개선 기회를 부여했는지, 그 이후 개선 여부와 근로자의 태도를 종합적으로 고려해야 한다고 보았고, 해당 사건에서는 10개월 직무교육과 재배치 후에도 개선이 없고 업무향상계획서 제출을 거부한 점 등을 들어 해고를 정당하다고 보았습니다.',
         takeaway:
-          'PIP는 해고의 면죄부가 아니며, 각 단계의 적법성이 입증되어야 합니다.',
+          '반대로 평가 기준이 불공정했거나 교육·재배치 등 개선 기회가 없었다면 해고를 다툴 여지가 있습니다. 다만 근로자 측의 개선 의지와 태도도 함께 판단되므로, PIP 기간 중 성실히 이행한 기록을 남기는 것이 중요합니다.',
       },
     ],
     faq: [
       {
         question: 'PIP 대상 선정부터 부당하면 해고도 무효인가요?',
         answer:
-          '<strong>네, 그럴 가능성이 높습니다.</strong> 선정 기준·평가 지표가 공정하지 않으면 이후 해고도 부당해고로 판단됩니다.',
+          '<strong>그럴 가능성이 있습니다.</strong> 대법원은 저성과 해고의 전제인 평가가 공정하고 객관적인 기준에 따라 이루어져야 한다고 보므로, 선정 기준·평가 지표가 불공정하면 이후 해고도 부당해고로 판단될 여지가 있습니다.',
       },
       {
         question: 'PIP 목표가 비현실적이면 어떻게 다투나요?',
@@ -69,7 +69,7 @@ export const spokesBatch40Labor2: SpokePage[] = [
       {
         question: '회사가 PIP 기록 열람을 거부하면요?',
         answer:
-          '<strong>서면으로 열람·교부를 요청하세요.</strong> 거부 시 지노위 심문에서 입증 책임이 회사로 전가됩니다.',
+          '<strong>서면으로 열람·교부를 요청하고 요청 기록을 남기세요.</strong> 해고의 정당성은 원래 회사가 입증해야 하므로, 평가 자료를 제출하지 않는 것은 지노위 심문에서 회사에 불리하게 작용할 수 있습니다.',
       },
       {
         question: '해고 대신 부서이동 제안은 거부해도 되나요?',
@@ -88,6 +88,12 @@ export const spokesBatch40Labor2: SpokePage[] = [
       { label: '해고예고수당 못 받았을 때 대처법', href: '/guide/dismissal/dismissal-notice-pay' },
       { label: '이메일 해고통보 서면통지 효력 판단', href: '/guide/dismissal/dismissal-email-notice-written-procedure-effect-track' },
     ],
+    sources: [
+      { label: '근로기준법 제23조 해고 등의 제한 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제23조' },
+      { label: '근로기준법 제28조 부당해고등의 구제신청 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제28조' },
+      { label: '중앙노동위원회 (부당해고 구제신청 안내)', url: 'https://www.nlrc.go.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ─── 2. dismissal / relocation-refused-then-fired ───

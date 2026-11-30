@@ -607,7 +607,7 @@ export const wagePages: SpokePage[] = [
         '시간외근로 미지급은 3년 시효 안 청구 가능해요. 입증 자료·진정·민사 청구까지 순서대로 확인해보세요.',
     },
     intro:
-      '<p>야근수당(시간외근로수당)을 받지 못한 경우 임금채권 시효 3년 안이면 진정 또는 민사 청구가 가능한 영역이에요. 핵심은 출퇴근 로그·이메일 송수신 시각·메신저 야간 업무 지시 같은 실근로시간 입증 자료. 통상임금에 정기상여·식대가 산입되면 산정액이 커지는 사례가 일반적이고, 1350 임금체불 진정은 무료·서면 가능합니다.</p>',
+      '매일 밤 9시, 10시까지 야근을 하는데 급여명세서에는 연장근로수당 항목이 없습니다. 회사는 "연봉에 다 포함돼 있다"는 말만 반복합니다. 야근수당(연장근로수당)은 임금채권 소멸시효 3년 안이라면 지금이라도 회사 청구와 노동청 진정을 검토할 수 있습니다. 핵심은 출퇴근 기록·이메일 송수신 시각·메신저 업무 지시 같은 실근로시간 입증 자료입니다. 청구 요건부터 진정 절차까지 순서대로 정리했습니다.',
     timelineSteps: ['근로시간 확인', '증거 확보', '회사에 청구', '노동청 진정'],
     sections: [
       {
@@ -618,7 +618,7 @@ export const wagePages: SpokePage[] = [
       {
         title: '포괄임금제라도 실제 근로시간이 초과하면 차액을 받을 수 있습니다',
         content:
-          '<p><strong style="color:#1e3a5f">포괄임금제는 실제 연장근로시간이 약정 시간을 넘으면 무효입니다</strong></p>\n<p><strong>포괄임금제</strong>란 기본급에 연장·야간·휴일수당을 포함하여 일정 금액을 지급하는 방식입니다. 그러나 대법원은 포괄임금 약정이 근로자에게 불이익하거나, <strong>실제 연장근로시간이 약정 시간을 초과</strong>하면 그 차액을 별도로 지급해야 한다고 판시하고 있습니다.</p>\n<p>예를 들어 포괄임금에 월 20시간 연장근로 수당이 포함되어 있는데 실제로 월 40시간 야근했다면, <strong>초과 20시간분의 가산수당</strong>을 청구할 수 있습니다. 근로계약서에 포괄임금 약정 내용이 명시되어 있는지, 약정 시간이 몇 시간인지를 가능한 한 확인하세요.</p>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">야근 수당을 제대로 받고 있는지 확신이 없다면, 지금 상황에 맞는 청구 가능 금액을 <a href="/diagnosis/wage" style="color:#2563eb;font-weight:600">무료 진단</a>으로 확인해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">포괄임금제: 실제 근로시간 > 약정 시간 → 차액 청구 가능 | 근로계약서 약정 확인 필수</blockquote>',
+          '<p><strong style="color:#1e3a5f">포괄임금제라도 실제 연장근로시간이 약정 시간을 넘으면 차액 청구를 검토할 수 있습니다</strong></p>\n<p><strong>포괄임금제</strong>란 기본급에 연장·야간·휴일수당을 포함하여 일정 금액을 지급하는 방식입니다. 그러나 대법원은 포괄임금 약정이 근로자에게 불이익하거나, <strong>실제 연장근로시간이 약정 시간을 초과</strong>하면 그 차액을 별도로 지급해야 한다고 판시하고 있습니다.</p>\n<p>예를 들어 포괄임금에 월 20시간 연장근로 수당이 포함되어 있는데 실제로 월 40시간 야근했다면, <strong>초과 20시간분의 가산수당</strong>을 청구할 수 있습니다. 근로계약서에 포괄임금 약정 내용이 명시되어 있는지, 약정 시간이 몇 시간인지를 가능한 한 확인하세요.</p>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">야근 수당을 제대로 받고 있는지 확신이 없다면, 지금 상황에 맞는 청구 가능 금액을 <a href="/diagnosis/wage" style="color:#2563eb;font-weight:600">무료 진단</a>으로 확인해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">포괄임금제: 실제 근로시간 > 약정 시간 → 차액 청구 가능 | 근로계약서 약정 확인 필수</blockquote>',
       },
       {
         title: '출퇴근 기록과 메신저 대화 — 증거 확보가 승패를 가릅니다',
@@ -628,7 +628,7 @@ export const wagePages: SpokePage[] = [
       {
         title: '회사에 서면 청구 후 노동청 진정으로 받아내세요',
         content:
-          '<p><strong style="color:#1e3a5f">내용증명으로 청구한 뒤 불이행 시 노동청에 진정하세요</strong></p>\n<p>먼저 회사에 <strong>내용증명</strong>으로 미지급 연장근로수당을 청구하세요. "○년 ○월~○월, 연장근로 ○시간, 미지급 수당 ○○만원을 ○일까지 지급 바랍니다"라고 구체적으로 작성합니다. 근로기준법 제109조(임금체불 시 3년 이하 징역/3,000만원 이하 벌금)를 언급하면 자발적 지급을 유도할 수 있습니다.</p>\n<p>회사가 지급하지 않으면 사업장 소재지 관할 <strong>고용노동청</strong>에 진정을 접수하세요. 온라인(고용노동부 민원마당), 방문, 우편 모두 가능합니다. 근로감독관이 사업장을 조사하여 체불이 확인되면 <strong>시정명령</strong>이 내려지고, 불이행 시 형사입건됩니다. 임금채권의 소멸시효는 <strong>3년</strong>이므로 빠른 청구가 중요합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">절차: 내용증명 발송 → 노동청 진정 → 시정명령 → 불이행 시 형사입건 | 소멸시효 3년</blockquote>',
+          '<p><strong style="color:#1e3a5f">내용증명으로 청구한 뒤 불이행 시 노동청에 진정하세요</strong></p>\n<p>먼저 회사에 <strong>내용증명</strong>으로 미지급 연장근로수당을 청구하세요. "○년 ○월~○월, 연장근로 ○시간, 미지급 수당 ○○만원을 ○일까지 지급 바랍니다"라고 구체적으로 작성합니다. 근로기준법 제109조(임금체불 시 3년 이하 징역/3,000만원 이하 벌금)를 언급하면 자발적 지급을 유도할 수 있습니다.</p>\n<p>회사가 지급하지 않으면 사업장 소재지 관할 <strong>지방고용노동관서</strong>에 진정을 접수하세요. 온라인(고용노동부 민원마당), 방문, 우편 모두 가능하고, 접수 시 근로계약서·급여명세서·근로시간 입증 자료를 첨부합니다. 근로감독관이 사업장을 조사하여 체불이 확인되면 <strong>시정지시</strong>가 내려지고, 불이행 시 형사입건될 수 있습니다. 임금채권의 소멸시효는 <strong>3년</strong>(근로기준법 제49조)이므로 오래된 달부터 순차로 소멸하는 점을 고려해 빠른 청구가 중요합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">절차: 내용증명 발송 → 노동관서 진정(계약서·명세서·근로시간 자료 첨부) → 시정지시 → 불이행 시 형사입건 | 소멸시효 3년(근로기준법 제49조)</blockquote>',
       },
     ],
     cases: [
@@ -666,7 +666,7 @@ export const wagePages: SpokePage[] = [
       {
         question: '주 52시간제를 넘으면 수당을 더 받나요?',
         answer:
-          '주 52시간을 초과하는 근로 자체가 <strong>위법</strong>이며, 초과 근로에 대한 가산수당도 지급해야 합니다.',
+          '주 52시간을 초과하는 근로는 근로기준법 제53조상 원칙적으로 허용되지 않으며, 실제로 일한 초과 시간에 대한 가산수당은 별도로 지급되어야 합니다.',
       },
       {
         question: '야근 수당 청구에 시효가 있나요?',
@@ -695,10 +695,17 @@ export const wagePages: SpokePage[] = [
     },
     internalLinks: [
       { label: '임금체불 가이드', href: '/guide/wage' },
-      { label: '부당해고 가이드', href: '/guide/dismissal' },
       { label: '포괄임금제 2026 가이드라인 체크리스트', href: '/guide/wage/wage-pogual-2026-guideline-checklist' },
       { label: '야간수당 미지급 청구', href: '/guide/wage/wage-night-shift-premium-claim' },
       { label: '임금체불 신고 절차와 처리 기간', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
+      { label: '야근수당 안 주는 회사 증거 5가지', href: '/guide/wage/overtime-no-pay-evidence-5-types' },
+      { label: '체불임금 소멸시효 3년 — 기한 전 반드시 할 일', href: '/guide/wage/unpaid-wage-statute-of-limitations' },
     ],
+    sources: [
+      { label: '근로기준법 제56조 연장·야간 및 휴일 근로 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제56조' },
+      { label: '근로기준법 제49조 임금의 시효 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제49조' },
+      { label: '근로기준법 제109조 벌칙 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제109조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 ];

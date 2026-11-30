@@ -406,17 +406,17 @@ export const defamationPages: SpokePage[] = [
       {
         title: '모욕죄 성립 요건을 먼저 확인하세요 — 형법 제311조',
         content:
-          '<p><strong style="color:#1e3a5f">공연성 + 모욕(경멸적 표현)이 핵심 요건입니다</strong></p>\n<p><strong>형법 제311조</strong>는 "공연히 사람을 모욕한 자는 1년 이하의 징역이나 금고 또는 200만원 이하의 벌금에 처한다"고 규정합니다. 여기서 <strong>공연성</strong>이란 불특정 또는 다수가 인식할 수 있는 상태를 말합니다.</p>\n<p>인터넷 게시판, SNS 댓글, 오픈 채팅방 등은 <strong>공연성이 인정</strong>되는 대표적인 공간입니다. 1:1 메시지라도 전파 가능성이 있으면 공연성이 인정될 수 있습니다.</p>\n<p>모욕이란 <strong>구체적 사실을 적시하지 않고</strong> 경멸적 감정을 표현하는 것입니다. "XX 같은 놈", "쓰레기" 등 단순 욕설이나 비하 표현이 해당됩니다. 구체적 사실을 적시했다면 명예훼손이 됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">요건: ①공연성(불특정·다수 인식 가능) ②모욕(사실 적시 없이 경멸적 표현) → 형법 311조</blockquote>',
+          '<p><strong style="color:#1e3a5f">공연성 + 모욕(경멸적 표현)이 핵심 요건입니다</strong></p>\n<p><strong>형법 제311조</strong>는 "공연히 사람을 모욕한 자는 1년 이하의 징역이나 금고 또는 200만원 이하의 벌금에 처한다"고 규정합니다. 여기서 <strong>공연성</strong>이란 불특정 또는 다수가 인식할 수 있는 상태를 말합니다.</p>\n<p>인터넷 게시판, SNS 댓글, 오픈 채팅방 등은 <strong>공연성이 인정</strong>되는 대표적인 공간입니다. 1:1 메시지라도 전파 가능성이 있으면 공연성이 인정될 수 있습니다.</p>\n<p>모욕이란 <strong>구체적 사실을 적시하지 않고</strong> 경멸적 감정을 표현하는 것입니다. "XX 같은 놈", "쓰레기" 등 단순 욕설이나 비하 표현이 해당할 수 있습니다. 구체적 사실을 적시했다면 모욕이 아니라 명예훼손(형법 제307조)으로 검토됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">요건: ①공연성(불특정·다수 인식 가능) ②모욕(사실 적시 없이 경멸적 표현) → 형법 311조</blockquote>',
       },
       {
         title: '증거를 확보하세요 — 스크린샷에 URL과 일시가 포함되어야 합니다',
         content:
-          '<p><strong style="color:#1e3a5f">삭제되기 전에 증거를 가능한 한 확보하세요</strong></p>\n<p>온라인 모욕은 <strong>언제든 삭제될 수 있습니다</strong>. 발견 즉시 다음을 저장하세요. ①<strong>화면 캡처</strong>(URL 주소창, 작성 일시, 작성자 ID가 모두 보이도록), ②해당 페이지 URL 복사, ③가능하면 웹페이지 PDF 저장.</p>\n<p>반복적 모욕이라면 <strong>모든 건</strong>을 날짜순으로 정리하세요. 댓글이 여러 개면 전체 목록을 캡처하는 것이 중요합니다. 캡처 시점도 기록해두면 증거 신빙성이 높아집니다.</p>\n<p>모욕 표현이 <strong>본인을 특정</strong>할 수 있는지도 확인하세요. 닉네임, 실명, 직장명 등으로 피해자가 누구인지 알 수 있어야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">증거: 스크린샷(URL+일시+작성자), 페이지 URL, PDF 저장, 피해자 특정 가능 여부</blockquote>',
+          '<p><strong style="color:#1e3a5f">삭제되기 전에 증거를 가능한 한 확보하세요</strong></p>\n<p>온라인 모욕은 <strong>언제든 삭제될 수 있습니다</strong>. 발견 즉시 다음을 저장하세요. ①<strong>화면 캡처</strong>(URL 주소창, 작성 일시, 작성자 ID가 모두 보이도록), ②해당 페이지 URL 복사, ③가능하면 웹페이지 PDF 저장.</p>\n<p>반복적 모욕이라면 <strong>모든 건</strong>을 날짜순으로 정리하세요. 댓글이 여러 개면 전체 목록을 캡처하는 것이 중요합니다. 캡처 시점도 기록해두면 증거 신빙성이 높아집니다.</p>\n<p>모욕 표현이 <strong>본인을 특정</strong>할 수 있는지도 확인하세요. 닉네임, 실명, 직장명 등으로 피해자가 누구인지 알 수 있어야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">증거: 스크린샷(URL+일시+작성자), 페이지 URL, PDF 저장, 피해자 특정 가능 여부</blockquote>\n<p style="margin-top:12px;padding:10px 14px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-radius:8px;font-size:0.95em"><strong style="color:#d4a017">💬 내가 받은 표현이 모욕죄 요건에 해당하는지, 고소 기한은 남았는지 점검하기</strong> → <a href="/diagnosis/defamation" style="color:#1e3a5f;font-weight:bold">지금 바로 확인하세요</a></p>',
       },
       {
         title: '고소장을 작성하고 경찰서에 제출하세요',
         content:
-          '<p><strong style="color:#1e3a5f">모욕죄는 친고죄이므로 6개월 이내에 고소해야 합니다</strong></p>\n<p>모욕죄는 <strong>친고죄</strong>입니다. 범인을 알게 된 날로부터 <strong>6개월 이내</strong>에 고소해야 합니다. 기한을 놓치면 고소할 수 없으므로 가능한 한 기한을 확인하세요.</p>\n<p>고소장에는 ①고소인 인적사항, ②피고소인 정보(모르면 <strong>"성명불상"</strong>), ③고소 취지("모욕죄로 처벌해 주시기 바랍니다"), ④범죄 사실(언제, 어디서, 어떤 표현으로), ⑤증거 목록을 기재합니다.</p>\n<p>관할 <strong>경찰서</strong> 또는 <strong>사이버수사대</strong>에 제출하세요. 사이버범죄 신고시스템(ecrm.police.go.kr)을 통한 온라인 접수도 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기한: 범인을 안 날로부터 6개월(친고죄) | 제출: 경찰서/사이버수사대/ecrm.police.go.kr</blockquote>',
+          '<p><strong style="color:#1e3a5f">모욕죄는 친고죄이므로 6개월 이내에 고소해야 합니다</strong></p>\n<p>모욕죄는 <strong>친고죄</strong>(형법 제312조 제1항)입니다. 형사소송법 제230조 제1항에 따라 범인을 알게 된 날로부터 <strong>6개월 이내</strong>에 고소해야 합니다. 기한을 넘기면 고소 자체가 받아들여지지 않으므로, 작성자를 특정한 날(닉네임만 아는 경우 수사로 신원이 확인된 날)이 언제인지 먼저 정리해두세요.</p>\n<p>고소장에는 ①고소인 인적사항, ②피고소인 정보(모르면 <strong>"성명불상"</strong>), ③고소 취지("모욕죄로 처벌해 주시기 바랍니다"), ④범죄 사실(언제, 어디서, 어떤 표현으로), ⑤증거 목록을 기재합니다.</p>\n<p>관할 <strong>경찰서</strong> 또는 <strong>사이버수사대</strong>에 제출하세요. 사이버범죄 신고시스템(ecrm.police.go.kr)을 통한 온라인 접수도 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기한: 범인을 안 날로부터 6개월(형사소송법 제230조) | 제출: 경찰서/사이버수사대/ecrm.police.go.kr</blockquote>',
       },
       {
         title: '명예훼손과 모욕죄의 차이를 정확히 구분하세요',
@@ -459,7 +459,7 @@ export const defamationPages: SpokePage[] = [
       },
       {
         question: '모욕죄 처벌 수위는 어느 정도인가요?',
-        answer: '<strong>1년 이하 징역 또는 200만원 이하 벌금</strong>입니다. 벌금 50~150만원이 통상적입니다.',
+        answer: '법정형은 <strong>1년 이하 징역·금고 또는 200만원 이하 벌금</strong>입니다. 초범·단발성 표현은 벌금형이나 기소유예로 종결되는 사례가 많지만, 표현의 정도와 반복 횟수에 따라 달라집니다.',
       },
       {
         question: '모욕죄와 명예훼손 중 어떤 것으로 고소해야 하나요?',
@@ -479,12 +479,21 @@ export const defamationPages: SpokePage[] = [
       link: '/diagnosis/defamation',
     },
     internalLinks: [
-      { label: '홈', href: '/' },
+      { label: '명예훼손 가이드', href: '/guide/defamation' },
       { label: '명예훼손 진단', href: '/diagnosis/defamation' },
       { label: '악플로 명예훼손 당했을 때 대응법', href: '/guide/defamation/online-defamation-response' },
       { label: '명예훼손 고소장 쓰기 전 준비할 것', href: '/guide/defamation/defamation-complaint-prep' },
       { label: '인터넷 악플 명예훼손 고소 절차와 준비 서류', href: '/guide/defamation/online-defamation-lawsuit-process' },
+      { label: '모욕죄 친고죄 고소기간과 고소 범위', href: '/guide/defamation/defamation-insult-victim-complaint-required-scope-track' },
+      { label: '유튜브 댓글 모욕·명예훼손 신고', href: '/guide/defamation/defamation-youtube-comment-insult-report-track' },
     ],
+    sources: [
+      { label: '형법 제311조 모욕 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제311조' },
+      { label: '형사소송법 제230조 고소기간 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형사소송법/제230조' },
+      { label: '정보통신망법 제70조 벌칙 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '경찰청 사이버범죄 신고시스템(ECRM)', url: 'https://ecrm.police.go.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'defamation',
@@ -503,12 +512,12 @@ export const defamationPages: SpokePage[] = [
       {
         title: '형법 제310조 위법성 조각사유를 이해하세요',
         content:
-          '<p><strong style="color:#1e3a5f">진실한 사실 + 공익 목적이면 처벌받지 않습니다</strong></p>\n<p><strong>형법 제310조</strong>는 "형법 제307조 제1항의 행위가 진실한 사실로서 오로지 공공의 이익에 관한 때에는 처벌하지 아니한다"고 규정합니다. 이것이 공익 목적 명예훼손의 핵심 방어 수단입니다.</p>\n<p>위법성이 조각되려면 두 가지 요건이 모두 충족되어야 합니다. ①작성한 내용이 <strong>진실한 사실</strong>이어야 하고, ②그 내용을 공표한 <strong>주된 동기가 공공의 이익</strong>에 관한 것이어야 합니다.</p>\n<p>판례는 "오로지 공공의 이익"을 엄격하게 해석하지 않습니다. <strong>주된 동기가 공익</strong>이면 부수적으로 개인적 감정이 포함되어 있더라도 공익 목적이 인정될 수 있습니다(대법원 2003도6036 참조).</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 형법 310조 — ①진실한 사실 + ②주된 동기가 공공의 이익 → 위법성 조각(처벌 없음)</blockquote>',
+          '<p><strong style="color:#1e3a5f">진실한 사실 + 공익 목적이면 위법성이 조각될 수 있습니다</strong></p>\n<p><strong>형법 제310조</strong>는 "형법 제307조 제1항의 행위가 진실한 사실로서 오로지 공공의 이익에 관한 때에는 처벌하지 아니한다"고 규정합니다. 사실과 다르게 신고되었다면 이 조항이 핵심 방어 근거가 됩니다. 단, 제307조 제2항(허위사실)이나 모욕(제311조)에는 적용되지 않으므로, 먼저 고소장에 적힌 죄명이 무엇인지 확인하세요.</p>\n<p>위법성이 조각되려면 두 가지 요건이 모두 충족되어야 합니다. ①작성한 내용이 <strong>진실한 사실</strong>이어야 하고, ②그 내용을 공표한 <strong>주된 동기가 공공의 이익</strong>에 관한 것이어야 합니다.</p>\n<p>판례는 "오로지 공공의 이익"을 엄격하게 해석하지 않습니다. <strong>주된 동기가 공익</strong>이면 부수적으로 개인적 감정이 포함되어 있더라도 공익 목적이 인정될 수 있습니다(대법원 2003도6036 참조).</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 형법 310조 — ①진실한 사실 + ②주된 동기가 공공의 이익 → 위법성 조각 검토(제307조 제1항 사실적시에만 적용)</blockquote>',
       },
       {
         title: '작성한 내용이 진실임을 입증할 자료를 모으세요',
         content:
-          '<p><strong style="color:#1e3a5f">진실성 입증은 피고소인(글 작성자)이 해야 합니다</strong></p>\n<p>형법 제310조의 적용을 받으려면 <strong>내용이 사실이라는 증거</strong>를 제출해야 합니다. 계약서, 영수증, 사진, 카카오톡·문자 대화 내역, 녹음 파일, 목격자 진술서 등이 핵심 자료입니다.</p>\n<p>내용의 <strong>중요 부분이 사실</strong>이면 됩니다. 세부 사항에서 약간의 차이가 있더라도 핵심 내용이 진실이면 진실성이 인정될 수 있습니다. 다만 <strong>과장이나 왜곡</strong>이 심하면 진실성이 부정될 수 있으니 주의하세요.</p>\n<p>글을 작성할 때 사용한 <strong>원본 자료</strong>도 보관해두세요. 출처가 명확한 자료에 기반했다는 것을 보여주면 유리합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">증거: 계약서, 영수증, 대화 내역, 녹음, 목격자 진술, 원본 자료 — 핵심 내용의 진실성</blockquote>',
+          '<p><strong style="color:#1e3a5f">진실성 입증은 피고소인(글 작성자)이 해야 합니다</strong></p>\n<p>형법 제310조의 적용을 받으려면 <strong>내용이 사실이라는 증거</strong>를 제출해야 합니다. 계약서, 영수증, 사진, 카카오톡·문자 대화 내역, 녹음 파일, 목격자 진술서 등이 핵심 자료입니다.</p>\n<p>내용의 <strong>중요 부분이 사실</strong>이면 됩니다. 세부 사항에서 약간의 차이가 있더라도 핵심 내용이 진실이면 진실성이 인정될 수 있습니다. 다만 <strong>과장이나 왜곡</strong>이 심하면 진실성이 부정될 수 있으니 주의하세요.</p>\n<p>글을 작성할 때 사용한 <strong>원본 자료</strong>도 보관해두세요. 출처가 명확한 자료에 기반했다는 것을 보여주면 유리합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">증거: 계약서, 영수증, 대화 내역, 녹음, 목격자 진술, 원본 자료 — 핵심 내용의 진실성</blockquote>\n<p style="margin-top:12px;padding:10px 14px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-radius:8px;font-size:0.95em"><strong style="color:#d4a017">💬 내 글이 형법 310조 요건(진실성·공익성)에 맞는지, 어떤 자료부터 챙길지 정리하기</strong> → <a href="/diagnosis/defamation" style="color:#1e3a5f;font-weight:bold">지금 바로 확인하세요</a></p>',
       },
       {
         title: '공익 목적이었음을 소명하세요',
@@ -540,7 +549,7 @@ export const defamationPages: SpokePage[] = [
     faq: [
       {
         question: '공익 목적으로 쓴 글인데 명예훼손 고소를 당하면 어떻게 방어하나요?',
-        answer: '사실적시 명예훼손(형법 307조 1항)이 성립할 수 있지만, <strong>진실 + 공익 목적</strong>이면 형법 310조로 처벌받지 않습니다.',
+        answer: '사실적시 명예훼손(형법 307조 1항)의 구성요건에 해당하더라도, <strong>진실 + 공익 목적</strong>이 인정되면 형법 310조에 따라 위법성이 조각되어 처벌되지 않을 수 있습니다. 진실성·공익성 자료를 수사 초기에 제출하는 것이 중요합니다.',
       },
       {
         question: '형법 310조가 적용되려면 어떤 조건이 필요한가요?',
@@ -576,12 +585,19 @@ export const defamationPages: SpokePage[] = [
       link: '/diagnosis/defamation',
     },
     internalLinks: [
-      { label: '홈', href: '/' },
+      { label: '명예훼손 가이드', href: '/guide/defamation' },
       { label: '명예훼손 진단', href: '/diagnosis/defamation' },
       { label: '사실을 말했는데 명예훼손으로 고소당했을 때', href: '/guide/defamation/truth-defamation-accused-response' },
       { label: '악플로 명예훼손 당했을 때 대응법', href: '/guide/defamation/online-defamation-response' },
       { label: '온라인 모욕죄 고소 방법과 처벌 수위', href: '/guide/defamation/online-insult-lawsuit-penalty' },
+      { label: '소비자 고발글 진실·공익 위법성 조각 방어', href: '/guide/defamation/defamation-consumer-complaint-truth-public-interest-falsely-accused-defense' },
     ],
+    sources: [
+      { label: '형법 제310조 위법성의 조각 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제310조' },
+      { label: '형법 제307조 명예훼손 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제307조' },
+      { label: '정보통신망법 제70조 벌칙 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'defamation',
@@ -789,31 +805,31 @@ export const defamationPages: SpokePage[] = [
       {
         title: '형법 제307조 명예훼손 성립 요건을 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">허위 사실 적시에 의한 명예훼손은 5년 이하 징역 또는 1,000만원 이하 벌금에 처해집니다</strong></p>\n<p><strong>형법 제307조 제2항</strong>(허위사실 적시 명예훼손)이 성립하려면 ①<strong>공연성</strong>(불특정 또는 다수가 인식할 수 있는 상태), ②<strong>사실의 적시</strong>(구체적 사실을 말한 것), ③<strong>허위성</strong>(내용이 진실이 아님), ④<strong>명예 훼손</strong>(사회적 평가가 저하됨)이 필요합니다.</p>\n<p>직장 내 상황에서 <strong>공연성</strong>이 쟁점이 되는 경우가 많습니다. 1:1 대화라도 <strong>전파 가능성</strong>(들은 사람이 다른 사람에게 전달할 가능성)이 있으면 공연성이 인정될 수 있습니다. 사내 메신저 단체방이나 회의 중 발언은 공연성이 명확합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">요건: 공연성(전파 가능성 포함) + 허위사실 적시 + 명예 훼손 → 5년/1,000만원</blockquote>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">직장 동료의 허위 소문으로 피해를 받고 있다면, 현재 상황에 맞는 대응법을 <a href="/diagnosis/defamation" style="color:#2563eb;font-weight:600">무료 진단</a>으로 확인해보세요.</p>',
+          '<p><strong style="color:#1e3a5f">허위사실 적시 명예훼손의 법정형은 5년 이하 징역 또는 1,000만원 이하 벌금입니다</strong></p>\n<p><strong>형법 제307조 제2항</strong>(허위사실 적시 명예훼손)이 성립하려면 ①<strong>공연성</strong>(불특정 또는 다수가 인식할 수 있는 상태), ②<strong>사실의 적시</strong>(구체적 사실을 말한 것), ③<strong>허위성</strong>(내용이 진실이 아님), ④<strong>명예 훼손</strong>(사회적 평가가 저하됨)이 필요합니다.</p>\n<p>직장 내 상황에서 <strong>공연성</strong>이 쟁점이 되는 경우가 많습니다. 1:1 대화라도 <strong>전파 가능성</strong>(들은 사람이 다른 사람에게 전달할 가능성)이 있으면 공연성이 인정될 수 있습니다. 사내 메신저 단체방이나 회의 중 발언은 공연성이 명확합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">요건: 공연성(전파 가능성 포함) + 허위사실 적시 + 명예 훼손 → 5년/1,000만원</blockquote>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">직장 동료의 허위 소문으로 피해를 받고 있다면, 현재 상황에 맞는 대응법을 <a href="/diagnosis/defamation" style="color:#2563eb;font-weight:600">무료 진단</a>으로 확인해보세요.</p>',
       },
       {
         title: '내부 고충처리와 외부 고소를 병행하세요',
         content:
-          '<p><strong style="color:#1e3a5f">사내 고충처리 절차와 경찰 고소는 동시에 진행할 수 있습니다</strong></p>\n<p>회사 <strong>고충처리위원회</strong>에 정식으로 접수하면 사내 조사가 시작됩니다. 근로기준법에 따라 상시 30인 이상 사업장은 고충처리 절차를 의무적으로 운영해야 합니다. 고충 접수 후 <strong>10일 이내</strong>에 조치 결과를 통보받을 수 있습니다.</p>\n<p>사내 절차와 별개로 <strong>경찰에 명예훼손 고소장</strong>을 접수할 수 있습니다. 고소장에는 ①피의자 인적사항, ②허위 사실의 구체적 내용, ③공연성 근거(메신저 캡처 등), ④피해 사실(인사고과 불이익 등)을 기재합니다. <strong>변호사를 통해 고소장을 작성</strong>하면 수사가 더 원활하게 진행됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">병행: 사내 고충처리 접수(10일 이내 결과) + 경찰 고소장 접수(변호사 작성 권장)</blockquote>',
+          '<p><strong style="color:#1e3a5f">사내 고충처리 절차와 경찰 고소는 동시에 진행할 수 있습니다</strong></p>\n<p>회사 <strong>고충처리위원</strong>에게 서면으로 접수하면 사내 조사가 시작됩니다. 근로자참여 및 협력증진에 관한 법률 제26조에 따라 상시 30명 이상 사업장은 고충처리위원을 두어야 하고, 같은 법 제28조에 따라 고충을 접수한 날부터 <strong>10일 이내</strong>에 조치 사항과 처리 결과를 통보하도록 되어 있습니다. 접수증이나 접수 메일을 보관해두세요.</p>\n<p>사내 절차와 별개로 <strong>경찰에 명예훼손 고소장</strong>을 접수할 수 있습니다. 고소장에는 ①피의자 인적사항, ②허위 사실의 구체적 내용, ③공연성 근거(메신저 캡처 등), ④피해 사실(인사고과 불이익 등), ⑤증거 목록을 기재합니다. 작성이 어렵다면 변호사 상담이나 대한법률구조공단(132) 상담을 검토해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">병행: 사내 고충처리 접수(근참법 제28조, 10일 이내 통보) + 경찰 고소장 접수(증거 목록 첨부)</blockquote>',
       },
       {
         title: '민사 손해배상과 인사고과 회복을 청구하세요',
         content:
-          '<p><strong style="color:#1e3a5f">형사 고소와 별개로 민사 손해배상 청구가 가능하며, 위자료와 실질 손해를 모두 포함할 수 있습니다</strong></p>\n<p>허위 사실 유포로 인한 <strong>정신적 피해(위자료)</strong>와 인사고과 하락, 승진 누락 등 <strong>실질적 손해</strong>를 산정하여 민사 소송을 제기할 수 있습니다. 직장 내 명예훼손은 피해 금액 산정이 비교적 명확하여 승소 가능성이 높습니다.</p>\n<p>인사고과에 영향이 있었다면 <strong>인사팀에 공식적으로 이의</strong>를 제기하고, 허위 사실로 인한 평가 하락분을 시정해달라고 요청하세요. 고충처리 결과나 형사 처분 결과를 근거로 <strong>인사고과 재평가</strong>를 요구할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">청구: 민사 위자료 + 실질 손해(승진 누락 등) + 인사고과 재평가 요청</blockquote>',
+          '<p><strong style="color:#1e3a5f">형사 고소와 별개로 민사 손해배상 청구가 가능하며, 위자료와 실질 손해를 모두 포함할 수 있습니다</strong></p>\n<p>허위 사실 유포로 인한 <strong>정신적 피해(위자료)</strong>와 인사고과 하락, 승진 누락 등 <strong>실질적 손해</strong>를 산정하여 민사 소송(민법 제750조·제751조)을 제기할 수 있습니다. 인사평가 기록과 급여 차액 자료가 있으면 직장 내 명예훼손은 다른 유형보다 손해액을 구체적으로 특정하기 쉬운 편입니다.</p>\n<p>인사고과에 영향이 있었다면 <strong>인사팀에 공식적으로 이의</strong>를 제기하고, 허위 사실로 인한 평가 하락분을 시정해달라고 요청하세요. 고충처리 결과나 형사 처분 결과를 근거로 <strong>인사고과 재평가</strong>를 요구할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">청구: 민사 위자료 + 실질 손해(승진 누락 등) + 인사고과 재평가 요청</blockquote>',
       },
     ],
     cases: [
       {
         title: '사내 메신저 단체방 발언이 명예훼손으로 인정된 사례',
         summary:
-          '동료가 30인 규모의 사내 메신저 단체방에서 "○○이 회삿돈을 빼돌렸다"고 허위 사실을 게시했고, 법원은 공연성과 허위사실 적시를 인정하여 벌금 300만원을 선고했습니다.',
+          '관련 사례에서도 동료가 수십 명이 참여한 사내 메신저 단체방에 "○○이 회삿돈을 빼돌렸다"는 허위 사실을 게시한 경우, 단체방 게시의 공연성과 허위사실 적시가 인정되어 벌금형이 선고된 경우가 있습니다.',
         takeaway:
           '비슷한 상황이라면 사내 메신저 단체방 대화를 즉시 캡처하고, 참여 인원수와 전파 범위를 정리하세요.',
       },
       {
         title: '허위 소문으로 인한 승진 누락에 대해 손해배상이 인정된 사례',
         summary:
-          '동료의 허위 소문으로 인사고과가 하락하고 승진에서 탈락한 피해자가 민사 소송을 제기했고, 법원은 위자료 500만원과 승진 누락에 따른 임금 차액을 배상하라고 판결했습니다.',
+          '관련 사례에서도 동료의 허위 소문으로 인사고과가 하락하고 승진에서 탈락한 피해자가 민사 소송을 제기하여, 위자료와 함께 승진 누락에 따른 임금 차액 배상이 인정된 경우가 있습니다.',
         takeaway:
           '비슷한 상황이라면 인사고과 결과와 승진 심사 기록을 보관하고, 허위 소문과의 인과관계를 입증할 자료를 준비하세요.',
       },
@@ -822,7 +838,7 @@ export const defamationPages: SpokePage[] = [
       {
         question: '직장 동료가 퍼뜨린 소문이 명예훼손에 해당하나요?',
         answer:
-          '구체적인 <strong>허위 사실</strong>을 불특정 또는 다수에게 전달했다면 형법 제307조 명예훼손에 해당합니다.',
+          '구체적인 <strong>허위 사실</strong>을 불특정 또는 다수에게 전달했다면 형법 제307조 제2항 명예훼손에 해당할 여지가 있습니다. 단순 평가나 욕설이면 모욕죄(제311조)로 검토됩니다.',
       },
       {
         question: '1:1 대화에서 한 말도 명예훼손이 되나요?',
@@ -847,12 +863,12 @@ export const defamationPages: SpokePage[] = [
       {
         question: '명예훼손 합의금은 보통 얼마인가요?',
         answer:
-          '사안에 따라 다르지만 직장 내 허위사실 명예훼손은 <strong>300만~1,000만원</strong> 수준에서 합의되는 경우가 많습니다.',
+          '일률적인 기준은 없습니다. 전파 범위(단체방 인원), 허위 내용의 심각성, 인사상 불이익 발생 여부, 형사 처분 수위에 따라 사례마다 크게 달라지므로 <strong>피해 자료를 먼저 정리</strong>한 뒤 금액을 검토하세요.',
       },
       {
         question: '인사고과 불이익에 대해서도 배상을 받을 수 있나요?',
         answer:
-          '허위 소문과 인사고과 하락 사이의 <strong>인과관계를 입증</strong>하면 임금 차액 등 실질 손해를 배상받을 수 있습니다.',
+          '허위 소문과 인사고과 하락 사이의 <strong>인과관계를 입증</strong>하면 임금 차액 등 실질 손해의 배상이 인정될 수 있습니다. 평가 기록·승진 심사 자료를 보관해두세요.',
       },
       {
         question: '무료 법률상담은 어디서 받나요?',
@@ -868,9 +884,17 @@ export const defamationPages: SpokePage[] = [
       { label: '명예훼손 가이드', href: '/guide/defamation' },
       { label: '온라인 명예훼손 대응법', href: '/guide/defamation/online-defamation-response' },
       { label: '명예훼손 성립 요건 체크리스트', href: '/guide/defamation/defamation-requirements-checklist' },
+      { label: '직장 동료 허위 소문 명예훼손 신고', href: '/guide/defamation/defamation-workplace-coworker-false-rumor-report-track' },
+      { label: '직장 단체채팅방 뒷담화 명예훼손 신고', href: '/guide/defamation/defamation-workplace-groupchat-behind-gossip-report-track' },
       { label: '직장 내 성범죄 허위 신고 대응법', href: '/guide/sex-crime/sex-crime-false-charge-workplace' },
       { label: '명예훼손 진단', href: '/diagnosis/defamation' },
     ],
+    sources: [
+      { label: '형법 제307조 명예훼손 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제307조' },
+      { label: '근로자참여 및 협력증진에 관한 법률 제26조 고충처리위원 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로자참여및협력증진에관한법률/제26조' },
+      { label: '근로자참여 및 협력증진에 관한 법률 제28조 고충의 처리 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로자참여및협력증진에관한법률/제28조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'defamation',

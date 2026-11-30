@@ -30,7 +30,7 @@ export const spokesBatch17GscDivorce: SpokePage[] = [
       {
         title: '둘째, 미성년 자녀가 있다면 양육·친권 관련 서류가 추가됩니다',
         content:
-          '<p><strong style="color:#1e3a5f">미성년 자녀가 있는 부부는 양육에 관한 협의서를 가능한 한 첨부해야 합니다</strong></p>\n<p>양육자 지정, 양육비 부담, 면접교섭권 등을 기재한 <strong>자녀 양육에 관한 협의서</strong>를 작성하세요. 법원에서 제공하는 양식이 있으니 그대로 활용하면 됩니다.</p>\n<p>양육비 산정은 <strong>양육비 산정기준표</strong>(법원행정처 발간)를 참고하되, 부모 쌍방의 소득증빙(근로소득원천징수영수증 또는 소득금액증명원)을 첨부하면 심사가 빨라집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 양육 협의서 + 양육비 부담 조서 + 소득증빙 + 기본증명서(자녀)</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">서류 누락 없이 준비하고 싶다면</strong><br/>\n<a href="/diagnosis/divorce" style="color:#1565c0;font-weight:600">내 상황에 맞는 필수 서류 확인하기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">미성년 자녀가 있는 부부는 양육에 관한 협의서를 가능한 한 첨부해야 합니다</strong></p>\n<p>양육자 지정, 양육비 부담, 면접교섭권 등을 기재한 <strong>자녀 양육에 관한 협의서</strong>를 작성하세요. 법원에서 제공하는 양식이 있으니 그대로 활용하면 됩니다.</p>\n<p>양육비 산정은 <strong>양육비 산정기준표</strong>(법원행정처 발간)를 참고하되, 부모 쌍방의 소득증빙(근로소득원천징수영수증 또는 소득금액증명원)을 첨부하면 심사가 빨라집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 양육·친권자 결정 협의서(법원 양식) + 소득증빙 + 기본증명서(자녀) — 양육비부담조서는 협의 내용을 확인해 법원이 작성(민법 제836조의2 제5항)</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">서류 누락 없이 준비하고 싶다면</strong><br/>\n<a href="/diagnosis/divorce" style="color:#1565c0;font-weight:600">내 상황에 맞는 필수 서류 확인하기 &rarr;</a>\n</div>',
       },
       {
         title: '셋째, 재산분할 합의서와 위자료 약정서를 별도로 준비하세요',
@@ -45,7 +45,7 @@ export const spokesBatch17GscDivorce: SpokePage[] = [
       {
         title: '다섯째, 서류 발급처와 유효기간을 한눈에 정리합니다',
         content:
-          '<p><strong style="color:#1e3a5f">서류별 발급처가 다르므로 한 번에 준비할 수 있도록 계획을 세우세요</strong></p>\n<ul>\n<li><strong>이혼의사확인 신청서</strong>: 가정법원 민원실 또는 법원 전자민원센터</li>\n<li><strong>가족관계증명서(상세)</strong>: 주민센터·구청·정부24 (유효기간 3개월)</li>\n<li><strong>혼인관계증명서(상세)</strong>: 주민센터·구청·정부24 (유효기간 3개월)</li>\n<li><strong>주민등록등본</strong>: 주민센터·정부24 (유효기간 1개월 권장)</li>\n<li><strong>양육 협의서</strong>: 자체 작성(법원 양식 활용)</li>\n<li><strong>소득증빙</strong>: 국세청 홈택스 또는 회사 인사팀</li>\n<li><strong>재산증빙</strong>: 등기소(등기부등본), 은행(잔액증명), 국토부(차량)</li>\n</ul>\n<p>모든 서류의 유효기간을 확인하고, 법원 방문일 기준으로 <strong>최대한 가까운 날짜에 일괄 발급</strong>받으세요. 특히 가족관계증명서는 3개월이 지나면 재발급해야 합니다.</p>',
+          '<p><strong style="color:#1e3a5f">서류별 발급처가 다르므로 한 번에 준비할 수 있도록 계획을 세우세요</strong></p>\n<ul>\n<li><strong>이혼의사확인 신청서</strong>: 가정법원 민원실 또는 법원 전자민원센터</li>\n<li><strong>가족관계증명서(상세)</strong>: 주민센터·구청·정부24 (유효기간 3개월)</li>\n<li><strong>혼인관계증명서(상세)</strong>: 주민센터·구청·정부24 (유효기간 3개월)</li>\n<li><strong>주민등록등본</strong>: 주민센터·정부24 (유효기간 1개월 권장)</li>\n<li><strong>양육 협의서</strong>: 자체 작성(법원 양식 활용)</li>\n<li><strong>소득증빙</strong>: 국세청 홈택스 또는 회사 인사팀</li>\n<li><strong>재산증빙</strong>: 인터넷등기소(등기사항전부증명서), 은행(잔액증명서), 시·군·구청 차량등록사업소·정부24(자동차등록원부)</li>\n</ul>\n<p>모든 서류의 유효기간을 확인하고, 법원 방문일 기준으로 <strong>최대한 가까운 날짜에 일괄 발급</strong>받으세요. 특히 가족관계증명서는 3개월이 지나면 재발급해야 합니다.</p>',
       },
     ],
     cases: [
@@ -89,12 +89,19 @@ export const spokesBatch17GscDivorce: SpokePage[] = [
       link: '/diagnosis/divorce',
     },
     internalLinks: [
+      { label: '이혼 가이드', href: '/guide/divorce' },
       { label: '협의이혼 절차와 소요 기간 총정리', href: '/guide/divorce/consensual-divorce-process' },
       { label: '협의이혼 vs 재판이혼 차이점', href: '/guide/divorce/consensual-vs-trial-divorce' },
       { label: '재산분할 비율은 어떻게 정해지나요', href: '/guide/divorce/property-division-ratio' },
       { label: '이혼 상담 전 준비사항 체크리스트', href: '/guide/divorce/divorce-consultation-prep' },
       { label: '협의이혼 숙려기간과 예외', href: '/guide/divorce/consensual-divorce-cooling-period-exceptions' },
     ],
+    sources: [
+      { label: '민법 제836조의2 이혼의 절차 — 숙려기간·양육 협의서·양육비부담조서 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제836조의2' },
+      { label: '민법 제839조의2 재산분할청구권 — 이혼 후 2년 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제839조의2' },
+      { label: '대한민국 법원 전자민원센터 — 협의이혼 안내·신청서 양식', url: 'https://help.scourt.go.kr' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   {

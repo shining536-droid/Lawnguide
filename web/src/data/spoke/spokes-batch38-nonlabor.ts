@@ -206,12 +206,12 @@ export const spokesBatch38Nonlabor: SpokePage[] = [
         '자전거 사고로 차량에 손해를 입혔다면 도로교통법상 책임과 보험 처리·합의 절차를 정리했습니다. 지금 확인하세요.',
     },
     intro:
-      '<p>자전거를 타다 주차된 차량을 긁거나 차와 접촉사고가 나면 자전거도 도로교통법상 "차"로 분류되기 때문에 가해자 책임을 지게 됩니다. 민사 배상뿐 아니라 경우에 따라 형사 처벌까지 고려해야 하므로 즉시 올바른 순서로 대응하는 것이 중요합니다.</p>',
+      '<p>자전거를 타다 주차된 차량을 긁거나 차와 접촉사고가 나면, 자전거도 도로교통법 제2조 제17호의 "차"에 해당하므로 운전자로서 수리비 배상 책임을 질 수 있습니다. 차량 손상만 있는 경우 핵심은 민사 배상(수리비 견적·보험 처리·합의서)이고, 연락처 없이 현장을 떠났다면 사고 후 미조치 문제까지 더해질 수 있습니다. 사고를 낸 입장이라면 아래 순서로 대응해보세요.</p>',
     sections: [
       {
         title: '자전거의 법적 지위 — 도로교통법상 "차"',
         content:
-          '<p><strong style="color:#1e3a5f">도로교통법 제2조 제17호는 자전거를 "차"로 규정하므로 자동차와 유사한 운전자 의무와 책임이 부과됩니다.</strong></p>\n<ul>\n<li><strong>운전자 의무</strong> — 안전운전·신호준수·사고 시 구호조치 의무.</li>\n<li><strong>뺑소니 적용</strong> — 사고 후 신원·연락처를 남기지 않고 떠나면 "사고 미조치(뺑소니)"로 형사 처벌 대상.</li>\n<li><strong>인적 피해 시</strong> — 피해자 부상 시 교통사고특례법·업무상과실치상 적용 가능.</li>\n<li><strong>물적 피해만</strong> — 차량 손상만 있으면 민사 배상이 주된 쟁점.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 자전거라고 안일하게 떠나면 뺑소니로 처벌받을 수 있습니다. 현장에서 연락처를 가능한 한 남기세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">도로교통법 제2조 제17호는 자전거를 "차"로 규정하므로 자동차와 유사한 운전자 의무와 책임이 부과됩니다.</strong></p>\n<ul>\n<li><strong>운전자 의무</strong> — 안전운전·신호준수·사고 시 조치 의무(도로교통법 제54조).</li>\n<li><strong>사고 후 미조치</strong> — 신원·연락처를 남기지 않고 떠나면 도로교통법 제54조 위반(사고 후 미조치)으로 처벌 대상이 될 수 있습니다. 주정차 차량만 손상한 경우에도 인적사항 제공 의무가 있습니다.</li>\n<li><strong>인적 피해 시</strong> — 피해자 부상 시 교통사고처리 특례법·업무상과실치상 적용 가능.</li>\n<li><strong>물적 피해만</strong> — 차량 손상만 있으면 민법 제750조 손해배상(수리비)이 주된 쟁점.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 자전거라고 안일하게 떠나면 사고 후 미조치로 처벌 대상이 될 수 있습니다. 현장에서 연락처를 가능한 한 남기세요.</blockquote>',
       },
       {
         title: '현장 대응 — 연락처 교환·사진 촬영',
@@ -231,11 +231,11 @@ export const spokesBatch38Nonlabor: SpokePage[] = [
     ],
     cases: [
       {
-        title: '판례 — 초기 보상 후 추가 청구 가능성',
+        title: '판례 — 피해 차주가 자차보험으로 수리한 뒤 자기부담금을 따로 청구한 사례',
         summary:
-          '대법원 2022다287284 사건(대법원, 2026.01.29 선고)에서 법원은 교통사고 피해자가 초기 보상금을 수령한 이후에도 전보되지 않은 손해 부분에 대해 별도 청구할 수 있다고 판시했습니다.',
+          '대법원 2022다287284 사건(대법원, 2026.01.29 선고)에서 법원은 쌍방과실 사고로 자기차량손해보험을 먼저 처리받은 피보험자가 보험으로 보상받지 못한 자기부담금 상당액을 상대 차량 측에 손해배상으로 청구한 사안에서, 보험자대위의 범위와 피보험자에게 남는 청구권의 범위는 보험약관의 정함에 따르고 정함이 없으면 고객에게 유리하게 해석해야 한다고 판시했습니다.',
         takeaway:
-          '자전거 사고에서도 초기 합의 후 추가 손해가 발생하면 재청구가 가능하므로, 가해자는 합의서에 후발 손해 포함 여부를 명확히 해야 합니다.',
+          '피해 차주가 자차보험으로 수리했더라도 보험사의 구상 청구와 차주의 자기부담금 청구가 별도로 올 수 있으므로, 자전거 운전자는 합의서에 보험 처리 여부와 남은 청구 범위를 명확히 적어두는 것이 좋습니다.',
       },
     ],
     faq: [
@@ -247,7 +247,7 @@ export const spokesBatch38Nonlabor: SpokePage[] = [
       {
         question: '자전거로 주차된 차만 긁었는데 뺑소니인가요?',
         answer:
-          '<strong>연락처 없이 떠나면 사고 미조치로 처벌될 수 있습니다.</strong> 연락처·메모를 남기거나 차주에게 직접 연락해 사고 사실을 알리세요.',
+          '<strong>연락처 없이 떠나면 도로교통법 제54조 사고 후 미조치로 처벌 대상이 될 수 있습니다.</strong> 연락처·메모를 남기거나 차주에게 직접 연락해 사고 사실을 알리세요.',
       },
       {
         question: '보험이 없으면 어떻게 되나요?',
@@ -266,16 +266,24 @@ export const spokesBatch38Nonlabor: SpokePage[] = [
       },
     ],
     cta: {
-      text: '자전거 가해자 대응 AI 점검',
+      text: '자전거 사고 배상 범위와 합의 순서, AI로 점검하기',
       link: '/chat?domain=traffic-accident',
     },
     internalLinks: [
-      { label: '교통사고 피해 대응 기본', href: '/guide/traffic-accident' },
+      { label: '교통사고 가이드', href: '/guide/traffic-accident' },
       { label: '교통사고 합의 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
-      { label: '뺑소니 가해자 대응', href: '/guide/traffic-accident' },
+      { label: '자전거 사고 보상 범위', href: '/guide/traffic-accident/traffic-accident-bicycle-compensation' },
+      { label: '자전거·전동킥보드 사고 책임 범위', href: '/guide/traffic-accident/traffic-accident-bicycle-escooter-liability-range' },
       { label: '교통사고 보험 청구 서류', href: '/guide/traffic-accident/insurance-claim-required-docs' },
       { label: '교통사고 후유증 추가 청구', href: '/guide/traffic-accident/traffic-accident-post-settlement-additional-claim' },
     ],
+    sources: [
+      { label: '도로교통법 제2조 정의 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/도로교통법/제2조' },
+      { label: '도로교통법 제54조 사고발생 시의 조치 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/도로교통법/제54조' },
+      { label: '민법 제750조 불법행위의 내용 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제750조' },
+      { label: '민법 제755조 감독자의 책임 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제755조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ─── 4. traffic-accident / school-bus-compensation ───

@@ -38,10 +38,10 @@ export const spokesBatch30RetirementWage: SpokePage[] = [
     meta: {
       title: '퇴직금 IRP 이전 의무, 면제되는 경우는? | 로앤가이드',
       description:
-        '만 55세 이상·1년 미만 근속·일부 지급 등 IRP 이전 면제 사례를 확인해보세요. 적용 기준과 예외를 함께 정리했습니다.',
+        '만 55세 이후 퇴직, 퇴직급여 300만원 이하, 사망, 외국인 근로자 출국 등 IRP 의무이전 예외 5가지와 적용 기준을 법령 기준으로 확인해보세요.',
     },
     intro:
-      '<p>퇴직금 IRP 의무 이전은 만 55세 미만이고 1년 이상 근속한 일반 퇴직자에게 적용되는 영역이에요. 만 55세 이상이거나 1년 미만 근속, 일부 지급 사례는 예외라 본인이 어떤 분류인지 먼저 확인해야 합니다. 근로자퇴직급여보장법 제17조 기준으로 적용·면제 사례를 정리합니다.</p>',
+      '<p>퇴직금은 원칙적으로 근로자가 지정한 IRP(개인형퇴직연금) 계정으로 이전하는 방식으로 지급해야 합니다(근로자퇴직급여 보장법 제9조 제2항). 다만 55세 이후 퇴직, 퇴직급여 300만원 이하, 사망, 외국인 근로자의 퇴직 후 출국, 다른 법령에 따른 공제 등 시행령 제3조의2가 정한 사유에 해당하면 IRP 이전 없이 바로 받을 수 있습니다. 본인이 원칙과 예외 중 어디에 해당하는지 아래 기준으로 확인해보세요.</p>',
     sections: [
       {
         title: 'IRP 의무이전이 필요한 경우',
@@ -49,9 +49,9 @@ export const spokesBatch30RetirementWage: SpokePage[] = [
           '<p><strong style="color:#1e3a5f">55세 미만 퇴직자는 퇴직금을 IRP 계좌로 의무 이전해야 합니다.</strong></p>\n<p>2022년 4월 14일부터 퇴직급여를 받는 55세 미만 근로자는 퇴직금을 IRP(개인형 퇴직연금) 계좌로 이전해야 합니다. 이는 노후소득 보장을 위한 제도입니다.</p>\n<ul>\n<li><strong>DB형(확정급여형) 퇴직연금</strong> — 퇴직 시 회사가 IRP 계좌로 이전합니다.</li>\n<li><strong>DC형(확정기여형) 퇴직연금</strong> — 기존 DC 계좌의 적립금을 IRP로 이전합니다.</li>\n<li><strong>퇴직금 제도(퇴직일시금)</strong> — 회사가 IRP 계좌로 입금합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: IRP로 이전된 퇴직금은 바로 인출할 수 있습니다. 다만 퇴직소득세가 즉시 부과되므로, 연금 수령 시보다 세금이 많아질 수 있습니다.</blockquote>',
       },
       {
-        title: 'IRP 이전 없이 즉시 수령 가능한 예외 4가지',
+        title: 'IRP 이전 없이 즉시 수령 가능한 예외 5가지',
         content:
-          '<p><strong style="color:#1e3a5f">아래 4가지 경우에는 IRP 이전 없이 퇴직금을 바로 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>55세 이상 퇴직자</strong> — 만 55세 이상이면 IRP 이전 의무가 없습니다. 일시금으로 바로 수령 가능합니다.</li>\n<li><strong>퇴직금 300만원 이하</strong> — 퇴직급여 총액이 300만원 이하이면 즉시 수령할 수 있습니다.</li>\n<li><strong>사망 퇴직</strong> — 근로자 사망으로 퇴직하면 유족이 일시금으로 받습니다.</li>\n<li><strong>해외 이주</strong> — 국외로 영구 이주하는 경우 IRP 이전 없이 수령 가능합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>IRP 이전 의무 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 퇴직금 액수, 퇴직 사유를 입력하면 IRP 이전 필요 여부를 무료로 확인하세요.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">근로자퇴직급여 보장법 시행령 제3조의2에 따라 아래 5가지 경우에는 IRP 이전 없이 퇴직금을 바로 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>55세 이후 퇴직</strong> — 55세 이후에 퇴직하여 급여를 받는 경우 IRP 이전 의무가 없습니다. 일시금으로 바로 수령 가능합니다.</li>\n<li><strong>퇴직급여 300만원 이하</strong> — 급여가 고용노동부장관 고시 금액(300만원) 이하이면 즉시 수령할 수 있습니다.</li>\n<li><strong>사망 퇴직</strong> — 근로자 사망으로 퇴직하면 유족이 일시금으로 받습니다.</li>\n<li><strong>외국인 근로자의 퇴직 후 출국</strong> — 취업활동이 가능한 체류자격으로 국내에서 근로하고 퇴직한 외국인 근로자가 출국하는 경우입니다. 내국인의 해외 이주는 이 예외에 해당하지 않습니다.</li>\n<li><strong>다른 법령에 따른 공제</strong> — 담보대출 상환 등 다른 법령에서 급여의 전부·일부를 공제하도록 한 경우이며, 공제 후 남은 금액은 IRP로 이전해야 합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>IRP 이전 의무 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 퇴직금 액수, 퇴직 사유를 입력하면 IRP 이전 필요 여부를 무료로 확인하세요.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: 'IRP 이전 후 인출 절차',
@@ -61,11 +61,11 @@ export const spokesBatch30RetirementWage: SpokePage[] = [
     ],
     cases: [
       {
-        title: '판례 — 퇴직연금 산정 기준과 근로자 보호',
+        title: '판례 — 퇴직금 산정 기초가 되는 평균임금에 인센티브가 포함되는지',
         summary:
-          '대법원 2021다248299 사건(대법원, 2026.01.29 선고)에서 법원은 퇴직연금 산정 시 근로자에게 유리한 방향으로 평균임금을 해석해야 한다고 판시하면서, 퇴직급여 이전과 수령에 관한 근로자의 선택권을 강조했습니다.',
+          '대법원 2021다248299 사건(대법원, 2026.01.29 선고)에서 법원은 계속적·정기적으로 지급되고 사용자에게 지급의무가 있는 "목표 인센티브"는 평균임금 산정의 기초가 되는 임금에 해당하지만, 경영성과에 따라 지급 여부와 규모가 크게 변동하는 "성과 인센티브"는 근로의 대가로 보기 어려워 평균임금에 포함되지 않는다고 판시했습니다.',
         takeaway:
-          'IRP 이전 의무가 있더라도 인출 자체는 자유입니다. 세금 차이를 확인한 후 일시금과 연금 중 유리한 방법을 선택하세요.',
+          '퇴직급여가 300만원 이하인지(IRP 이전 예외) 여부는 평균임금에 무엇이 포함되는지에 따라 달라질 수 있습니다. 회사가 산정한 퇴직금에 정기 인센티브가 빠져 있다면 산정 기초를 먼저 확인하세요.',
       },
     ],
     faq: [
@@ -82,7 +82,7 @@ export const spokesBatch30RetirementWage: SpokePage[] = [
       {
         question: '퇴직금이 300만원 이하인지는 어떻게 확인하나요?',
         answer:
-          '<p>퇴직금 총액(세전)이 300만원 이하이면 IRP 이전 없이 바로 수령 가능합니다. 퇴직금 계산은 "퇴직 전 3개월 평균임금 × 근속연수 ÷ 365 × 30"으로 직접 산정하거나 회사에 확인하세요.</p>',
+          '<p>퇴직금 총액(세전)이 300만원 이하이면 IRP 이전 없이 바로 수령 가능합니다. 퇴직금은 "1일 평균임금(퇴직 전 3개월 임금 총액 ÷ 그 기간의 일수) × 30일 × 재직일수 ÷ 365"로 직접 산정하거나 회사에 확인하세요.</p>',
       },
       {
         question: '기존 직장의 DC형 퇴직연금도 IRP로 옮겨야 하나요?',
@@ -92,12 +92,18 @@ export const spokesBatch30RetirementWage: SpokePage[] = [
     ],
     cta: { text: 'IRP 이전 의무 여부 AI로 즉시 확인하기', link: '/chat?domain=retirement' },
     internalLinks: [
+      { label: '퇴직금 가이드', href: '/guide/retirement' },
       { label: '퇴직금 계산 공식', href: '/guide/retirement/retirement-pay-calculation' },
       { label: '퇴직금 청구 시작', href: '/guide/retirement/retirement-pay-claim-where-to-start' },
       { label: '퇴직금 소멸시효', href: '/guide/retirement/retirement-statute-of-limitations' },
       { label: '퇴직금 지연이자 20%', href: '/guide/retirement/retirement-delay-interest-20percent' },
       { label: '퇴직금 중간정산', href: '/guide/retirement/retirement-interim-settlement-guide' },
     ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제9조 퇴직금의 지급 등 — IRP 계정 이전 원칙 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제9조' },
+      { label: '근로자퇴직급여 보장법 시행령 제3조의2 IRP 이전 예외 사유 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법시행령/제3조의2' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ── 퇴직금 2. 파견근로자 퇴직금 청구 ──

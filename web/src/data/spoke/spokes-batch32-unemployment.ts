@@ -58,12 +58,12 @@ export const spokesBatch32Unemployment: SpokePage[] = [
         '직장 내 괴롭힘 때문에 사직했는데 실업급여 안 된다고 하시나요? 정당사유 인정 5가지 증거(녹음·문자·진단서)와 신청 절차를 지금 확인하세요.',
     },
     intro:
-      '<p>매일 회의 때마다 상사가 모든 직원 앞에서 인격적 모욕을 합니다. 업무에서 배제되고, 단체 카톡에서도 제외되었습니다. 인사팀에 신고했지만 "너도 잘못이 있다"는 답변만 돌아왔습니다. 도저히 견딜 수 없어 퇴사를 결심했지만, 자진퇴사로 분류되면 실업급여를 못 받을까 걱정됩니다. 근로기준법 제76조의2에 따른 직장 내 괴롭힘이 인정되면, 고용보험법 시행규칙 별표2에 의해 비자발적 이직으로 실업급여 수급이 가능합니다.</p>',
+      '<p>매일 회의 때마다 상사가 모든 직원 앞에서 인격적 모욕을 합니다. 업무에서 배제되고, 단체 카톡에서도 제외되었습니다. 인사팀에 신고했지만 "너도 잘못이 있다"는 답변만 돌아왔습니다. 도저히 견딜 수 없어 퇴사를 결심했지만, 자진퇴사로 분류되면 실업급여를 못 받을까 걱정됩니다. 근로기준법 제76조의2에 따른 직장 내 괴롭힘이 인정되면, 고용보험법 시행규칙 별표2의 정당한 이직 사유로 보아 수급자격이 인정될 수 있습니다. 아래 5가지 증거와 신청 시 주의점을 확인하세요.</p>',
     sections: [
       {
         title: '직장 내 괴롭힘이 정당한 이직 사유인 이유',
         content:
-          '<p><strong style="color:#1e3a5f">근로기준법 제76조의2는 직장 내 괴롭힘을 금지하며, 이로 인한 퇴사는 고용보험법상 비자발적 이직으로 인정될 수 있습니다.</strong></p>\n<p>2019년 7월부터 시행된 직장 내 괴롭힘 금지법에 따라, 사용자 또는 근로자가 직장에서의 지위 또는 관계 등의 우위를 이용하여 업무상 적정 범위를 넘어 다른 근로자에게 신체적·정신적 고통을 주거나 근무환경을 악화시키는 행위는 불법입니다.</p>\n<ol>\n<li><strong>괴롭힘 신고 후 조치 미흡</strong> — 사업주에게 괴롭힘을 신고했으나 적절한 조치가 이루어지지 않은 경우, 이는 고용보험법 시행규칙 별표2에 따른 정당한 이직 사유에 해당할 소지가 있습니다.</li>\n<li><strong>괴롭힘으로 인한 근로조건 악화</strong> — 업무 배제, 부당한 인사이동, 집단 따돌림 등으로 실질적 근로조건이 악화된 경우도 포함됩니다.</li>\n<li><strong>건강상 업무 수행 곤란</strong> — 괴롭힘으로 인해 우울증, 불안장애 등 정신건강이 악화되어 업무 수행이 어려운 경우 질병 사유와 병행하여 인정될 수 있습니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 직장 내 괴롭힘을 신고했으나 조치가 없었거나, 괴롭힘으로 근로조건이 악화된 경우 비자발적 이직으로 실업급여를 받을 수 있습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">근로기준법 제76조의2는 직장 내 괴롭힘을 금지하며, 이로 인한 퇴사는 고용보험법상 비자발적 이직으로 인정될 수 있습니다.</strong></p>\n<p>2019년 7월부터 시행된 직장 내 괴롭힘 금지법에 따라, 사용자 또는 근로자가 직장에서의 지위 또는 관계 등의 우위를 이용하여 업무상 적정 범위를 넘어 다른 근로자에게 신체적·정신적 고통을 주거나 근무환경을 악화시키는 행위는 금지됩니다.</p>\n<ol>\n<li><strong>괴롭힘 신고 후 조치 미흡</strong> — 사업주에게 괴롭힘을 신고했으나 적절한 조치가 이루어지지 않은 경우, 이는 고용보험법 시행규칙 별표2에 따른 정당한 이직 사유에 해당할 소지가 있습니다.</li>\n<li><strong>괴롭힘으로 인한 근로조건 악화</strong> — 업무 배제, 부당한 인사이동, 집단 따돌림 등으로 실질적 근로조건이 악화된 경우도 포함됩니다.</li>\n<li><strong>건강상 업무 수행 곤란</strong> — 괴롭힘으로 인해 우울증, 불안장애 등 정신건강이 악화되어 업무 수행이 어려운 경우 질병 사유와 병행하여 인정될 수 있습니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 직장 내 괴롭힘을 신고했으나 조치가 없었거나, 괴롭힘으로 근로조건이 악화된 경우 정당한 이직 사유로 수급자격이 인정될 수 있습니다.</blockquote>',
       },
       {
         title: '괴롭힘 증거 확보 체크리스트',
@@ -73,7 +73,7 @@ export const spokesBatch32Unemployment: SpokePage[] = [
       {
         title: '고용센터 신청 시 주의할 점 3가지',
         content:
-          '<p><strong style="color:#1e3a5f">이직확인서 사유와 실제 퇴사 사유가 다를 수 있으므로 고용센터에 정확히 소명해야 합니다.</strong></p>\n<ol>\n<li><strong>이직확인서 사유 확인</strong> — 사업주가 "자발적 퇴사"로 기재했더라도 고용센터에 이의를 제기할 수 있습니다. 괴롭힘 증거와 함께 이의신청서를 제출하세요.</li>\n<li><strong>고용센터 상담 시 구체적 진술</strong> — "괴롭힘이 있었다"는 막연한 진술보다, 구체적인 행위·날짜·증거를 정리하여 제출하면 인정률이 높아집니다.</li>\n<li><strong>노동청 진정과 병행</strong> — 지방고용노동청에 직장 내 괴롭힘 진정을 제기하고, 그 접수증을 고용센터에 제출하면 비자발적 이직 인정에 유리합니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 괴롭힘 퇴사 시 노동청 진정 접수와 고용센터 실업급여 신청을 동시에 진행하면 인정 가능성이 높아집니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">이직확인서 사유와 실제 퇴사 사유가 다를 수 있으므로 고용센터에 정확히 소명해야 합니다.</strong></p>\n<ol>\n<li><strong>이직확인서 사유 확인</strong> — 사업주가 "자발적 퇴사"로 기재했더라도 고용센터에 이의를 제기할 수 있습니다. 괴롭힘 증거와 함께 이의신청서를 제출하세요.</li>\n<li><strong>고용센터 상담 시 구체적 진술</strong> — "괴롭힘이 있었다"는 막연한 진술보다, 구체적인 행위·날짜·증거를 정리하여 제출하면 판단에 도움이 됩니다.</li>\n<li><strong>노동청 진정과 병행</strong> — 지방고용노동청에 직장 내 괴롭힘 진정을 제기하고, 그 접수증을 고용센터에 제출하면 정당한 이직 사유 소명에 유리합니다.</li>\n</ol>\n<p>신청 시기도 놓치지 마세요. 구직급여 수급기간은 <strong>이직일 다음 날부터 12개월</strong>(고용보험법 제48조)이고, 이직 전 18개월 중 피보험단위기간 <strong>180일 이상</strong>(제40조)이어야 하므로 증거 정리 때문에 신청을 오래 미루지 않는 것이 좋습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 괴롭힘 퇴사 시 노동청 진정 접수와 고용센터 실업급여 신청을 함께 진행하면 소명에 도움이 됩니다. 수급기간은 이직일 다음 날부터 12개월.</blockquote>',
       },
       {
         title: '괴롭힘 퇴사자가 흔히 저지르는 실수',
@@ -114,17 +114,25 @@ export const spokesBatch32Unemployment: SpokePage[] = [
       {
         question: '괴롭힘을 이유로 산업재해 인정도 받을 수 있나요?',
         answer:
-          '<p>직장 내 괴롭힘으로 인한 우울증, 적응장애 등 정신질환은 산업재해로도 인정받을 수 있습니다. 근로복지공단에 업무상 질병 인정 신청을 하면 됩니다. 다만 산재 치료 중에는 실업급여를 동시에 받을 수 없습니다.</p>',
+          '<p>직장 내 괴롭힘으로 인한 우울증, 적응장애 등 정신질환은 업무상 질병으로 인정될 수 있습니다. 근로복지공단에 요양급여 신청을 검토해보세요. 다만 산재 휴업급여를 받는 기간에는 실업급여를 동시에 받을 수 없습니다.</p>',
       },
     ],
     cta: { text: '직장 내 괴롭힘 퇴사 실업급여 자격 AI로 확인하기', link: '/chat?domain=unemployment' },
     internalLinks: [
+      { label: '실업급여 가이드', href: '/guide/unemployment' },
       { label: '실업급여 수급 요건 총정리', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '자발적 퇴사 실업급여', href: '/guide/unemployment/unemployment-voluntary-quit-benefits' },
       { label: '실업급여 거부 시 불복 방법', href: '/guide/unemployment/unemployment-appeal-rejection' },
       { label: '고용보험 미가입 대응', href: '/guide/unemployment/unemployment-employer-no-insurance' },
       { label: '실업급여 감액 제재', href: '/guide/unemployment/unemployment-benefit-reduction-penalty' },
     ],
+    sources: [
+      { label: '근로기준법 제76조의2 직장 내 괴롭힘의 금지 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제76조의2' },
+      { label: '고용보험법 제40조 구직급여의 수급 요건 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제40조' },
+      { label: '고용보험법 제58조 이직 사유에 따른 수급자격의 제한 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제58조' },
+      { label: '고용24 (고용노동부 실업급여 신청)', url: 'https://www.work24.go.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ── 2. 육아휴직 복귀 부서전환 퇴사 실업급여 ──
@@ -529,25 +537,25 @@ export const spokesBatch32Unemployment: SpokePage[] = [
     meta: {
       title: '전역 후 실업급여 받을 수 있나요? 군 복무·자격 정리 | 로앤가이드',
       description:
-        '전역 후 취업 준비 중인데 실업급여를 받을 수 있는지 헷갈리시죠. 군 복무 기간 인정·고용보험 가입·자격 4가지 핵심을 지금 확인하세요.',
+        '전역 후 취업 준비 중인데 실업급여를 받을 수 있는지 헷갈리시죠. 군인 고용보험 적용 제외 원칙, 입대 전 가입이력 활용, 대안 제도 3가지 핵심을 지금 확인하세요.',
     },
     intro:
-      '<p>장기복무를 마치고 전역했습니다. 아직 취업처를 정하지 못해 생활비가 걱정되는데, 군 복무 기간에 고용보험에 가입되어 있었는지도 모르겠습니다. 직업군인이라면 고용보험 가입 여부에 따라 실업급여 수급 가능성이 달라지며, 의무복무 병사의 경우에는 고용보험 적용 대상이 아니므로 대안 제도를 활용해야 합니다.</p>',
+      '<p>장기복무를 마치고 전역했습니다. 아직 취업처를 정하지 못해 생활비가 걱정되는데, 군 복무 기간에 고용보험에 가입되어 있었는지도 모르겠습니다. 결론부터 말하면, 의무복무 병사는 물론 직업군인(장교·부사관)도 고용보험법 제10조 제1항 제3호의 공무원 적용 제외에 해당해 군 복무 기간만으로는 실업급여 수급자격이 생기지 않는 것이 원칙입니다. 다만 입대 전 민간 직장의 가입 이력이나 임기제 군무원 임의가입 이력이 있으면 달라질 수 있고, 가입 이력이 없다면 국민취업지원제도·제대군인 전직지원 같은 대안 제도를 활용해야 합니다.</p>',
     sections: [
       {
         title: '군인의 고용보험 가입 여부 확인',
         content:
-          '<p><strong style="color:#1e3a5f">의무복무 병사는 고용보험 적용 대상이 아니지만, 직업군인(장교·부사관)은 2019년부터 고용보험에 가입할 수 있습니다.</strong></p>\n<p>실업급여 수급 가능 여부는 고용보험 가입 이력에 달려 있습니다.</p>\n<ol>\n<li><strong>의무복무 병사</strong> — 고용보험 적용 대상이 아닙니다. 전역 후 실업급여를 받을 수 없으며, 대안 제도를 활용해야 합니다.</li>\n<li><strong>직업군인(장교·부사관)</strong> — 2019년 1월부터 임기제 부사관 등은 고용보험에 가입할 수 있습니다. 가입 이력이 있고 피보험기간 180일을 충족하면 실업급여 수급이 가능합니다.</li>\n<li><strong>군무원</strong> — 공무원이지만 고용보험 가입 대상인 경우가 있습니다. 개인별로 가입 여부를 확인해야 합니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 고용보험 가입 여부를 고용보험 홈페이지(www.ei.go.kr)에서 먼저 확인하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">군인은 국가공무원법상 특정직 공무원으로 고용보험법 제10조 제1항 제3호에 따라 고용보험 적용이 제외되므로, 군 복무 기간은 피보험기간으로 잡히지 않는 것이 원칙입니다.</strong></p>\n<p>실업급여 수급 가능 여부는 결국 군 복무 밖에서 쌓은 고용보험 가입 이력에 달려 있습니다.</p>\n<ol>\n<li><strong>의무복무 병사</strong> — 고용보험 적용 대상이 아닙니다. 복무 기간만으로는 수급자격이 생기지 않으며, 대안 제도를 활용해야 합니다.</li>\n<li><strong>직업군인(장교·부사관)</strong> — 공무원으로서 고용보험 적용 제외 대상입니다. 다만 입대·임관 전 민간 직장에서 가입한 이력이 있다면 그 이력이 살아 있는지 확인해볼 필요가 있습니다.</li>\n<li><strong>군무원</strong> — 일반 군무원은 적용 제외이지만, 별정직·임기제 공무원은 고용보험법 제10조 제1항 제3호 단서에 따라 본인 의사로 실업급여에 가입할 수 있으므로 임기제 군무원은 임의가입 이력이 있는지 확인하세요.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 고용보험 가입 이력(피보험자격 취득·상실)을 고용24(www.work24.go.kr)에서 먼저 조회하세요.</blockquote>',
       },
       {
         title: '전역 군인이 활용할 수 있는 대안 제도',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험 미가입 전역 군인도 국가보훈처와 고용노동부의 지원 제도를 활용할 수 있습니다.</strong></p>\n<ul>\n<li><strong>국민취업지원제도</strong> — 실업급여 수급자격이 없는 구직자도 신청 가능합니다. 구직촉진수당(월 50만원, 최대 6개월)과 취업지원서비스를 제공합니다.</li>\n<li><strong>제대군인 전직지원</strong> — 국가보훈처의 제대군인지원센터에서 직업상담, 취업교육, 일자리 알선 등을 무료로 제공합니다. 장기복무 전역자는 전직수당도 받을 수 있습니다.</li>\n<li><strong>내일배움카드</strong> — 전역 군인도 내일배움카드를 발급받아 직업훈련을 받으면서 훈련수당을 지급받을 수 있습니다. 최대 500만원 한도의 훈련비를 지원합니다.</li>\n<li><strong>군인공제회 전역지원금</strong> — 군 복무 중 불입한 공제금을 전역 시 일시금으로 수령할 수 있습니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>전역 후 실업급여·지원금 수급 가능 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">복무 유형과 전역 시기를 입력하면 받을 수 있는 지원 제도를 무료로 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용보험 미가입 전역 군인도 국가보훈부와 고용노동부의 지원 제도를 활용할 수 있습니다.</strong></p>\n<ul>\n<li><strong>국민취업지원제도</strong> — 실업급여 수급자격이 없는 구직자도 신청 가능합니다. 요건을 충족하면 구직촉진수당(월 50만원, 최대 6개월)과 취업지원서비스를 제공합니다.</li>\n<li><strong>제대군인 전직지원</strong> — 국가보훈부 제대군인지원센터에서 직업상담, 취업교육, 일자리 알선 등을 무료로 제공합니다. 5년 이상 복무한 군인연금 비대상 중·장기복무 제대군인은 전역 후 6개월 이내 신청 시 전직지원금(제대군인지원에 관한 법률 제18조의2)이 최장 6개월 지급될 수 있습니다.</li>\n<li><strong>내일배움카드</strong> — 전역 군인도 내일배움카드를 발급받아 직업훈련을 받으면서 훈련장려금을 지급받을 수 있습니다. 5년간 기본 300만원, 요건 충족 시 최대 500만원 한도의 훈련비를 지원합니다.</li>\n<li><strong>군인공제회 전역지원금</strong> — 군 복무 중 불입한 공제금을 전역 시 일시금으로 수령할 수 있습니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>전역 후 실업급여·지원금 수급 가능 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">복무 유형과 전역 시기를 입력하면 받을 수 있는 지원 제도를 무료로 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '전역 전 준비해야 할 사항',
         content:
-          '<p><strong style="color:#1e3a5f">전역 후 빈틈 없이 지원을 받으려면 전역 전에 미리 준비해야 합니다.</strong></p>\n<ol>\n<li><strong>고용보험 가입 여부 확인</strong> — 고용보험 홈페이지(www.ei.go.kr)에서 본인의 피보험자격 취득 이력을 확인하세요. 입대 전 직장에서 가입한 이력이 있을 수도 있습니다.</li>\n<li><strong>제대군인지원센터 사전 등록</strong> — 전역 3~6개월 전에 국가보훈처 제대군인지원센터에 사전 등록하면 전역 직후 바로 지원을 받을 수 있습니다.</li>\n<li><strong>내일배움카드 발급</strong> — 전역 후 바로 직업훈련을 시작할 수 있도록 전역 전에 내일배움카드 발급 절차를 알아두세요.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 입대 전 직장의 고용보험 가입 이력이 있다면 피보험기간을 합산할 수 있습니다. 가능한 한 확인하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">전역 후 빈틈 없이 지원을 받으려면 전역 전에 미리 준비해야 합니다.</strong></p>\n<ol>\n<li><strong>고용보험 가입 여부 확인</strong> — 고용24(www.work24.go.kr)에서 본인의 피보험자격 취득 이력을 확인하세요. 입대 전 직장에서 가입한 이력이 있을 수도 있습니다.</li>\n<li><strong>제대군인지원센터 사전 등록</strong> — 전역 3~6개월 전에 국가보훈부 제대군인지원센터에 사전 등록하면 전역 직후 바로 지원을 받을 수 있습니다.</li>\n<li><strong>내일배움카드 발급</strong> — 전역 후 바로 직업훈련을 시작할 수 있도록 전역 전에 내일배움카드 발급 절차를 알아두세요.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 입대 전 직장의 고용보험 가입 이력이 있다면 피보험기간 합산 여부(고용보험법 제50조)와 수급기간 연기 사유 해당 여부를 고용센터에 확인하세요.</blockquote>',
       },
     ],
     cases: [
@@ -563,7 +571,7 @@ export const spokesBatch32Unemployment: SpokePage[] = [
       {
         question: '입대 전 직장에서 고용보험에 6개월 가입했는데, 전역 후 이 기간을 활용할 수 있나요?',
         answer:
-          '<p>원칙적으로 이직일(입대 전 퇴사일)로부터 12개월 이내에 실업급여를 신청해야 합니다. 병역 의무로 인한 기간은 수급기간 연장 사유에 해당하므로, 전역 후 고용센터에 확인하세요.</p>',
+          '<p>구직급여 수급기간은 이직일(입대 전 퇴사일) 다음 날부터 12개월입니다(고용보험법 제48조). 병역법에 따른 의무복무 기간은 수급기간 연기 사유에 해당해 최대 4년까지 연장될 수 있으므로, 전역 후 고용센터에 가입 이력과 함께 확인하세요.</p>',
       },
       {
         question: '의무복무 병사도 전역 후 국민취업지원제도를 바로 신청할 수 있나요?',
@@ -573,24 +581,31 @@ export const spokesBatch32Unemployment: SpokePage[] = [
       {
         question: '중도 전역(의원면직)인데 실업급여를 받을 수 있나요?',
         answer:
-          '<p>고용보험에 가입되어 있었다면, 의원면직이 자발적 퇴직에 해당하여 실업급여가 제한될 수 있습니다. 다만 건강 악화, 부대 내 괴롭힘 등 정당한 사유가 있었다면 비자발적 이직으로 인정받을 수 있습니다.</p>',
+          '<p>군인 신분의 중도 전역 자체는 고용보험 적용 제외라 실업급여와 직접 연결되지 않습니다. 임기제 군무원 등으로 고용보험에 임의가입되어 있었다면, 의원면직은 자발적 이직으로 보아 수급이 제한될 수 있고, 건강 악화·괴롭힘 등 고용보험법 시행규칙 별표2의 정당한 사유가 있었다면 수급자격이 인정될 여지가 있습니다.</p>',
       },
       {
-        question: '장기복무 전역자 전직수당은 얼마인가요?',
+        question: '장기복무 전역자 전직지원금은 얼마인가요?',
         answer:
-          '<p>장기복무(10년 이상) 전역자에게는 군인사법에 따라 전직수당이 지급됩니다. 금액은 복무기간과 계급에 따라 다르며, 국가보훈처 제대군인지원센터에서 정확한 금액을 확인할 수 있습니다.</p>',
+          '<p>제대군인지원에 관한 법률 제18조의2에 따른 전직지원금은 5년 이상 복무한 군인연금 비대상 중·장기복무 제대군인이 전역 후 6개월 이내에 신청하면 최장 6개월간 지급될 수 있습니다. 월 지급액은 복무 기간(중기·장기)에 따라 다르고 연도별로 바뀌므로 국가보훈부 제대군인지원센터에서 현재 금액을 확인하세요.</p>',
       },
     ],
     cta: { text: '전역 군인 실업급여·지원금 자격 AI로 확인하기', link: '/chat?domain=unemployment' },
     internalLinks: [
+      { label: '실업급여 가이드', href: '/guide/unemployment' },
       { label: '실업급여 수급 요건 총정리', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '고용보험 미가입 대응', href: '/guide/unemployment/unemployment-employer-no-insurance' },
       { label: '직업훈련 수당 안내', href: '/guide/unemployment/unemployment-training-allowance' },
       { label: '자발적 퇴사 실업급여', href: '/guide/unemployment/unemployment-voluntary-quit-benefits' },
       { label: '실업급여 거부 시 불복 방법', href: '/guide/unemployment/unemployment-appeal-rejection' },
       { label: '실업급여 종합 가이드', href: '/guide/unemployment/unemployment-benefit-guide' },
-      { label: '징계해고를 당했는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-disciplinary-fired-benefit' },
     ],
+    sources: [
+      { label: '고용보험법 제10조 적용 제외 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제10조' },
+      { label: '고용보험법 제48조 수급기간 및 수급일수 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제48조' },
+      { label: '국가보훈부 제대군인지원센터', url: 'https://www.vnet.go.kr/' },
+      { label: '고용24 (고용보험 가입이력 조회·국민취업지원제도)', url: 'https://www.work24.go.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ── 8. 5인 미만 사업장 폐업 일용직 실업급여 ──

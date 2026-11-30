@@ -520,17 +520,17 @@ export const stalkingPages: SpokePage[] = [
       {
         title: '2단계: 112에 신고하고 긴급응급조치를 받으세요',
         content:
-          '<p><strong style="color:#1e3a5f">경찰은 현장에서 즉시 긴급응급조치를 취할 수 있습니다</strong></p>\n<p>스토킹처벌법 제4조에 따라 경찰관은 스토킹 행위 신고를 받으면 현장에서 <strong>긴급응급조치</strong>를 할 수 있습니다. 긴급응급조치에는 ① 스토킹 행위의 <strong>중단 통보</strong> ② 피해자로부터 <strong>100미터 이내 접근 금지</strong> ③ <strong>전기통신(전화·문자·SNS) 접근 금지</strong>가 포함됩니다.</p>\n<p>112에 전화할 때는 <strong>"스토킹처벌법에 따른 스토킹 피해 신고"</strong>라고 명확히 말하세요. 단순 "미행" 신고와는 경찰의 대응 수준이 다릅니다. 신고 접수번호를 가능한 한 메모해두세요.</p>\n<p>경찰이 현장에 도착하면 준비한 증거를 보여주고, <strong>피해 경위서</strong>를 작성합니다. 이때 "얼마 전부터, 몇 회, 어떤 방식"이라는 구체적 진술이 중요합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">신고 요령: "스토킹처벌법 위반" 명시 → 증거 제시 → 긴급응급조치 요청 → 접수번호 메모</blockquote>',
+          '<p><strong style="color:#1e3a5f">경찰은 현장에서 응급조치를 하고, 필요하면 즉시 긴급응급조치를 취할 수 있습니다</strong></p>\n<p>스토킹처벌법 제3조에 따라 신고를 받은 경찰관은 현장에서 <strong>응급조치</strong>(행위 제지·중단 통보·처벌 경고, 행위자와 피해자 분리 및 수사, 긴급응급조치·잠정조치 요청 절차 안내, 상담소·보호시설 인도)를 합니다. 스토킹 행위가 반복될 우려가 있고 긴급한 경우에는 제4조에 따라 <strong>긴급응급조치</strong>로 ① 피해자나 그 주거·직장·학교로부터 <strong>100미터 이내 접근 금지</strong> ② <strong>전기통신(전화·문자·SNS) 접근 금지</strong>를 할 수 있습니다. 긴급응급조치 기간은 1개월을 넘을 수 없고(제5조), 이를 위반하면 1년 이하 징역 또는 1천만 원 이하 벌금 대상이 됩니다(제20조).</p>\n<p>112에 전화할 때는 <strong>"스토킹처벌법에 따른 스토킹 피해 신고"</strong>라고 명확히 말하세요. 단순 "미행" 신고와는 경찰의 대응 수준이 다릅니다. 신고 접수번호를 가능한 한 메모해두세요.</p>\n<p>경찰이 현장에 도착하면 준비한 증거를 보여주고, <strong>피해 경위서</strong>를 작성합니다. 이때 "얼마 전부터, 몇 회, 어떤 방식"이라는 구체적 진술이 중요합니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 내 상황에서 신고·잠정조치 신청 순서와 준비할 증거를 정리해드립니다.</p>\n<a href="/chat?domain=stalking" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">신고 요령: "스토킹처벌법 위반" 명시 → 증거 제시 → 긴급응급조치 요청 → 접수번호 메모</blockquote>',
       },
       {
         title: '3단계: 잠정조치(접근금지)를 신청하세요',
         content:
-          '<p><strong style="color:#1e3a5f">잠정조치는 법원의 결정으로 최대 6개월간 접근을 금지합니다</strong></p>\n<p>긴급응급조치는 일시적 효력만 있으므로, <strong>잠정조치를 신청</strong>하여 법적 보호를 강화해야 합니다. 스토킹처벌법 제9조에 따라 검사는 직권 또는 피해자의 요청에 의해 법원에 잠정조치를 신청합니다.</p>\n<p>잠정조치의 내용은 ① 피해자에 대한 <strong>접근 금지</strong> ② <strong>전기통신 접근 금지</strong> ③ 피해자 주거·학교·직장 등 <strong>특정 장소 100미터 이내 접근 금지</strong> ④ 국가경찰관서 유치장 또는 구치소 <strong>유치</strong>입니다.</p>\n<p>잠정조치 기간은 <strong>최대 2개월</strong>이며, 필요시 2개월 단위로 연장하여 총 <strong>6개월</strong>까지 가능합니다. 잠정조치를 위반하면 <strong>2년 이하의 징역 또는 2천만 원 이하의 벌금</strong>에 처해집니다(제18조 제2항).</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">잠정조치: 법원 결정 → 접근금지·통신금지 → 최대 6개월 → 위반 시 2년 이하 징역</blockquote>',
+          '<p><strong style="color:#1e3a5f">잠정조치는 법원의 결정으로 최장 9개월까지 접근을 금지할 수 있습니다</strong></p>\n<p>긴급응급조치는 1개월 이내의 일시적 효력만 있으므로, <strong>잠정조치를 신청</strong>하여 법적 보호를 강화해야 합니다. 스토킹처벌법 제8조·제9조에 따라 검사가 직권 또는 사법경찰관의 신청으로 법원에 잠정조치를 청구하며, 피해자는 사법경찰관이나 검사에게 잠정조치 청구를 신청해달라고 요청할 수 있습니다.</p>\n<p>잠정조치의 내용은 ① 피해자에 대한 스토킹범죄 중단 <strong>서면 경고</strong> ② 피해자나 그 주거·직장·학교 등 <strong>100미터 이내 접근 금지</strong> ③ <strong>전기통신 접근 금지</strong> ③의2 <strong>위치추적 전자장치 부착</strong>(2023년 개정으로 신설) ④ 국가경찰관서 유치장 또는 구치소 <strong>유치</strong>(1개월 이내)입니다.</p>\n<p>접근금지·전자장치 부착 잠정조치 기간은 <strong>3개월 이내</strong>이며, 필요시 두 차례 연장하여 총 <strong>9개월</strong>까지 가능합니다(2023년 7월 개정으로 기존 최장 6개월에서 연장). 접근금지·전기통신 접근금지 잠정조치를 위반하면 <strong>2년 이하의 징역 또는 2천만 원 이하의 벌금</strong>에 처해질 수 있습니다(제20조).</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">잠정조치: 법원 결정 → 접근금지·통신금지·전자장치 → 3개월 + 2회 연장(최장 9개월) → 위반 시 2년 이하 징역</blockquote>',
       },
       {
         title: '4단계: 형사 고소를 진행하고 피해자 보호를 요청하세요',
         content:
-          '<p><strong style="color:#1e3a5f">고소장 제출로 가해자를 처벌하고 피해자 보호제도를 활용하세요</strong></p>\n<p>스토킹처벌법 제3조에 따라 <strong>스토킹 범죄</strong>는 3년 이하의 징역 또는 3천만 원 이하의 벌금에 처해집니다. 흉기를 사용하거나 2인 이상이 공동으로 한 경우에는 <strong>5년 이하의 징역 또는 5천만 원 이하의 벌금</strong>으로 가중 처벌 대상으로 검토될 수 있습니다.</p>\n<p>고소장에는 ① 가해자 인적사항 ② 피해 일시·장소·방법 ③ 증거 목록 ④ 처벌 의사를 기재합니다. 경찰서 민원실에 직접 제출하거나 우편으로 발송할 수 있습니다.</p>\n<p>범죄피해자보호법에 따라 <strong>신변보호</strong>(자택 주변 순찰 강화), <strong>주거지원</strong>(피해자 보호시설 연계), <strong>법률지원</strong>(국선 변호사 선임)도 요청하세요. 스토킹 피해자는 <strong>범죄피해자 지원센터(1577-1295)</strong>에서 무료 상담과 지원을 받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">최종 보호: 형사 고소 + 신변보호 + 주거지원 + 법률지원(범죄피해자 지원센터 1577-1295)</blockquote>',
+          '<p><strong style="color:#1e3a5f">고소장 제출로 가해자를 처벌하고 피해자 보호제도를 활용하세요</strong></p>\n<p>스토킹처벌법 제3조에 따라 <strong>스토킹 범죄</strong>는 3년 이하의 징역 또는 3천만 원 이하의 벌금에 처해집니다. 흉기를 사용하거나 2인 이상이 공동으로 한 경우에는 <strong>5년 이하의 징역 또는 5천만 원 이하의 벌금</strong>으로 가중 처벌 대상으로 검토될 수 있습니다.</p>\n<p>고소장에는 ① 가해자 인적사항 ② 피해 일시·장소·방법 ③ 증거 목록 ④ 처벌 의사를 기재합니다. 경찰서 민원실에 직접 제출하거나 우편으로 발송할 수 있습니다.</p>\n<p>경찰에 <strong>신변보호</strong>(자택 주변 순찰 강화·스마트워치)와 <strong>주거지원</strong>(피해자 보호시설 연계)을 요청하고, 스토킹처벌법 제17조의4에 따른 <strong>피해자 국선변호사</strong> 선정도 요청할 수 있습니다. 스토킹 피해자는 <strong>범죄피해자 지원센터(1577-1295)</strong>와 <strong>여성긴급전화 1366</strong>에서 무료 상담과 지원을 받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">최종 보호: 형사 고소 + 신변보호 + 주거지원 + 법률지원(범죄피해자 지원센터 1577-1295)</blockquote>',
       },
     ],
     cases: [
@@ -558,17 +558,17 @@ export const stalkingPages: SpokePage[] = [
       {
         question: '긴급응급조치와 잠정조치의 차이가 뭔가요?',
         answer:
-          '긴급응급조치는 <strong>경찰이 현장에서 즉시</strong> 취하는 조치이고, 잠정조치는 <strong>법원이 결정</strong>하는 조치입니다. 잠정조치가 법적 구속력이 더 강하고 기간도 길어(최대 6개월) 보호 효과가 큽니다.',
+          '긴급응급조치는 <strong>경찰이 현장에서 즉시</strong> 취하는 조치(1개월 이내)이고, 잠정조치는 <strong>법원이 결정</strong>하는 조치입니다. 잠정조치가 법적 구속력이 더 강하고 기간도 길어(3개월, 연장 시 최장 9개월) 보호 효과가 큽니다.',
       },
       {
         question: '접근금지 잠정조치 신청은 피해자가 직접 하나요?',
         answer:
-          '잠정조치는 <strong>검사가 법원에 신청</strong>합니다. 피해자는 담당 수사관이나 검사에게 잠정조치 신청을 요청할 수 있습니다. 요청서를 서면으로 제출하면 더 확실합니다.',
+          '잠정조치는 <strong>검사가 법원에 청구</strong>합니다. 피해자는 담당 수사관이나 검사에게 잠정조치 청구를 신청해달라고 요청할 수 있습니다(스토킹처벌법 제8조). 요청서를 서면으로 제출하면 더 확실합니다.',
       },
       {
         question: '가해자가 잠정조치를 위반하면 어떻게 되나요?',
         answer:
-          '잠정조치를 위반하면 <strong>2년 이하의 징역 또는 2천만 원 이하의 벌금</strong>에 처해집니다(스토킹처벌법 제18조 제2항). 위반 사실을 발견하면 즉시 112에 신고하세요.',
+          '접근금지·전기통신 접근금지 잠정조치를 위반하면 <strong>2년 이하의 징역 또는 2천만 원 이하의 벌금</strong>에 처해질 수 있습니다(스토킹처벌법 제20조). 위반 사실을 발견하면 즉시 112에 신고하세요.',
       },
       {
         question: '스토킹 신고 후 가해자가 보복할까 두렵습니다.',
@@ -588,7 +588,7 @@ export const stalkingPages: SpokePage[] = [
       {
         question: '스토킹 신고 시 꼭 변호사를 선임해야 하나요?',
         answer:
-          '의무는 아니지만, <strong>국선 변호사</strong> 선임을 요청할 수 있습니다. 스토킹 피해자는 형사 절차에서 무료 법률 지원을 받을 수 있으니 범죄피해자 지원센터에 문의하세요.',
+          '의무는 아니지만, 스토킹처벌법 제17조의4에 따라 <strong>피해자 국선변호사</strong> 선정을 요청할 수 있습니다. 수사기관이나 범죄피해자 지원센터(1577-1295)에 문의하세요.',
       },
     ],
     cta: {
@@ -600,8 +600,15 @@ export const stalkingPages: SpokePage[] = [
       { label: '스토킹 피해를 받고 있을 때 즉시 대응법', href: '/guide/stalking/stalking-immediate-response' },
       { label: '전 연인 연락이 스토킹인지 판단 기준', href: '/guide/stalking/ex-partner-contact-stalking-criteria' },
       { label: '스토킹 증거 수집 가이드', href: '/guide/stalking/stalking-evidence-collection-faq' },
+      { label: '스토킹 처벌 수위·접근금지 명령 총정리', href: '/guide/stalking/stalking-penalty-restraining-order' },
       { label: '스토킹 진단', href: '/diagnosis/stalking' },
     ],
+    sources: [
+      { label: '스토킹범죄의 처벌 등에 관한 법률 제4조 긴급응급조치 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제4조' },
+      { label: '스토킹범죄의 처벌 등에 관한 법률 제9조 잠정조치 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제9조' },
+      { label: '스토킹범죄의 처벌 등에 관한 법률 제20조 벌칙 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제20조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'stalking',

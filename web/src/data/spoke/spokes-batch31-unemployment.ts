@@ -136,31 +136,31 @@ export const spokesBatch31Unemployment: SpokePage[] = [
         '직장 번아웃이나 우울증으로 퇴사를 고민 중이라면, 건강 사유 정당한 이직 인정 요건과 진단서 확보법을 지금 확인하세요.',
     },
     intro:
-      '<p>매일 야근에 시달리다 어느 날부터 출근이 두려워졌습니다. 병원에서 우울증 진단을 받았지만, 회사에 말하면 불이익이 올까 참고 버텼습니다. 더 이상 버틸 수 없어 퇴사를 결심했는데, 건강 문제로 그만두면 자진퇴사라 실업급여를 못 받는다는 걱정이 앞섭니다. 고용보험법 시행규칙 별표2에 따르면 질병·부상으로 업무 수행이 곤란한 경우 정당한 이직 사유에 해당하며, 정신건강 사유도 포함됩니다.</p>',
+      '<p>매일 야근에 시달리다 어느 날부터 출근이 두려워졌습니다. 병원에서 우울증 진단을 받았지만, 회사에 말하면 불이익이 올까 참고 버텼습니다. 더 이상 버틸 수 없어 퇴사를 결심했는데, 건강 문제로 그만두면 자진퇴사라 실업급여를 못 받는다는 걱정이 앞섭니다. 고용보험법 시행규칙 별표 2 제9호에 따르면 질병·부상으로 업무 수행이 곤란하고 회사 사정상 업무 전환이나 휴직이 허용되지 않아 이직한 경우 정당한 이직 사유로 볼 수 있으며, 정신건강 사유도 포함될 수 있습니다.</p>',
     sections: [
       {
         title: '정신건강 사유가 정당한 이직으로 인정되는 조건',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험법 시행규칙 별표2 제1호 (나)목에 따라 본인의 질병·부상으로 업무를 수행하기 어려운 경우는 정당한 이직 사유입니다.</strong></p>\n<p>우울증, 번아웃 증후군, 불안장애, 공황장애 등 정신건강 질환도 신체 질병과 동일하게 정당한 이직 사유로 인정될 수 있습니다. 다만 의료기관의 진단이 필수적이며, 업무와 질병의 연관성을 소명해야 합니다.</p>\n<ol>\n<li><strong>의사 진단서 필수</strong> — 정신건강의학과에서 발급받은 진단서가 있어야 합니다. "업무 수행이 곤란하다"는 의사 소견이 핵심입니다.</li>\n<li><strong>치료 기간 중 업무 어려움</strong> — 치료를 받았으나 업무 수행이 여전히 곤란하다는 점을 보여야 합니다. 통원 기록, 처방전 등이 증거가 됩니다.</li>\n<li><strong>사업주에게 배치전환 요청</strong> — 퇴사 전 사업주에게 업무 경감이나 부서이동을 요청했으나 거부당한 기록이 있으면 유리합니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 우울증·번아웃도 의사 진단서가 있으면 정당한 이직 사유로 실업급여 수급이 가능합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용보험법 시행규칙 별표 2 제9호에 따라 질병·부상 등으로 주어진 업무를 수행하기 곤란하고, 기업 사정상 업무 전환이나 휴직이 허용되지 않아 이직한 것이 의사 소견서 등으로 객관적으로 인정되면 정당한 이직 사유입니다.</strong></p>\n<p>우울증, 번아웃 증후군, 불안장애, 공황장애 등 정신건강 질환도 신체 질병과 동일하게 정당한 이직 사유로 인정될 수 있습니다. 다만 의료기관의 진단이 필수적이며, 업무 수행이 곤란했다는 점과 회사에서 전환·휴직이 어려웠다는 점을 함께 소명해야 합니다.</p>\n<ol>\n<li><strong>의사 진단서·소견서 필수</strong> — 정신건강의학과에서 발급받은 진단서가 있어야 합니다. "업무 수행이 곤란하다"는 의사 소견이 핵심입니다.</li>\n<li><strong>치료 기간 중 업무 어려움</strong> — 치료를 받았으나 업무 수행이 여전히 곤란하다는 점을 보여야 합니다. 통원 기록, 처방전 등이 증거가 됩니다.</li>\n<li><strong>사업주에게 업무 전환·휴직 요청</strong> — 별표 2 제9호는 "업무종류의 전환이나 휴직이 허용되지 않아" 이직했을 것을 요건으로 하므로, 퇴사 전 사업주에게 업무 경감·부서이동·휴직을 요청했으나 거부당한 기록이 사실상 필수입니다. 고용센터는 사업주 의견도 함께 확인합니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 우울증·번아웃도 진단서 + 전환·휴직 불허 기록이 있으면 정당한 이직 사유로 인정될 수 있습니다.</blockquote>',
       },
       {
         title: '퇴사 전 반드시 준비할 체크리스트',
         content:
-          '<p><strong style="color:#1e3a5f">퇴사 전에 의료기록과 근무환경 증거를 확보해야 고용센터에서 인정받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>☑ 정신건강의학과 진단서</strong> — "우울증(또는 적응장애 등)으로 인해 업무 수행이 곤란하다"는 소견이 포함된 진단서를 발급받으세요.</li>\n<li><strong>☑ 통원 치료 기록</strong> — 최소 2~3개월간 정기적으로 치료받은 기록이 있으면 질병의 지속성을 입증할 수 있습니다.</li>\n<li><strong>☑ 근무 환경 기록</strong> — 야근 시간, 업무량, 직장 내 갈등 등 정신건강 악화 원인을 보여주는 자료를 정리하세요.</li>\n<li><strong>☑ 업무 경감 요청 기록</strong> — 사업주에게 부서이동이나 업무 경감을 요청한 이메일, 문자 등을 보관하세요.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>번아웃·우울증 퇴사 후 실업급여 수급 가능성, AI가 분석합니다</strong></p>\n<p style="margin:0;font-size:0.95em">진단 내용과 근무 상황을 입력하면 정당한 이직 인정 가능성을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">퇴사 전에 의료기록과 근무환경 증거를 확보해야 고용센터에서 인정받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>☑ 정신건강의학과 진단서</strong> — "우울증(또는 적응장애 등)으로 인해 업무 수행이 곤란하다"는 소견이 포함된 진단서를 발급받으세요.</li>\n<li><strong>☑ 통원 치료 기록</strong> — 최소 2~3개월간 정기적으로 치료받은 기록이 있으면 질병의 지속성을 입증할 수 있습니다.</li>\n<li><strong>☑ 근무 환경 기록</strong> — 야근 시간, 업무량, 직장 내 갈등 등 정신건강 악화 원인을 보여주는 자료를 정리하세요.</li>\n<li><strong>☑ 업무 전환·휴직 요청 기록</strong> — 사업주에게 부서이동·업무 경감·휴직을 요청한 이메일, 문자와 회사의 답변(거부·불허)을 보관하세요. 제9호 요건 입증의 핵심 자료입니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>번아웃·우울증 퇴사 후 실업급여 수급 가능성, AI가 분석합니다</strong></p>\n<p style="margin:0;font-size:0.95em">진단 내용과 근무 상황을 입력하면 정당한 이직 인정 가능성을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '산업재해 인정과 병행 가능 여부',
         content:
-          '<p><strong style="color:#1e3a5f">업무상 스트레스로 인한 정신질환은 산업재해로도 인정받을 수 있습니다.</strong></p>\n<p>근로복지공단에 업무상 질병 인정을 신청하면, 실업급여와 별도로 산재보험 급여(요양급여, 휴업급여 등)를 받을 수 있습니다. 다만 산재 인정 절차는 별도이며, 실업급여와 동시에 받을 수는 없습니다.</p>\n<ul>\n<li><strong>산재 신청 가능 사유</strong> — 과도한 업무량, 직장 내 괴롭힘, 장시간 근로 등이 원인인 정신질환은 산재 대상입니다.</li>\n<li><strong>실업급여와의 관계</strong> — 산재 치료 중에는 실업급여를 받을 수 없지만, 치료 종료 후 구직활동이 가능해지면 실업급여를 신청할 수 있습니다.</li>\n<li><strong>전략적 선택</strong> — 산재 인정이 되면 치료비와 휴업급여를 받으므로, 먼저 산재 신청을 검토한 뒤 실업급여를 결정하는 것이 유리할 수 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 업무가 원인인 정신질환이라면 산재와 실업급여 중 유리한 경로를 먼저 검토하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">업무상 스트레스로 인한 정신질환은 산업재해 인정 신청도 검토해볼 수 있습니다.</strong></p>\n<p>근로복지공단에 업무상 질병 인정을 신청하면, 실업급여와 별도로 산재보험 급여(요양급여, 휴업급여 등)를 받을 수 있습니다. 다만 산재 인정 절차는 별도이며, 실업급여와 동시에 받을 수는 없습니다.</p>\n<ul>\n<li><strong>산재 신청 가능 사유</strong> — 과도한 업무량, 직장 내 괴롭힘, 장시간 근로 등이 원인인 정신질환은 업무상 질병으로 인정될 수 있습니다.</li>\n<li><strong>실업급여와의 관계</strong> — 산재 치료 중에는 실업급여를 받을 수 없지만, 치료 종료 후 구직활동이 가능해지면 실업급여를 신청할 수 있습니다.</li>\n<li><strong>전략적 선택</strong> — 산재 인정이 되면 치료비와 휴업급여를 받으므로, 먼저 산재 신청을 검토한 뒤 실업급여를 결정하는 것이 유리할 수 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 업무가 원인인 정신질환이라면 산재와 실업급여 중 유리한 경로를 먼저 검토하세요.</blockquote>',
       },
     ],
     cases: [
       {
-        title: '판례 — 징계해고 후 부당해고 구제와 구직급여 회수 사안',
+        title: '재결례 — 업무 스트레스로 정신질환이 재발해 퇴사한 경우 수급자격 인정',
         summary:
-          '대구지법 2014구합1590 사건(대구지방법원, 2014.12.24 선고)에서 법원은 징계해고 후 부당해고 구제신청을 통해 원직복직이 이루어진 경우, 해고 시점으로 소급하여 고용관계가 계속된 것으로 보아 기지급 구직급여를 회수할 수 있다고 판시했습니다.',
+          '고용보험심사위원회 2020재결 제241호 사건(2021.02.03 재결)에서 심사위원회는 근무 중 극도의 업무 스트레스로 정신질환이 재발해 근무가 어려웠고, 근무지를 변경한 뒤에도 민원 응대 등에 어려움을 호소했으나 참여 사업 지침상 병가가 제공되지 않아 퇴사에 이른 사안에서, 정신질환과 업무 특성상 업무수행이 곤란했다고 보아 수급자격 불인정 처분을 취소했습니다.',
         takeaway:
-          '건강 사유로 퇴사한 후 실업급여를 받는 동안 원직복직 등으로 고용관계가 소급 회복되면 구직급여를 반환해야 합니다. 퇴사 결정 시 복직 가능성도 함께 고려하세요.',
+          '정신건강 사유 퇴사도 치료 기록과 함께 회사에서 업무 전환·휴직이 어려웠다는 사정이 확인되면 수급자격이 인정될 수 있습니다. 거절 처분을 받았더라도 90일 이내 심사청구·재심사청구로 다툴 수 있습니다.',
       },
     ],
     faq: [
@@ -182,7 +182,7 @@ export const spokesBatch31Unemployment: SpokePage[] = [
       {
         question: '우울증으로 구직활동이 어려운데 실업인정을 받을 수 있나요?',
         answer:
-          '<p>질병으로 구직활동이 곤란하면 상병급여(고용보험법 제63조)를 신청할 수 있습니다. 의사 소견서를 제출하면 구직활동 없이도 급여를 받을 수 있습니다.</p>',
+          '<p>수급자격 인정 후 실업신고를 한 뒤 질병·부상으로 7일 이상 취업할 수 없어 실업인정을 받지 못한 기간에는 상병급여(고용보험법 제63조)를 신청할 수 있습니다. 의사 소견서 등 증명서를 제출하면 구직급여 대신 상병급여가 지급될 수 있습니다.</p>',
       },
       {
         question: '퇴사 전 휴직을 먼저 하는 게 유리한가요?',
@@ -197,7 +197,14 @@ export const spokesBatch31Unemployment: SpokePage[] = [
       { label: '실업급여 거부 시 불복 방법', href: '/guide/unemployment/unemployment-appeal-rejection' },
       { label: '직업훈련 수당 안내', href: '/guide/unemployment/unemployment-training-allowance' },
       { label: '권고사직 실업급여', href: '/guide/unemployment/recommended-resignation-unemployment-benefit' },
+      { label: '실업급여 가이드', href: '/guide/unemployment' },
     ],
+    sources: [
+      { label: '고용보험법 시행규칙 제101조·별표 2 정당한 이직 사유 제9호 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법시행규칙/제101조' },
+      { label: '고용보험법 제63조 질병 등의 특례(상병급여) (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제63조' },
+      { label: '고용보험 공식 사이트 실업급여 안내', url: 'https://www.ei.go.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ── 3. 파견근로 계약종료 실업급여 ──

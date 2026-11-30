@@ -410,7 +410,7 @@ export const digitalSexCrimePages: SpokePage[] = [
     type: '상황형',
     meta: {
       title: '전 연인 영상 유포 협박 — 즉시 대응법 총정리 | 로앤가이드',
-      description: '전 연인이 사적 영상 유포를 협박한다면 대화 녹음·캡처 → 경찰 신고 → 삭제 지원 요청으로 대응하세요. 성폭력처벌법 제14조 제2항 기준 3년 이하 징역에 해당할 소지가 있습니다. 지금 확인하세요.',
+      description: '전 연인이 사적 영상 유포를 협박한다면 대화 녹음·캡처 → 경찰 신고 → 삭제 지원 요청 순으로 대응하세요. 성폭력처벌법 제14조의3은 촬영물 이용 협박에 1년 이상 징역을 규정합니다. 지금 확인하세요.',
     },
     intro: '이별 후 전 연인에게서 메시지가 왔습니다. "우리가 찍었던 영상, 뿌려버릴 수도 있어." 심장이 멈추는 기분입니다. 아직 유포되지 않았을 수도 있고, 이미 일부가 퍼졌을 수도 있습니다. 당장 전화를 해서 사정해야 할 것 같지만, 감정적으로 대응하면 상황이 더 나빠질 수 있습니다. 지금 가장 먼저 해야 할 것은 증거를 확보하고 법적 절차를 밟는 것입니다.',
     timelineSteps: ['협박 증거 확보', '경찰 신고·접근금지', '유포 차단·삭제 지원', '형사·민사 법적 조치'],
@@ -423,31 +423,31 @@ export const digitalSexCrimePages: SpokePage[] = [
       {
         title: '경찰에 즉시 신고하고 접근금지를 요청하세요',
         content:
-          '<p><strong style="color:#1e3a5f">영상 유포 협박은 성폭력처벌법 제14조 제2항과 형법 제283조에 해당합니다</strong></p>\n<p><strong>성폭력처벌법 제14조 제2항</strong>은 촬영 대상자의 의사에 반하여 촬영물을 유포하겠다고 <strong>협박</strong>하는 행위를 처벌합니다. 실제 유포 여부와 관계없이 협박 자체가 범죄입니다. 또한 <strong>형법 제283조(협박죄)</strong>도 함께 적용될 수 있으며, 2년 이하 징역 또는 500만원 이하 벌금에 처해집니다.</p>\n<p>경찰서에 직접 방문하거나 <strong>사이버수사대</strong>(경찰청 182)에 신고할 수 있습니다. 신고 시 확보한 증거를 제출하고, <strong>접근금지 임시조치</strong>(스토킹처벌법 제4조)를 요청하세요. 상대가 계속 연락하는 것 자체를 차단할 수 있는 법적 장치입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">신고: 사이버수사대(182) 또는 관할 경찰서 | 접근금지 임시조치 요청 | 증거 일체 제출</blockquote>',
+          '<p><strong style="color:#1e3a5f">영상 유포 협박은 성폭력처벌법 제14조의3(촬영물 등 이용 협박)과 형법 제283조 적용이 검토됩니다</strong></p>\n<p><strong>성폭력처벌법 제14조의3 제1항</strong>은 성적 욕망·수치심을 유발할 수 있는 촬영물·복제물을 이용해 사람을 <strong>협박</strong>한 경우 <strong>1년 이상의 유기징역</strong>에 처하도록 규정하며 벌금형이 없습니다. 실제 유포 여부와 관계없이 협박 행위 자체가 처벌 대상으로 규정되어 있고, 협박으로 금전·만남 등 의무 없는 일을 하게 했다면 같은 조 제2항(강요, 3년 이상 유기징역)이 검토됩니다. 촬영물의 존재가 입증되지 않는 경우에는 <strong>형법 제283조(협박죄)</strong>(3년 이하 징역, 500만원 이하 벌금, 구류 또는 과료)가 적용될 수 있습니다.</p>\n<p>경찰서에 직접 방문하거나 <strong>사이버수사대</strong>(경찰청 182)에 신고할 수 있습니다. 신고 시 확보한 증거를 제출하고, 반복 연락이 계속된다면 스토킹처벌법 제4조 <strong>긴급응급조치</strong>(100m 이내 접근금지·전기통신 접근금지)와 제9조 잠정조치 신청을 요청하세요. 상대가 계속 연락하는 것 자체를 차단할 수 있는 법적 장치입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">신고: 사이버수사대(182) 또는 관할 경찰서 | 긴급응급조치·잠정조치 요청 | 증거 일체 제출</blockquote>\n<p style="margin-top:12px;padding:10px 14px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-radius:8px;font-size:0.95em"><strong style="color:#d4a017">💬 신고 전 확보해야 할 증거와 신고·삭제 지원 순서 정리하기</strong> → <a href="/diagnosis/digital-sex-crime" style="color:#1e3a5f;font-weight:bold">지금 바로 확인하세요</a></p>',
       },
       {
         title: '디지털성범죄피해자지원센터를 통해 유포 차단과 삭제를 요청하세요',
         content:
-          '<p><strong style="color:#1e3a5f">이미 유포되었더라도 삭제와 차단이 가능합니다</strong></p>\n<p><strong>디지털성범죄피해자지원센터</strong>(02-735-8994)는 여성가족부 산하 기관으로, 불법 촬영물과 유포 영상의 <strong>삭제 지원</strong>을 무료로 제공합니다. 24시간 운영되며, 해외 사이트에 올라간 영상도 삭제 요청이 가능합니다.</p>\n<p>아직 유포되지 않았더라도 미리 지원센터에 연락하여 <strong>모니터링</strong>을 요청할 수 있습니다. 상대방이 특정 사이트에 영상을 업로드하면 즉시 감지하고 삭제 절차를 밟을 수 있습니다. 또한 <strong>방송통신심의위원회</strong>에 불법 촬영물 유통 차단을 신청하면 국내 사이트 접근이 차단됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">삭제 지원: 디지털성범죄피해자지원센터(02-735-8994) 24시간 | 방통심의위 유통 차단 신청</blockquote>',
+          '<p><strong style="color:#1e3a5f">이미 유포되었더라도 삭제와 차단이 가능합니다</strong></p>\n<p><strong>중앙디지털성범죄피해자지원센터</strong>(d4u.stop.or.kr, 국번 없이 1366)는 한국여성인권진흥원이 운영하는 기관으로, 불법 촬영물과 유포 영상의 <strong>삭제 지원</strong>을 무료로 제공합니다. 1366은 24시간 연결되며, 해외 사이트에 올라간 영상도 삭제 요청이 가능합니다.</p>\n<p>아직 유포되지 않았더라도 미리 지원센터에 연락하여 <strong>모니터링</strong>을 요청할 수 있습니다. 상대방이 특정 사이트에 영상을 업로드하면 즉시 감지하고 삭제 절차를 밟을 수 있습니다. 또한 <strong>방송통신심의위원회</strong>에 불법 촬영물 유통 차단을 신청하면 국내 사이트 접근이 차단됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">삭제 지원: 중앙디지털성범죄피해자지원센터(1366, d4u.stop.or.kr) | 방통심의위 유통 차단 신청</blockquote>',
       },
       {
         title: '형사 고소와 민사 손해배상을 동시에 진행하세요',
         content:
-          '<p><strong style="color:#1e3a5f">협박만으로도 형사 고소가 가능하고, 정신적 피해에 대한 배상도 청구할 수 있습니다</strong></p>\n<p>형사 고소는 <strong>성폭력처벌법 제14조 제2항</strong>(촬영물 유포 협박, 5년 이하 징역 또는 5,000만원 이하 벌금)과 <strong>형법 제283조</strong>(협박죄)로 진행합니다. 실제 유포가 이루어진 경우에는 <strong>성폭력처벌법 제14조 제1항</strong>(유포, 7년 이하 징역)이 추가 적용됩니다.</p>\n<p>민사적으로는 <strong>불법행위에 따른 손해배상 청구</strong>(민법 제750조)가 가능합니다. 정신적 고통에 대한 <strong>위자료</strong>와 치료비(심리상담·정신과 치료) 등을 청구할 수 있습니다. 관련 판례에서 영상 유포 협박으로 인한 위자료로 500만원~2,000만원이 인정된 경우가 있으므로, 변호사와 함께 구체적인 청구 금액을 산정하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사: 성폭력처벌법 제14조 제2항 + 협박죄 | 민사: 불법행위 손해배상(민법 제750조) + 위자료</blockquote>',
+          '<p><strong style="color:#1e3a5f">협박만으로도 형사 고소가 가능하고, 정신적 피해에 대한 배상도 청구할 수 있습니다</strong></p>\n<p>형사 고소는 <strong>성폭력처벌법 제14조의3 제1항</strong>(촬영물 등 이용 협박, 1년 이상 유기징역)을 중심으로 진행하고, 촬영물 존재 입증이 어려운 경우를 대비해 <strong>형법 제283조</strong>(협박죄)도 함께 기재합니다. 실제 유포가 이루어진 경우에는 <strong>성폭력처벌법 제14조 제2항</strong>(촬영물 반포 등)이 추가로 검토됩니다. 제14조의3은 반의사불벌죄가 아니므로 합의만으로 사건이 종결되지 않는 점도 알아두세요.</p>\n<p>민사적으로는 <strong>불법행위에 따른 손해배상 청구</strong>(민법 제750조)가 가능합니다. 정신적 고통에 대한 <strong>위자료</strong>와 치료비(심리상담·정신과 치료) 등을 청구할 수 있습니다. 관련 판례에서 영상 유포 협박으로 인한 위자료로 500만원~2,000만원이 인정된 경우가 있으므로, 변호사와 함께 구체적인 청구 금액을 산정하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사: 성폭력처벌법 제14조의3 + 협박죄 | 민사: 불법행위 손해배상(민법 제750조) + 위자료</blockquote>',
       },
     ],
     cases: [
       {
         title: '전 연인이 사적 영상 유포를 협박하여 징역형을 선고받은 사례',
         summary:
-          '관련 사례에서도 헤어진 후 전 연인에게 "영상을 지인들에게 뿌리겠다"고 반복 협박한 피고인에게 성폭력처벌법 제14조 제2항을 적용하여 징역 1년을 선고한 경우가 있습니다. 법원은 실제 유포 여부와 무관하게 협박 행위 자체의 위법성을 무겁게 판단했습니다.',
+          '관련 사례에서도 헤어진 후 전 연인에게 "영상을 지인들에게 뿌리겠다"고 반복 협박한 피고인에게 성폭력처벌법 제14조의3 제1항(촬영물 등 이용 협박)을 적용하여 징역형을 선고한 경우가 있습니다. 법원은 실제 유포 여부와 무관하게 협박 행위 자체의 위법성을 무겁게 판단했습니다.',
         takeaway:
           '비슷한 상황이라면 협박 메시지를 빠짐없이 저장하고, 즉시 경찰에 신고하여 형사 고소를 진행하세요.',
       },
       {
         title: '사적 영상 유포 후 피해자가 민·형사 병행으로 배상받은 사례',
         summary:
-          '관련 사례에서도 전 연인이 실제로 사적 영상을 SNS에 유포한 사건에서, 피해자가 형사 고소와 민사 손해배상 소송을 동시에 진행하여 형사 처벌(징역 2년)과 위자료 1,500만원을 인정받은 경우가 있습니다.',
+          '관련 사례에서도 전 연인이 실제로 사적 영상을 SNS에 유포한 사건에서, 피해자가 형사 고소와 민사 손해배상 소송을 동시에 진행하여 징역형 선고와 별도로 위자료 배상이 인정된 경우가 있습니다.',
         takeaway:
           '비슷한 상황이라면 형사 고소와 민사 소송을 병행하고, 디지털성범죄피해자지원센터를 통해 삭제 지원을 즉시 요청하세요.',
       },
@@ -455,7 +455,7 @@ export const digitalSexCrimePages: SpokePage[] = [
     faq: [
       {
         question: '아직 영상이 유포되지 않았는데도 경찰에 신고할 수 있나요?',
-        answer: '네, <strong>유포 협박 자체</strong>가 성폭력처벌법 제14조 제2항 위반입니다. 실제 유포 여부와 관계없이 협박 메시지 증거만으로 신고가 가능합니다.',
+        answer: '네, <strong>유포 협박 자체</strong>가 성폭력처벌법 제14조의3 제1항 위반으로 검토됩니다. 실제 유포 여부와 관계없이 협박 메시지 증거만으로 신고가 가능합니다.',
       },
       {
         question: '협박에 응해서 돈을 보내면 해결되나요?',
@@ -479,7 +479,7 @@ export const digitalSexCrimePages: SpokePage[] = [
       },
       {
         question: '전 연인이 아닌 제3자가 영상을 유포 협박하면 어떻게 하나요?',
-        answer: '동일하게 <strong>성폭력처벌법 제14조</strong>와 <strong>형법 제283조(협박죄)</strong>가 적용됩니다. 제3자가 금전을 요구하면 <strong>공갈죄</strong>(형법 제350조, 10년 이하 징역)도 추가됩니다.',
+        answer: '동일하게 <strong>성폭력처벌법 제14조의3</strong>과 <strong>형법 제283조(협박죄)</strong>가 검토됩니다. 제3자가 금전을 요구하면 <strong>공갈죄</strong>(형법 제350조, 10년 이하 징역 또는 2,000만원 이하 벌금)도 함께 검토될 수 있습니다.',
       },
       {
         question: '피해자인데 2차 피해가 걱정됩니다. 수사 과정에서 보호받을 수 있나요?',
@@ -491,11 +491,20 @@ export const digitalSexCrimePages: SpokePage[] = [
       link: '/diagnosis/digital-sex-crime',
     },
     internalLinks: [
-      { label: '홈', href: '/' },
+      { label: '디지털성범죄 가이드', href: '/guide/digital-sex-crime' },
       { label: '디지털성범죄 진단', href: '/diagnosis/digital-sex-crime' },
       { label: '불법촬영 증거 확보·신고', href: '/guide/digital-sex-crime/hidden-camera-evidence-report' },
       { label: '딥페이크 음란물 신고·삭제', href: '/guide/digital-sex-crime/deepfake-pornography-report-removal' },
+      { label: '불법촬영물 삭제 지원 신청 방법과 절차', href: '/guide/digital-sex-crime/illegal-filming-deletion-support' },
+      { label: '유포된 영상 완전 삭제 가능한가요', href: '/guide/digital-sex-crime/complete-deletion-possible' },
     ],
+    sources: [
+      { label: '성폭력범죄의 처벌 등에 관한 특례법 제14조의3 촬영물 등을 이용한 협박·강요 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/성폭력범죄의처벌등에관한특례법/제14조의3' },
+      { label: '성폭력범죄의 처벌 등에 관한 특례법 제14조 카메라 등을 이용한 촬영 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/성폭력범죄의처벌등에관한특례법/제14조' },
+      { label: '형법 제283조 협박, 존속협박 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제283조' },
+      { label: '중앙디지털성범죄피해자지원센터', url: 'https://d4u.stop.or.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'digital-sex-crime',

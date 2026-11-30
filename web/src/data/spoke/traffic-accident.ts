@@ -212,9 +212,9 @@ export const trafficAccidentPages: SpokePage[] = [
     ctaKeyword: '교통사고 보상금 청구',
     type: '체크리스트형',
     meta: {
-      title: '교통사고로 다쳤어요. 보상금 얼마 받나요? 5가지 청구 | 로앤가이드',
+      title: '교통사고로 다쳤어요. 보상금 얼마 받나요? 6대 항목 | 로앤가이드',
       description:
-        '교통사고로 다쳤는데 보상금을 얼마나 받을 수 있는지 막막하시죠. 위자료·치료비·일실수익·후유장해 5가지 청구 항목과 합의 전 체크리스트를 지금 확인하세요.',
+        '교통사고로 다쳤는데 보상금을 얼마나 받을 수 있는지 막막하시죠. 치료비·휴업손해·위자료·향후치료비·간병비·교통비 6대 청구 항목과 합의 전 체크리스트를 지금 확인하세요.',
     },
     intro:
       '빨간불에 직진하던 차에 측면 충돌당했습니다. 허리 디스크 진단을 받고 3개월째 통원 치료 중인데, 보험사에서 제시한 합의금이 터무니없이 적습니다. 교통사고 부상 보상금은 여러 항목으로 구성되어 있으며, 하나라도 빠뜨리면 수백만원에서 수천만원의 차이가 납니다.',
@@ -261,7 +261,7 @@ export const trafficAccidentPages: SpokePage[] = [
       {
         question: '교통사고 보상금은 어떤 항목으로 청구할 수 있나요?',
         answer:
-          '합의금을 <strong>항목별(치료비·휴업손해·위자료 등)</strong>로 분리하여 각각 적정한지 확인하세요.',
+          '<strong>치료비·휴업손해·위자료·향후치료비·간병비·교통비</strong> 6대 항목이 기본이고, 후유장해가 인정되면 <strong>일실수입과 장해위자료</strong>가 추가됩니다. 보험사 제시액을 항목별로 분리해 빠진 항목이 없는지 확인하세요.',
       },
       {
         question: '치료 중에 합의해도 되나요?',
@@ -304,13 +304,19 @@ export const trafficAccidentPages: SpokePage[] = [
       link: '/diagnosis/traffic-accident',
     },
     internalLinks: [
+      { label: '교통사고 가이드', href: '/guide/traffic-accident' },
       { label: '교통사고 통원치료·합의 종합 가이드', href: '/guide/traffic-accident/traffic-accident-treatment-settlement-guide' },
-      { label: '홈', href: '/' },
-      { label: '교통사고 진단', href: '/diagnosis/traffic-accident' },
       { label: '교통사고 합의 전 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
       { label: '교통사고 과실비율 다툼 방법', href: '/guide/traffic-accident/traffic-accident-fault-dispute-evidence' },
-      { label: '개인회생 가이드', href: '/guide/rehabilitation' },
+      { label: '과실비율 산정 기준', href: '/guide/traffic-accident/fault-ratio-calculation-criteria' },
+      { label: '통원치료 횟수와 합의금 관계', href: '/guide/traffic-accident/outpatient-treatment-count-settlement-impact' },
     ],
+    sources: [
+      { label: '자동차손해배상 보장법 제3조 자동차손해배상책임 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/자동차손해배상보장법/제3조' },
+      { label: '민법 제766조 손해배상청구권의 소멸시효 — 3년·10년 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민법/제766조' },
+      { label: '자동차손해배상 보장법 제10조 보험금등의 청구 — 피해자 직접청구 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/자동차손해배상보장법/제10조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'traffic-accident',

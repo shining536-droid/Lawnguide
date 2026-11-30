@@ -1067,7 +1067,7 @@ export const spokesBatch41Nonlabor1: SpokePage[] = [
       {
         title: '5% 상한 원칙 — 주임법 제7조',
         content:
-          '<p><strong style="color:#1e3a5f">주택임대차보호법 제7조는 약정 임대료의 5%를 초과하는 증액을 금지합니다.</strong></p>\n<ul>\n<li><strong>기존 계약 중 증액</strong> — 1년 이내 증액 불가, 5% 이내에서만 가능.</li>\n<li><strong>계약갱신요구권 행사 시</strong> — 임차인이 갱신요구권 사용하면 5% 상한 적용.</li>\n<li><strong>새 계약 체결 시</strong> — 5% 상한 적용 안 됨. 시세대로 협상 가능.</li>\n<li><strong>지자체 조례</strong> — 지역별 전월세 신고제·관리 특례 확인.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 임차인이 계약갱신요구권을 쓸지, 새 계약으로 가져갈지에 따라 5% 상한 적용 여부가 달라집니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">주택임대차보호법 제7조는 약정 임대료의 5%를 초과하는 증액을 금지합니다.</strong></p>\n<ul>\n<li><strong>기존 계약 중 증액</strong> — 1년 이내 증액 불가, 5% 이내에서만 가능.</li>\n<li><strong>계약갱신요구권 행사 시</strong> — 임차인이 갱신요구권 사용하면 5% 상한 적용.</li>\n<li><strong>새 계약 체결 시</strong> — 5% 상한 적용 안 됨. 시세대로 협상 가능.</li>\n<li><strong>시·도 조례</strong> — 지역 임대차 여건을 고려해 5% 범위 안에서 상한을 달리 정할 수 있음(제7조 제2항). 해당 지역 조례 확인.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 임차인이 계약갱신요구권을 쓸지, 새 계약으로 가져갈지에 따라 5% 상한 적용 여부가 달라집니다.</blockquote>',
       },
       {
         title: '계약갱신요구권 — 임차인의 권리',
@@ -1077,7 +1077,7 @@ export const spokesBatch41Nonlabor1: SpokePage[] = [
       {
         title: '증액 거부·조정 — 임차인의 대응',
         content:
-          '<p><strong style="color:#1e3a5f">5% 초과 증액 요구를 거부하려면 서면으로 의사를 명확히 하고 분쟁조정 절차를 활용합니다.</strong></p>\n<ul>\n<li><strong>서면 거부</strong> — 내용증명으로 5% 초과 부분 거부 통지.</li>\n<li><strong>분쟁조정위원회</strong> — 지자체 주택임대차분쟁조정위원회 조정 신청(무료).</li>\n<li><strong>차임증감청구 소송</strong> — 민사소송으로 법원 판단.</li>\n<li><strong>공탁</strong> — 임대인이 수령 거부 시 법원에 차임 공탁.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 분쟁조정은 소송보다 빠르고 무료이므로 1차 대응으로 우선 검토하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">5% 초과 증액 요구를 거부하려면 서면으로 의사를 명확히 하고 분쟁조정 절차를 활용합니다.</strong></p>\n<ul>\n<li><strong>서면 거부</strong> — 내용증명으로 5% 초과 부분 거부 통지.</li>\n<li><strong>분쟁조정위원회</strong> — 대한법률구조공단·LH·한국부동산원 주택임대차분쟁조정위원회에 조정 신청(수수료는 조정가액 1억원 미만 1만원부터 조정가액별로 차등).</li>\n<li><strong>차임증감청구 소송</strong> — 민사소송으로 법원 판단.</li>\n<li><strong>공탁</strong> — 임대인이 수령 거부 시 법원에 차임 공탁.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 분쟁조정은 소송보다 빠르고 비용이 적으므로 1차 대응으로 우선 검토하세요.</blockquote>',
       },
       {
         title: '갱신 후 재조정 — 사정변경 청구',
@@ -1087,18 +1087,18 @@ export const spokesBatch41Nonlabor1: SpokePage[] = [
     ],
     cases: [
       {
-        title: '판례 — 임대차계약 갱신 여부 판단',
+        title: '판례 — 만기 후 증액 요구만으로는 갱신 거절로 볼 수 없다',
         summary:
-          '대법원 2024다315046 사건(대법원, 2025.03.13 선고)에서 법원은 임대차계약 갱신 여부를 판단할 때 당사자의 갱신의사, 통지 시기, 계약 내용 변경 여부 등을 종합적으로 고려해야 한다고 판시했습니다.',
+          '대법원 2024다315046 사건(대법원, 2025.03.13 선고)에서 법원은 임대차기간 만료 후 임차인이 계속 사용하는데 임대인이 차임 증액을 청구했다는 사정만으로는 민법 제639조 제1항의 갱신에 대한 이의를 한 것으로 볼 수 없고, 묵시적·조건부 이의로 인정하려면 임대차관계를 더 지속하지 않겠다는 임대인의 의사를 객관적으로 추단할 사정이 있어야 한다고 판시했습니다.',
         takeaway:
-          '임대료 증액 분쟁은 "계약이 갱신된 것인지, 새 계약인지" 판단이 선행되어야 5% 상한 적용 여부가 결정됩니다.',
+          '임대인이 만기 후 "올려주지 않으면 안 된다"고만 요구했다면 계약은 묵시적으로 갱신된 것으로 볼 여지가 있고, 그 경우 증액은 주택임대차보호법 제7조의 상한과 1년 제한 안에서 다퉈야 합니다.',
       },
     ],
     faq: [
       {
         question: '임대인이 5% 초과 증액을 계속 요구하면 어떻게 하나요?',
         answer:
-          '<strong>서면으로 거부하고 분쟁조정위원회에 신청하세요.</strong> 임차인이 갱신요구권을 행사한 경우 5% 초과 증액은 법적으로 효력이 없습니다.',
+          '<strong>서면으로 거부하고 분쟁조정위원회에 신청하세요.</strong> 임차인이 갱신요구권을 행사한 경우 5%를 초과하는 증액 부분은 주택임대차보호법 제10조(강행규정)에 따라 임차인에게 불리한 약정으로서 효력이 없다고 볼 여지가 큽니다.',
       },
       {
         question: '새로 계약서 쓰면 5% 상한이 안 적용되나요?',
@@ -1122,15 +1122,22 @@ export const spokesBatch41Nonlabor1: SpokePage[] = [
       },
     ],
     cta: {
-      text: '전세보증금 반환 절차, AI로 정리하기',
+      text: '임대료 5% 초과 인상 요구, 거부 가능한지 AI로 점검하기',
       link: '/chat?domain=jeonse',
     },
     internalLinks: [
+      { label: '전세 가이드', href: '/guide/jeonse' },
       { label: '월세 전환 분쟁', href: '/guide/jeonse/jeonse-monthly-rent-conversion-dispute' },
       { label: '월세 전환 계산', href: '/guide/jeonse/jeonse-monthly-conversion-calculation' },
       { label: '묵시적 갱신 복비', href: '/guide/jeonse/jeonse-implicit-renewal-broker-fee-burden' },
       { label: '갱신 거절 대응', href: '/guide/jeonse/jeonse-renewal-landlord-refusal' },
       { label: '전세 계약 해지 절차', href: '/guide/jeonse/jeonse-contract-termination-procedure' },
     ],
+    sources: [
+      { label: '주택임대차보호법 제7조 차임 등의 증감청구권 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/주택임대차보호법/제7조' },
+      { label: '주택임대차보호법 제6조의3 계약갱신 요구 등 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/주택임대차보호법/제6조의3' },
+      { label: '주택임대차분쟁조정위원회 (대한법률구조공단)', url: 'https://www.hldcc.or.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 ];

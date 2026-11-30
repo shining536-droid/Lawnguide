@@ -42,7 +42,7 @@ export const spokesBatch25_8to14: SpokePage[] = [
       {
         title: '이의신청(심사청구) 절차와 기한',
         content:
-          '<p><strong style="color:#1e3a5f">거절 처분에 불복할 경우 90일 이내에 고용보험심사위원회에 심사청구를 할 수 있습니다.</strong></p>\n<ul>\n<li><strong>심사청구서 작성</strong> — 거절 처분 통보서 사본, 이의 사유, 증빙 서류(근로조건 저하 증거, 의료 소견서 등)를 첨부합니다</li>\n<li><strong>제출처</strong> — 관할 지방고용노동관서 또는 고용보험심사위원회에 서면·온라인으로 제출합니다</li>\n<li><strong>처리 기간</strong> — 심사청구 접수 후 60일 이내에 결정이 내려지며, 심사청구가 기각되면 재심사청구(90일 이내)도 가능합니다</li>\n<li><strong>행정소송</strong> — 재심사청구도 기각된 경우 행정소송을 제기할 수 있으며, 재판에서 거절 처분이 위법하다는 판결을 받으면 수급자격이 인정될 수 있습니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 심사청구 기한(90일)을 놓치면 더 이상 불복할 수 없으므로 거절 통보를 받는 즉시 기한을 확인하세요</blockquote>',
+          '<p><strong style="color:#1e3a5f">거절 처분에 불복할 경우 처분을 안 날부터 90일 이내에 고용보험심사관에게 심사청구를 할 수 있습니다(고용보험법 제87조).</strong></p>\n<ul>\n<li><strong>심사청구서 작성</strong> — 거절 처분 통보서 사본, 이의 사유, 증빙 서류(근로조건 저하 증거, 의료 소견서 등)를 첨부합니다</li>\n<li><strong>제출처</strong> — 처분을 한 고용센터(직업안정기관)를 거쳐 고용보험심사관에게 제출합니다(제90조). 고용센터는 5일 이내에 의견서를 붙여 심사관에게 보냅니다</li>\n<li><strong>처리 기간</strong> — 심사관은 심사청구를 받은 날부터 30일 이내에 결정해야 하며, 부득이한 경우 한 차례 10일 이내로 연장할 수 있습니다(제89조 제2항). 기각되면 결정을 안 날부터 90일 이내에 고용보험심사위원회에 재심사청구를 할 수 있습니다</li>\n<li><strong>행정소송</strong> — 재심사 재결에도 불복하면 재결서를 받은 날부터 90일 이내에 행정소송을 제기할 수 있으며, 처분이 위법하다는 판결을 받으면 수급자격이 인정될 수 있습니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 심사청구 기한(90일)을 놓치면 더 이상 불복할 수 없으므로 거절 통보를 받는 즉시 기한을 확인하세요</blockquote>',
       },
     ],
     cases: [
@@ -68,7 +68,7 @@ export const spokesBatch25_8to14: SpokePage[] = [
       {
         question: '피보험 단위기간 180일은 어떻게 계산하나요?',
         answer:
-          '<strong>유급·무급에 관계없이 고용보험에 가입되어 있던 날을 합산합니다.</strong> 여러 직장의 피보험기간을 합산할 수 있지만, 이전 직장에서 이미 실업급여를 수급한 경우 그 기간은 제외됩니다.',
+          '<strong>피보험기간 중 보수 지급의 기초가 된 날(근무일과 유급휴일)을 합산하며, 무급휴무일은 포함되지 않습니다(고용보험법 제41조).</strong> 여러 직장의 피보험 단위기간을 합산할 수 있지만, 이전 직장 이직 후 이미 실업급여를 받았다면 그 이전 기간은 제외됩니다.',
       },
       {
         question: '해외여행 중에 실업급여 신청 기한이 지나면 어떻게 되나요?',
@@ -91,7 +91,15 @@ export const spokesBatch25_8to14: SpokePage[] = [
       { label: '권고사직과 실업급여', href: '/guide/unemployment/recommended-resignation-unemployment-benefit' },
       { label: '부당해고 구제신청서 작성 방법 양식', href: '/guide/dismissal/unfair-dismissal-relief-application-form' },
       { label: '임금체불 신고 절차 정리', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
+      { label: '실업급여 가이드', href: '/guide/unemployment' },
     ],
+    sources: [
+      { label: '고용보험법 제40조 구직급여의 수급 요건 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제40조' },
+      { label: '고용보험법 제41조 피보험 단위기간 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제41조' },
+      { label: '고용보험법 제89조 고용보험심사관의 결정 기한 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제89조' },
+      { label: '고용보험 공식 사이트 실업급여 안내', url: 'https://www.ei.go.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ───────────────────────────────────────────
@@ -116,7 +124,7 @@ export const spokesBatch25_8to14: SpokePage[] = [
       {
         title: '자발적 퇴사도 실업급여 인정되는 6가지 유형',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험법 시행규칙 제101조 제2항 별표 2에 열거된 정당한 이직 사유 중 자발적 퇴사에 적용되는 주요 유형입니다.</strong></p>\n<ol>\n<li><strong>임금 체불·삭감</strong> — 2개월 이상 임금이 체불되거나 채용 시보다 임금이 현저히 낮아진 경우. 급여명세서, 통장 내역으로 입증합니다</li>\n<li><strong>근로조건 일방적 변경</strong> — 사업주가 일방적으로 근무지 이전, 직무 변경, 근로시간 대폭 변경 등을 단행한 경우</li>\n<li><strong>직장 내 괴롭힘·성희롱</strong> — 사업주 또는 동료의 괴롭힘·성희롱이 있고, 사업주에게 시정을 요구했으나 조치가 이뤄지지 않은 경우</li>\n<li><strong>본인 질병·부상</strong> — 업무수행이 곤란한 질병이나 부상으로 의사 소견서가 있는 경우</li>\n<li><strong>통근 곤란</strong> — 사업장 이전으로 왕복 3시간 이상 통근이 필요해진 경우</li>\n<li><strong>가족 돌봄</strong> — 부모·배우자·자녀의 질병·부상으로 30일 이상 간호가 필요하고, 사업주에게 휴직을 신청했으나 허용되지 않은 경우</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: "정당한 이직 사유"를 입증하는 증거가 핵심이며, 사직서에 "일신상의 사유"로만 쓰면 인정이 어려울 수 있습니다</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용보험법 시행규칙 제101조 제2항 별표 2에 열거된 정당한 이직 사유 중 자발적 퇴사에 적용되는 주요 유형입니다.</strong></p>\n<ol>\n<li><strong>임금 체불·삭감</strong> — 이직 전 1년 이내에 임금 체불, 채용 시 제시된 조건보다 낮아진 근로조건, 최저임금 미달 등이 2개월 이상 발생한 경우(별표 2 제1호). 급여명세서, 통장 내역으로 입증합니다</li>\n<li><strong>근로조건 일방적 변경</strong> — 채용 시 제시되었거나 채용 후 일반적으로 적용받던 조건보다 근무지·직무·근로시간 등이 불리하게 바뀐 경우(제1호 가목)</li>\n<li><strong>직장 내 괴롭힘·성희롱</strong> — 근로기준법 제76조의2의 직장 내 괴롭힘(제3호의2) 또는 성희롱·성폭력 등 성적 괴롭힘(제3호)을 당한 경우. 사업주에게 시정을 요구한 기록이 있으면 입증에 유리합니다</li>\n<li><strong>본인 질병·부상</strong> — 질병·부상으로 업무수행이 곤란하고, 기업 사정상 업무 전환이나 휴직이 허용되지 않아 이직한 것이 의사 소견서 등으로 객관적으로 인정되는 경우(제9호)</li>\n<li><strong>통근 곤란</strong> — 사업장 이전으로 왕복 3시간 이상 통근이 필요해진 경우</li>\n<li><strong>가족 돌봄</strong> — 부모·배우자·자녀의 질병·부상으로 30일 이상 간호가 필요하고, 사업주에게 휴직을 신청했으나 허용되지 않은 경우</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: "정당한 이직 사유"를 입증하는 증거가 핵심이며, 사직서에 "일신상의 사유"로만 쓰면 인정이 어려울 수 있습니다</blockquote>',
       },
       {
         title: '인정받기 위한 증거 확보 전략',
@@ -152,7 +160,7 @@ export const spokesBatch25_8to14: SpokePage[] = [
       {
         question: '임금 삭감이 어느 정도여야 정당한 이직 사유가 되나요?',
         answer:
-          '<strong>판례에서는 임금이 채용 시 대비 상당 폭(예: 30~40% 이상) 하락한 경우를 정당한 사유로 인정하는 경향이 있습니다.</strong> 명확한 기준은 없으나, 2개월 이상 지속되는 근로조건 저하가 핵심 판단 요소입니다.',
+          '<strong>법령에 삭감 비율 기준은 따로 없고, 채용 시 조건이나 일반적으로 적용받던 조건보다 낮아진 상태가 이직 전 1년 이내 2개월 이상 발생했는지가 핵심입니다(별표 2 제1호).</strong> 참고로 서울행정법원 2014구합2270 판결에서는 부서이동으로 월 평균 임금이 46% 이상 하락하게 된 경우를 정당한 이직 사유로 인정했습니다.',
       },
       {
         question: '통근 시간이 얼마 이상이면 정당한 퇴사 사유인가요?',
@@ -170,7 +178,14 @@ export const spokesBatch25_8to14: SpokePage[] = [
       { label: '권고사직 시 실업급여', href: '/guide/unemployment/recommended-resignation-unemployment-benefit' },
       { label: '해고 통보 받았을 때 첫 24시간 대응', href: '/guide/dismissal/fired-notice-first-24-hours' },
       { label: '임금체불 증거 체크리스트', href: '/guide/wage/unpaid-wage-evidence-checklist' },
+      { label: '실업급여 가이드', href: '/guide/unemployment' },
     ],
+    sources: [
+      { label: '고용보험법 제58조 이직 사유에 따른 수급자격의 제한 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제58조' },
+      { label: '고용보험법 시행규칙 제101조·별표 2 정당한 이직 사유 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법시행규칙/제101조' },
+      { label: '고용보험 공식 사이트 실업급여 안내', url: 'https://www.ei.go.kr/' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ───────────────────────────────────────────

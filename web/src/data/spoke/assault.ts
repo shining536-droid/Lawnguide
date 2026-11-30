@@ -12,18 +12,18 @@ export const assaultPages: SpokePage[] = [
       title: '폭행 당했을 때 증거 모으는 법 4단계 | 로앤가이드',
       description: '폭행 당했을 때 증거를 어떻게 모아야 할까요? CCTV 보존 요청, 진단서 발급, 녹음 적법성, 고소장 첨부까지 4단계로 지금 확인하세요.',
     },
-    intro: '편의점 앞에서 일방적으로 맞았습니다. 그런데 가해자는 "네가 먼저 시비 걸었다, 쌍방이다"라고 주장합니다. 경찰은 "증거가 있으면 가져오세요"라고만 합니다. 문제는 시간입니다 — CCTV는 7~30일이 지나면 자동 삭제되고, 멍은 일주일이면 사라지며, 목격자의 기억도 빠르게 흐려집니다. 형법 제257조(상해죄)와 제260조(폭행죄) 모두 피해자의 증거 확보가 유죄 입증의 핵심입니다. 지금 당장 챙겨야 할 증거와 수집 방법을 4단계로 정리합니다.',
+    intro: '편의점 앞에서 일방적으로 맞았습니다. 그런데 가해자는 "네가 먼저 시비 걸었다, 쌍방이다"라고 주장합니다. 경찰은 "증거가 있으면 가져오세요"라고만 합니다. 문제는 시간입니다 — CCTV는 7~30일이 지나면 자동 삭제되고, 멍은 일주일이면 사라지며, 목격자의 기억도 빠르게 흐려집니다. 형법 제257조(상해죄)와 제260조(폭행죄) 모두 피해자가 확보한 증거가 사실 인정의 핵심 자료가 됩니다. 지금 당장 챙겨야 할 증거와 수집 방법을 4단계로 정리합니다.',
     timelineSteps: ['현장 증거 확보', '병원 진단서', '고소장 작성', '수사 진행'],
     sections: [
       {
         title: '현장에서 즉시 증거를 확보하세요 (골든타임 48시간)',
         content:
-          '<p><strong style="color:#1e3a5f">CCTV 보존 요청은 48시간이 승부입니다 — 지금 바로 하세요</strong></p>\n<p>폭행 현장 주변의 <strong>CCTV 위치</strong>를 확인하세요: 편의점·ATM(7일 보관), 건물 로비(15~30일), 도로 방범카메라(30일). 경찰에 고소하면서 <strong>"CCTV 보존 요청서"</strong>를 함께 제출하거나, 건물 관리사무소에 직접 방문하여 "특정 날짜·시간대 영상 보존"을 서면으로 요청하세요. 구두 요청은 효력이 약합니다.</p>\n<p><strong>목격자</strong>가 있으면 이름·전화번호·목격 내용을 메모해두세요. 현장에서 바로 받기 어려우면 "명함 교환"을 하세요. 부상 부위를 <strong>타임스탬프가 보이는 사진</strong>(스마트폰 카메라 정보에 날짜 자동 기록)으로 촬영하고, 현장 전체를 <strong>파노라마 촬영</strong>하면 위치와 상황을 한 번에 기록할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: CCTV 보존 요청(서면) + 목격자 연락처 + 부상·현장 사진(타임스탬프) = 48시간 내 확보</blockquote>',
+          '<p><strong style="color:#1e3a5f">CCTV 보존 요청은 48시간이 승부입니다 — 지금 바로 하세요</strong></p>\n<p>폭행 현장 주변의 <strong>CCTV 위치</strong>를 확인하세요: 편의점·ATM, 건물 로비, 도로 방범카메라 등은 시설마다 보관 기간이 다르고 통상 7~30일 안팎에 자동 삭제되는 경우가 많습니다. 경찰에 고소하면서 <strong>"CCTV 보존 요청서"</strong>를 함께 제출하거나, 건물 관리사무소에 직접 방문하여 "특정 날짜·시간대 영상 보존"을 서면으로 요청하세요. 구두 요청은 효력이 약합니다.</p>\n<p><strong>목격자</strong>가 있으면 이름·전화번호·목격 내용을 메모해두세요. 현장에서 바로 받기 어려우면 "명함 교환"을 하세요. 부상 부위를 <strong>타임스탬프가 보이는 사진</strong>(스마트폰 카메라 정보에 날짜 자동 기록)으로 촬영하고, 현장 전체를 <strong>파노라마 촬영</strong>하면 위치와 상황을 한 번에 기록할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: CCTV 보존 요청(서면) + 목격자 연락처 + 부상·현장 사진(타임스탬프) = 48시간 내 확보</blockquote>',
       },
       {
         title: '24시간 이내에 병원에 가서 상해진단서를 발급받으세요',
         content:
-          '<p><strong style="color:#1e3a5f">상해진단서는 폭행 피해 입증의 가장 강력한 증거입니다</strong></p>\n<p>대법원 2025도11886 사건에서도 "상해진단서는 피해자의 진술과 함께 범죄사실을 증명하는 유력한 증거"라고 판시했습니다. 폭행 직후 <strong>24시간 이내</strong>에 정형외과·외과·응급의학과를 방문하세요. 의사에게 <strong>"외부 충격에 의한 손상"</strong>이라는 표현이 들어가도록 사건 경위를 설명하세요.</p>\n<p>진단서의 <strong>치료 주수</strong>가 죄명과 처벌을 결정합니다: 진단 2주 이상이면 상해죄(형법 제257조, 7년 이하 징역 또는 1천만원 이하 벌금), 미만이면 폭행죄(형법 제260조, 2년 이하 징역 또는 500만원 이하 벌금). 진단서 발급비는 통상 <strong>1만~2만원</strong>이며, 진단서 원본은 보관하고 사본을 고소장에 첨부합니다. <strong>치료비 영수증과 약 처방전</strong>도 모두 보관하세요 — 민사 손해배상 청구 시 필수입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 24시간 내 병원 방문 → "외력에 의한 손상" 진단서 + 치료비 영수증 + 부상 사진(날짜별)</blockquote>',
+          '<p><strong style="color:#1e3a5f">상해진단서는 폭행 피해 입증의 가장 강력한 증거입니다</strong></p>\n<p>대법원 2025도11886 사건에서도 "상해진단서는 피해자의 진술과 함께 범죄사실을 증명하는 유력한 증거"라고 판시했습니다. 폭행 직후 <strong>24시간 이내</strong>에 정형외과·외과·응급의학과를 방문하세요. 의사에게 <strong>"외부 충격에 의한 손상"</strong>이라는 표현이 들어가도록 사건 경위를 설명하세요.</p>\n<p>진단서의 <strong>치료 주수</strong>는 상해 여부와 양형 판단의 중요한 참고자료입니다. 다만 "몇 주 이상이면 자동으로 상해죄"가 되는 것은 아니고, 신체의 완전성 훼손이나 생리적 기능 장애가 있었는지가 기준입니다(대법원 2025도11886). 상해죄(형법 제257조)는 7년 이하 징역·10년 이하 자격정지 또는 1천만원 이하 벌금, 폭행죄(형법 제260조)는 2년 이하 징역, 500만원 이하 벌금, 구류 또는 과료로 법정형이 다릅니다. 진단서 발급비는 보건복지부 제증명수수료 고시상 상한이 <strong>상해진단서 3주 미만 10만원, 3주 이상 15만원</strong>(일반진단서는 2만원)이며, 진단서 원본은 보관하고 사본을 고소장에 첨부합니다. <strong>치료비 영수증과 약 처방전</strong>도 모두 보관하세요 — 민사 손해배상 청구 시 필수입니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 폭행 피해에 빠진 증거가 없는지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">사건 경위와 확보한 자료를 입력하면 CCTV·진단서·목격자 등 추가로 챙길 증거를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/assault" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 바로 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 24시간 내 병원 방문 → "외력에 의한 손상" 진단서 + 치료비 영수증 + 부상 사진(날짜별)</blockquote>',
       },
       {
         title: '관할 경찰서에 고소장과 증거를 함께 제출하세요',
@@ -33,7 +33,7 @@ export const assaultPages: SpokePage[] = [
       {
         title: '민사 손해배상과 합의 — 합의서에 반드시 넣어야 할 3가지 조항',
         content:
-          '<p><strong style="color:#1e3a5f">형사와 별도로 민법 제750조에 따라 치료비·위자료·일실수입을 청구할 수 있습니다</strong></p>\n<p>형사 절차와 별개로 가해자에게 <strong>①실제 치료비(영수증 기준) ②일실수입(일하지 못한 기간 급여 상당액) ③위자료(정신적 손해배상)</strong>를 청구할 수 있습니다. 손해배상 청구권 소멸시효는 피해를 안 날로부터 <strong>3년</strong>(민법 제766조)입니다.</p>\n<p>가해자가 합의를 제안하면 합의서에 <strong>가능한 한 포함할 3가지 조항</strong>: ①"합의금 ○○만원을 수령한다" ②"향후 추가 치료비 발생 시 별도 청구 가능하다" ③"가해자는 동일한 행위를 반복하지 않는다(재발 방지 조항)". 합의금 수준은 진단 2주 기준 <strong>100만~300만원</strong>, 4주 이상은 <strong>300만~1,000만원</strong>이 일반적입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 합의서 필수 3조항 = 합의금 명시 + 향후 치료비 별도 청구 + 재발 방지</blockquote>',
+          '<p><strong style="color:#1e3a5f">형사와 별도로 민법 제750조에 따라 치료비·위자료·일실수입을 청구할 수 있습니다</strong></p>\n<p>형사 절차와 별개로 가해자에게 <strong>①실제 치료비(영수증 기준) ②일실수입(일하지 못한 기간 급여 상당액) ③위자료(정신적 손해배상)</strong>를 청구할 수 있습니다. 손해배상 청구권 소멸시효는 피해를 안 날로부터 <strong>3년</strong>(민법 제766조)입니다.</p>\n<p>가해자가 합의를 제안하면 합의서에 <strong>가능한 한 포함할 3가지 조항</strong>: ①"합의금 ○○만원을 수령한다" ②"향후 추가 치료비 발생 시 별도 청구 가능하다" ③"가해자는 동일한 행위를 반복하지 않는다(재발 방지 조항)". 합의금에 법으로 정해진 기준은 없고 치료비·일실수입·위자료를 합산해 사례마다 크게 달라지므로, 진단 주수와 치료비 영수증을 근거로 금액을 산정해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 합의서 필수 3조항 = 합의금 명시 + 향후 치료비 별도 청구 + 재발 방지</blockquote>',
       },
     ],
     cases: [
@@ -84,11 +84,19 @@ export const assaultPages: SpokePage[] = [
     },
     internalLinks: [
       { label: '폭행/상해 가이드', href: '/guide/assault' },
-      { label: '교통사고 가이드', href: '/guide/traffic-accident' },
+      { label: '폭행 고소장 작성 방법', href: '/guide/assault/assault-complaint-writing' },
       { label: '폭행 합의금 적정 금액 기준', href: '/guide/assault/assault-settlement-amount-process' },
       { label: '폭행 혐의로 고소당했을 때 어디부터 해야 하나', href: '/guide/assault/accused-of-assault-where-to-start' },
       { label: '정당방위 인정 기준과 준비 포인트', href: '/guide/assault/self-defense-criteria' },
+      { label: '폭행 치료비 청구 시기와 절차', href: '/guide/assault/assault-medical-cost-timeline' },
     ],
+    sources: [
+      { label: '형법 제257조 상해 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제257조' },
+      { label: '형법 제260조 폭행 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제260조' },
+      { label: '통신비밀보호법 제3조 통신 및 대화비밀의 보호 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/통신비밀보호법/제3조' },
+      { label: '의료기관의 제증명수수료 항목 및 금액에 관한 기준 (보건복지부 고시)', url: 'https://www.law.go.kr/행정규칙/의료기관의제증명수수료항목및금액에관한기준' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'assault',
@@ -99,19 +107,19 @@ export const assaultPages: SpokePage[] = [
     type: 'Q&A형',
     meta: {
       title: '정당방위 인정 요건 5가지 — 판례 기준 총정리 | 로앤가이드',
-      description: '형법 제21조 정당방위가 인정되려면 급박성, 상당성 등 5가지 요건을 충족해야 합니다. 실제 판례별 인정·불인정 사례와 증거 준비 방법까지 정리했습니다. 바로 정리해보세요.',
+      description: '형법 제21조 정당방위는 침해의 현재성·부당성, 법익 침해, 방위의사, 상당성 5가지 요건을 모두 따집니다. 판례별 인정·불인정 기준과 증거 준비 방법을 지금 확인하세요.',
     },
-    intro: '상대방이 먼저 때려서 방어하다 보니 상대도 다쳤습니다. 지금 쌍방 폭행으로 조사를 받고 있습니다. 정당방위로 인정받을 수 있는지, 어떤 증거를 준비해야 하는지 정리했습니다.',
+    intro: '상대방이 먼저 때려서 방어하다 보니 상대도 다쳤습니다. 지금 쌍방 폭행으로 조사를 받고 있습니다. 혐의를 받고 있다면 정당방위 5가지 요건 중 어디가 다투어질지, 어떤 증거를 준비해야 하는지 아래 순서로 확인해보세요.',
     sections: [
       {
         title: '정당방위의 법적 요건을 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">자기 또는 타인의 법익에 대한 현재의 부당한 침해를 방어하기 위한 행위</strong></p>\n<p><strong>형법 제21조</strong>에 따라 정당방위가 성립하려면 ①<strong>현재의 부당한 침해</strong>가 있을 것, ②자기 또는 타인의 <strong>법익을 방어</strong>하기 위한 것일 것, ③방어 행위가 <strong>상당한 이유</strong>가 있을 것이 필요합니다.</p>\n<p>"현재의 침해"란 침해가 <strong>진행 중이거나 목전에 임박</strong>한 상태를 말합니다. 이미 끝난 침해에 대한 반격은 정당방위가 아닙니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">요건: ①현재의 부당한 침해 ②법익 방어 목적 ③상당한 이유(비례성)</blockquote>',
+          '<p><strong style="color:#1e3a5f">자기 또는 타인의 법익에 대한 현재의 부당한 침해를 방어하기 위한 행위</strong></p>\n<p><strong>형법 제21조 제1항</strong>에 따라 정당방위가 성립하려면 ①침해가 <strong>현재</strong> 진행 중이거나 목전에 임박했을 것, ②그 침해가 <strong>부당</strong>할 것, ③자기 또는 타인의 <strong>법익에 대한 침해</strong>일 것, ④<strong>방위하기 위한 행위</strong>(방위의사)일 것, ⑤방어 행위에 <strong>상당한 이유</strong>가 있을 것, 이 5가지가 모두 필요합니다.</p>\n<p>이미 끝난 침해에 대한 반격은 "현재의 침해"가 아니어서 정당방위로 인정되기 어렵고, 보복 목적이 드러나면 방위의사도 부정될 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">5요건: ①현재성 ②부당성 ③법익 침해 ④방위의사 ⑤상당한 이유(비례성)</blockquote>',
       },
       {
         title: '상당성(비례성) 기준이 가장 중요합니다',
         content:
-          '<p><strong style="color:#1e3a5f">방어 행위가 침해에 비해 과도하면 인정되지 않습니다</strong></p>\n<p>실무에서 정당방위가 불인정되는 가장 큰 이유는 <strong>상당성(비례성) 결여</strong>입니다. 주먹으로 맞았는데 흉기로 반격하면 과잉방위가 됩니다.</p>\n<p>방어 수단과 정도가 <strong>침해의 수단·정도와 균형</strong>을 이루어야 합니다. 밀치거나 잡아서 제지하는 수준의 방어가 인정되기 쉽습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 방어 수단이 침해 수단에 비례해야 함 | 과도하면 과잉방위</blockquote>',
+          '<p><strong style="color:#1e3a5f">방어 행위가 침해에 비해 과도하면 인정되지 않습니다</strong></p>\n<p>실무에서 정당방위가 불인정되는 가장 큰 이유는 <strong>상당성(비례성) 결여</strong>입니다. 주먹으로 맞았는데 흉기로 반격하면 과잉방위가 됩니다.</p>\n<p>방어 수단과 정도가 <strong>침해의 수단·정도와 균형</strong>을 이루어야 합니다. 밀치거나 잡아서 제지하는 수준의 방어가 인정되기 쉽습니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 방어 행위가 정당방위·과잉방위·쌍방폭행 중 어디로 다투어질지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">누가 먼저 공격했는지, 어떤 방법으로 방어했는지를 입력하면 상당성 쟁점과 준비할 증거를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/assault" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 바로 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 방어 수단이 침해 수단에 비례해야 함 | 과도하면 과잉방위</blockquote>',
       },
       {
         title: '정당방위를 주장하기 위한 증거를 준비하세요',
@@ -121,7 +129,7 @@ export const assaultPages: SpokePage[] = [
       {
         title: '정당방위가 인정되지 않는 경우와 대안',
         content:
-          '<p><strong style="color:#1e3a5f">과잉방위나 쌍방 폭행으로 판단될 수 있습니다</strong></p>\n<p>정당방위가 불인정되더라도 <strong>과잉방위</strong>(형법 제21조 제2항)가 인정되면 형이 감경됩니다. 야간이나 공포 상태에서의 과잉방위는 <strong>처벌하지 않을 수</strong> 있습니다(제21조 제3항).</p>\n<p>쌍방 폭행으로 인정되더라도 <strong>먼저 폭행한 쪽의 책임이 더 크고</strong>, 양형에서 유리하게 참작됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">대안: 과잉방위 → 형 감경 | 야간 과잉방위 → 처벌 면제 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">과잉방위나 쌍방 폭행으로 판단될 수 있습니다</strong></p>\n<p>정당방위가 불인정되더라도 <strong>과잉방위</strong>(형법 제21조 제2항)로 판단되면 정황에 따라 형이 감경 또는 면제될 수 있습니다. 야간이나 그 밖의 불안한 상태에서 공포·경악·흥분·당황 때문에 한 과잉방위는 <strong>벌하지 않습니다</strong>(제21조 제3항).</p>\n<p>쌍방 폭행으로 판단되더라도 <strong>먼저 폭행한 쪽의 책임이 더 크다</strong>고 보아 방어한 쪽은 양형에서 유리하게 참작될 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">대안: 과잉방위 → 형 감경·면제 가능 | 야간 공포 상태의 과잉방위 → 불처벌(제21조 제3항)</blockquote>',
       },
     ],
     cases: [
@@ -151,7 +159,7 @@ export const assaultPages: SpokePage[] = [
       },
       {
         question: '과잉방위란 무엇인가요?',
-        answer: '정당방위의 요건 중 <strong>상당성을 초과</strong>한 경우입니다. 형이 감경될 수 있습니다.',
+        answer: '정당방위의 요건 중 <strong>상당성을 초과</strong>한 경우입니다(형법 제21조 제2항). 정황에 따라 형이 감경되거나 면제될 수 있습니다.',
       },
       {
         question: '쌍방 폭행이면 정당방위 주장이 안 되나요?',
@@ -175,16 +183,23 @@ export const assaultPages: SpokePage[] = [
       },
     ],
     cta: {
-      text: '내 폭행 피해 상황에 맞는 대응 방법을 확인해보세요',
+      text: '정당방위 주장 가능성과 준비할 증거를 확인해보세요',
       link: '/diagnosis/assault',
     },
     internalLinks: [
-      { label: '홈', href: '/' },
+      { label: '폭행/상해 가이드', href: '/guide/assault' },
       { label: '폭행 진단', href: '/diagnosis/assault' },
       { label: '폭행 피해 증거 모으는 법', href: '/guide/assault/assault-evidence-collection' },
-      { label: '악플로 명예훼손 당했을 때 대응법', href: '/guide/defamation/online-defamation-response' },
-      { label: '사기 가이드', href: '/guide/fraud' },
+      { label: '정당방위 입증에 필요한 증거 요건', href: '/guide/assault/self-defense-evidence-requirements' },
+      { label: '쌍방폭행과 정당방위 구별 기준', href: '/guide/assault/mutual-assault-self-defense-distinction' },
+      { label: '폭행 혐의로 조사받을 때 첫 대응', href: '/guide/assault/assault-charged-first-response' },
     ],
+    sources: [
+      { label: '형법 제21조 정당방위 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제21조' },
+      { label: '형법 제20조 정당행위 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제20조' },
+      { label: '형법 제260조 폭행 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제260조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'assault',
@@ -502,12 +517,12 @@ export const assaultPages: SpokePage[] = [
       {
         title: '상해죄 합의금 산정 기준을 확인하세요 — 치료비, 위자료, 일실수입',
         content:
-          '<p><strong style="color:#1e3a5f">치료비 + 위자료 + 일실수입이 합의금의 기본 구조입니다</strong></p>\n<p>상해죄 합의금은 ①<strong>치료비</strong>(실제 발생한 의료비 전액 + 향후 치료비), ②<strong>위자료</strong>(정신적 피해에 대한 보상), ③<strong>일실수입</strong>(치료 기간 동안 일하지 못한 수입 손실)의 합산으로 산정됩니다.</p>\n<p>경미한 상해(진단 <strong>2~3주</strong>)는 <strong>300만~700만원</strong>, 중등도 상해(진단 <strong>4~8주</strong>)는 <strong>700만~2,000만원</strong>, 중상해(진단 <strong>8주 이상</strong> 또는 후유장해)는 <strong>2,000만원 이상</strong>이 실무 참고 범위입니다. 피해자의 직업, 나이, 부상 부위에 따라 크게 달라질 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">참고 범위: 2~3주 300만~700만원 | 4~8주 700만~2,000만원 | 8주+ 2,000만원 이상</blockquote>',
+          '<p><strong style="color:#1e3a5f">치료비 + 위자료 + 일실수입이 합의금의 기본 구조입니다</strong></p>\n<p>상해죄 합의금은 ①<strong>치료비</strong>(실제 발생한 의료비 전액 + 향후 치료비), ②<strong>위자료</strong>(정신적 피해에 대한 보상), ③<strong>일실수입</strong>(치료 기간 동안 일하지 못한 수입 손실)의 합산으로 산정됩니다.</p>\n<p>법으로 정해진 합의금 기준은 없습니다. 사례에 따라 편차가 크지만, 경미한 상해(진단 <strong>2~3주</strong>)는 <strong>300만~700만원</strong>, 중등도 상해(진단 <strong>4~8주</strong>)는 <strong>700만~2,000만원</strong>, 중상해(진단 <strong>8주 이상</strong> 또는 후유장해)는 <strong>2,000만원 이상</strong> 수준이 거론되는 사례가 있습니다. 피해자의 직업, 나이, 부상 부위, 과실 유무에 따라 크게 달라지므로 치료비 영수증과 소득 자료를 기준으로 직접 계산해보는 것이 먼저입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">사례 범위(편차 큼): 2~3주 300만~700만원 | 4~8주 700만~2,000만원 | 8주+ 2,000만원 이상</blockquote>',
       },
       {
         title: '상해죄는 반의사불벌죄가 아닙니다 — 합의의 실질적 효과',
         content:
-          '<p><strong style="color:#1e3a5f">합의해도 기소될 수 있지만 양형에 결정적 영향을 미칩니다</strong></p>\n<p><strong>상해죄(형법 제257조)</strong>는 반의사불벌죄가 아닙니다. 폭행죄와 달리 피해자와 합의하더라도 <strong>검찰이 기소할 수 있습니다</strong>. 그러나 실무에서 합의는 양형에 <strong>가장 큰 감경 요소</strong>로 작용합니다.</p>\n<p>피해자에게 치료비를 전액 배상하고 합의한 초범은 ①검찰 단계에서 <strong>기소유예</strong> 가능성이 있고, ②재판에서는 <strong>벌금형이나 집행유예</strong>를 받을 가능성이 높습니다. 합의 없이 재판에 가면 <strong>징역 실형</strong>까지 선고될 수 있으므로 합의 노력은 필수입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 상해죄 합의 → 기소유예/벌금/집행유예 가능 | 합의 없으면 실형 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">합의해도 기소될 수 있지만 양형에 결정적 영향을 미칩니다</strong></p>\n<p><strong>상해죄(형법 제257조)</strong>는 반의사불벌죄가 아닙니다. 폭행죄와 달리 피해자와 합의하더라도 <strong>검찰이 기소할 수 있습니다</strong>. 그러나 실무에서 합의는 양형에 <strong>가장 큰 감경 요소</strong>로 작용합니다.</p>\n<p>피해자에게 치료비를 전액 배상하고 합의한 초범은 ①검찰 단계에서 <strong>기소유예</strong>가 검토될 수 있고, ②재판에서는 <strong>벌금형이나 집행유예</strong>가 선고된 사례가 많습니다. 양형위원회 폭력범죄 양형기준에서도 "처벌불원 또는 실질적 피해 회복"은 특별감경인자입니다. 합의 없이 재판에 가면 <strong>징역 실형</strong>까지 선고될 수 있으므로 합의 노력이 중요합니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 상해 사건의 합의금 산정 요소와 합의 순서, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">진단 주수·치료비·피해자 상황을 입력하면 합의서에 넣을 항목과 양형 자료 준비 순서를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/assault" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 바로 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 상해죄 합의 → 기소유예/벌금/집행유예 검토 가능 | 합의 없으면 실형 가능</blockquote>',
       },
       {
         title: '합의서 작성 시 반드시 포함해야 할 내용',
@@ -517,7 +532,7 @@ export const assaultPages: SpokePage[] = [
       {
         title: '합의 절차와 양형 자료 제출을 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">기소 전 합의가 가장 유리하고, 변호사를 통한 교섭이 효과적입니다</strong></p>\n<p>합의 시기는 <strong>빠를수록 유리</strong>합니다. 기소 전에 합의하면 기소유예 가능성이 있고, 기소 후에도 재판 전 합의하면 양형에 크게 반영됩니다. 피해자와 직접 연락이 어렵거나 감정이 격해진 상태라면 <strong>변호사를 통한 합의 교섭</strong>이 효과적입니다.</p>\n<p>합의 후에는 ①<strong>합의서 사본</strong>, ②<strong>처벌불원서</strong>, ③<strong>반성문</strong>, ④<strong>탄원서</strong>(가족, 지인 등이 작성)를 수사기관 또는 법원에 양형 자료로 제출하세요. 피해자가 합의를 거부하는 경우 <strong>공탁</strong>(법원에 치료비 등을 맡기는 절차)으로 배상 의사를 증명할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">순서: 변호사 교섭 → 합의서·처벌불원서 확보 → 양형 자료 제출 | 거부 시 공탁</blockquote>',
+          '<p><strong style="color:#1e3a5f">기소 전 합의가 가장 유리하고, 변호사를 통한 교섭이 효과적입니다</strong></p>\n<p>합의 시기는 <strong>빠를수록 유리</strong>합니다. 기소 전에 합의하면 기소유예 가능성이 있고, 기소 후에도 재판 전 합의하면 양형에 크게 반영됩니다. 피해자와 직접 연락이 어렵거나 감정이 격해진 상태라면 <strong>변호사를 통한 합의 교섭</strong>이 효과적입니다.</p>\n<p>합의 후에는 ①<strong>합의서 사본</strong>, ②<strong>처벌불원서</strong>, ③<strong>반성문</strong>, ④<strong>탄원서</strong>(가족, 지인 등이 작성)를 수사기관 또는 법원에 양형 자료로 제출하세요. 피해자가 합의를 거부하는 경우 <strong>공탁</strong>(법원에 치료비 등을 맡기는 절차)으로 배상 의사를 증명할 수 있습니다. 피해자의 주소를 모르더라도 <strong>형사공탁 특례</strong>(공탁법 제5조의2)에 따라 사건번호와 법원만으로 공탁할 수 있고, 공탁서·피해자 주소 소명자료 등 서류는 공탁법 제4조와 공탁규칙에 따릅니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">순서: 변호사 교섭 → 합의서·처벌불원서 확보 → 양형 자료 제출 | 거부 시 형사공탁(공탁법 제5조의2)</blockquote>',
       },
     ],
     cases: [
@@ -543,7 +558,7 @@ export const assaultPages: SpokePage[] = [
       },
       {
         question: '합의하면 전과 기록이 안 남나요?',
-        answer: '기소유예를 받으면 <strong>전과 기록이 남지 않습니다</strong>. 기소 후 합의하면 양형에 유리하나 유죄 판결 시 전과가 됩니다.',
+        answer: '기소유예를 받으면 <strong>전과(범죄경력자료)로 남지 않습니다</strong>. 기소 후 합의하면 양형에 유리하나 유죄 판결 시 전과가 됩니다.',
       },
       {
         question: '피해자가 터무니없는 합의금을 요구하면요?',
@@ -567,7 +582,7 @@ export const assaultPages: SpokePage[] = [
       },
       {
         question: '무료 법률상담은 어디서 받나요?',
-        answer: '<strong>대한법률구조공단</strong>(전화 132)과 각 지방변호사회 무료 법률상담을 활용해보세요.',
+        answer: '<strong>대한법률구조공단</strong>(전화 132)에서 무료 상담을 받아보실 수 있고, 기소 후에는 법원 국선변호인 선정도 검토해보세요.',
       },
     ],
     cta: {
@@ -575,12 +590,20 @@ export const assaultPages: SpokePage[] = [
       link: '/diagnosis/assault',
     },
     internalLinks: [
-      { label: '홈', href: '/' },
+      { label: '폭행/상해 가이드', href: '/guide/assault' },
       { label: '폭행 진단', href: '/diagnosis/assault' },
       { label: '폭행 합의금 적정 금액과 합의 절차', href: '/guide/assault/assault-settlement-amount-process' },
       { label: '상해죄와 폭행죄 차이점 및 처벌 수위', href: '/guide/assault/assault-vs-injury-penalties' },
-      { label: '사기죄 처벌 수위와 합의 시 감형 범위', href: '/guide/fraud/fraud-penalty-settlement-reduction' },
+      { label: '폭행 초범 처벌 수위와 선처 요소', href: '/guide/assault/assault-first-offense-penalty' },
+      { label: '폭행 혐의로 조사받을 때 첫 대응', href: '/guide/assault/assault-charged-first-response' },
     ],
+    sources: [
+      { label: '형법 제257조 상해 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제257조' },
+      { label: '공탁법 제5조의2 형사공탁의 특례 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/공탁법/제5조의2' },
+      { label: '형법 제51조 양형의 조건 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제51조' },
+      { label: '대법원 양형위원회 양형기준', url: 'https://sc.scourt.go.kr/sc/krsc/main/Main.work' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'assault',
@@ -598,17 +621,17 @@ export const assaultPages: SpokePage[] = [
       {
         title: '진단서와 의료 기록 — 피해 사실의 가장 강력한 증거입니다',
         content:
-          '<p><strong style="color:#1e3a5f">폭행 직후 병원에 가서 진단서를 발급받으세요</strong></p>\n<p>폭행 피해의 가장 기본적인 증거는 <strong>의사의 진단서</strong>입니다. 가능한 한 빨리 병원에 가서 진단서를 발급받으세요. 진단서에는 상해 부위, 정도, 치료 기간이 기재됩니다. 형사소송법 제308조에 따라 증거의 증명력은 법관의 자유심증에 의하지만, 진단서는 객관적 증거로서 높은 증명력을 가집니다.</p>\n<p>치료 기간이 <strong>2주 이상</strong>이면 폭행죄(형법 제260조)가 아닌 상해죄(형법 제257조)로 처벌이 가중될 수 있습니다. 진단서 외에 <strong>의무기록 사본</strong>, 처방전, 영수증도 함께 보관하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 진단서 발급, 의무기록 사본, 처방전, 치료비 영수증</blockquote>',
+          '<p><strong style="color:#1e3a5f">폭행 직후 병원에 가서 진단서를 발급받으세요</strong></p>\n<p>폭행 피해의 가장 기본적인 증거는 <strong>의사의 진단서</strong>입니다. 가능한 한 빨리 병원에 가서 진단서를 발급받으세요. 진단서에는 상해 부위, 정도, 치료 기간이 기재됩니다. 형사소송법 제308조에 따라 증거의 증명력은 법관의 자유심증에 의하지만, 진단서는 객관적 증거로서 높은 증명력을 가집니다.</p>\n<p>상해죄(형법 제257조)인지 폭행죄(형법 제260조)인지는 치료 주수가 아니라 <strong>신체의 완전성 훼손이나 생리적 기능 장애가 있었는지</strong>로 판단되며(대법원 2025도11886), 진단서의 상해 부위·정도·치료 기간은 그 판단과 양형의 핵심 자료가 됩니다. 진단서 외에 <strong>의무기록 사본</strong>, 처방전, 영수증도 함께 보관하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 진단서 발급, 의무기록 사본, 처방전, 치료비 영수증</blockquote>',
       },
       {
         title: '사진과 영상 — 부상 부위와 현장을 기록하세요',
         content:
-          '<p><strong style="color:#1e3a5f">부상 부위 사진은 시간 경과에 따라 여러 번 촬영하세요</strong></p>\n<p>멍, 찰과상, 붓기 등 <strong>부상 부위를 사진으로 촬영</strong>하세요. 폭행 직후, 다음 날, 3일 후 등 시간 경과에 따른 변화를 기록하면 피해 정도를 더 명확하게 증명할 수 있습니다. 사진을 찍을 때는 날짜와 시간이 메타데이터에 남도록 스마트폰 카메라를 사용하세요.</p>\n<p>사건 현장도 촬영해두세요. <strong>CCTV가 있는지</strong> 주변을 살펴보고, 있다면 경찰에 보존을 요청하거나 직접 관리자에게 요청하세요. CCTV는 통상 30일~90일이면 삭제됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 부상 부위 사진(날짜별), 현장 사진, CCTV 보존 요청</blockquote>',
+          '<p><strong style="color:#1e3a5f">부상 부위 사진은 시간 경과에 따라 여러 번 촬영하세요</strong></p>\n<p>멍, 찰과상, 붓기 등 <strong>부상 부위를 사진으로 촬영</strong>하세요. 폭행 직후, 다음 날, 3일 후 등 시간 경과에 따른 변화를 기록하면 피해 정도를 더 명확하게 증명할 수 있습니다. 사진을 찍을 때는 날짜와 시간이 메타데이터에 남도록 스마트폰 카메라를 사용하세요.</p>\n<p>사건 현장도 촬영해두세요. <strong>CCTV가 있는지</strong> 주변을 살펴보고, 있다면 경찰에 보존을 요청하거나 직접 관리자에게 서면으로 요청하세요. CCTV 보관 기간은 시설마다 다르고 짧은 경우가 많으므로 사건 직후 바로 움직여야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 부상 부위 사진(날짜별), 현장 사진, CCTV 보존 요청</blockquote>',
       },
       {
         title: '목격자와 신고 기록 — 제3자의 진술이 증명력을 높입니다',
         content:
-          '<p><strong style="color:#1e3a5f">목격자의 연락처를 가능한 한 확보하세요</strong></p>\n<p>현장에 목격자가 있었다면 <strong>연락처를 확보</strong>하세요. 시간이 지나면 목격자를 찾기 어렵습니다. 목격자가 사건 경위를 진술해주면, 피해자 진술의 신빙성이 크게 높아집니다. 주변 상가 직원, 행인, 동행인 등을 확인하세요.</p>\n<p>112 신고 기록도 중요한 증거입니다. 폭행 직후 <strong>112에 신고하면 신고 시각, 내용이 기록</strong>으로 남습니다. 이 기록은 사건 발생 사실과 시점을 증명하는 자료가 됩니다.</p>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">폭행 피해 증거 수집이 필요하다면 <a href="/diagnosis/assault" style="color:#2563eb;font-weight:600">무료 폭행 진단</a>으로 확인해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 목격자 연락처, 112 신고 기록, 주변 상가·행인 확인</blockquote>',
+          '<p><strong style="color:#1e3a5f">목격자의 연락처를 가능한 한 확보하세요</strong></p>\n<p>현장에 목격자가 있었다면 <strong>연락처를 확보</strong>하세요. 시간이 지나면 목격자를 찾기 어렵습니다. 목격자가 사건 경위를 진술해주면, 피해자 진술의 신빙성이 크게 높아집니다. 주변 상가 직원, 행인, 동행인 등을 확인하세요.</p>\n<p>112 신고 기록도 중요한 증거입니다. 폭행 직후 <strong>112에 신고하면 신고 시각, 내용이 기록</strong>으로 남습니다. 이 기록은 사건 발생 사실과 시점을 증명하는 자료가 됩니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 사건에서 빠진 증거 항목이 무엇인지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">확보한 자료를 입력하면 의료·영상·인적·대화 증거 중 보완할 항목을 AI가 체크해드립니다.</p>\n<a href="/diagnosis/assault" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 바로 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 목격자 연락처, 112 신고 기록, 주변 상가·행인 확인</blockquote>',
       },
       {
         title: '대화 기록과 녹음 — 가해자의 발언이 증거가 됩니다',
@@ -663,7 +686,7 @@ export const assaultPages: SpokePage[] = [
       },
       {
         question: '무료 법률상담은 어디서 받나요?',
-        answer: '<strong>대한법률구조공단</strong>(전화 132)과 각 지방변호사회 무료 법률상담을 활용해보세요.',
+        answer: '<strong>대한법률구조공단</strong>(전화 132)과 범죄피해자지원센터(전화 1577-1295)에서 무료 상담을 받아보실 수 있습니다.',
       },
     ],
     cta: {
@@ -671,12 +694,21 @@ export const assaultPages: SpokePage[] = [
       link: '/diagnosis/assault',
     },
     internalLinks: [
-      { label: '홈', href: '/' },
       { label: '폭행 가이드', href: '/guide/assault' },
       { label: '폭행 증거 수집 가이드', href: '/guide/assault/assault-evidence-collection' },
       { label: '폭행 합의금 적정 금액과 합의 절차', href: '/guide/assault/assault-settlement-amount-process' },
+      { label: '폭행 고소장 작성 방법', href: '/guide/assault/assault-complaint-writing' },
+      { label: '아파트 엘리베이터 폭행 CCTV 증거 확보', href: '/guide/assault/assault-apartment-elevator-cctv-evidence-track' },
+      { label: '폭행 치료비 청구 시기와 절차', href: '/guide/assault/assault-medical-cost-timeline' },
       { label: '폭행 진단', href: '/diagnosis/assault' },
     ],
+    sources: [
+      { label: '형법 제257조 상해 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제257조' },
+      { label: '형법 제260조 폭행 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제260조' },
+      { label: '형사소송법 제308조 자유심증주의 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형사소송법/제308조' },
+      { label: '통신비밀보호법 제3조 통신 및 대화비밀의 보호 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/통신비밀보호법/제3조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'assault',

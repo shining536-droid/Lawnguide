@@ -203,22 +203,26 @@ export const spokesBatch18_26to30: SpokePage[] = [
       {
         title: '다섯째, 보험금 청구서와 기타 서류를 제출하세요',
         content:
-          '<p><strong style="color:#1e3a5f">보험금 청구서는 보험사 양식에 맞춰 정확하게 작성해야 합니다</strong></p>\n<p>최종적으로 <strong>보험금 청구서</strong>(보험사 홈페이지 또는 고객센터에서 양식 수령), <strong>통장 사본</strong>(보험금 수령 계좌), <strong>신분증 사본</strong>을 함께 제출합니다.</p>\n<p>교통비(택시비 영수증), 간병비(간병인 영수증), 위자료 청구는 별도 항목으로 <strong>추가 청구</strong>할 수 있습니다. 서류를 한 번에 제출하면 보험금 지급이 <strong>평균 14~30일</strong> 이내에 처리됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">최종 제출: 청구서+통장사본+신분증 + 교통비·간병비 영수증(있는 경우)</blockquote>',
+          '<p><strong style="color:#1e3a5f">보험금 청구서는 보험사 양식에 맞춰 정확하게 작성해야 합니다</strong></p>\n<p>최종적으로 <strong>보험금 청구서</strong>(보험사 홈페이지 또는 고객센터에서 양식 수령), <strong>통장 사본</strong>(보험금 수령 계좌), <strong>신분증 사본</strong>을 함께 제출합니다.</p>\n<p>교통비(택시비 영수증), 간병비(간병인 영수증), 위자료 청구는 별도 항목으로 <strong>추가 청구</strong>할 수 있습니다. 서류를 한 번에 제출하면 손해액 확정 후 보험금 지급까지 <strong>14~30일</strong> 안에 처리되는 사례가 많다고 안내되고 있으며, 서류 보완 요청이 있으면 그만큼 늦어집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">최종 제출: 청구서+통장사본+신분증 + 교통비·간병비 영수증(있는 경우)</blockquote>',
       },
     ],
     cases: [
       {
-        title: '의료행위 과실과 상해 결과 사이 인과관계 증명 기준을 밝힌 사례',
+        title: '치료 중 뒤늦게 드러난 후유장해의 손해배상 소멸시효 기산점을 밝힌 사례',
         summary:
-          '대법원 2024도9443 사건(2025.05.15 선고)에서 법원은 업무상 과실이 있더라도 그 과실로 인해 피해자에게 상해가 발생했다는 인과관계가 합리적 의심의 여지 없이 증명되어야 하며, 과실의 존재만으로 인과관계가 추정되지 않는다고 판시했습니다.',
+          '대법원 2016다1687 사건(2019.07.25 선고)에서 법원은 교통사고 후 치료가 계속되는 과정에서 증상이 발현되어 손해가 현실화된 경우, 소멸시효의 기산점인 "손해를 안 날"은 손해가 현실화된 것을 안 날을 의미하며, 담당의사의 최종 진단이나 법원 감정 결과가 나오기 전에 피해자가 손해를 알았다고 인정하는 데에는 매우 신중해야 한다고 판시했습니다.',
         takeaway:
-          '교통사고 보험금 청구에서도 사고와 상해 사이의 인과관계가 중요합니다. 사고 직후 병원을 방문하여 진단서를 발급받고, 치료 경과를 체계적으로 기록해야 보험사의 인과관계 부정 주장에 대응할 수 있습니다.',
+          '진단서·진료기록·검사 결과지를 시기별로 보관해야 후유장해가 뒤늦게 확정됐을 때 시효 기산점과 손해 범위를 입증할 수 있습니다. 서류는 보험금 청구용이면서 동시에 추가 청구의 근거가 됩니다.',
       },
     ],
     faq: [
       {
         question: '교통사고 보험금 청구에 필요한 기본 서류는 무엇인가요?',
-        answer: '자동차보험 보험금 청구권의 소멸시효는 <strong>3년</strong>입니다(상법 제662조). 사고일로부터 3년 이내에 청구해야 하며, 후유장해가 확정된 경우에는 확정 시점부터 기산됩니다.',
+        answer: '기본 서류는 <strong>교통사고 사실확인원</strong>(경찰서·교통민원24), <strong>진단서와 진료비 세부내역서</strong>(치료받은 병원별), <strong>차량 수리비 견적서와 파손 사진</strong>, <strong>소득 증빙</strong>(재직증명서·급여명세서 또는 사업자등록증·소득금액증명원), <strong>보험금 청구서·통장 사본·신분증 사본</strong>입니다. 교통비·간병비 영수증은 있는 경우에만 추가합니다.',
+      },
+      {
+        question: '보험금 청구는 언제까지 해야 하나요?',
+        answer: '자동차보험 보험금 청구권의 소멸시효는 <strong>3년</strong>입니다(상법 제662조). 치료가 길어져 후유장해가 뒤늦게 확정된 경우에는 그 손해가 현실화된 것을 안 날이 기산점이 될 수 있으므로, 진단서와 치료 기록을 시기별로 보관해두세요.',
       },
       {
         question: '블랙박스 영상도 보험사에 제출해야 하나요?',
@@ -240,11 +244,16 @@ export const spokesBatch18_26to30: SpokePage[] = [
     internalLinks: [
       { label: '통원치료·합의·후유증 종합 가이드', href: '/guide/traffic-accident/traffic-accident-treatment-settlement-guide' },
       { label: '교통사고 가이드', href: '/guide/traffic-accident' },
-      { label: '소액사건 가이드', href: '/guide/small-claims' },
       { label: '교통사고 보상금 6대 항목 총정리', href: '/guide/traffic-accident/traffic-accident-injury-compensation' },
       { label: '과실비율 산정 기준과 분쟁 대응', href: '/guide/traffic-accident/fault-ratio-calculation-criteria' },
       { label: '교통사고 합의 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
     ],
+    sources: [
+      { label: '자동차손해배상 보장법 제10조 보험금등의 청구 — 피해자 직접청구 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/자동차손해배상보장법/제10조' },
+      { label: '상법 제662조 소멸시효 — 보험금청구권 3년 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/상법/제662조' },
+      { label: '경찰청 교통민원24(이파인) — 교통사고 사실확인원 발급', url: 'https://www.efine.go.kr' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   // ─── voluntary-resignation-benefit-possible — REMOVED 2026-05-01 (canonical = unemployment-voluntary-quit-benefits, redirect added in next.config.js) ───
   /*

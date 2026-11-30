@@ -146,12 +146,12 @@ export const spokesBatch30Unemployment: SpokePage[] = [
         '직장 내 성희롱 피해로 퇴사를 결심했다면, 자진퇴사라도 실업급여를 받을 수 있는 조건과 증거 확보법을 지금 확인하세요.',
     },
     intro:
-      '<p>상사에게 반복적인 성적 발언과 신체 접촉을 당했지만, 인사팀에 신고해도 제대로 된 조치가 없었습니다. 결국 견디다 못해 퇴사를 결심했는데, 자진퇴사로 처리되면 실업급여를 못 받을까 걱정됩니다. 고용보험법상 직장 내 성희롱 피해는 정당한 이직 사유에 해당하며, 증거만 확보하면 자진퇴사라도 실업급여 수급이 가능합니다.</p>',
+      '<p>직장 내 성희롱 피해로 퇴사한 경우, 고용보험법 시행규칙 별표2가 정한 "수급자격이 제한되지 않는 정당한 이직 사유"로 볼 여지가 있어 자진퇴사라도 실업급여를 검토할 수 있습니다. 관건은 피해 사실·사내 신고·사업주 미조치를 보여주는 증거입니다. 상사의 반복적인 성적 발언과 신체 접촉을 인사팀에 신고했는데도 조치가 없어 퇴사를 결심했다면, 아래 조건과 증거 목록을 퇴사 전에 점검해보세요.</p>',
     sections: [
       {
         title: '성희롱 퇴사가 정당한 이직 사유인 근거',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험법 시행규칙 별표2에 따라 성희롱·성폭력 피해로 인한 퇴사는 수급자격이 제한되지 않는 정당한 이직 사유입니다.</strong></p>\n<p>남녀고용평등법 제14조에 따라 사업주는 성희롱 발생 시 즉시 조사하고 피해자 보호 조치를 취해야 합니다. 사업주가 이 의무를 이행하지 않아 피해자가 퇴사한 경우, 이는 사업주의 귀책으로 인한 이직입니다.</p>\n<ol>\n<li><strong>성희롱 피해 사실</strong> — 언어적·시각적·물리적 성희롱이 반복되었음을 입증할 수 있어야 합니다.</li>\n<li><strong>사업주 미조치</strong> — 신고 후 사업주가 적절한 조치(가해자 분리, 징계, 부서이동 등)를 취하지 않았음을 증명합니다.</li>\n<li><strong>퇴사와 성희롱의 인과관계</strong> — 성희롱이 퇴사의 직접적 원인임을 보여주는 증거가 필요합니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 성희롱 피해를 회사에 신고했는데 적절한 조치가 없었다면, 퇴사 후 실업급여 수급 가능성이 높습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용보험법 시행규칙 별표2에 따라 성희롱·성폭력 피해로 인한 퇴사는 수급자격이 제한되지 않는 정당한 이직 사유입니다.</strong></p>\n<p>남녀고용평등법 제14조에 따라 사업주는 성희롱 발생 시 즉시 조사하고 피해자 보호 조치를 취해야 합니다. 사업주가 이 의무를 이행하지 않아 피해자가 퇴사한 경우, 사업주 귀책으로 인한 이직으로 볼 여지가 있습니다.</p>\n<ol>\n<li><strong>성희롱 피해 사실</strong> — 언어적·시각적·물리적 성희롱이 반복되었음을 입증할 수 있어야 합니다.</li>\n<li><strong>사업주 미조치</strong> — 신고 후 사업주가 적절한 조치(가해자 분리, 징계, 부서이동 등)를 취하지 않았음을 증명합니다.</li>\n<li><strong>퇴사와 성희롱의 인과관계</strong> — 성희롱이 퇴사의 직접적 원인임을 보여주는 증거가 필요합니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 성희롱 피해를 회사에 신고했는데 적절한 조치가 없었다면, 퇴사 후 실업급여 수급자격이 인정되는 사례가 많습니다. 신고 기록이 판단의 출발점입니다.</blockquote>',
       },
       {
         title: '성희롱 퇴사 실업급여 신청 시 필수 증거 4가지',
@@ -161,7 +161,7 @@ export const spokesBatch30Unemployment: SpokePage[] = [
       {
         title: '실업급여 외에 병행할 수 있는 법적 조치',
         content:
-          '<p><strong style="color:#1e3a5f">실업급여 신청과 동시에 가해자·사업주에 대한 법적 대응도 진행할 수 있습니다.</strong></p>\n<ul>\n<li><strong>고용노동부 성희롱 진정</strong> — 사업주의 조치 의무 위반에 대해 고용노동부에 진정을 제기할 수 있습니다. 과태료 500만원 이하 부과 대상입니다.</li>\n<li><strong>형사고소</strong> — 강제추행 등 형법상 범죄에 해당하면 경찰에 형사고소가 가능합니다.</li>\n<li><strong>손해배상 청구</strong> — 가해자와 사업주를 상대로 정신적 피해에 대한 손해배상을 민사소송으로 청구할 수 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 실업급여는 당장의 생계 보호, 진정·고소·소송은 피해 회복입니다. 두 절차를 동시에 진행하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">실업급여 신청과 동시에 가해자·사업주에 대한 법적 대응도 진행할 수 있습니다.</strong></p>\n<ul>\n<li><strong>고용노동부 성희롱 진정</strong> — 사업주가 조사·피해자 보호·가해자 징계 의무를 이행하지 않으면 고용노동부에 진정을 제기할 수 있습니다. 남녀고용평등법 제39조 제3항에 따라 500만원 이하 과태료 부과 대상입니다.</li>\n<li><strong>형사고소</strong> — 강제추행 등 형법상 범죄에 해당하면 경찰에 형사고소가 가능합니다.</li>\n<li><strong>손해배상 청구</strong> — 가해자와 사업주를 상대로 정신적 피해에 대한 손해배상을 민사소송으로 청구할 수 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 실업급여는 당장의 생계 보호, 진정·고소·소송은 피해 회복입니다. 두 절차를 동시에 진행하세요.</blockquote>',
       },
       {
         title: '성희롱 퇴사자가 주의할 점 3가지',
@@ -214,11 +214,11 @@ export const spokesBatch30Unemployment: SpokePage[] = [
     },
     cases: [
       {
-        title: '판례 — 해외 체류 중 대리 신고로 받은 구직급여의 부정수급 해당 여부',
+        title: '재결례 — 이직확인서 사유가 실제와 달라도 실제 이직사유로 수급자격을 판단한 사례',
         summary:
-          '대구지법 2018구합23680 사건(대구지방법원, 2019.04.17 선고)에서 법원은 수급자격자가 직접 출석하거나 본인이 직접 인터넷 신고를 해야 하며, 제3자의 대리 신청을 통해 구직급여를 지급받은 것은 부정한 방법에 해당한다고 판시했습니다.',
+          '고용보험심사위원회 2020재결 제72호(2020.06.24)에서 심사위원회는 이직확인서에 기재된 사유가 실제와 다르더라도, 실제 이직사유가 고용보험법 시행규칙 제101조 제2항 별표2의 "수급자격이 제한되지 아니하는 정당한 이직사유"에 해당하면 부정수급으로 볼 수 없다고 판단하고, 지급제한·반환명령·추가징수 처분을 취소했습니다.',
         takeaway:
-          '성희롱 피해로 정신적 고통이 크더라도 실업인정(구직활동 신고)은 가능한 한 본인이 직접 해야 합니다. 대리 신고는 부정수급으로 처벌받을 수 있으니, 온라인 신고를 활용하세요.',
+          '회사가 이직사유를 "개인 사정"으로 신고했더라도 실제 사유(성희롱 피해·사업주 미조치)를 입증하면 정당한 이직으로 정정을 다툴 수 있습니다. 다만 결과는 증거에 따라 갈리므로, 사내 신고 기록과 피해 일지를 퇴사 전에 확보해두세요.',
       },
     ],
     faq: [
@@ -250,12 +250,20 @@ export const spokesBatch30Unemployment: SpokePage[] = [
     ],
     cta: { text: '성희롱 퇴사 실업급여 자격 AI로 즉시 확인하기', link: '/chat?domain=unemployment' },
     internalLinks: [
+      { label: '실업급여 가이드', href: '/guide/unemployment' },
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '직장 괴롭힘 퇴사 실업급여', href: '/guide/unemployment/unemployment-workplace-bullying-evidence-quit' },
       { label: '자발적 퇴사 실업급여', href: '/guide/unemployment/unemployment-voluntary-quit-benefits' },
       { label: '이직확인서 분쟁 해결', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' },
       { label: '실업급여 거부 시 불복', href: '/guide/unemployment/unemployment-appeal-rejection' },
     ],
+    sources: [
+      { label: '남녀고용평등법 제14조 직장 내 성희롱 발생 시 조치 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률/제14조' },
+      { label: '남녀고용평등법 제39조 과태료 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률/제39조' },
+      { label: '고용보험법 시행규칙 제101조 수급자격이 제한되지 않는 정당한 이직사유 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법시행규칙/제101조' },
+      { label: '고용보험 공식 홈페이지 (고용노동부)', url: 'https://www.ei.go.kr' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ── 3. 65세 이상 고용보험 수급 예외 사항 ──
@@ -273,63 +281,71 @@ export const spokesBatch30Unemployment: SpokePage[] = [
         '만 65세 이전부터 계속 근무한 경우는 수급 가능한 사례가 있어요. 가입 시점·예외 적용 조건을 사례별로 확인해보세요.',
     },
     intro:
-      '<p>만 65세 이상은 원칙적으로 실업급여 가입 대상에서 제외되지만, 만 65세 이전부터 같은 사업장에서 계속 근무해온 사례라면 수급 가능 영역이에요. 가입 시점·근무 단절 여부·이직 사유에 따라 적용이 갈리고, 고용센터 1350에서 본인 사례 분류 확인 후 신청 절차가 시작됩니다. 고용보험법 제10조 기준입니다.</p>',
+      '<p>65세 이후에도 실업급여를 받을 수 있는 경우는 "65세 전부터 고용보험 피보험자격을 유지하다가 65세 이후에도 계속 고용된 사람"입니다(고용보험법 제10조 제3항, 2026.3.17 개정 전 제2항). 반대로 65세 이후에 새로 취업했거나 자영업을 시작한 경우에는 실업급여(제4장)가 적용되지 않습니다. 따라서 가입 시점·근무 단절 여부·이직 사유가 판단의 축이며, 본인이 어느 쪽인지는 고용센터(1350)에서 피보험자격 이력으로 확인한 뒤 신청 절차를 검토하는 것이 안전합니다.</p>',
     sections: [
       {
         title: '65세 이상 고용보험 적용 제외 원칙',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험법 제10조에 따라 65세 이후에 새로 고용된 자는 고용보험 적용 제외 대상입니다.</strong></p>\n<p>이 규정의 핵심은 "65세 이후에 새로 고용된" 경우에 한정된다는 점입니다. 65세 이전부터 계속 근무하면서 피보험자격을 유지한 근로자는 65세 이후에도 실업급여 수급이 가능합니다.</p>\n<ol>\n<li><strong>65세 이전 입사 + 계속 근무</strong> — 64세에 입사하여 66세에 퇴직한 경우, 65세 이전부터 피보험자격을 유지했으므로 실업급여 수급이 가능합니다.</li>\n<li><strong>65세 이후 신규 입사</strong> — 66세에 새로 취업한 경우, 고용보험 가입 자체가 되지 않으므로 실업급여를 받을 수 없습니다.</li>\n<li><strong>일용근로자 특례</strong> — 65세 이후에도 일용근로자로 고용된 경우에는 고용보험 가입이 가능하며, 일정 요건 충족 시 구직급여를 받을 수 있습니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 65세 이전부터 다니던 직장에서 퇴직한 경우, 65세가 넘었어도 실업급여를 받을 수 있습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용보험법 제10조 제3항에 따라 65세 이후에 새로 고용되거나 자영업을 개시한 사람에게는 실업급여 규정이 적용되지 않습니다.</strong></p>\n<p>이 규정의 핵심은 "65세 이후에 새로 고용된" 경우에 한정된다는 점입니다. 65세 전부터 피보험자격을 유지하다가 65세 이후에도 계속 고용된 근로자는 제외 대상이 아니므로, 이직 전 18개월 중 피보험단위기간 180일 이상 등 일반 요건을 충족하면 수급자격을 검토할 수 있습니다.</p>\n<ol>\n<li><strong>65세 이전 입사 + 계속 근무</strong> — 64세에 입사하여 66세에 퇴직한 경우, 65세 전부터 피보험자격을 유지했으므로 일반 요건을 갖추면 수급 대상이 될 수 있습니다.</li>\n<li><strong>65세 이후 신규 입사</strong> — 66세에 새로 취업한 경우, 실업급여 규정이 적용되지 않아 구직급여를 받기 어렵습니다(고용안정·직업능력개발 사업은 별개).</li>\n<li><strong>65세 이후 사업주가 바뀐 경우</strong> — 고용승계 등으로 근로 단절 없이 고용이 이어졌다면 "계속하여 고용된 경우"로 인정된 재결례가 있습니다. 반대로 공백을 두고 새 사업장에 입사했다면 적용 제외로 볼 여지가 큽니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 65세 전부터 피보험자격이 이어진 직장에서 퇴직했다면, 65세가 넘었어도 실업급여 요건을 검토할 수 있습니다. 끊긴 적이 있는지가 관건입니다.</blockquote>',
       },
       {
         title: '65세 이상 실업급여 수급 시 확인할 사항',
         content:
-          '<p><strong style="color:#1e3a5f">피보험기간 계산과 수급기간 산정에서 65세 이상 특유의 주의점이 있습니다.</strong></p>\n<ul>\n<li><strong>피보험기간 산정</strong> — 65세 이전부터의 근무 기간이 모두 피보험기간에 포함됩니다. 이직일 이전 18개월 중 180일 이상이면 요건 충족입니다.</li>\n<li><strong>구직급여 일수</strong> — 연령과 피보험기간에 따라 120일~270일까지 지급됩니다. 50세 이상은 동일 피보험기간 대비 30일 더 받습니다.</li>\n<li><strong>국민연금 동시수급</strong> — 65세 이상은 국민연금을 받으면서 실업급여도 동시에 수급할 수 있습니다. 다만 구직급여 일액의 50%가 감액될 수 있습니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>65세 이상 실업급여 수급 가능 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">입사일, 퇴직일, 고용보험 가입 이력을 입력하면 수급 자격과 예상 급여액을 무료로 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">피보험기간 계산과 수급기간 산정에서 65세 이상 특유의 주의점이 있습니다.</strong></p>\n<ul>\n<li><strong>피보험기간 산정</strong> — 65세 이전부터의 근무 기간이 모두 피보험기간에 포함됩니다. 이직일 이전 18개월 중 180일 이상이면 요건 충족입니다.</li>\n<li><strong>구직급여 일수</strong> — 연령과 피보험기간에 따라 120일~270일까지 지급됩니다. 50세 이상은 피보험기간 1년 미만 구간을 제외하면 동일 피보험기간 대비 30일 더 받습니다.</li>\n<li><strong>국민연금 동시수급</strong> — 고용보험법에는 노령연금을 받는다는 이유로 구직급여를 감액하거나 지급을 제한하는 규정이 없습니다. 연금 쪽 소득 반영 여부는 국민연금공단(1355)에 별도로 확인하세요.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>65세 이상 실업급여 수급 가능 여부, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">입사일, 퇴직일, 고용보험 가입 이력을 입력하면 수급 자격과 예상 급여액을 무료로 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '고용보험 가입 불인정 처분을 받았을 때 대응 방법',
         content:
-          '<p><strong style="color:#1e3a5f">65세 이상이라는 이유만으로 가입이 거부되었다면 이의신청 또는 행정소송을 검토하세요.</strong></p>\n<p>고용보험공단이 65세 이후 피보험자격을 인정하지 않는 경우가 있습니다. 하지만 65세 이전부터 계속 근무한 경우에는 당연히 인정되어야 하며, 소속기관의 의무 해태로 가입이 누락된 경우에도 구제받을 수 있습니다.</p>\n<ul>\n<li><strong>심사청구</strong> — 고용보험심사관에게 60일 이내 심사청구를 제기합니다.</li>\n<li><strong>재심사청구</strong> — 심사 결과에 불복하면 고용보험심사위원회에 재심사청구가 가능합니다.</li>\n<li><strong>행정소송</strong> — 재심사에서도 기각되면 행정법원에 취소소송을 제기할 수 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 65세 이전부터 피보험자격을 유지한 근로자에게 가입 불인정 처분을 한 것은 위법 소지가 있습니다. 이의신청으로 충분히 번복 가능합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">65세 이상이라는 이유만으로 가입이 거부되었다면 이의신청 또는 행정소송을 검토하세요.</strong></p>\n<p>근로복지공단(피보험자격 확인)이나 고용센터(수급자격 인정)가 65세 이후 고용을 "신규 고용"으로 보아 불인정하는 경우가 있습니다. 65세 전부터 피보험자격이 단절 없이 이어졌음을 입증할 수 있다면 다툴 여지가 있습니다.</p>\n<ul>\n<li><strong>심사청구</strong> — 처분이 있음을 안 날부터 90일 이내에 고용보험심사관에게 심사청구를 제기합니다(고용보험법 제87조 제2항).</li>\n<li><strong>재심사청구</strong> — 심사 결정에 불복하면 결정을 안 날부터 90일 이내에 고용보험심사위원회에 재심사청구를 할 수 있습니다.</li>\n<li><strong>행정소송</strong> — 재심사에서도 기각되면 행정법원에 취소소송을 제기할 수 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 65세 전부터 피보험자격을 유지한 사실(근로계약서·고용승계 계약·4대보험 이력)을 서류로 제출하면 불인정 처분이 취소된 재결례가 있습니다. 기한 90일을 넘기지 마세요.</blockquote>',
       },
     ],
     cases: [
       {
-        title: '판례 — 고용보험 가입신청기간 경과 후 가입 인정 여부',
+        title: '재결례 — 65세 이후 사업주가 바뀌었어도 고용승계로 계속 고용된 경우 수급자격 인정',
         summary:
-          '대법원 2018두63235 사건(대법원, 2022.10.27 선고)에서 법원은 소속기관장이 고용보험 가입의사 확인의무를 게을리하여 가입대상자가 신청기간을 놓친 경우, 그 사유를 안 날부터 다시 3개월 내에 가입신청을 할 수 있다고 판시했습니다.',
+          '고용보험심사위원회 2023재결 제51호(2023.06.21)에서 심사위원회는 65세 이후 다른 사업장으로 옮겼더라도 고용승계 사실이 확인되고 근로의 단절 없이 계속 근무한 점을 들어 "65세 이후에도 계속하여 고용된 경우"로 보아야 한다며, 근로복지공단의 피보험자격 확인청구 불인정 처분을 취소했습니다.',
         takeaway:
-          '65세 이상이라도 소속기관의 안내 미비로 고용보험 가입이 누락된 경우, 사유를 안 날부터 3개월 이내에 가입신청이 가능합니다. 가입 불인정 처분을 받았다면 가능한 한 이의를 제기하세요.',
+          '사업주 변경이 있어도 고용승계 계약·근무 연속성이 입증되면 적용 제외가 아니라고 판단된 사례입니다. 65세 전후로 회사가 바뀐 분은 고용승계 계약서와 근무 이력을 확보해 피보험자격 확인청구를 검토하세요.',
       },
     ],
     faq: [
       {
         question: '65세 이후에 새 직장에 취업하면 고용보험에 가입할 수 있나요?',
         answer:
-          '<p>원칙적으로 65세 이후 신규 고용은 고용보험 적용 제외입니다. 다만 일용근로자 또는 초단시간 근로자로 고용된 경우에는 가입이 가능할 수 있으니 고용센터에 확인하세요.</p>',
+          '<p>원칙적으로 65세 이후 신규 고용에는 실업급여 규정이 적용되지 않습니다. 다만 65세 전부터 피보험자격을 유지하다가 공백 없이 고용이 이어진 경우(고용승계 등)는 예외로 볼 여지가 있으니, 고용센터에서 피보험자격 이력이 끊긴 적이 있는지 확인하세요.</p>',
       },
       {
         question: '64세에 입사해서 66세에 퇴직하면 실업급여를 받을 수 있나요?',
         answer:
-          '<p>네, 65세 이전에 입사하여 피보험자격을 취득한 경우 65세 이후 퇴직해도 실업급여를 받을 수 있습니다. 피보험기간 180일 이상 등 일반 요건을 충족해야 합니다.</p>',
+          '<p>65세 전에 입사하여 피보험자격을 취득하고 유지해온 경우라면 65세 이후 퇴직해도 적용 제외 대상이 아닙니다. 이직 전 18개월 중 피보험단위기간 180일 이상, 비자발적 이직 등 일반 요건을 충족하면 수급자격이 인정되는 사례가 많습니다.</p>',
       },
       {
         question: '국민연금과 실업급여를 동시에 받으면 감액되나요?',
         answer:
-          '<p>네, 국민연금 수급자가 실업급여를 받으면 구직급여 일액에서 일정 비율이 감액될 수 있습니다. 정확한 감액 비율은 고용센터에서 안내받으세요.</p>',
+          '<p>고용보험법에는 노령연금 수급을 이유로 구직급여를 감액하는 규정이 없습니다. 다만 국민연금 쪽에서 소득을 반영하는 기준은 별도이므로, 국민연금공단(1355)과 고용센터(1350)에 각각 확인해보세요.</p>',
       },
       {
         question: '정년퇴직이면 자발적 퇴사인가요, 비자발적 퇴사인가요?',
         answer:
-          '<p>정년퇴직은 취업규칙이나 단체협약에 정해진 정년에 도달하여 자동으로 퇴직하는 것이므로, 비자발적 이직으로 처리됩니다. 별도 증빙 없이 실업급여 신청이 가능합니다.</p>',
+          '<p>정년퇴직은 취업규칙이나 단체협약에 정해진 정년에 도달하여 퇴직하는 것이므로 비자발적 이직으로 처리되는 것이 일반적입니다. 이직확인서의 이직사유가 "정년"으로 기재되어 있는지 확인하세요.</p>',
       },
     ],
     cta: { text: '65세 이상 실업급여 수급 가능 여부 AI로 확인하기', link: '/chat?domain=unemployment' },
     internalLinks: [
+      { label: '실업급여 가이드', href: '/guide/unemployment' },
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '50세 이상 수급기간 연장', href: '/guide/unemployment/unemployment-50plus-extended-period' },
       { label: '국민연금 동시수급', href: '/guide/unemployment/unemployment-pension-simultaneous' },
       { label: '고용보험 미가입 대응', href: '/guide/unemployment/unemployment-employer-no-insurance' },
       { label: '실업급여 거부 불복', href: '/guide/unemployment/unemployment-appeal-rejection' },
     ],
+    sources: [
+      { label: '고용보험법 제10조 적용 제외 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제10조' },
+      { label: '고용보험법 제87조 심사와 재심사 — 청구기한 90일 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제87조' },
+      { label: '고용보험법 제48조 수급기간 및 수급일수 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제48조' },
+      { label: '고용보험 공식 홈페이지 (고용노동부)', url: 'https://www.ei.go.kr' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ── 4. 훈련연장급여 수급 조건과 신청 방법 ──
@@ -900,11 +916,18 @@ export const spokesBatch30Unemployment: SpokePage[] = [
     ],
     cta: { text: '해외 취업 귀국 실업급여 자격 AI로 확인하기', link: '/chat?domain=unemployment' },
     internalLinks: [
+      { label: '실업급여 가이드', href: '/guide/unemployment' },
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '외국인 근로자 수급 자격', href: '/guide/unemployment/unemployment-foreign-worker-eligibility' },
       { label: '고용보험 미가입 대응', href: '/guide/unemployment/unemployment-employer-no-insurance' },
       { label: '이직확인서 분쟁', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' },
       { label: '실업급여 거부 불복', href: '/guide/unemployment/unemployment-appeal-rejection' },
     ],
+    sources: [
+      { label: '고용보험법 제48조 수급기간 및 수급일수 — 이직일 다음 날부터 12개월 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제48조' },
+      { label: '고용보험법 제40조 구직급여의 수급 요건 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제40조' },
+      { label: '고용보험법 제17조 피보험자격의 확인 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제17조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 ];

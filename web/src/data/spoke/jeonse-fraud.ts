@@ -928,26 +928,26 @@ export const jeonseFraudPages: SpokePage[] = [
       {
         title: '확정일자와 전입신고로 우선변제권을 확보하세요',
         content:
-          '<p><strong style="color:#1e3a5f">전입신고 + 확정일자 + 점유를 모두 갖춰야 우선변제권이 인정될 수 있습니다</strong></p>\n<p><strong>주택임대차보호법 제3조의2</strong>에 따라 임차인이 ①<strong>전입신고</strong>, ②<strong>확정일자</strong>, ③실제 <strong>점유(거주)</strong>를 모두 갖추면 경매에서 후순위 채권자보다 먼저 보증금을 배당받을 수 있습니다. 우선변제권의 순위는 확정일자와 전입신고 중 <strong>늦은 날의 다음 날</strong>부터 발생합니다.</p>\n<p>근저당 설정일이 내 확정일자보다 앞서면 근저당권자가 먼저 배당받습니다. 이 경우 남은 금액에서만 배당받게 되므로, 선순위 채권 합계를 가능한 한 확인하세요.</p>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">내 우선변제권 순위가 어떻게 되는지 확인하고 싶다면 <a href="/diagnosis/jeonse-fraud" style="color:#2563eb;font-weight:600">무료 진단</a>으로 점검해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 전입신고일 + 확정일자일 중 늦은 날의 다음 날부터 우선변제권 발생</blockquote>',
+          '<p><strong style="color:#1e3a5f">전입신고 + 확정일자 + 점유를 모두 갖춰야 우선변제권이 인정될 수 있습니다</strong></p>\n<p><strong>주택임대차보호법 제3조의2</strong>에 따라 임차인이 ①<strong>전입신고</strong>, ②<strong>확정일자</strong>, ③실제 <strong>점유(거주)</strong>를 모두 갖추면 경매에서 후순위 채권자보다 먼저 보증금을 배당받을 수 있습니다. 우선변제권의 순위는 대항력 취득 시점(전입신고 <strong>다음 날 0시</strong>)과 확정일자 중 <strong>늦은 시점</strong>을 기준으로 정해집니다. 계약 당일 전입신고와 확정일자를 함께 마치면 다음 날 0시부터 순위가 생깁니다.</p>\n<p>근저당 설정일이 이 기준 시점보다 앞서면 근저당권자가 먼저 배당받습니다. 이 경우 남은 금액에서만 배당받게 되므로, 등기사항증명서로 선순위 채권 합계를 가능한 한 확인하세요. 배당을 받으려면 법원이 정한 <strong>배당요구 종기</strong>까지 권리신고·배당요구서를 제출해야 합니다(민사집행법 제88조).</p>\n<p style="margin-top:12px;padding:12px 16px;background:#eef6ff;border-radius:8px;font-size:0.95em">내 우선변제권 순위가 어떻게 되는지 확인하고 싶다면 <a href="/diagnosis/jeonse-fraud" style="color:#2563eb;font-weight:600">무료 진단</a>으로 점검해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 대항력(전입 다음 날 0시)과 확정일자 중 늦은 시점이 우선변제 순위 기준 | 배당요구 종기 내 배당요구 필수</blockquote>',
       },
       {
         title: '소액임차인이라면 최우선변제를 받을 수 있습니다',
         content:
-          '<p><strong style="color:#1e3a5f">보증금이 일정 금액 이하이면 선순위 채권보다 먼저 일부를 변제받습니다</strong></p>\n<p><strong>주택임대차보호법 제8조</strong>에 따라 소액임차인은 경매 배당에서 <strong>최우선변제권</strong>을 가집니다. 서울 기준 보증금 <strong>1억6,500만원 이하</strong>인 임차인은 최대 <strong>5,500만원</strong>까지 다른 채권자보다 먼저 배당받을 수 있습니다(2023년 기준, 지역별 상이).</p>\n<p>다만 최우선변제금은 경매 낙찰 대금의 <strong>1/2 범위</strong> 내에서만 지급됩니다. 소액임차인이 여러 명이면 안분배당(비율 배분)되므로 전액을 받지 못할 수도 있습니다. 자신이 소액임차인에 해당하는지 보증금 기준을 확인해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">서울 기준: 보증금 1억6,500만원 이하 → 최우선변제 최대 5,500만원(낙찰가의 1/2 한도)</blockquote>',
+          '<p><strong style="color:#1e3a5f">보증금이 일정 금액 이하이면 선순위 채권보다 먼저 일부를 변제받습니다</strong></p>\n<p><strong>주택임대차보호법 제8조</strong>에 따라 소액임차인은 경매 배당에서 <strong>최우선변제권</strong>을 가질 수 있습니다. 서울 기준 보증금 <strong>1억6,500만원 이하</strong>인 임차인은 최대 <strong>5,500만원</strong>까지 다른 채권자보다 먼저 배당받을 수 있습니다(주택임대차보호법 시행령 제10조·제11조, 지역별 상이). 다만 적용되는 기준액은 계약일이 아니라 <strong>선순위 담보물권이 설정된 당시</strong>의 시행령 기준이므로, 등기부의 근저당 설정일을 먼저 확인하세요.</p>\n<p>또한 최우선변제금은 주택가액(낙찰 대금)의 <strong>1/2 범위</strong> 내에서만 지급되고, 경매개시결정 등기 전에 대항요건(전입신고+점유)을 갖추고 있어야 합니다. 소액임차인이 여러 명이면 안분배당(비율 배분)되므로 전액을 받지 못할 수도 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">서울 기준: 보증금 1억6,500만원 이하 → 최우선변제 최대 5,500만원(주택가액의 1/2 한도) | 기준 시점 = 선순위 담보물권 설정일</blockquote>',
       },
       {
         title: '배당기일에 이의가 있으면 배당이의 소송을 제기하세요',
         content:
-          '<p><strong style="color:#1e3a5f">배당표에 이의가 있으면 배당기일에 이의를 진술하고 1주일 내 소송을 제기해야 합니다</strong></p>\n<p>법원은 배당기일 전에 <strong>배당표</strong>를 작성합니다. 배당표에서 내 배당액이 잘못 계산되었거나 다른 채권자의 채권이 허위라면, <strong>배당기일에 출석</strong>하여 이의를 진술해야 합니다. 이의를 진술하지 않으면 배당표가 그대로 확정됩니다.</p>\n<p>배당이의를 진술한 뒤 <strong>1주일 이내</strong>에 배당이의 소송을 제기해야 합니다(민사집행법 제154조). 기한을 넘기면 이의가 취하된 것으로 간주됩니다. 또한 <strong>전세사기특별법</strong>에 따라 인정된 피해자는 우선매수권을 행사해 낙찰가로 직접 매수할 수도 있으니 해당 여부를 확인하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기한: 배당기일 출석 필수 → 이의 진술 → 1주일 내 배당이의 소송 제기</blockquote>',
+          '<p><strong style="color:#1e3a5f">배당표에 이의가 있으면 배당기일에 이의를 진술하고 1주일 내 소송을 제기해야 합니다</strong></p>\n<p>법원은 배당기일 전에 <strong>배당표</strong>를 작성합니다. 배당표에서 내 배당액이 잘못 계산되었거나 다른 채권자의 채권이 허위라면, <strong>배당기일에 출석</strong>하여 이의를 진술해야 합니다. 이의를 진술하지 않으면 배당표가 그대로 확정됩니다.</p>\n<p>배당이의를 진술한 뒤 <strong>1주일 이내</strong>에 배당이의 소송을 제기해야 합니다(민사집행법 제154조). 기한을 넘기면 이의가 취하된 것으로 간주됩니다. 또한 <strong>전세사기피해자법 제20조</strong>에 따라 피해자로 결정된 임차인은 매각기일까지 매수신고 보증을 제공하고 최고가매수신고가격과 같은 가격으로 <strong>우선매수</strong>를 신고할 수 있으니, 피해자 결정 신청 여부를 함께 검토하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기한: 배당기일 출석 필수 → 이의 진술 → 1주일 내 배당이의 소송 제기</blockquote>',
       },
     ],
     cases: [
       {
         title: '대법원 2007다38908 — 확정일자와 우선변제권 순위',
         summary:
-          '임차인이 전입신고와 확정일자를 모두 갖춘 경우, 우선변제권의 순위는 확정일자와 전입신고 중 늦은 날의 다음 날을 기준으로 판단한다고 판시했습니다.',
+          '임차인이 전입신고와 확정일자를 모두 갖춘 경우, 우선변제권의 순위는 대항력 취득 시점(전입신고 다음 날)과 확정일자 중 늦은 시점을 기준으로 판단한다는 취지의 판례입니다.',
         takeaway:
-          '전입신고와 확정일자를 같은 날 받더라도 대항력과 우선변제권은 다음 날부터 발생합니다. 계약 당일 바로 처리하는 것이 중요합니다.',
+          '전입신고와 확정일자를 같은 날 받더라도 대항력과 우선변제권은 다음 날 0시부터 발생합니다. 계약 당일 바로 처리하는 것이 중요합니다.',
       },
       {
         title: '대법원 2005다22688 — 소액임차인 최우선변제 한도',
@@ -981,7 +981,7 @@ export const jeonseFraudPages: SpokePage[] = [
       {
         question: '배당표는 어디서 확인할 수 있나요?',
         answer:
-          '배당기일 전에 법원에서 배당표를 작성하며, 해당 법원 민사집행과에서 열람할 수 있습니다. 대한민국 법원 경매정보 사이트(auction.courtgo.kr)에서도 사건 진행 상황을 확인할 수 있습니다.',
+          '배당기일 전에 법원에서 배당표를 작성하며, 해당 법원 민사집행과에서 열람할 수 있습니다. 대한민국 법원 법원경매정보(www.courtauction.go.kr)에서도 사건 진행 상황과 매각기일을 확인할 수 있습니다.',
       },
       {
         question: '경매 진행 중에 집주인과 합의해서 보증금을 받을 수 있나요?',
@@ -1009,7 +1009,15 @@ export const jeonseFraudPages: SpokePage[] = [
       { label: '전세사기 피해자 인정 절차', href: '/guide/jeonse-fraud/jeonse-fraud-victim-recognition-process' },
       { label: '전세사기 신고 절차 총정리', href: '/guide/jeonse-fraud/jeonse-fraud-report-procedure' },
       { label: '전세사기 민사 vs 형사 비교', href: '/guide/jeonse-fraud/jeonse-fraud-civil-vs-criminal' },
+      { label: '소액임차인 최우선변제 보증금 회수 절차', href: '/guide/jeonse-fraud/jeonse-fraud-small-tenant-priority-payment-recovery-track' },
     ],
+    sources: [
+      { label: '주택임대차보호법 제8조 보증금 중 일정액의 보호 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/주택임대차보호법/제8조' },
+      { label: '주택임대차보호법 시행령 제10조 보증금 중 일정액의 범위 등 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/주택임대차보호법시행령/제10조' },
+      { label: '민사집행법 제154조 배당이의의 소 등 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민사집행법/제154조' },
+      { label: '전세사기피해자 지원 및 주거안정에 관한 특별법 제20조 경매절차에서의 우선매수권 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/전세사기피해자지원및주거안정에관한특별법/제20조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'jeonse-fraud',

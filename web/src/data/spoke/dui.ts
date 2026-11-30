@@ -639,34 +639,34 @@ export const duiPages: SpokePage[] = [
       {
         title: '0.03% 이상 0.08% 미만 — 면허 정지와 벌금형 구간',
         content:
-          '<p><strong style="color:#1e3a5f">혈중알코올농도 0.03% 이상 0.08% 미만은 면허 정지 대상입니다</strong></p>\n<p><strong>도로교통법 제44조 제4항</strong>에 따라 혈중알코올농도 0.03% 이상이면 음주운전에 해당할 소지가 있습니다. 이 구간은 형사처벌로 <strong>1년 이하 징역 또는 500만원 이하 벌금</strong>(도로교통법 제148조의2 제3항 제1호)이 법정형입니다. 초범이고 사고가 없으면 통상 벌금 300~500만원 수준에서 약식명령이 나옵니다.</p>\n<p>행정처분은 <strong>면허 정지 100일</strong>입니다. 정지 기간 중 운전하면 무면허운전으로 별도 처벌을 받게 됩니다. 다만 이 구간은 음주운전 교육을 이수하면 정지 기간을 일부 감경받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사: 1년 이하 징역 / 500만원 이하 벌금 | 행정: 면허 정지 100일</blockquote>',
+          '<p><strong style="color:#1e3a5f">혈중알코올농도 0.03% 이상 0.08% 미만은 면허 정지 대상입니다</strong></p>\n<p><strong>도로교통법 제44조 제4항</strong>에 따라 혈중알코올농도 0.03% 이상이면 음주운전에 해당할 소지가 있습니다. 이 구간의 법정형은 <strong>1년 이하 징역 또는 500만원 이하 벌금</strong>(도로교통법 제148조의2 제3항 제3호)입니다. 사고가 없는 초범은 약식명령(벌금)으로 종결되는 사례가 많지만, 벌금액은 수치·사고 여부·전력에 따라 달라집니다.</p>\n<p>행정처분은 벌점 100점이 부과되어 <strong>면허 정지 100일</strong> 처분 대상이 됩니다(도로교통법 제93조 제1항 제1호). 정지 기간 중 운전하면 무면허운전으로 별도 처벌을 받게 됩니다. 특별교통안전교육(도로교통법 제73조)을 이수하면 정지 기간을 일부 감경받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사: 1년 이하 징역 / 500만원 이하 벌금(제148조의2 제3항 제3호) | 행정: 벌점 100점 → 면허 정지 100일</blockquote>',
       },
       {
         title: '0.08% 이상 0.2% 미만 — 면허 취소와 실형 가능 구간',
         content:
-          '<p><strong style="color:#1e3a5f">0.08% 이상부터는 면허가 취소되고 처벌이 대폭 강화됩니다</strong></p>\n<p><strong>도로교통법 제148조의2 제3항 제2호</strong>에 따라 혈중알코올농도 0.08% 이상 0.2% 미만이면 <strong>1년 이상 2년 이하 징역 또는 500만원 이상 1,000만원 이하 벌금</strong>에 해당할 소지가 있습니다. 초범이라도 약식 벌금이 500만원 이상이 되며, 음주 사고가 수반되면 정식 재판으로 넘어갈 수 있습니다.</p>\n<p>행정처분은 <strong>면허 취소</strong>이며, 결격기간 1년이 적용됩니다. 취소된 면허를 다시 취득하려면 결격기간 경과 후 학과·기능·도로주행 시험을 다시 치러야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사: 1~2년 징역 / 500~1,000만원 벌금 | 행정: 면허 취소(결격 1년)</blockquote>',
+          '<p><strong style="color:#1e3a5f">0.08% 이상부터는 면허가 취소되고 처벌이 대폭 강화됩니다</strong></p>\n<p><strong>도로교통법 제148조의2 제3항 제2호</strong>에 따라 혈중알코올농도 0.08% 이상 0.2% 미만이면 <strong>1년 이상 2년 이하 징역 또는 500만원 이상 1,000만원 이하 벌금</strong>에 해당할 소지가 있습니다. 벌금 하한이 500만원이므로 초범이라도 벌금이 500만원 아래로 내려가기 어렵고, 음주 사고가 수반되면 정식 재판으로 넘어갈 수 있습니다.</p>\n<p>행정처분은 <strong>면허 취소</strong>이며, 사고가 없으면 결격기간 1년(도로교통법 제82조 제2항 제7호)이 적용됩니다. 취소된 면허를 다시 취득하려면 결격기간 경과 후 특별교통안전교육을 이수하고 학과·기능·도로주행 시험을 다시 치러야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사: 1~2년 징역 / 500~1,000만원 벌금(제148조의2 제3항 제2호) | 행정: 면허 취소(결격 1년)</blockquote>\n<p style="margin-top:12px;padding:10px 14px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-radius:8px;font-size:0.95em"><strong style="color:#d4a017">💬 내 수치·전력·사고 여부로 예상되는 형사처벌과 면허 처분 구간 정리하기</strong> → <a href="/diagnosis/dui" style="color:#1e3a5f;font-weight:bold">지금 바로 확인하세요</a></p>',
       },
       {
         title: '0.2% 이상 또는 측정 거부 — 가장 무거운 처벌 구간',
         content:
-          '<p><strong style="color:#1e3a5f">0.2% 이상이면 윤창호법에 따라 최대 징역 5년까지 가능합니다</strong></p>\n<p><strong>도로교통법 제148조의2 제3항 제3호</strong>에 따라 혈중알코올농도 0.2% 이상이면 <strong>2년 이상 5년 이하 징역 또는 1,000만원 이상 2,000만원 이하 벌금</strong>입니다. 초범이라도 실형 가능성이 있으며, 사고를 동반한 경우 구속 수사가 진행될 수 있습니다.</p>\n<p><strong>음주측정 거부</strong> 역시 같은 법정형이 적용됩니다(도로교통법 제148조의2 제1항 제2호). 측정 거부가 더 유리하다는 말이 있지만, 법적으로는 가장 높은 처벌 구간과 동일한 형량이 적용되므로 사실상 불이익입니다. 면허도 즉시 취소되며 결격기간이 2년입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사: 2~5년 징역 / 1,000~2,000만원 벌금 | 행정: 면허 취소(결격 2년)</blockquote>',
+          '<p><strong style="color:#1e3a5f">0.2% 이상이면 윤창호법에 따라 최대 징역 5년까지 가능합니다</strong></p>\n<p><strong>도로교통법 제148조의2 제3항 제1호</strong>에 따라 혈중알코올농도 0.2% 이상이면 <strong>2년 이상 5년 이하 징역 또는 1,000만원 이상 2,000만원 이하 벌금</strong>이 법정형입니다. 초범이라도 실형 가능성이 있으며, 사고를 동반한 경우 구속 수사가 진행될 수 있습니다.</p>\n<p><strong>음주측정 거부</strong>는 <strong>1년 이상 5년 이하 징역 또는 500만원 이상 2,000만원 이하 벌금</strong>(도로교통법 제148조의2 제2항)으로, 0.08% 이상 0.2% 미만 구간보다 무거운 법정형이 적용됩니다. 측정 거부가 더 유리하다는 말이 있지만 법정형상 불이익이 크고, 면허도 취소 대상입니다. 결격기간은 사고·재범이 없으면 1년(제82조 제2항 제7호)입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">0.2% 이상: 2~5년 징역 / 1,000~2,000만원 벌금 | 측정거부: 1~5년 징역 / 500~2,000만원 벌금 | 행정: 면허 취소(결격 1년, 사고·재범 시 2년 이상)</blockquote>',
       },
       {
         title: '2회 이상 적발 시 — 가중 처벌과 결격기간 연장',
         content:
-          '<p><strong style="color:#1e3a5f">음주운전 재범은 법정형이 대폭 가중되고 결격기간도 늘어납니다</strong></p>\n<p>10년 이내에 2회 이상 음주운전으로 적발되면 <strong>도로교통법 제148조의2 제1항</strong>에 따라 <strong>2년 이상 5년 이하 징역 또는 1,000만원 이상 2,000만원 이하 벌금</strong>이 부과됩니다. 혈중알코올농도와 관계없이 최고 구간 처벌이 적용되는 것입니다.</p>\n<p>면허 결격기간도 <strong>2년</strong>으로 연장되고, 3회 이상이면 <strong>3년</strong>입니다. 음주운전 전과가 있는 상태에서 다시 적발되면 구속 가능성이 매우 높으므로, 재범 상황이라면 가능한 한 변호사 선임을 검토하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">재범: 혈중농도 불문 2~5년 징역 / 1,000~2,000만원 벌금 | 결격 2~3년</blockquote>',
+          '<p><strong style="color:#1e3a5f">음주운전 재범은 법정형이 대폭 가중되고 결격기간도 늘어납니다</strong></p>\n<p>음주운전·측정거부로 벌금 이상의 형이 확정된 날부터 <strong>10년 내</strong>에 다시 위반하면 <strong>도로교통법 제148조의2 제1항</strong>의 가중 법정형이 적용됩니다. 혈중알코올농도 0.03% 이상 0.2% 미만이면 <strong>1년 이상 5년 이하 징역 또는 500만원 이상 2,000만원 이하 벌금</strong>, 0.2% 이상이면 <strong>2년 이상 6년 이하 징역 또는 1,000만원 이상 3,000만원 이하 벌금</strong>, 측정거부 재범은 <strong>1년 이상 6년 이하 징역 또는 500만원 이상 3,000만원 이하 벌금</strong>입니다(2023. 4. 4. 시행 개정법 기준).</p>\n<p>면허 결격기간은 2회 이상이면 <strong>2년</strong>(제82조 제2항 제6호), 2회 이상에 교통사고까지 결합되면 <strong>3년</strong>(제5호), 음주 사망사고·뺑소니는 <strong>5년</strong>(제3호)입니다. 음주운전 전과가 있는 상태에서 다시 적발되면 구속 수사 사례도 있으므로, 재범 상황이라면 가능한 한 변호사 선임을 검토하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">10년 내 재범: 0.03~0.2% 1~5년 / 500~2,000만원 · 0.2% 이상 2~6년 / 1,000~3,000만원 · 측정거부 1~6년 / 500~3,000만원 | 결격 2년(2회) · 3년(2회+사고) · 5년(사망·뺑소니)</blockquote>',
       },
     ],
     cases: [
       {
-        title: '대법원 2019도13604 — 혈중알코올농도 0.084%로 면허 취소 처분 적법 판결',
-        summary: '피고인이 혈중알코올농도 0.084%로 적발되어 면허 취소 처분을 받았다. 위드마크 공식을 적용해 운전 당시 0.08% 미만이었다고 주장했으나, 대법원은 호흡 측정과 혈액 검사 결과를 모두 검토해 0.08% 이상으로 판단하고 면허 취소 처분이 적법하다고 확인했다.',
-        takeaway: '혈중알코올농도가 경계 수치(0.08%)에 가깝다면 위드마크 항변 가능성이 있으므로, 음주 시간·양·체중 등의 자료를 정리해 변호사와 상담하세요.',
+        title: '대법원 2020도6417 — 위드마크 역추산은 전제 사실을 엄격히 증명해야 한다',
+        summary: '운전 후 시간이 지나 측정된 수치에 알코올분해량을 더해 운전 당시 농도를 추정하는 위드마크 공식 사건에서, 대법원(2023.12.28 선고)은 공식 적용의 전제가 되는 음주량·체중·시간당 분해량 같은 개별 사실은 엄격한 증명이 필요하고, 불확실한 점이 피고인에게 불리하게 작용하면 유죄 증거로 쓸 수 없다고 판시했습니다. 다만 피고인에게 가장 유리한 통계치를 대입한 계산 결과는 유죄 자료로 사용할 수 있다고 보았습니다.',
+        takeaway: '측정 수치가 구간 경계(0.03%·0.08%·0.2%)에 가깝고 운전 후 시간이 지나 측정됐다면, 음주 시각·음주량·체중 자료를 정리해 역추산 다툼 가능성을 검토해볼 수 있습니다.',
       },
       {
-        title: '대법원 2021도6071 — 0.2% 이상 초범에게 실형 선고',
-        summary: '혈중알코올농도 0.212%로 적발된 초범 피고인에게 1심이 벌금형을 선고했으나, 항소심에서 징역 1년 6개월(집행유예 3년)으로 변경되었다. 대법원은 0.2% 이상의 높은 수치와 사고 위험성을 고려하면 원심의 양형이 적정하다고 판시했다.',
-        takeaway: '0.2% 이상이면 초범이라도 벌금으로 끝나지 않을 수 있습니다. 반성문, 재발방지 서약 등 양형 자료를 철저히 준비하세요.',
+        title: '대법원 2013도8481 — 일시적 측정 거부만으로는 음주측정불응죄가 성립하지 않는다',
+        summary: '대법원(2015.12.24 선고)은 음주측정불응죄가 0.2% 이상 구간과 같은 무거운 법정형으로 규율되는 점 등을 고려하면, "측정에 응하지 아니한 경우"란 운전자의 측정 불응 의사가 객관적으로 명백한 때를 뜻한다고 판시했습니다. 1차 측정에만 불응하고 곧 2차 측정에 응한 경우처럼 거부가 일시적이면 측정불응죄로 볼 수 없고, 소극적 거부는 일정 시간 반복되어야 성립한다고 보았습니다.',
+        takeaway: '측정 거부로 입건됐다면 고지 횟수·시간 경과·당시 언행이 적힌 주취운전자 적발보고서 내용을 확인하세요. 거부가 일시적이었는지가 쟁점이 될 수 있습니다.',
       },
     ],
     faq: [
@@ -684,7 +684,7 @@ export const duiPages: SpokePage[] = [
       },
       {
         question: '음주운전으로 취소된 면허는 언제 다시 딸 수 있나요?',
-        answer: '결격기간 경과 후 다시 취득 가능합니다. 초범 0.08% 이상은 <strong>1년</strong>, 0.2% 이상이나 재범은 <strong>2~3년</strong>입니다.',
+        answer: '결격기간 경과 후 다시 취득 가능합니다. 도로교통법 제82조 제2항 기준으로 사고 없는 1회 적발(측정거부 포함)은 <strong>1년</strong>, 2회 이상 또는 음주 교통사고는 <strong>2년</strong>, 2회 이상에 교통사고가 결합되면 <strong>3년</strong>, 음주 사망사고·뺑소니는 <strong>5년</strong>입니다.',
       },
       {
         question: '위드마크 공식으로 수치를 낮출 수 있나요?',
@@ -708,12 +708,20 @@ export const duiPages: SpokePage[] = [
       link: '/diagnosis/dui',
     },
     internalLinks: [
-      { label: '홈', href: '/' },
       { label: '음주운전 가이드', href: '/guide/dui' },
       { label: '음주운전 초범 처벌 수준과 대응 방법', href: '/guide/dui/dui-first-offense' },
       { label: '음주운전 적발 후 면허 취소 기준과 대응', href: '/guide/dui/dui-license-revocation' },
       { label: '음주운전 2회 이상 재범 처벌과 대응', href: '/guide/dui/dui-second-offense-penalty' },
+      { label: '음주운전 벌금 vs 징역 기준 비교', href: '/guide/dui/dui-fine-vs-imprisonment-comparison' },
+      { label: '음주운전 면허취소 재취득 결격기간', href: '/guide/dui/dui-license-reacquisition-track' },
     ],
+    sources: [
+      { label: '도로교통법 제148조의2 벌칙 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/도로교통법/제148조의2' },
+      { label: '도로교통법 제82조 운전면허의 결격사유 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/도로교통법/제82조' },
+      { label: '도로교통법 제44조 술에 취한 상태에서의 운전 금지 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/도로교통법/제44조' },
+      { label: '경찰청 「2026년 달라지는 도로교통법령」 — 음주운전 형사처벌·결격기간 표', url: 'https://jincci.korcham.net/file/dext5uploaddata/2026/[경찰청] 2026년 달라지는 도로교통법령.pdf' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'dui',
@@ -1216,17 +1224,17 @@ export const duiPages: SpokePage[] = [
       {
         title: '탄원서란 무엇이고 양형에 어떤 영향을 미치나요',
         content:
-          '<p><strong style="color:#1e3a5f">탄원서는 피고인의 선처를 법원에 호소하는 문서입니다</strong></p>\n<p><strong>형사소송법 제51조</strong>는 법원이 양형 시 피고인의 성행, 환경 등 여러 사정을 참작하도록 규정하고 있습니다. 탄원서는 바로 이 "참작 사유"를 증명하는 자료로 활용됩니다. 법관이 탄원서를 보고 피고인이 반성하고 있으며 재범 가능성이 낮다고 판단하면 양형에 유리하게 작용합니다.</p>\n<p>실무에서 음주운전 초범 사건의 경우, 탄원서와 반성문이 함께 제출되면 벌금형 상한선이 낮아지는 경향이 있습니다. 탄원서는 피고인 본인이 아니라 <strong>제3자(가족, 직장 상사, 지인)</strong>가 작성하는 것이 원칙이며, 피고인의 인품과 재범 방지 환경을 진술하는 내용이어야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">탄원서는 제3자가 작성 | 피고인의 반성과 재범 방지 환경을 호소 | 양형 참작 자료로 활용</blockquote>',
+          '<p><strong style="color:#1e3a5f">탄원서는 피고인의 선처를 법원에 호소하는 문서입니다</strong></p>\n<p><strong>형법 제51조</strong>(양형의 조건)는 법원이 형을 정할 때 범인의 연령·성행·환경, 범행 후의 정황 등을 참작하도록 규정하고 있습니다. 탄원서는 바로 이 "참작 사유"를 보여주는 자료로 활용됩니다. 법관이 탄원서를 보고 피고인이 반성하고 있으며 재범 가능성이 낮다고 판단하면 양형에 유리하게 작용할 수 있습니다.</p>\n<p>음주운전 사건에서는 탄원서와 반성문, 재범 방지 조치 증빙이 함께 제출되면 양형에 참작되는 사례가 많습니다. 다만 법정형의 하한(예: 0.08% 이상은 벌금 500만원 이상)을 넘어 감경되려면 별도의 감경 사유가 필요하므로 탄원서만으로 결과를 단정할 수는 없습니다. 탄원서는 피고인 본인이 아니라 <strong>제3자(가족, 직장 상사, 지인)</strong>가 작성하는 것이 원칙이며, 피고인의 인품과 재범 방지 환경을 진술하는 내용이어야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">탄원서는 제3자가 작성 | 피고인의 반성과 재범 방지 환경을 호소 | 양형 참작 자료로 활용</blockquote>',
       },
       {
         title: '탄원서에 반드시 포함해야 할 내용',
         content:
-          '<p><strong style="color:#1e3a5f">탄원서의 핵심은 구체적 사실과 진정성입니다</strong></p>\n<p>탄원서에는 다음 내용이 포함되어야 합니다. 첫째, 작성자와 피고인의 <strong>관계</strong>(가족, 직장 동료, 이웃 등). 둘째, 평소 피고인의 <strong>성품과 생활 태도</strong>에 대한 구체적 진술. 셋째, 이번 사건에 대한 피고인의 <strong>반성 정도</strong>를 직접 목격한 사실. 넷째, <strong>재범 방지를 위한 환경</strong>(차량 처분, 금주 서약 등).</p>\n<p>추상적인 표현("좋은 사람입니다")보다 구체적인 에피소드를 담는 것이 효과적입니다. 예를 들어 "사건 이후 차를 처분하고 매일 대중교통을 이용하고 있습니다"와 같은 사실 기반 진술이 법관에게 신뢰를 줍니다. 작성 분량은 A4 1~2매가 적당합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구체적 에피소드 중심 | 관계·성품·반성·재범 방지 환경 4가지 포함 | A4 1~2매</blockquote>',
+          '<p><strong style="color:#1e3a5f">탄원서의 핵심은 구체적 사실과 진정성입니다</strong></p>\n<p>탄원서에는 다음 내용이 포함되어야 합니다. 첫째, 작성자와 피고인의 <strong>관계</strong>(가족, 직장 동료, 이웃 등). 둘째, 평소 피고인의 <strong>성품과 생활 태도</strong>에 대한 구체적 진술. 셋째, 이번 사건에 대한 피고인의 <strong>반성 정도</strong>를 직접 목격한 사실. 넷째, <strong>재범 방지를 위한 환경</strong>(차량 처분, 금주 서약 등).</p>\n<p>추상적인 표현("좋은 사람입니다")보다 구체적인 에피소드를 담는 것이 효과적입니다. 예를 들어 "사건 이후 차를 처분하고 매일 대중교통을 이용하고 있습니다"와 같은 사실 기반 진술이 법관에게 신뢰를 줍니다. 작성 분량은 A4 1~2매가 적당합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구체적 에피소드 중심 | 관계·성품·반성·재범 방지 환경 4가지 포함 | A4 1~2매</blockquote>\n<p style="margin-top:12px;padding:10px 14px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-radius:8px;font-size:0.95em"><strong style="color:#d4a017">💬 내 사건에 맞는 탄원서 작성자·첨부서류 목록 정리하기</strong> → <a href="/diagnosis/dui" style="color:#1e3a5f;font-weight:bold">지금 바로 확인하세요</a></p>',
       },
       {
         title: '함께 제출할 필요서류와 양형 참작 자료',
         content:
-          '<p><strong style="color:#1e3a5f">탄원서 외에도 양형에 유리한 자료를 모아야 합니다</strong></p>\n<p><strong>도로교통법 제148조의2</strong>에 따른 음주운전 사건에서 양형 참작 자료로 활용되는 서류는 다음과 같습니다. ① 반성문(피고인 본인 작성), ② 교통봉사활동 참여 확인서, ③ 알코올 치료 프로그램 수료증, ④ 재범 방지 서약서, ⑤ 차량 매각 증빙(매매계약서, 말소 등록 확인), ⑥ 금주 서약서(가족 연서 포함).</p>\n<p>피해자가 있는 사고를 수반한 경우에는 <strong>합의서와 피해자 탄원서</strong>가 가장 강력한 참작 자료입니다. 직장 재직증명서나 가족관계증명서도 생계 부양자임을 증명하는 데 도움이 됩니다. 서류는 <strong>변론 기일 최소 1주 전</strong>까지 법원에 제출하는 것이 좋습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심 서류: 반성문 + 교통봉사활동 확인서 + 알코올 치료 수료증 + 차량 처분 증빙</blockquote>',
+          '<p><strong style="color:#1e3a5f">탄원서 외에도 양형에 유리한 자료를 모아야 합니다</strong></p>\n<p><strong>도로교통법 제148조의2</strong>에 따른 음주운전 사건에서 양형 참작 자료로 활용되는 서류는 다음과 같습니다. ① 반성문(피고인 본인 작성), ② 특별교통안전교육 이수증(도로교통공단, 도로교통법 제73조), ③ 알코올 상담·치료 프로그램 수료증(정신건강복지센터·중독관리통합지원센터), ④ 봉사활동 확인서(활동 기관 발급), ⑤ 재범 방지 서약서, ⑥ 차량 매각 증빙(매매계약서, 자동차 말소등록사실증명서), ⑦ 금주 서약서(가족 연서 포함).</p>\n<p>피해자가 있는 사고를 수반한 경우에는 <strong>합의서와 피해자의 처벌불원서(탄원서)</strong>가 핵심 참작 자료로 꼽힙니다. 재직증명서(회사 발급)나 가족관계증명서(정부24·주민센터)도 생계 부양자임을 보여주는 데 도움이 됩니다. 서류는 <strong>변론 기일 최소 1주 전</strong>까지 법원에 제출하는 것이 좋습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심 서류: 반성문 + 특별교통안전교육 이수증 + 알코올 치료 수료증 + 차량 처분 증빙 (+ 사고 시 합의서·처벌불원서)</blockquote>',
       },
       {
         title: '탄원서 작성 시 흔한 실수와 주의사항',
@@ -1252,8 +1260,8 @@ export const duiPages: SpokePage[] = [
     ],
     faq: [
       {
-        question: '음주운전 탄원서에는 어떤 내용을 써야 하나요?',
-        answer: '<strong>가족(배우자, 부모)</strong>의 탄원서가 기본이며, 직장 상사나 지역사회 인사(종교지도자 등)의 탄원서가 추가되면 더 효과적입니다.',
+        question: '음주운전 탄원서는 누구에게 받는 것이 좋나요?',
+        answer: '<strong>가족(배우자, 부모)</strong>의 탄원서가 기본이며, 직장 상사나 지역사회 인사(종교지도자 등)처럼 피고인의 평소 생활을 직접 아는 사람의 탄원서가 추가되면 설득력이 높아집니다.',
       },
       {
         question: '반성문과 탄원서는 어떻게 다른가요?',
@@ -1268,8 +1276,8 @@ export const duiPages: SpokePage[] = [
         answer: '<strong>첫 번째 변론 기일 1주 전</strong>까지 제출하는 것이 이상적입니다. 변론 종결 전까지는 추가 제출이 가능합니다.',
       },
       {
-        question: '교통봉사활동은 어디서 신청하나요?',
-        answer: '<strong>도로교통공단</strong> 홈페이지 또는 각 지역 교통안전교육센터에서 음주운전 예방교육 프로그램에 신청할 수 있습니다.',
+        question: '음주운전 교육 이수증은 어디서 받나요?',
+        answer: '<strong>도로교통공단</strong> 안전운전 통합민원 홈페이지에서 특별교통안전교육(음주운전 교육)을 예약·수강할 수 있습니다. 면허 정지·취소자는 의무 이수 대상이고, 이수증을 양형 자료로 함께 제출할 수 있습니다.',
       },
       {
         question: '차량을 처분하지 않아도 되나요?',
@@ -1291,10 +1299,18 @@ export const duiPages: SpokePage[] = [
     internalLinks: [
       { label: '음주운전 가이드', href: '/guide/dui' },
       { label: '교통사고 가이드', href: '/guide/traffic-accident' },
+      { label: '음주운전 초범 처벌 수준과 대응 방법', href: '/guide/dui/dui-first-offense' },
       { label: '면허취소 구제 방법과 행정심판', href: '/guide/dui/dui-license-revocation-appeal' },
       { label: '음주측정 거부 시 처벌과 대응', href: '/guide/dui/dui-breathalyzer-refusal' },
       { label: '음주운전 2회 적발 처벌 수위와 대응', href: '/guide/dui/dui-second-offense-penalty' },
+      { label: '음주운전 벌금 vs 징역 기준 비교', href: '/guide/dui/dui-fine-vs-imprisonment-comparison' },
     ],
+    sources: [
+      { label: '형법 제51조 양형의 조건 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/형법/제51조' },
+      { label: '도로교통법 제148조의2 벌칙 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/도로교통법/제148조의2' },
+      { label: '도로교통법 제73조 교통안전교육 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/도로교통법/제73조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
   {
     domain: 'dui',

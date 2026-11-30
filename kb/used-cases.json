@@ -10647,5 +10647,69 @@
     "type": "절차형",
     "channel": "seo",
     "slug": "child-support-enforcement-attach-imprison"
+  },
+  {
+    "판례ID": "2020재결 제72호",
+    "domain": "unemployment",
+    "perspective": "victim",
+    "type": "자격확인형",
+    "channel": "spoke",
+    "slug": "unemployment-sexual-harassment-quit-benefit"
+  },
+  {
+    "판례ID": "2023재결 제51호",
+    "domain": "unemployment",
+    "perspective": "victim",
+    "type": "자격확인형",
+    "channel": "spoke",
+    "slug": "unemployment-over65-exclusion-exception"
+  },
+  {
+    "판례ID": "2016다1687",
+    "domain": "traffic-accident",
+    "perspective": "victim",
+    "type": "준비서류형",
+    "channel": "spoke",
+    "slug": "insurance-claim-required-docs"
+  },
+  {
+    "판례ID": "2015도1362",
+    "domain": "sex-crime",
+    "perspective": "victim",
+    "type": "수치/기한형",
+    "channel": "spoke",
+    "slug": "sex-crime-statute-of-limitations"
+  },
+  {
+    "판례ID": "2020도6417",
+    "domain": "dui",
+    "perspective": "neutral",
+    "type": "수치기한형",
+    "channel": "spoke",
+    "slug": "dui-bac-penalty-reference-table"
+  },
+  {
+    "판례ID": "2013도8481",
+    "domain": "dui",
+    "perspective": "neutral",
+    "type": "수치기한형",
+    "channel": "spoke",
+    "slug": "dui-bac-penalty-reference-table"
+  },
+  {
+    "판례ID": "2018다253680",
+    "domain": "dismissal",
+    "perspective": "victim",
+    "type": "상황형",
+    "channel": "spoke",
+    "slug": "dismissal-pip-low-performance-defense"
+  },
+  {
+    "판례ID": "2020재결 제241호",
+    "domain": "unemployment",
+    "perspective": "victim",
+    "type": "체크리스트형",
+    "channel": "spoke",
+    "slug": "unemployment-burnout-mental-health-quit"
   }
 ]

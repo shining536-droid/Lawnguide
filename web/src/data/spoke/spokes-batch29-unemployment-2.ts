@@ -44,22 +44,22 @@ export const spokesBatch29Unemployment2: SpokePage[] = [
         '조기노령연금·노령연금·실업급여 동시 수급 가능성, 만 65세 이상 예외 사례를 함께 확인해보세요.',
     },
     intro:
-      '<p>국민연금과 실업급여 동시 수급은 원칙적으로 가능한 영역이지만, 조기노령연금 수급 중이면 실업급여 신청 자체가 제한될 수 있는 사례가 있어요. 만 65세 이전 가입자·이직 시점·연금 종류에 따라 적용이 달라져 본인 사례 분류가 핵심입니다. 고용보험법과 국민연금법 기준입니다.</p>',
+      '<p>노령연금(조기노령연금 포함)을 받고 있어도 구직급여(실업급여)를 신청하고 받을 수 있습니다. 고용보험법과 국민연금법 어디에도 두 급여의 중복 수급을 금지하는 조항이 없기 때문입니다. 실제로 갈리는 지점은 연금이 아니라 나이입니다. 고용보험법 제10조 제2항에 따라 65세 이후에 새로 고용된 사람은 실업급여 적용 대상이 아니고, 65세 전부터 피보험자격을 유지하다 65세 이후에도 계속 고용된 사람만 수급이 가능합니다. 아래에서 본인 사례를 분류해보세요.</p>',
     sections: [
       {
         title: '국민연금과 실업급여 동시 수급이 가능한 이유',
         content:
-          '<p><strong style="color:#1e3a5f">국민연금과 고용보험은 별개의 사회보험입니다.</strong></p>\n<p>국민연금은 국민연금법, 실업급여는 고용보험법에 근거하여 지급됩니다. 법률상 두 급여의 동시 수급을 금지하는 규정은 없습니다.</p>\n<ul>\n<li><strong>동시 수급 원칙 가능</strong> — 국민연금 수급 사실을 고용센터에 별도로 신고할 의무도 없습니다.</li>\n<li><strong>산재보험과 차이</strong> — 산재보험 휴업급여와 실업급여는 동시 수급이 불가능하지만, 국민연금은 다릅니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 국민연금을 받고 있어도 실업급여 신청에 아무 문제가 없습니다. 두 급여를 동시에 받을 수 있습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">국민연금과 고용보험은 별개의 사회보험입니다.</strong></p>\n<p>국민연금은 국민연금법, 실업급여는 고용보험법에 근거하여 지급됩니다. 법률상 두 급여의 동시 수급을 금지하는 규정은 없습니다.</p>\n<ul>\n<li><strong>동시 수급 원칙 가능</strong> — 연금 수령액은 구직급여일액 산정에 반영되지 않습니다. 구직급여일액은 이직 전 평균임금으로 계산한 기초일액의 60%입니다(고용보험법 제46조).</li>\n<li><strong>산재보험과 차이</strong> — 산재보험 휴업급여를 받는 요양 기간은 취업할 수 없는 상태로 보아 구직급여와 함께 받기 어렵지만, 국민연금은 이런 제한이 없습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 국민연금 수급 자체는 실업급여 신청의 장애가 되지 않습니다. 수급 요건(이직 전 18개월 중 피보험단위기간 180일 이상, 비자발적 이직 등)은 별도로 충족해야 합니다.</blockquote>',
       },
       {
-        title: '실업급여 감액이 되는 경우',
+        title: '연금이 아니라 나이로 갈리는 경우 — 65세 기준',
         content:
-          '<p><strong style="color:#1e3a5f">65세 이상에서 새로 고용된 근로자는 실업급여 적용에서 제외됩니다.</strong></p>\n<p>국민연금 수급 자체로 실업급여가 감액되는 것은 아니지만, 나이에 따른 고용보험 적용 여부가 관건입니다.</p>\n<ul>\n<li><strong>65세 전 가입자</strong> — 65세 이전에 고용보험에 가입한 상태에서 계속 근무하다 퇴직하면, 65세 이후에도 실업급여 수급이 가능합니다.</li>\n<li><strong>65세 이후 신규 고용</strong> — 65세 이후에 새로 고용된 경우는 고용보험 실업급여 적용에서 제외됩니다.</li>\n<li><strong>구직급여일액 상한·하한</strong> — 구직급여 1일 상한액(66,000원)과 하한액은 연금 수령과 관계없이 동일하게 적용됩니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>국민연금+실업급여 동시 수급액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 연금액, 퇴직 전 급여를 입력하면 총 수급 가능 금액을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">65세 이후에 새로 고용된 사람은 실업급여 적용에서 제외됩니다(고용보험법 제10조 제2항).</strong></p>\n<p>국민연금 수급 자체로 실업급여가 감액되거나 제한되는 것은 아니지만, 나이에 따른 고용보험 적용 여부가 관건입니다.</p>\n<ul>\n<li><strong>65세 전부터 피보험자격 유지</strong> — 65세 전에 고용보험에 가입한 상태에서 같은 사업장에 계속 고용되다 퇴직하면, 65세 이후에도 실업급여 수급이 가능합니다.</li>\n<li><strong>65세 이후 신규 고용·자영업 개시</strong> — 65세 이후에 새로 고용되거나 자영업을 시작한 경우는 고용보험 실업급여(제4장) 적용에서 제외됩니다.</li>\n<li><strong>구직급여일액 상한·하한</strong> — 구직급여일액 상한(기초일액 상한 11만 원의 60%인 66,000원)과 하한은 연금 수령과 관계없이 동일하게 적용됩니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>국민연금+실업급여 동시 수급액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 연금액, 퇴직 전 급여를 입력하면 총 수급 가능 금액을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '연금 수급자의 실업급여 극대화 전략',
         content:
-          '<p><strong style="color:#1e3a5f">50세 이상은 수급기간이 더 길어 유리합니다.</strong></p>\n<ul>\n<li><strong>50세 이상 가산</strong> — 50세 이상 또는 장애인은 동일 피보험기간 대비 30일 더 많은 수급일수가 적용됩니다.</li>\n<li><strong>조기재취업수당 활용</strong> — 수급기간의 절반 이상을 남기고 재취업하면 남은 기간의 1/2을 일시금으로 받을 수 있습니다.</li>\n<li><strong>퇴직 후 12개월 이내 신청</strong> — 연금을 받으며 여유를 부리다 신청 기한을 놓치지 마세요.</li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">50세 이상은 수급기간이 더 길어 유리합니다.</strong></p>\n<ul>\n<li><strong>50세 이상 가산</strong> — 이직일 기준 50세 이상 또는 장애인은 피보험기간 1년 이상 구간에서 50세 미만보다 30일 많은 소정급여일수가 적용됩니다(고용보험법 별표 1).</li>\n<li><strong>조기재취업수당 활용</strong> — 소정급여일수를 1/2 이상 남기고 재취업하여 12개월 이상 계속 고용되면(이직일 당시 65세 이상이면 6개월 이상 고용될 것으로 인정되면) 남은 일수의 1/2을 일시금으로 받을 수 있습니다(고용보험법 시행령 제84조).</li>\n<li><strong>수급기간 12개월 안에 모두 받기</strong> — 구직급여는 이직일 다음 날부터 12개월인 수급기간 안에서만 지급되므로(고용보험법 제48조), 연금을 받으며 신청을 미루다 수급기간을 놓치지 마세요.</li>\n</ul>',
       },
     ],
     cases: [
@@ -68,14 +68,14 @@ export const spokesBatch29Unemployment2: SpokePage[] = [
         summary:
           '행정법원 2009구합47705 사건에서 법원은 고용보험 수급자격자의 재취업 의사와 능력을 실질적으로 판단해야 한다고 보면서, 수급자격 관련 처분의 적법성을 심사했습니다.',
         takeaway:
-          '국민연금 수급 중이라도 재취업 의사가 있으면 실업급여 수급자격에 문제가 없습니다. 구직활동 실적을 성실히 보고하세요.',
+          '국민연금 수급 중이라도 재취업 의사와 능력이 있으면 수급자격 판단에서 불리하게 작용하지 않습니다. 구직활동 실적은 성실히 보고하세요.',
       },
     ],
     faq: [
       {
         question: '조기노령연금을 받고 있어도 실업급여를 받을 수 있나요?',
         answer:
-          '<p>네, 조기노령연금과 실업급여는 별개의 제도이므로 동시 수급이 가능합니다. 연금 수령 사실이 실업급여에 영향을 주지 않습니다.</p>',
+          '<p>네, 조기노령연금과 실업급여는 별개의 제도이므로 동시 수급이 가능합니다. 연금 수령 사실이 실업급여 수급자격이나 금액에 영향을 주지 않습니다. 다만 조기노령연금은 소득이 있는 업무에 종사하면 연금 쪽 지급이 정지될 수 있으므로, 재취업 후 소득이 생기면 국민연금공단(1355)에 지급정지 기준을 확인하세요.</p>',
       },
       {
         question: '실업급여를 받으면 국민연금이 줄어드나요?',
@@ -85,7 +85,7 @@ export const spokesBatch29Unemployment2: SpokePage[] = [
       {
         question: '65세가 넘었는데 실업급여를 받을 수 있는 경우가 있나요?',
         answer:
-          '<p>65세 이전에 고용보험에 가입한 상태에서 계속 일하다 퇴직한 경우에는 65세 이후에도 수급 가능합니다. 65세 이후 새로 취업한 경우는 불가능합니다.</p>',
+          '<p>65세 전부터 피보험자격을 유지한 상태에서 65세 이후에도 계속 고용되다 퇴직한 경우에는 수급 가능합니다(고용보험법 제10조 제2항). 65세 이후 새로 취업하거나 자영업을 시작한 경우는 실업급여 적용 대상이 아닙니다.</p>',
       },
       {
         question: '기초연금과 실업급여도 동시에 받을 수 있나요?',
@@ -95,12 +95,20 @@ export const spokesBatch29Unemployment2: SpokePage[] = [
     ],
     cta: { text: '국민연금+실업급여 동시 수급 가능 여부 AI로 확인하기', link: '/chat?domain=unemployment' },
     internalLinks: [
+      { label: '실업급여 가이드', href: '/guide/unemployment' },
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '50세 이상 수급기간 연장', href: '/guide/unemployment/unemployment-50plus-extended-period' },
       { label: '정년퇴직 실업급여', href: '/guide/unemployment/unemployment-60-retirement-benefit' },
       { label: '조기재취업수당', href: '/guide/unemployment/unemployment-early-reemployment-bonus' },
       { label: '실업급여 첫 방문', href: '/guide/unemployment/first-application-employment-center-checklist' },
     ],
+    sources: [
+      { label: '고용보험법 제10조 적용 제외 — 65세 이후 고용 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제10조' },
+      { label: '고용보험법 제46조 구직급여일액 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제46조' },
+      { label: '고용보험법 제48조 수급기간 및 수급일수 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법/제48조' },
+      { label: '고용보험법 시행령 제84조 조기재취업 수당의 지급기준 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/고용보험법시행령/제84조' },
+    ],
+    reviewedAt: '2026-11-30',
   },
 
   // ── 8. 실업급여 대기기간 7일 ──
