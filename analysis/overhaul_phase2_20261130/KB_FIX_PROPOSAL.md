@@ -1,5 +1,9 @@
 # KB 구 수치 사용처·영향 범위와 수정안 (2026-11-30, 원본 미변경 — 승인 후 적용)
 
+> **2026-12-01 적용 완료 (사용자 승인: A 즉시, B 옵션 B).** 결과는 `KB_OVERRIDE_REPORT.md`(요약)·`KB_OVERRIDE_DIFF.md`(항목별 전/후) 참조.
+> 구현: `scripts/legal_volatile_registry.json` 을 entries(검증 조문)+overrides(KB 패치)로 통합(schema 2), `scripts/legal_overrides.py`(build/check/diff/show), `scripts/generate-procedure-data.mjs` 가 빌드 시 procedure override 적용, `kb/{wage,retirement,dismissal,defamation}/legal_facts_current.json·amounts_current.json` 생성. 원본 `kb/*.json` 은 1바이트도 바꾸지 않았다.
+> 정정: 아래 표의 F078(임금채권보장법 28조)·F225(고용보험법 시행규칙 109조)는 재검토 결과 **구법이 아니라 다른 법의 정상 인용**이었다(F078 은 confirm 처리, F225 는 대상 아님). 대신 누락됐던 F036(43조 위반 벌칙)·wage 이자_비율 문맥·dismissal 금품청산 amounts·retirement 퇴직연금 부담금(구 44조2호→43조2호)을 추가로 잡았다.
+
 원칙: `kb/` 원본은 이번에 손대지 않았다. 아래는 **무엇이 낡았고, 어디에 쓰이고, 어떻게 고칠지**의 제안이다. 승인 시 §4 순서대로 적용한다.
 
 ## 1. 낡은 수치가 남아 있는 KB 파일 (법제처 원문 대조 2026-11-30)

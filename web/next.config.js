@@ -277,4 +277,29 @@ const nextConfig = {
   },
 };
 
-module.exports = nextConfig;
+// 법률정보 게이트 (2026-12-01): next build 시작 때 scripts/check_legal_citations.py 전체 스캔을 돌려
+// 구법 법정형·시행 예정 제도가 현행처럼 남아 있으면 빌드를 중단한다 (스포크·허브·절차데이터·/chat·/diagnosis JSON·카드).
+// - Vercel/CI 에서는 scripts/·python 이 없으므로 건너뛴다 (로컬 빌드 + push 체크리스트에서 차단하는 구조)
+// - LEGAL_GATE=skip 으로 임시 우회 가능(사유를 커밋 메시지에 적을 것). 워커 프로세스 중복 실행은 __LEGAL_GATE_DONE 으로 막는다.
+function runLegalGate() {
+  if (process.env.VERCEL || process.env.CI || process.env.LEGAL_GATE === 'skip' || process.env.__LEGAL_GATE_DONE) return;
+  process.env.__LEGAL_GATE_DONE = '1';
+  const { spawnSync } = require('child_process');
+  const path = require('path');
+  const script = path.join(__dirname, '..', 'scripts', 'check_legal_citations.py');
+  if (!require('fs').existsSync(script)) return;
+  console.log('⚖️  legal gate: python scripts/check_legal_citations.py (전체 스캔)');
+  const r = spawnSync('python', ['-I', '-X', 'utf8', script], { stdio: 'inherit', env: { ...process.env, PYTHONUTF8: '1' } });
+  if (r.error) {
+    console.warn('⚠️  legal gate 를 실행하지 못해 건너뜀 (python 없음?):', r.error.message);
+    return;
+  }
+  if (r.status !== 0) {
+    throw new Error(`법률정보 게이트 실패 (exit ${r.status}) — 위 findings 를 정정하거나 scripts/legal_scan_allow.txt 에 사유와 함께 등록한 뒤 다시 빌드하세요.`);
+  }
+}
+
+module.exports = (phase) => {
+  if (phase === 'phase-production-build') runLegalGate();
+  return nextConfig;
+};

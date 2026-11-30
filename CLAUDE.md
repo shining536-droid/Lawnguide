@@ -19,7 +19,8 @@
   2. web/ 내 untracked .ts 파일이 있으면 반드시 `git add` (특히 spokes-batch*.ts 파일은 반드시 확인)
   3. spoke-pages.ts에서 import하는 파일이 전부 staged/committed 상태인지 확인
   4. `cd web && npx next build` 성공 확인
-  5. **법률정보 게이트**: `python -I -X utf8 scripts/check_legal_citations.py --files web/src/data/spoke/spokes-batch{N}-*.ts` 잔존 0 (구법 법정형·시행 예정 제도 현행 표기 검사, 2026-11-30 신설). 정답인 줄은 `scripts/legal_scan_allow.txt` 에 사유와 함께 등록. 매주 1회 `--verify-registry` 로 조문 변동 확인
+  5. **법률정보 게이트**: `python -I -X utf8 scripts/check_legal_citations.py --files web/src/data/spoke/spokes-batch{N}-*.ts` 잔존 0 (구법 법정형·시행 예정 제도 현행 표기 검사, 2026-11-30 신설). 정답인 줄은 `scripts/legal_scan_allow.txt` 에 사유와 함께 등록. 매주 1회 `--verify-registry` 로 조문 변동 확인.
+     - 2026-12-01 확장: 인자 없이 실행하면 스포크+허브+`procedure-data-generated.ts`+`domains/**/*.json`(/chat·/diagnosis 결과)+컴포넌트+`kb/*/*_current.json` 전체를 검사하고, 시작 시 회귀 테스트(`scripts/legal_regression_cases.json`)와 Override 정합성(`scripts/legal_overrides.py check`)을 먼저 돌린다. **`cd web && npx next build` 가 이 전체 검사를 자동 실행해 실패 시 빌드를 중단**한다(`web/next.config.js`; Vercel 에서는 건너뜀, 임시 우회 `LEGAL_GATE=skip`). 새 구법 패턴을 발견하면 RULES 에 규칙 + 회귀 케이스를 함께 추가
   6. 5단계 전부 통과 후에만 push
 - **push 후 필수: IndexNow ping (Vercel 배포 완료 후):**
   - 전체 흐름: 스포크 batch 생성 → `cd web && npx next build` → `git status` 확인 → main push → (Vercel 배포 완료 후) `python scripts/indexnow_ping.py`
@@ -367,6 +368,11 @@
 ## 이지법 데이터 연동 규칙
 - SEO/블로그 생성 시 kb/{domain}/legal_facts.json에서 관련 법조문 해설 참조
 - kb/{domain}/amounts.json에서 정확한 수치/기간/금액 인용
+- **검증 법률정보 계층 (2026-12-01)** — KB 원본은 2026-03-08 추출본이라 이후 개정이 반영돼 있지 않다. 원본은 보존하고 현행값은 `scripts/legal_volatile_registry.json`(entries=검증 조문, overrides=KB 패치)에만 적는다.
+  - `kb/{domain}/legal_facts_current.json`·`amounts_current.json` 이 있는 도메인(wage·retirement·dismissal·defamation)은 **원본 대신 이 파일을 읽는다**. 항목의 `legal_status` 가 `verified_current` 인 것만 현행으로 인용하고, `unverified_since_extraction` 은 추출 시점 원문이므로 법정형·기한·금액을 현행이라고 단정하지 않는다(필요하면 레지스트리 또는 법제처 현행 조문으로 확인 후 인용). `normalized_units.json` 은 원문 보관용이라 생성 참고자료에서 제외.
+  - 절차 데이터(`kb/*/molab_procedure.json` 등)의 구법 문장은 원본을 고치지 말고 레지스트리 `overrides[kind=procedure]` 에 적는다 → `node scripts/generate-procedure-data.mjs` 가 빌드 시 적용한다(from 불일치면 생성 실패).
+  - 레지스트리를 바꾸면 `python -I -X utf8 scripts/legal_overrides.py build` 로 `*_current.json` 을 재생성해 함께 커밋한다(게이트가 최신 여부를 검사). 도메인별 요약: `python -I -X utf8 scripts/legal_overrides.py show {domain}`.
+  - 행위시법 구분: 개정 시행일 전 행위에는 구법이 적용되므로, 현행 법정형을 쓸 때 "(YYYY. M. D. 시행, 그 전 행위는 구 제n조 …)" 처럼 병기한다. 판례·해석례 원문의 수치는 '당시 법 기준' 으로 두고 고치지 않는다.
 - 판례 + 이지법 조합 예시:
   "형법 제347조에 따르면 사기죄는 10년 이하의 징역 또는 2천만원 이하의 벌금에 처한다(legal_facts).
   실제로 대법원 2024도1932 사건에서도~(판례)"
