@@ -1,0 +1,109 @@
+{
+  "_doc": "스포크 공용 절차블록(SpokeProcedureBlock) 렌더 데이터의 해시와 마지막 실질 변경일. scripts/generate-procedure-data.mjs 가 관리한다 — 직접 고치지 말 것(처음 보는 도메인은 baseline 으로 hash 만 기록되고, 이후 해시가 바뀐 날이 changed_on 이 된다). changed_on 은 web/src/data/procedure-lastmod-generated.ts 로 나가 해당 도메인 전체 스포크의 sitemap lastmod·JSON-LD dateModified 에 반영된다.",
+  "domains": {
+    "jeonse": {
+      "hash": "d65df9133b834a70",
+      "baseline_on": "2026-12-01"
+    },
+    "jeonse-fraud": {
+      "hash": "d65df9133b834a70",
+      "baseline_on": "2026-12-01"
+    },
+    "child-support": {
+      "hash": "e550c53436f17696",
+      "baseline_on": "2026-12-01"
+    },
+    "fraud": {
+      "hash": "a1996f6bd3bcebf3",
+      "baseline_on": "2026-12-01"
+    },
+    "stalking": {
+      "hash": "785297f78c65a679",
+      "baseline_on": "2026-12-01"
+    },
+    "digital-sex-crime": {
+      "hash": "cdb1c1912768b1eb",
+      "baseline_on": "2026-12-01"
+    },
+    "wage": {
+      "hash": "9385d189ecf25901",
+      "baseline_on": "2026-12-01",
+      "changed_on": "2026-12-01",
+      "note": "임금체불 진정 절차 5단계 벌칙 문구 현행화(근기법 107조①·퇴직급여법 43조, registry OV-01) — 도메인 전 스포크 렌더 변경 확인(빌드 HTML 전수 grep). 기준선 도입 전 변경이라 수동 기재"
+    },
+    "dismissal": {
+      "hash": "a6d412de4cf09895",
+      "baseline_on": "2026-12-01"
+    },
+    "retirement": {
+      "hash": "9385d189ecf25901",
+      "baseline_on": "2026-12-01",
+      "changed_on": "2026-12-01",
+      "note": "임금체불 진정 절차 5단계 벌칙 문구 현행화(근기법 107조①·퇴직급여법 43조, registry OV-01) — 도메인 전 스포크 렌더 변경 확인(빌드 HTML 전수 grep). 기준선 도입 전 변경이라 수동 기재"
+    },
+    "industrial-accident": {
+      "hash": "15142d42480a66c1",
+      "baseline_on": "2026-12-01"
+    },
+    "rehabilitation": {
+      "hash": "cfb8164b8ac1f817",
+      "baseline_on": "2026-12-01"
+    },
+    "bankruptcy": {
+      "hash": "cfb8164b8ac1f817",
+      "baseline_on": "2026-12-01"
+    },
+    "small-claims": {
+      "hash": "24b1bc6d076ab1a8",
+      "baseline_on": "2026-12-01"
+    },
+    "divorce": {
+      "hash": "2ea7d02ec0ad7a22",
+      "baseline_on": "2026-12-01"
+    },
+    "defamation": {
+      "hash": "8e9d3f28ddcd7a49",
+      "baseline_on": "2026-12-01"
+    },
+    "school-violence": {
+      "hash": "0008d88f7ae86a86",
+      "baseline_on": "2026-12-01"
+    },
+    "neighbor-dispute": {
+      "hash": "ee139ed36b47f401",
+      "baseline_on": "2026-12-01"
+    },
+    "assault": {
+      "hash": "eb79f07ea21d2350",
+      "baseline_on": "2026-12-01"
+    },
+    "sex-crime": {
+      "hash": "b92c39c8f7f90262",
+      "baseline_on": "2026-12-01"
+    },
+    "child-sex-crime": {
+      "hash": "9971f0157a563c67",
+      "baseline_on": "2026-12-01"
+    },
+    "prostitution": {
+      "hash": "ab24057e96fdbc2e",
+      "baseline_on": "2026-12-01"
+    },
+    "drug-crime": {
+      "hash": "fc34357584ef37d6",
+      "baseline_on": "2026-12-01"
+    },
+    "dui": {
+      "hash": "9fd476864d88b090",
+      "baseline_on": "2026-12-01"
+    },
+    "inheritance": {
+      "hash": "4ce58d98cf2dfe02",
+      "baseline_on": "2026-12-01"
+    },
+    "sangga": {
+      "hash": "238817803ffb5e3e",
+      "baseline_on": "2026-12-01"
+    }
+  }
+}

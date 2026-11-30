@@ -372,6 +372,7 @@
   - `kb/{domain}/legal_facts_current.json`·`amounts_current.json` 이 있는 도메인(wage·retirement·dismissal·defamation)은 **원본 대신 이 파일을 읽는다**. 항목의 `legal_status` 가 `verified_current` 인 것만 현행으로 인용하고, `unverified_since_extraction` 은 추출 시점 원문이므로 법정형·기한·금액을 현행이라고 단정하지 않는다(필요하면 레지스트리 또는 법제처 현행 조문으로 확인 후 인용). `normalized_units.json` 은 원문 보관용이라 생성 참고자료에서 제외.
   - 절차 데이터(`kb/*/molab_procedure.json` 등)의 구법 문장은 원본을 고치지 말고 레지스트리 `overrides[kind=procedure]` 에 적는다 → `node scripts/generate-procedure-data.mjs` 가 빌드 시 적용한다(from 불일치면 생성 실패).
   - 레지스트리를 바꾸면 `python -I -X utf8 scripts/legal_overrides.py build` 로 `*_current.json` 을 재생성해 함께 커밋한다(게이트가 최신 여부를 검사). 도메인별 요약: `python -I -X utf8 scripts/legal_overrides.py show {domain}`.
+  - **공용 절차블록 변경일 자동 추적 (2026-12-01)**: `node scripts/generate-procedure-data.mjs` 는 도메인별 절차블록 렌더 데이터 해시를 `scripts/procedure_block_state.json` 과 비교해 바뀐 도메인의 `changed_on` 을 기록하고 `web/src/data/procedure-lastmod-generated.ts` 를 내보낸다. sitemap lastmod 와 JSON-LD dateModified 는 둘 다 `web/src/lib/spoke-dates.ts` 의 `spokeModifiedDate()` = max(본문 수정 SPOKE_MODIFIED, 도메인 공용 블록 변경일) 을 쓴다. 절차 JSON·override 를 바꿨으면 생성기 실행 후 상태 파일·generated TS 를 함께 커밋(수백 개 슬러그를 손으로 넣지 않는다). `reviewedAt` 은 문서 전체를 검증했을 때만.
   - 행위시법 구분: 개정 시행일 전 행위에는 구법이 적용되므로, 현행 법정형을 쓸 때 "(YYYY. M. D. 시행, 그 전 행위는 구 제n조 …)" 처럼 병기한다. 판례·해석례 원문의 수치는 '당시 법 기준' 으로 두고 고치지 않는다.
 - 판례 + 이지법 조합 예시:
   "형법 제347조에 따르면 사기죄는 10년 이하의 징역 또는 2천만원 이하의 벌금에 처한다(legal_facts).
