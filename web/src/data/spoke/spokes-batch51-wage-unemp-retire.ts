@@ -42,7 +42,7 @@ export const spokesBatch51WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 포괄임금 시프트 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 근로시간 자료 보존</strong> (즉시) — 근태시스템 캡처, 출퇴근 기록, 운행일지, 근무표, 카카오톡 보고 등 실제 근로시간 입증 자료 확보. 휴게시간 사용 여부도 정리.</li>\n<li><strong>2단계 — 차액 산출</strong> (즉시) — 통상시급 × 1.5(연장) + 야간·휴일 별도 가산. 시효 3년치 합산. 회사가 지급한 포괄급여를 차감해 미지급액 산정.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 정확한 산정 자료 + 차액 지급 요청. 14일 이내 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 노동청 시정지시 후에도 미지급이면 민사 청구. 3,000만 원 이하면 소액심판 → 통상 2~3개월 판결. 본 차액 + 연 20% 지연이자(퇴직자) 합산 가능성.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: 회사가 "포괄임금이니 청구 못 한다"고 단정해도 효력 한계는 법원 판단 영역입니다. 시간 산정이 가능했다면 다툴 여지가 충분히 열립니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 근로시간 자료 보존</strong> (즉시) — 근태시스템 캡처, 출퇴근 기록, 운행일지, 근무표, 카카오톡 보고 등 실제 근로시간 입증 자료 확보. 휴게시간 사용 여부도 정리.</li>\n<li><strong>2단계 — 차액 산출</strong> (즉시) — 통상시급 × 1.5(연장) + 야간·휴일 별도 가산. 시효 3년치 합산. 회사가 지급한 포괄급여를 차감해 미지급액 산정.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 정확한 산정 자료 + 차액 지급 요청. 14일 이내 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 노동청 시정지시 후에도 미지급이면 민사 청구. 3,000만 원 이하면 소액심판 → 통상 2~3개월 판결. 본 차액 + 연 20% 지연이자(퇴직자) 합산 가능성.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: 회사가 "포괄임금이니 청구 못 한다"고 단정해도 효력 한계는 법원 판단 영역입니다. 시간 산정이 가능했다면 다툴 여지가 충분히 열립니다.</blockquote>',
       },
       {
         title: '📋 준비서류 체크리스트',
@@ -94,6 +94,10 @@ export const spokesBatch51WageUnempRetire: SpokePage[] = [
       { label: '임금 종합 가이드', href: '/guide/wage' },
       { label: '퇴직 후 임금 미지급 지연', href: '/guide/wage/wage-resignation-final-pay-delay' },
     ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
 
   // ─── 2. wage / incentive-revocation-after-meeting-target ───
@@ -126,7 +130,7 @@ export const spokesBatch51WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 인센티브 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 산정 기준 자료 확보</strong> (즉시) — 인센티브 운영규정·공지 메일·시상식 자료·기존 지급 내역. 사전에 확정된 산정 공식·지급 약속을 입증할 자료 정리.</li>\n<li><strong>2단계 — 변경 절차 점검</strong> (즉시) — 취업규칙·운영규정 변경에 근로자 과반수 동의가 있었는지, 개별 통지·동의가 있었는지 확인. 절차 미이행이면 무효 주장 가능.</li>\n<li><strong>3단계 — 차액 산출</strong> (즉시) — 사전 기준대로라면 받았어야 할 인센티브 − 실제 수령액 = 차액. 시효 3년치 합산.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일. 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 본 차액 + 통상임금성·평균임금성 다툼 병합 주장. 인센티브가 임금에 해당하면 그동안의 연장·퇴직금까지 차액 확장될 가능성.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 인센티브 사후 취소, AI로 차액 청구를 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">사전 기준·실수령·변경 절차를 입력하면 임금성 판단과 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 산정 기준 자료 확보</strong> (즉시) — 인센티브 운영규정·공지 메일·시상식 자료·기존 지급 내역. 사전에 확정된 산정 공식·지급 약속을 입증할 자료 정리.</li>\n<li><strong>2단계 — 변경 절차 점검</strong> (즉시) — 취업규칙·운영규정 변경에 근로자 과반수 동의가 있었는지, 개별 통지·동의가 있었는지 확인. 절차 미이행이면 무효 주장 가능.</li>\n<li><strong>3단계 — 차액 산출</strong> (즉시) — 사전 기준대로라면 받았어야 할 인센티브 − 실제 수령액 = 차액. 시효 3년치 합산.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일. 시정지시 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 본 차액 + 통상임금성·평균임금성 다툼 병합 주장. 인센티브가 임금에 해당하면 그동안의 연장·퇴직금까지 차액 확장될 가능성.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 인센티브 사후 취소, AI로 차액 청구를 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">사전 기준·실수령·변경 절차를 입력하면 임금성 판단과 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 체크리스트',
@@ -177,6 +181,10 @@ export const spokesBatch51WageUnempRetire: SpokePage[] = [
       { label: '임금 지연이자 연 20% 청구', href: '/guide/wage/wage-late-payment-interest-claim' },
       { label: '임금 종합 가이드', href: '/guide/wage' },
       { label: '월급 일부만 지급 대처법', href: '/guide/wage/partial-salary-payment-response-steps' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 
@@ -463,7 +471,7 @@ export const spokesBatch51WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 중간정산 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 중간정산 자료 정리</strong> (즉시) — 중간정산 신청서·승인 문서·지급명세서·당시 평균임금 산정 근거 자료. 사유 입증 자료(주택구입 계약서·요양 진단서 등)도 확보.</li>\n<li><strong>2단계 — 평균임금 재산정</strong> (즉시) — 중간정산 직전 3개월 급여명세서 + 정기 상여금 + 연차수당 안분 포함. 회사 산정과 차이 정리.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면 정정 요청. 14일 경과 시 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일. 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 청구 + 무효 주장</strong> (필요 시) — 본 차액 + 연 20% 지연이자(근로자퇴직급여 보장법 제9조) 합산. 무효 인정 시 합산 산정 청구. 3,000만 원 이하면 소액심판으로 빠른 판결.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: 시효 3년이 지나면 권리행사 어려움. 다만 회사가 "곧 정산해줄게"로 신뢰를 줬다면 권리남용 항변으로 시효 다툴 여지가 있어요(대법원 2024다294705 취지).</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 중간정산 자료 정리</strong> (즉시) — 중간정산 신청서·승인 문서·지급명세서·당시 평균임금 산정 근거 자료. 사유 입증 자료(주택구입 계약서·요양 진단서 등)도 확보.</li>\n<li><strong>2단계 — 평균임금 재산정</strong> (즉시) — 중간정산 직전 3개월 급여명세서 + 정기 상여금 + 연차수당 안분 포함. 회사 산정과 차이 정리.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면 정정 요청. 14일 경과 시 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일. 시정지시 미이행 시 형사 송치(근로자퇴직급여 보장법 제43조: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 청구 + 무효 주장</strong> (필요 시) — 본 차액 + 연 20% 지연이자(근로자퇴직급여 보장법 제9조) 합산. 무효 인정 시 합산 산정 청구. 3,000만 원 이하면 소액심판으로 빠른 판결.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: 시효 3년이 지나면 권리행사 어려움. 다만 회사가 "곧 정산해줄게"로 신뢰를 줬다면 권리남용 항변으로 시효 다툴 여지가 있어요(대법원 2024다294705 취지).</blockquote>',
       },
       {
         title: '📋 준비서류 체크리스트',
@@ -514,6 +522,10 @@ export const spokesBatch51WageUnempRetire: SpokePage[] = [
       { label: 'IRP 이전·세제 혜택 요건', href: '/guide/retirement/retirement-irp-transfer-requirement' },
       { label: '퇴직소득세 근속연수공제 환급', href: '/guide/retirement/retirement-tax-tenure-deduction-refund' },
       { label: '퇴직금 세제 산정 방식', href: '/guide/retirement/retirement-severance-tax-calculation' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 

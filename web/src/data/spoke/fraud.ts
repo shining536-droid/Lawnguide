@@ -458,7 +458,7 @@ export const fraudPages: SpokePage[] = [
       },
       {
         question: '사기죄 처벌 수위는 어느 정도인가요?',
-        answer: '<strong>10년 이하 징역 또는 2,000만원 이하 벌금</strong>입니다. 피해 규모와 전과에 따라 달라집니다.',
+        answer: '<strong>20년 이하 징역 또는 5,000만원 이하 벌금</strong>(2025. 12. 23. 개정·시행 형법 제347조; 그 전 행위는 10년 이하 징역 또는 2,000만원 이하 벌금)입니다. 피해 규모와 전과에 따라 달라집니다.',
       },
       {
         question: '분할로 합의금을 낼 수 있나요?',
@@ -483,6 +483,10 @@ export const fraudPages: SpokePage[] = [
       { label: '사기죄 고소장 쓰기 전에 정리할 것', href: '/guide/fraud/fraud-complaint-preparation' },
       { label: '중고거래 사기 당했을 때 증거 모으는 법', href: '/guide/fraud/used-market-fraud-evidence' },
       { label: '폭행 피해 증거 모으는 법', href: '/guide/assault/assault-evidence-collection' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 법률 제21231호 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
   {
@@ -860,7 +864,7 @@ export const fraudPages: SpokePage[] = [
       },
       {
         question: '사기죄 처벌 수위는 어느 정도인가요?',
-        answer: '형법 제347조에 따라 <strong>10년 이하 징역 또는 2,000만원 이하 벌금</strong>입니다.',
+        answer: '형법 제347조에 따라 <strong>20년 이하 징역 또는 5,000만원 이하 벌금</strong>(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2,000만원 이하 벌금)입니다.',
       },
       {
         question: '사기 피해 금액이 적어도 고소할 수 있나요?',
@@ -893,6 +897,10 @@ export const fraudPages: SpokePage[] = [
       { label: '사기죄 고소장 쓰기 전에 정리할 것', href: '/guide/fraud/fraud-complaint-preparation' },
       { label: '사기죄 처벌 수위와 합의 시 감형 범위', href: '/guide/fraud/fraud-penalty-settlement-reduction' },
       { label: '사기 진단', href: '/diagnosis/fraud' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 법률 제21231호 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
   {
@@ -969,7 +977,7 @@ export const fraudPages: SpokePage[] = [
       },
       {
         question: '사기죄 처벌 수위는 어느 정도인가요?',
-        answer: '형법 제347조에 따라 <strong>10년 이하 징역 또는 2,000만원 이하 벌금</strong>입니다. 피해 금액이 클수록 실형 가능성이 높아집니다.',
+        answer: '형법 제347조에 따라 <strong>20년 이하 징역 또는 5,000만원 이하 벌금</strong>(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2,000만원 이하 벌금)입니다. 피해 금액이 클수록 실형 가능성이 높아집니다.',
       },
     ],
     cta: {
@@ -982,6 +990,10 @@ export const fraudPages: SpokePage[] = [
       { label: '사기죄 고소장 쓰기 전에 정리할 것', href: '/guide/fraud/fraud-complaint-preparation' },
       { label: '고소당했는데 합의하면 처벌 안 받나요', href: '/guide/fraud/fraud-accused-settlement-penalty' },
       { label: '사기 진단', href: '/diagnosis/fraud' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 법률 제21231호 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
   {
@@ -1375,7 +1387,7 @@ export const fraudPages: SpokePage[] = [
       title: '인터넷 쇼핑 사기 환불받는 4단계 절차 | 로앤가이드',
       description: '가짜 쇼핑몰이나 SNS 판매 사기를 당했다면? 카드사 결제취소, 경찰 신고, 소비자원 피해구제, 민사청구까지 환불받는 절차를 바로 정리해보세요.',
     },
-    intro: '새벽 2시, 인스타그램 광고를 보고 정가 50만원짜리 브랜드 가방을 19만 9천원에 결제했습니다. 3일 뒤 도착한 건 로고도 삐뚤어진 짝퉁이었습니다. 판매자 프로필은 삭제됐고, DM은 읽히지 않으며, 카드 대금 결제일은 일주일 앞으로 다가왔습니다. 형법 제347조(사기죄)에 따르면 기망행위로 재물을 편취한 자는 10년 이하의 징역 또는 2,000만원 이하의 벌금에 처해집니다. 환불받을 길이 있습니다 — 카드사 이의제기부터 민사 청구까지, 지금 바로 시작해야 할 4단계를 정리합니다.',
+    intro: '새벽 2시, 인스타그램 광고를 보고 정가 50만원짜리 브랜드 가방을 19만 9천원에 결제했습니다. 3일 뒤 도착한 건 로고도 삐뚤어진 짝퉁이었습니다. 판매자 프로필은 삭제됐고, DM은 읽히지 않으며, 카드 대금 결제일은 일주일 앞으로 다가왔습니다. 형법 제347조(사기죄)에 따르면 기망행위로 재물을 편취한 자는 20년 이하의 징역 또는 5,000만원 이하의 벌금(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하의 징역 또는 2,000만원 이하의 벌금)에 처해집니다. 환불받을 길이 있습니다 — 카드사 이의제기부터 민사 청구까지, 지금 바로 시작해야 할 4단계를 정리합니다.',
     timelineSteps: ['증거 확보', '카드사 결제취소', '경찰 신고', '소비자원 피해구제'],
     sections: [
       {
@@ -1455,6 +1467,10 @@ export const fraudPages: SpokePage[] = [
       { label: '중고거래 사기 증거 모으는 법', href: '/guide/fraud/used-market-fraud-evidence' },
       { label: '사기 고소장 작성 가이드', href: '/guide/fraud/fraud-complaint-preparation' },
       { label: '사기 진단', href: '/diagnosis/fraud' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 법률 제21231호 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
   {
@@ -1717,7 +1733,7 @@ export const fraudPages: SpokePage[] = [
       },
       {
         question: '사기죄로 유죄가 되면 형량은 어떻게 되나요?',
-        answer: '형법 제347조에 따라 <strong>10년 이하 징역 또는 2,000만원 이하 벌금</strong>입니다. 피해금액과 전과에 따라 크게 달라집니다.',
+        answer: '형법 제347조에 따라 <strong>20년 이하 징역 또는 5,000만원 이하 벌금</strong>(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2,000만원 이하 벌금)입니다. 피해금액과 전과에 따라 크게 달라집니다.',
       },
       {
         question: '고소 취하가 되면 사건이 끝나나요?',
@@ -1741,6 +1757,10 @@ export const fraudPages: SpokePage[] = [
       { label: '사기 진단', href: '/diagnosis/fraud' },
       { label: '사기 고소장 작성 준비', href: '/guide/fraud/fraud-complaint-preparation' },
       { label: '채무불이행과 사기 구별 체크리스트', href: '/guide/fraud/loan-default-vs-fraud-checklist' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 법률 제21231호 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
   */

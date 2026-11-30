@@ -39,7 +39,7 @@ export const spokesBatch60DefameJeonseStalking: SpokePage[] = [
       {
         title: 'Q. 딥페이크 합성 가해자 4가지 법 분기 포인트',
         content:
-          '<p><strong style="color:#1e3a5f">A. 정통망법·성폭력처벌법·저작권법·민사 4단계로 점검할 수 있습니다.</strong></p>\n<ul>\n<li><strong>① 정통망법 제70조 (일반 합성)</strong> — 성적 요소 없는 단순 얼굴 합성 + 비방 의도 + 공연성. 허위사실 적시 시 7년 이하, 사실(원본 인물 행위) 적시 시 3년 이하. 비방 목적 검사 입증 필요 영역.</li>\n<li><strong>② 성폭력처벌법 제14조의2 (성적 합성물)</strong> — 성적 욕망·수치심을 유발하는 영상물 합성. 5년 이하 또는 영리 목적 7년 이하. 정통망법보다 무거운 영역. 반의사불벌 아님(친고죄 아님).</li>\n<li><strong>③ 저작권법 (원본 영상 도용)</strong> — 합성에 사용된 원본 영상이 저작물이면 별도 침해. 복제·전송권 침해. 5년 이하 또는 5천만원 벌금.</li>\n<li><strong>④ 민사 손해배상·위자료</strong> — 인격권 침해 + 사생활 침해. 위자료 500~5,000만원 영역(확산·피해 종합). 형사 + 민사 별도 진행 영역.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 성적 요소 유무가 가장 큰 분기점. 단순 얼굴 합성은 정통망법, 성적 영상물은 성폭력처벌법(반의사불벌 아님). 저작권 + 민사 결합 가능. 합의·공탁·반성 자료가 양형 핵심.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 정통망법·성폭력처벌법·저작권법·민사 4단계로 점검할 수 있습니다.</strong></p>\n<ul>\n<li><strong>① 정통망법 제70조 (일반 합성)</strong> — 성적 요소 없는 단순 얼굴 합성 + 비방 의도 + 공연성. 허위사실 적시 시 7년 이하, 사실(원본 인물 행위) 적시 시 3년 이하. 비방 목적 검사 입증 필요 영역.</li>\n<li><strong>② 성폭력처벌법 제14조의2 (성적 합성물)</strong> — 성적 욕망·수치심을 유발하는 영상물 합성. 5년 이하 또는 영리 목적 7년 이하. 정통망법보다 무거운 영역. 반의사불벌 아님(친고죄 아님).</li>\n<li><strong>③ 저작권법 (원본 영상 도용)</strong> — 합성에 사용된 원본 영상이 저작물이면 별도 침해. 복제·전송권 침해는 저작권법 제136조 제1항에 따라 7년 이하 징역 또는 1억원 이하 벌금(병과 가능, 2026. 10. 29. 시행 개정; 그 전 행위는 5년 이하 징역 또는 5천만원 이하 벌금).</li>\n<li><strong>④ 민사 손해배상·위자료</strong> — 인격권 침해 + 사생활 침해. 위자료 500~5,000만원 영역(확산·피해 종합). 형사 + 민사 별도 진행 영역.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 성적 요소 유무가 가장 큰 분기점. 단순 얼굴 합성은 정통망법, 성적 영상물은 성폭력처벌법(반의사불벌 아님). 저작권 + 민사 결합 가능. 합의·공탁·반성 자료가 양형 핵심.</blockquote>',
       },
       {
         title: '📌 이렇게 진행됩니다 — 방어 5단계',
@@ -99,6 +99,10 @@ export const spokesBatch60DefameJeonseStalking: SpokePage[] = [
       { label: '명예훼손 가해자 시작점', href: '/guide/defamation/defamation-accused-where-to-start' },
       { label: '명예훼손 합의금 가이드', href: '/guide/defamation/defamation-settlement-amount-guide' },
       { label: '온라인 댓글 정통망법', href: '/guide/defamation/defamation-online-comment-information-network-act' },
+    ],
+    sources: [
+      { label: '저작권법 제136조 벌칙 — 저작재산권 침해 7년/1억원 (국가법령정보센터, 2026-10-29 시행)', url: 'https://www.law.go.kr/법령/저작권법/제136조' },
+      { label: '구 저작권법 제136조 (법률 제21336호, 2026-10-29 개정 전) — 5년/5천만원', url: 'https://www.law.go.kr/법령/저작권법/(21336,20260210)/제136조' },
     ],
   },
 

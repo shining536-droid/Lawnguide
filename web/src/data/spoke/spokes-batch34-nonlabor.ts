@@ -528,7 +528,7 @@ export const spokesBatch34Nonlabor: SpokePage[] = [
       {
         title: '피해 발생 시 긴급 대응과 형사고소',
         content:
-          '<p><strong style="color:#1e3a5f">보증금 사기가 확인되면 즉시 형사고소하고, 재산 보전 조치를 취해야 합니다.</strong></p>\n<ul>\n<li><strong>사기죄 형사고소</strong> — 임대인이 처음부터 보증금을 돌려줄 의사나 능력이 없었다면 사기죄(형법 제347조, 10년 이하 징역 또는 2천만원 이하 벌금)에 해당할 소지가 있습니다.</li>\n<li><strong>가압류 신청</strong> — 임대인의 다른 재산(부동산, 예금, 차량 등)에 대한 가압류를 신청하여 재산 도피를 차단합니다.</li>\n<li><strong>출국금지 신청</strong> — 임대인이 해외로 도피할 우려가 있으면 검찰에 출국금지를 요청합니다.</li>\n<li><strong>피해자 연대</strong> — 같은 임대인에게 피해를 입은 다른 임차인과 연대하면, 수사와 소송에서 유리해집니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 본인 상황에 맞는 대응 전략을 분석해드립니다.</p>\n<a href="/chat?domain=fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">보증금 사기가 확인되면 즉시 형사고소하고, 재산 보전 조치를 취해야 합니다.</strong></p>\n<ul>\n<li><strong>사기죄 형사고소</strong> — 임대인이 처음부터 보증금을 돌려줄 의사나 능력이 없었다면 사기죄(형법 제347조, 20년 이하 징역 또는 5천만원 이하 벌금 — 2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만원 이하 벌금)에 해당할 소지가 있습니다.</li>\n<li><strong>가압류 신청</strong> — 임대인의 다른 재산(부동산, 예금, 차량 등)에 대한 가압류를 신청하여 재산 도피를 차단합니다.</li>\n<li><strong>출국금지 신청</strong> — 임대인이 해외로 도피할 우려가 있으면 검찰에 출국금지를 요청합니다.</li>\n<li><strong>피해자 연대</strong> — 같은 임대인에게 피해를 입은 다른 임차인과 연대하면, 수사와 소송에서 유리해집니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 본인 상황에 맞는 대응 전략을 분석해드립니다.</p>\n<a href="/chat?domain=fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '민사소송과 경매 배당을 통한 피해 회복',
@@ -574,6 +574,10 @@ export const spokesBatch34Nonlabor: SpokePage[] = [
       { label: '사기 공탁 합의 차이', href: '/guide/fraud/fraud-deposit-vs-settlement-difference' },
       { label: '보이스피싱 피해 발생 시 즉시 대응법', href: '/guide/fraud/voice-phishing-immediate-response' },
       { label: '다단계 투자 환수', href: '/guide/fraud/fraud-mlm-investment-recovery' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 

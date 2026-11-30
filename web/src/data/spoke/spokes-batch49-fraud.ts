@@ -112,7 +112,7 @@ export const spokesBatch49Fraud: SpokePage[] = [
       {
         title: 'Q. 차용증이 있어도 사기죄가 되는 경우는?',
         content:
-          '<p><strong style="color:#1e3a5f">A. 차용증과 무관하게 빌릴 당시 변제의사·능력 부재가 입증되면 사기죄가 성립할 수 있습니다.</strong></p>\n<ul>\n<li><strong>변제의사 없음 정황</strong> — 빌린 직후 잠적·연락 두절·해외 도피.</li>\n<li><strong>변제능력 없음 정황</strong> — 빌릴 당시 이미 다른 채무가 자산 대비 과다, 신용불량 상태.</li>\n<li><strong>자금 사용처 거짓</strong> — "사업 자금"·"투자"라며 받았지만 실제론 도박·유흥·다른 빚 갚는 데 사용.</li>\n<li><strong>형식적 차용증</strong> — 차용증을 작성했어도 처음부터 갚을 의도 없이 형식만 갖춘 경우.</li>\n<li><strong>다수 피해자 동시 발생</strong> — 같은 시기 여러 명에게 같은 명목으로 차용 → 조직적 사기 의심.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 형법 제347조 사기죄는 10년 이하 징역 또는 2천만원 이하 벌금. 5억원 이상은 특정경제범죄가중처벌법으로 가중됩니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 차용증과 무관하게 빌릴 당시 변제의사·능력 부재가 입증되면 사기죄가 성립할 수 있습니다.</strong></p>\n<ul>\n<li><strong>변제의사 없음 정황</strong> — 빌린 직후 잠적·연락 두절·해외 도피.</li>\n<li><strong>변제능력 없음 정황</strong> — 빌릴 당시 이미 다른 채무가 자산 대비 과다, 신용불량 상태.</li>\n<li><strong>자금 사용처 거짓</strong> — "사업 자금"·"투자"라며 받았지만 실제론 도박·유흥·다른 빚 갚는 데 사용.</li>\n<li><strong>형식적 차용증</strong> — 차용증을 작성했어도 처음부터 갚을 의도 없이 형식만 갖춘 경우.</li>\n<li><strong>다수 피해자 동시 발생</strong> — 같은 시기 여러 명에게 같은 명목으로 차용 → 조직적 사기 의심.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 형법 제347조 사기죄는 20년 이하 징역 또는 5천만원 이하 벌금(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만원 이하 벌금). 5억원 이상은 특정경제범죄가중처벌법으로 가중됩니다.</blockquote>',
       },
       {
         title: 'Q. 단순 채무불이행과 사기죄를 가르는 5가지 변수',
@@ -152,7 +152,7 @@ export const spokesBatch49Fraud: SpokePage[] = [
       {
         question: '민사 시효는 얼마나 되나요?',
         answer:
-          '<strong>민사 대여금 시효는 일반 10년, 상사채권은 5년입니다.</strong> 사기죄 공소시효는 7년이라 형사 고소는 더 이른 시점에 시효가 끝나요. 시효 임박 시 지급명령 신청으로 시효 중단 검토.',
+          '<strong>민사 대여금 시효는 일반 10년, 상사채권은 5년입니다.</strong> 사기죄 공소시효는 10년(형사소송법 제249조 제1항 제3호, 장기 10년 이상의 징역에 해당하는 범죄)이라 형사 고소도 행위일부터 10년 안에 해야 해요. 시효 임박 시 지급명령 신청으로 민사 시효 중단 검토.',
       },
       {
         question: '합의를 하면 형사 처벌도 안 받나요?',
@@ -172,6 +172,10 @@ export const spokesBatch49Fraud: SpokePage[] = [
       { label: '사기/재산범죄 종합 가이드', href: '/guide/fraud' },
       { label: '사기 피해 민사소송 진행 절차', href: '/guide/fraud/fraud-civil-lawsuit-procedure' },
       { label: '사기 피해자 합의 거부 시 감형 방법', href: '/guide/fraud/fraud-victim-refuses-settlement-alternatives' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 

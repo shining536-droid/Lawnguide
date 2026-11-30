@@ -201,7 +201,7 @@ export const spokesBatch59WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 연봉 퇴직금 별도 청구 5단계',
         content:
-          '<p><strong style="color:#1e3a5f">A. 자료 보존 → 별도 퇴직금 산정 → 회사에 청구 → 노동청 진정 → 민사 청구 순서로 진행됩니다(고용노동부 임금체불 절차 기준).</strong></p>\n<ol>\n<li><strong>1단계 — 자료 보존 (즉시)</strong> — 연봉계약서·근로계약서·취업규칙·최근 4년치 급여명세서·연봉협상 메일 보존. \'퇴직금 명목\' 표기 여부 확인.</li>\n<li><strong>2단계 — 정상 퇴직금 산정 (1주)</strong> — 평균임금(직전 3개월) × 30일 × 근속연수 기준 정상 퇴직금 산정. 회사가 분할 지급한 \'퇴직금 명목\' 합계와 비교.</li>\n<li><strong>3단계 — 회사에 별도 퇴직금 청구 (내용증명)</strong> — 분할약정 무효 + 별도 퇴직금 청구 + 부당이득 상계 다툼 명시. 회신 기한 14일.</li>\n<li><strong>4단계 — 노동청 임금체불 진정</strong> — 미응답 시 사업장 관할 고용노동지청 진정(labor.moel.go.kr). 퇴직금 미지급은 형사처벌 결합 트랙(근로자퇴직급여 보장법 제44조).</li>\n<li><strong>5단계 — 민사 청구 (소액심판·지급명령·본안)</strong> — 청구액 무관 지급명령, 3,000만원 이하 소액심판. 사용자 부당이득반환 반소·상계 다툼 시 본안 트랙.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 퇴직금 계산과 청구 절차, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">연봉 퇴직금 포함 무효 + 별도 청구 5단계를 AI가 안내해드립니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">A. 자료 보존 → 별도 퇴직금 산정 → 회사에 청구 → 노동청 진정 → 민사 청구 순서로 진행됩니다(고용노동부 임금체불 절차 기준).</strong></p>\n<ol>\n<li><strong>1단계 — 자료 보존 (즉시)</strong> — 연봉계약서·근로계약서·취업규칙·최근 4년치 급여명세서·연봉협상 메일 보존. \'퇴직금 명목\' 표기 여부 확인.</li>\n<li><strong>2단계 — 정상 퇴직금 산정 (1주)</strong> — 평균임금(직전 3개월) × 30일 × 근속연수 기준 정상 퇴직금 산정. 회사가 분할 지급한 \'퇴직금 명목\' 합계와 비교.</li>\n<li><strong>3단계 — 회사에 별도 퇴직금 청구 (내용증명)</strong> — 분할약정 무효 + 별도 퇴직금 청구 + 부당이득 상계 다툼 명시. 회신 기한 14일.</li>\n<li><strong>4단계 — 노동청 임금체불 진정</strong> — 미응답 시 사업장 관할 고용노동지청 진정(labor.moel.go.kr). 퇴직금 미지급은 형사처벌 결합 트랙(근로자퇴직급여 보장법 제43조: 5년 이하 징역 또는 5,000만원 이하 벌금, 2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3,000만원).</li>\n<li><strong>5단계 — 민사 청구 (소액심판·지급명령·본안)</strong> — 청구액 무관 지급명령, 3,000만원 이하 소액심판. 사용자 부당이득반환 반소·상계 다툼 시 본안 트랙.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 퇴직금 계산과 청구 절차, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">연봉 퇴직금 포함 무효 + 별도 청구 5단계를 AI가 안내해드립니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -256,6 +256,10 @@ export const spokesBatch59WageUnempRetire: SpokePage[] = [
       { label: '퇴직금 포함·제외 항목', href: '/guide/retirement/retirement-pay-included-excluded-items' },
       { label: '퇴직금 14일 지급 규칙', href: '/guide/retirement/retirement-pay-14day-rule-detail' },
       { label: '퇴직금 노동청 vs 민사', href: '/guide/retirement/retirement-pay-labor-report-vs-civil-claim' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 

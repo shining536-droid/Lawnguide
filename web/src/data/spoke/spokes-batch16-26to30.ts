@@ -388,7 +388,7 @@ export const spokesBatch16Pages26to30: SpokePage[] = [
       {
         title: '둘째, 고용노동부에 진정·고소를 제기하세요',
         content:
-          '<p><strong style="color:#1e3a5f">임금체불은 근로기준법 제109조 위반으로 형사처벌 대상입니다</strong></p>\n<p>근로기준법 제109조에 따라 임금을 지급하지 않은 사용자는 <strong>3년 이하의 징역 또는 3천만 원 이하의 벌금</strong>에 처할 수 있습니다. 피해 근로자는 <strong>사업장 소재지 관할 고용노동청</strong>에 진정(민원)이나 고소를 제기할 수 있습니다.</p>\n<p>고용노동부 진정의 효과: ① 근로감독관이 사업장을 조사하여 <strong>시정 명령</strong>을 내립니다. ② 사업주가 시정하지 않으면 <strong>검찰 송치</strong>됩니다. ③ 형사 절차가 진행되면 사업주에게 <strong>합의 동기</strong>가 생겨 임금을 받을 가능성이 높아집니다.</p>\n<p>중요한 점은, 고용노동부 진정 자체가 <strong>민사상 소멸시효를 중단시키지는 않는다</strong>는 것입니다. 따라서 진정과 별도로 내용증명, 소송, 지급명령 등의 민사 조치를 병행해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 고용노동부 진정 = 형사 압박 → 별도로 민사 시효 중단 조치 병행 필수</blockquote>',
+          '<p><strong style="color:#1e3a5f">임금체불은 근로기준법 제107조 위반으로 형사처벌 대상입니다</strong></p>\n<p>근로기준법 제107조 제1항에 따라 임금을 지급하지 않은 사용자는 <strong>5년 이하의 징역 또는 5천만 원 이하의 벌금</strong>에 처해질 수 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금). 피해 근로자는 <strong>사업장 소재지 관할 고용노동청</strong>에 진정(민원)이나 고소를 제기할 수 있습니다.</p>\n<p>고용노동부 진정의 효과: ① 근로감독관이 사업장을 조사하여 <strong>시정 명령</strong>을 내립니다. ② 사업주가 시정하지 않으면 <strong>검찰 송치</strong>됩니다. ③ 형사 절차가 진행되면 사업주에게 <strong>합의 동기</strong>가 생겨 임금을 받을 가능성이 높아집니다.</p>\n<p>중요한 점은, 고용노동부 진정 자체가 <strong>민사상 소멸시효를 중단시키지는 않는다</strong>는 것입니다. 따라서 진정과 별도로 내용증명, 소송, 지급명령 등의 민사 조치를 병행해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 고용노동부 진정 = 형사 압박 → 별도로 민사 시효 중단 조치 병행 필수</blockquote>',
       },
       {
         title: '셋째, 지급명령 신청 또는 소액소송을 제기하세요',
@@ -449,6 +449,10 @@ export const spokesBatch16Pages26to30: SpokePage[] = [
       { label: '최저임금 위반 신고 방법', href: '/guide/wage/minimum-wage-violation-complaint' },
       { label: '임금체불 신고 후 회사가 보복하면 어떻게 대응하나요?', href: '/guide/wage/wage-complaint-retaliation-protection' },
       { label: '포괄임금제 폐지되면 월급이 줄어드나요? 근로자에게 불리한가요?', href: '/guide/wage/wage-pogual-abolition-salary-impact' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·퇴직금 등 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 ];

@@ -489,7 +489,7 @@ export const spokesBatch22_29to35: SpokePage[] = [
       {
         title: '고객 성희롱에 대한 사업주의 법적 의무',
         content:
-          '<p><strong style="color:#1e3a5f">남녀고용평등법 제14조의2는 고객 등 업무와 관련된 자에 의한 성희롱에 대해서도 사업주에게 보호 의무를 부과합니다</strong></p>\n<ul>\n<li><strong>조치 의무</strong> — 근로자가 고객 등에 의한 성희롱 피해를 알리면 사업주는 근무장소 변경, 배치전환, 유급휴가 등 적절한 조치를 해야 합니다. "참아라"는 대응은 법 위반입니다</li>\n<li><strong>불이익 금지</strong> — 고객 성희롱 피해를 신고한 것을 이유로 해고, 감봉, 전보 등 불리한 조치를 하면 3년 이하의 징역 또는 3천만 원 이하의 벌금에 처할 수 있습니다</li>\n<li><strong>예방 의무</strong> — 사업주는 고객 응대 근로자를 위한 성희롱 예방 매뉴얼을 마련하고, 대응 절차를 교육해야 합니다. 서비스업종에서는 특히 이 의무가 강조됩니다</li>\n<li><strong>2018년 법 개정</strong> — 2018년 5월 개정된 남녀고용평등법에 의해 고객에 의한 성희롱에 대한 사업주 의무가 대폭 강화되었습니다. 이전에는 노력 의무에 그쳤지만 현재는 명시적 조치 의무입니다</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: "고객이니까 참아라"는 법 위반 — 사업주에게 보호조치 의무가 있습니다</blockquote>',
+          '<p><strong style="color:#1e3a5f">남녀고용평등법 제14조의2는 고객 등 업무와 관련된 자에 의한 성희롱에 대해서도 사업주에게 보호 의무를 부과합니다</strong></p>\n<ul>\n<li><strong>조치 의무</strong> — 근로자가 고객 등에 의한 성희롱 피해를 알리면 사업주는 근무장소 변경, 배치전환, 유급휴가 등 적절한 조치를 해야 합니다. "참아라"는 대응은 법 위반입니다</li>\n<li><strong>불이익 금지</strong> — 고객 성희롱 피해를 주장하거나 성적 요구에 따르지 않았다는 이유로 해고, 감봉, 전보 등 불리한 조치를 하면 남녀고용평등법 제39조 제3항에 따라 500만 원 이하의 과태료 부과 대상이 될 수 있습니다(제14조의2 제2항 위반)</li>\n<li><strong>예방 의무</strong> — 사업주는 고객 응대 근로자를 위한 성희롱 예방 매뉴얼을 마련하고, 대응 절차를 교육해야 합니다. 서비스업종에서는 특히 이 의무가 강조됩니다</li>\n<li><strong>2018년 법 개정</strong> — 2018년 5월 개정된 남녀고용평등법에 의해 고객에 의한 성희롱에 대한 사업주 의무가 대폭 강화되었습니다. 이전에는 노력 의무에 그쳤지만 현재는 명시적 조치 의무입니다</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: "고객이니까 참아라"는 법 위반 — 사업주에게 보호조치 의무가 있습니다</blockquote>',
       },
       {
         title: '근무 장소 변경·배치전환 등 보호조치',
@@ -553,6 +553,9 @@ export const spokesBatch22_29to35: SpokePage[] = [
       { label: '성희롱 신고 절차 안내', href: '/guide/sexual-harassment/workplace-harassment-report-procedure' },
       { label: '성희롱 보복 방지 대처법', href: '/guide/sexual-harassment/workplace-harassment-retaliation-protection' },
       { label: '성희롱 신고 후 2차 가해 주의사항', href: '/guide/sexual-harassment/secondary-victimization-after-report' },
+    ],
+    sources: [
+      { label: '남녀고용평등법 제39조 과태료 — 제14조제2항 조사 미실시·제14조의2제2항 고객 성희롱 피해 주장 이유 불이익 조치 500만원 이하 (국가법령정보센터, 2026-11-27 시행)', url: 'https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률/제39조' },
     ],
   },
 

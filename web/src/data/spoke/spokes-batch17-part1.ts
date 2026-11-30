@@ -303,7 +303,7 @@ export const spokesBatch17Part1Pages: SpokePage[] = [
     faq: [
       {
         question: '퇴직금 체불 진정서를 내면 회사에 불이익이 가나요?',
-        answer: '진정이 접수되면 근로감독관이 <strong>사업장 조사</strong>를 실시합니다. 퇴직금 미지급이 확인되면 시정명령이 내려지고, 불이행 시 <strong>3년 이하 징역 또는 3천만원 이하 벌금</strong>에 처해질 수 있습니다.',
+        answer: '진정이 접수되면 근로감독관이 <strong>사업장 조사</strong>를 실시합니다. 퇴직금 미지급이 확인되면 시정명령이 내려지고, 불이행 시 근로자퇴직급여 보장법 제43조에 따라 <strong>5년 이하 징역 또는 5천만원 이하 벌금</strong>에 처해질 수 있습니다(2026. 9. 18. 시행 개정법; 그 전 행위는 구 제44조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금).',
       },
       {
         question: '진정서를 낸 후 회사가 보복하면 어떻게 하나요?',
@@ -328,6 +328,10 @@ export const spokesBatch17Part1Pages: SpokePage[] = [
       { label: '퇴직금 중간정산 요건과 절차', href: '/guide/retirement/interim-retirement-pay-requirements' },
       { label: '퇴직금 계산 방법 총정리', href: '/guide/retirement/retirement-pay-calculation' },
       { label: '체불임금 진정 절차 안내', href: '/guide/wage/unpaid-wage-complaint-docs' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
   {

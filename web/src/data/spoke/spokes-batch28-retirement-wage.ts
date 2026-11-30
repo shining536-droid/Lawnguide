@@ -210,7 +210,7 @@ export const spokesBatch28RetirementWageUnpaid: SpokePage[] = [
       {
         title: '사업주 거부 시 실전 대응법',
         content:
-          '<p><strong style="color:#1e3a5f">소규모 사업장이라도 퇴직금 미지급은 형사처벌 대상이며 적극 대응이 가능합니다.</strong></p>\n<ul>\n<li><strong>증거 확보</strong> — 근로계약서가 없더라도 급여 입금 내역, 출근 사진, 카카오톡 업무 지시 내역 등으로 근로관계를 증명할 수 있습니다</li>\n<li><strong>노동청 진정</strong> — 관할 고용노동지청에 무료로 진정서를 제출합니다. 근로감독관이 사업장을 조사합니다</li>\n<li><strong>형사처벌</strong> — 퇴직금 미지급은 3년 이하 징역 또는 3,000만원 이하 벌금에 해당할 소지가 있습니다</li>\n<li><strong>소액사건심판</strong> — 체불금이 3,000만원 이하면 소액사건심판으로 빠르게 판결을 받을 수 있습니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 소규모 사업장일수록 근로계약서 없이 구두 계약하는 경우가 많으므로 근무 증빙 자료를 평소에 보관하세요</blockquote><p style="margin-top:14px;font-size:0.92em;color:#555"><strong>공식 확인처</strong> — <a href="https://www.law.go.kr/법령/근로자퇴직급여%20보장법" target="_blank" rel="noopener">국가법령정보센터 「근로자퇴직급여 보장법」(제4조·제9조)</a> · <a href="https://www.comwel.or.kr/comwel/main.jsp" target="_blank" rel="noopener">근로복지공단(1588-0075) 대지급금 안내</a> · <a href="https://www.klac.or.kr/" target="_blank" rel="noopener">대한법률구조공단 무료 법률상담(132)</a></p>',
+          '<p><strong style="color:#1e3a5f">소규모 사업장이라도 퇴직금 미지급은 형사처벌 대상이며 적극 대응이 가능합니다.</strong></p>\n<ul>\n<li><strong>증거 확보</strong> — 근로계약서가 없더라도 급여 입금 내역, 출근 사진, 카카오톡 업무 지시 내역 등으로 근로관계를 증명할 수 있습니다</li>\n<li><strong>노동청 진정</strong> — 관할 고용노동지청에 무료로 진정서를 제출합니다. 근로감독관이 사업장을 조사합니다</li>\n<li><strong>형사처벌</strong> — 퇴직금 미지급은 근로자퇴직급여 보장법 제43조에 따라 5년 이하 징역 또는 5,000만원 이하 벌금에 해당할 소지가 있습니다(2026. 9. 18. 시행 개정법; 그 전 행위는 구 제44조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금)</li>\n<li><strong>소액사건심판</strong> — 체불금이 3,000만원 이하면 소액사건심판으로 빠르게 판결을 받을 수 있습니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 소규모 사업장일수록 근로계약서 없이 구두 계약하는 경우가 많으므로 근무 증빙 자료를 평소에 보관하세요</blockquote><p style="margin-top:14px;font-size:0.92em;color:#555"><strong>공식 확인처</strong> — <a href="https://www.law.go.kr/법령/근로자퇴직급여%20보장법" target="_blank" rel="noopener">국가법령정보센터 「근로자퇴직급여 보장법」(제4조·제9조)</a> · <a href="https://www.comwel.or.kr/comwel/main.jsp" target="_blank" rel="noopener">근로복지공단(1588-0075) 대지급금 안내</a> · <a href="https://www.klac.or.kr/" target="_blank" rel="noopener">대한법률구조공단 무료 법률상담(132)</a></p>',
       },
     ],
     comparison: {
@@ -305,6 +305,10 @@ export const spokesBatch28RetirementWageUnpaid: SpokePage[] = [
       { label: '퇴직금 산정 공식 가이드', href: '/guide/retirement/retirement-pay-formula-guide' },
       { label: '중간정산 요건 안내', href: '/guide/retirement/interim-retirement-pay-requirements' },
       { label: '퇴직금 소멸시효', href: '/guide/retirement/retirement-statute-of-limitations' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 

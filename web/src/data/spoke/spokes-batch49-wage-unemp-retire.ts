@@ -42,7 +42,7 @@ export const spokesBatch49WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 1년 경과 임금체불 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 미지급 내역 정리</strong> (즉시) — 최근 3년 급여명세서, 근로계약서, 출퇴근 기록을 모아 월별 미지급액 산출. 가장 오래된 미지급분의 시효 도래일 확인.</li>\n<li><strong>2단계 — 시효 중단 사유 점검</strong> (즉시) — 사업주의 문자·메일·각서·일부 변제 기록을 모두 모음. 채무 승인이 있으면 시효 재기산되어 청구 가능 기간 확장.</li>\n<li><strong>3단계 — 내용증명 발송</strong> (시효 임박 시) — 미지급액·지급기한·시효 중단 의사를 명시한 내용증명. 발송일로부터 6개월 안에 소 제기 또는 지급명령 신청 필요.</li>\n<li><strong>4단계 — 고용노동부 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 → 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 청구 또는 지급명령</strong> (필요 시) — 노동청 시정지시에 응하지 않으면 민사 임금 청구. 시효 중단·권리남용 항변을 함께 주장.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 1년 경과 임금체불, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">체불 시점·금액·회사의 채무 승인 정황을 입력하면 시효 적용과 청구 가능성을 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 미지급 내역 정리</strong> (즉시) — 최근 3년 급여명세서, 근로계약서, 출퇴근 기록을 모아 월별 미지급액 산출. 가장 오래된 미지급분의 시효 도래일 확인.</li>\n<li><strong>2단계 — 시효 중단 사유 점검</strong> (즉시) — 사업주의 문자·메일·각서·일부 변제 기록을 모두 모음. 채무 승인이 있으면 시효 재기산되어 청구 가능 기간 확장.</li>\n<li><strong>3단계 — 내용증명 발송</strong> (시효 임박 시) — 미지급액·지급기한·시효 중단 의사를 명시한 내용증명. 발송일로부터 6개월 안에 소 제기 또는 지급명령 신청 필요.</li>\n<li><strong>4단계 — 고용노동부 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 → 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 청구 또는 지급명령</strong> (필요 시) — 노동청 시정지시에 응하지 않으면 민사 임금 청구. 시효 중단·권리남용 항변을 함께 주장.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 1년 경과 임금체불, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">체불 시점·금액·회사의 채무 승인 정황을 입력하면 시효 적용과 청구 가능성을 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 체크리스트',
@@ -95,6 +95,10 @@ export const spokesBatch49WageUnempRetire: SpokePage[] = [
       { label: '연봉 동결 일방 통보 대응', href: '/guide/wage/wage-salary-freeze-unilateral-notice' },
       { label: '사업주가 임금을 안 주는데 재산을 압류해서 받아낼 수 있나요?', href: '/guide/wage/wage-asset-seizure-recovery' },
       { label: '우리 회사가 포괄임금 기획감독 대상이 되면 어떻게 해야 하나요?', href: '/guide/wage/wage-pogual-inspection-prepare' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

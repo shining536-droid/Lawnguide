@@ -288,7 +288,7 @@ export const spokesBatch52InheritanceDefamation: SpokePage[] = [
       {
         title: 'Q. 라이브방송에서 어떤 발언이 사이버명예훼손인가요?',
         content:
-          '<p><strong style="color:#1e3a5f">A. 정통망법 제70조 5가지 요건이 모두 충족되어야 합니다.</strong></p>\n<ul>\n<li><strong>공연성</strong> — 불특정 다수가 시청하는 라이브는 명백한 공연성. 시청자 수와 무관.</li>\n<li><strong>특정성</strong> — 실명·직장·사진·SNS 계정으로 특정 가능. 익명 표현이라도 주변인이 누구인지 알 수 있으면 특정.</li>\n<li><strong>사실 적시 또는 허위사실 적시</strong> — 사실(설령 진실이어도)이면 형법 제307조 제1항 / 정통망법 제70조 제1항. 허위면 가중(제2항).</li>\n<li><strong>비방 목적</strong> — 정통망법 제70조는 "사람을 비방할 목적" 추가 요건. 공익 목적·비판이면 면책 다툼.</li>\n<li><strong>정보통신망 이용</strong> — 유튜브·트위치·아프리카TV·인스타 라이브 모두 정통망법 적용.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 정통망법 제70조 제1항(사실) 3년 이하/2천만원, 제2항(허위) 7년 이하/5천만원. 형법보다 가중되는 영역입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 정통망법 제70조 5가지 요건이 모두 충족되어야 합니다.</strong></p>\n<ul>\n<li><strong>공연성</strong> — 불특정 다수가 시청하는 라이브는 명백한 공연성. 시청자 수와 무관.</li>\n<li><strong>특정성</strong> — 실명·직장·사진·SNS 계정으로 특정 가능. 익명 표현이라도 주변인이 누구인지 알 수 있으면 특정.</li>\n<li><strong>사실 적시 또는 허위사실 적시</strong> — 사실(설령 진실이어도)이면 형법 제307조 제1항 / 정통망법 제70조 제1항. 허위면 가중(제2항).</li>\n<li><strong>비방 목적</strong> — 정통망법 제70조는 "사람을 비방할 목적" 추가 요건. 공익 목적·비판이면 면책 다툼.</li>\n<li><strong>정보통신망 이용</strong> — 유튜브·트위치·아프리카TV·인스타 라이브 모두 정통망법 적용.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 정통망법 제70조 제1항(사실) 3년 이하/3천만원, 제2항(허위) 7년 이하/자격정지 10년 이하/7천만원(2026. 7. 7. 시행 개정; 그 전 행위는 5천만원). 형법보다 가중되는 영역입니다.</blockquote>',
       },
       {
         title: 'Q. 영상이 사라지기 전에 뭘 해야 하나요?',
@@ -349,6 +349,10 @@ export const spokesBatch52InheritanceDefamation: SpokePage[] = [
       { label: '온라인 게시물 삭제·금지가처분', href: '/guide/defamation/defamation-online-false-deletion-injunction' },
       { label: '온라인 게시물 삭제 요청 절차', href: '/guide/defamation/defamation-online-post-deletion-request-procedure' },
     ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
+    ],
   },
 
   // ─── 5. defamation / youtube-comment-doxxing-accused ───
@@ -371,7 +375,7 @@ export const spokesBatch52InheritanceDefamation: SpokePage[] = [
       {
         title: 'Q. 진실인데도 처벌되는 이유는 뭔가요?',
         content:
-          '<p><strong style="color:#1e3a5f">A. 정통망법 제70조 제1항은 사실을 적시한 경우에도 처벌하는 조항이기 때문입니다.</strong></p>\n<ul>\n<li><strong>제1항(사실 적시)</strong> — 비방 목적으로 정보통신망을 통해 공공연하게 사실을 드러내어 명예 훼손 시 3년 이하 / 2천만원 이하.</li>\n<li><strong>제2항(허위 적시)</strong> — 비방 목적 + 거짓 사실 시 7년 이하 / 5천만원 이하.</li>\n<li><strong>형법 제310조 위법성조각</strong> — 진실 + 오로지 공공의 이익에 관한 때 처벌 면제. 공익 목적이 주된 동기여야 함.</li>\n<li><strong>비방 목적 부재</strong> — 정통망법 제70조 핵심 요건. 단순 정보 공유·비판 목적이고 비방 의도 없으면 무죄 다툼 가능.</li>\n<li><strong>공인 vs 사인</strong> — 공인(공직자·연예인)은 공익성 폭넓게 인정. 사인은 좁게 인정.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: "진실이니까 무죄"는 아니고 "진실 + 공익성 + 비방 목적 부재"가 입증돼야 다툼이 가능한 영역입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 정통망법 제70조 제1항은 사실을 적시한 경우에도 처벌하는 조항이기 때문입니다.</strong></p>\n<ul>\n<li><strong>제1항(사실 적시)</strong> — 비방 목적으로 정보통신망을 통해 공공연하게 사실을 드러내어 명예 훼손 시 3년 이하 / 3천만원 이하.</li>\n<li><strong>제2항(허위 적시)</strong> — 비방 목적 + 거짓 사실 시 7년 이하 / 자격정지 10년 이하 / 7천만원 이하(2026. 7. 7. 시행 개정; 그 전 행위는 5천만원).</li>\n<li><strong>형법 제310조 위법성조각</strong> — 진실 + 오로지 공공의 이익에 관한 때 처벌 면제. 공익 목적이 주된 동기여야 함.</li>\n<li><strong>비방 목적 부재</strong> — 정통망법 제70조 핵심 요건. 단순 정보 공유·비판 목적이고 비방 의도 없으면 무죄 다툼 가능.</li>\n<li><strong>공인 vs 사인</strong> — 공인(공직자·연예인)은 공익성 폭넓게 인정. 사인은 좁게 인정.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: "진실이니까 무죄"는 아니고 "진실 + 공익성 + 비방 목적 부재"가 입증돼야 다툼이 가능한 영역입니다.</blockquote>',
       },
       {
         title: 'Q. 어떻게 방어를 정리할 수 있나요?',
@@ -431,6 +435,10 @@ export const spokesBatch52InheritanceDefamation: SpokePage[] = [
       { label: '진실인데도 처벌되는 이유', href: '/guide/defamation/defamation-truth-still-guilty' },
       { label: '가해자 방어 전략', href: '/guide/defamation/defamation-accused-defense-strategy' },
       { label: '가해자 어디부터 시작', href: '/guide/defamation/defamation-accused-where-to-start' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 

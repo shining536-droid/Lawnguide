@@ -457,7 +457,7 @@ export const spokesBatch24_1to7: SpokePage[] = [
       {
         title: '연차수당 계산법과 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">연차수당은 1일 통상임금 x 미사용 연차일수로 계산하며, 체불 시 임금체불 진정으로 대응합니다.</strong></p>\n<ul>\n<li><strong>계산 공식</strong> — 연차수당 = 1일 통상임금 × 미사용 연차일수. 통상임금에는 기본급, 고정 수당, 상여금(정기적·일률적·고정적)이 포함됩니다</li>\n<li><strong>청구 1단계</strong> — 회사에 연차수당 지급을 서면(내용증명)으로 요구합니다. 미사용 연차일수와 산출 근거를 명시하세요</li>\n<li><strong>청구 2단계</strong> — 회사가 14일 이내에 지급하지 않으면 고용노동부에 임금체불 진정서를 제출합니다</li>\n<li><strong>청구 3단계</strong> — 근로감독관 조사 후 시정명령이 내려지며, 불이행 시 사법처리(3년 이하 징역 또는 3,000만 원 이하 벌금)됩니다</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 연차수당 계산과 청구 가능성을 분석해드립니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">연차수당은 1일 통상임금 x 미사용 연차일수로 계산하며, 체불 시 임금체불 진정으로 대응합니다.</strong></p>\n<ul>\n<li><strong>계산 공식</strong> — 연차수당 = 1일 통상임금 × 미사용 연차일수. 통상임금에는 기본급, 고정 수당, 상여금(정기적·일률적·고정적)이 포함됩니다</li>\n<li><strong>청구 1단계</strong> — 회사에 연차수당 지급을 서면(내용증명)으로 요구합니다. 미사용 연차일수와 산출 근거를 명시하세요</li>\n<li><strong>청구 2단계</strong> — 회사가 14일 이내에 지급하지 않으면 고용노동부에 임금체불 진정서를 제출합니다</li>\n<li><strong>청구 3단계</strong> — 근로감독관 조사 후 시정명령이 내려지며, 불이행 시 사법처리됩니다(근로기준법 제107조 제1항, 5년 이하 징역 또는 5,000만 원 이하 벌금; 2026. 10. 8. 시행 개정법, 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금)</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 연차수당 계산과 청구 가능성을 분석해드립니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '소멸시효와 퇴직 후 추가 청구 포인트',
@@ -511,6 +511,10 @@ export const spokesBatch24_1to7: SpokePage[] = [
       { label: '임금체불 증거 체크리스트', href: '/guide/wage/unpaid-wage-evidence-checklist' },
       { label: '임금체불 신고 절차 타임라인', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
       { label: '부당해고 첫 대응법', href: '/guide/dismissal/unfair-dismissal-first-steps' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·퇴직금 등 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

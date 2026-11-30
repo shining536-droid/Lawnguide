@@ -376,7 +376,7 @@ export const spokesBatch35Nonlabor: SpokePage[] = [
       {
         title: '형사고소와 민사소송 절차',
         content:
-          '<p><strong style="color:#1e3a5f">형사고소와 민사 손해배상 청구를 병행하면 피해 회복 가능성이 높아집니다.</strong></p>\n<ul>\n<li><strong>형사고소</strong> — 사기죄(형법 제347조, 10년 이하 징역 또는 2천만 원 이하 벌금)로 고소합니다. 고소장에 피해 경위, 증거 목록, 피의자 인적사항을 기재합니다.</li>\n<li><strong>민사소송</strong> — 손해배상 청구 소송을 통해 편취당한 금액과 지연이자(연 12%)를 청구합니다. 소액사건(3,000만 원 이하)은 소액재판으로 빠르게 처리됩니다.</li>\n<li><strong>가압류 신청</strong> — 피의자의 재산이 확인되면 민사소송 전 가압류를 신청하여 재산 도주를 막습니다.</li>\n<li><strong>형사 합의</strong> — 형사 절차 중 피의자가 합의를 제안할 수 있으며, 피해금 전액 반환을 조건으로 합의하는 것이 일반적입니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 형사고소 시 "처벌을 원합니다"라는 처벌 의사를 명확히 기재해야 수사가 적극적으로 진행됩니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">형사고소와 민사 손해배상 청구를 병행하면 피해 회복 가능성이 높아집니다.</strong></p>\n<ul>\n<li><strong>형사고소</strong> — 사기죄(형법 제347조, 20년 이하 징역 또는 5천만 원 이하 벌금 — 2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만 원 이하 벌금)로 고소합니다. 고소장에 피해 경위, 증거 목록, 피의자 인적사항을 기재합니다.</li>\n<li><strong>민사소송</strong> — 손해배상 청구 소송을 통해 편취당한 금액과 지연이자(연 12%)를 청구합니다. 소액사건(3,000만 원 이하)은 소액재판으로 빠르게 처리됩니다.</li>\n<li><strong>가압류 신청</strong> — 피의자의 재산이 확인되면 민사소송 전 가압류를 신청하여 재산 도주를 막습니다.</li>\n<li><strong>형사 합의</strong> — 형사 절차 중 피의자가 합의를 제안할 수 있으며, 피해금 전액 반환을 조건으로 합의하는 것이 일반적입니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 형사고소 시 "처벌을 원합니다"라는 처벌 의사를 명확히 기재해야 수사가 적극적으로 진행됩니다.</blockquote>',
       },
       {
         title: '예방 체크리스트',
@@ -425,6 +425,10 @@ export const spokesBatch35Nonlabor: SpokePage[] = [
       { label: '주택임대차 종합 가이드', href: '/guide/jeonse' },
       { label: '중고거래 사기 환불 방법', href: '/guide/fraud/secondhand-trade-fraud-refund-method' },
       { label: '사기 피해 어디서부터 시작할까', href: '/guide/fraud/fraud-accused-defense-strategy-guide' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 

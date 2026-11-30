@@ -116,7 +116,7 @@ export const spokesBatch51DefameJeonseStalking: SpokePage[] = [
       {
         title: 'Q. 라이브 방송 발언도 인터넷 명예훼손인가요?',
         content:
-          '<p><strong style="color:#1e3a5f">A. 네, 정보통신망법 제70조 적용 대상으로 봅니다.</strong></p>\n<ul>\n<li><strong>정보통신망법 제70조 제1항(사실 적시)</strong> — 사람을 비방할 목적으로 정보통신망을 통해 공공연히 사실을 드러내 명예 훼손 시 3년 이하·3,000만원 이하.</li>\n<li><strong>정보통신망법 제70조 제2항(허위사실)</strong> — 비방 목적 + 허위사실 적시 시 7년 이하·5,000만원 이하 가중.</li>\n<li><strong>비방 목적 — 검사 입증 책임</strong> — 비방 목적은 별도 구성요건. 검사가 입증해야 처벌 가능. 공익적 동기가 주된 목적이면 비방 목적 부정 항변 가능.</li>\n<li><strong>공익성 항변 — 형법 제310조 준용</strong> — 진실한 사실 적시 + 오로지 공공의 이익에 관한 때는 위법성 조각. 라이브 방송도 공익적 사안이면 항변 검토 가능.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 혐의를 받고 있다면 라이브 영상 원본 + 공익적 동기 + 진실성 입증 자료 3종 세트가 항변 출발점입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 네, 정보통신망법 제70조 적용 대상으로 봅니다.</strong></p>\n<ul>\n<li><strong>정보통신망법 제70조 제1항(사실 적시)</strong> — 사람을 비방할 목적으로 정보통신망을 통해 공공연히 사실을 드러내 명예 훼손 시 3년 이하·3,000만원 이하.</li>\n<li><strong>정보통신망법 제70조 제2항(허위사실)</strong> — 비방 목적 + 허위사실 적시 시 7년 이하·10년 이하 자격정지·7,000만원 이하 가중(2026. 7. 7. 시행 개정; 그 전 행위는 5,000만원).</li>\n<li><strong>비방 목적 — 검사 입증 책임</strong> — 비방 목적은 별도 구성요건. 검사가 입증해야 처벌 가능. 공익적 동기가 주된 목적이면 비방 목적 부정 항변 가능.</li>\n<li><strong>공익성 항변 — 형법 제310조 준용</strong> — 진실한 사실 적시 + 오로지 공공의 이익에 관한 때는 위법성 조각. 라이브 방송도 공익적 사안이면 항변 검토 가능.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 혐의를 받고 있다면 라이브 영상 원본 + 공익적 동기 + 진실성 입증 자료 3종 세트가 항변 출발점입니다.</blockquote>',
       },
       {
         title: '📌 이렇게 진행됩니다 — 영상 보존·분석·항변 5단계',
@@ -177,6 +177,10 @@ export const spokesBatch51DefameJeonseStalking: SpokePage[] = [
       { label: '익명 작성자 신원확인 절차', href: '/guide/defamation/defamation-anonymous-poster-identity-trace' },
       { label: '악플로 명예훼손 당했을 때 대응법', href: '/guide/defamation/online-defamation-response' },
       { label: '온라인 게시글 삭제 요청 절차', href: '/guide/defamation/defamation-online-post-deletion-request-procedure' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 

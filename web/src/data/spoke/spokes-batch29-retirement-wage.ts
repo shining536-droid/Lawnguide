@@ -566,7 +566,7 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
       {
         title: '14일 규칙과 지연이자',
         content:
-          '<p><strong style="color:#1e3a5f">퇴직일로부터 14일 이내에 임금·퇴직금을 모두 지급해야 합니다.</strong></p>\n<p>근로기준법 제36조에 따라 사업주는 근로자가 퇴직한 경우 14일 이내에 임금·보상금 기타 금품을 지급해야 합니다.</p>\n<ul>\n<li><strong>14일 경과 시</strong> — 근로기준법 제37조에 따라 미지급 금액에 대해 연 20%의 지연이자가 발생합니다.</li>\n<li><strong>합의 연장</strong> — 당사자 간 합의가 있으면 14일을 연장할 수 있지만, 이는 근로자가 자발적으로 동의한 경우에만 유효합니다.</li>\n<li><strong>형사처벌</strong> — 임금 미지급은 3년 이하 징역 또는 3,000만원 이하 벌금의 형사처벌 대상입니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 14일이 지나면 미지급 금액에 자동으로 연 20% 이자가 붙습니다. 이를 포함하여 청구하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">퇴직일로부터 14일 이내에 임금·퇴직금을 모두 지급해야 합니다.</strong></p>\n<p>근로기준법 제36조에 따라 사업주는 근로자가 퇴직한 경우 14일 이내에 임금·보상금 기타 금품을 지급해야 합니다.</p>\n<ul>\n<li><strong>14일 경과 시</strong> — 근로기준법 제37조에 따라 미지급 금액에 대해 연 20%의 지연이자가 발생합니다.</li>\n<li><strong>합의 연장</strong> — 당사자 간 합의가 있으면 14일을 연장할 수 있지만, 이는 근로자가 자발적으로 동의한 경우에만 유효합니다.</li>\n<li><strong>형사처벌</strong> — 임금 미지급은 근로기준법 제107조 제1항에 따라 5년 이하 징역 또는 5,000만원 이하 벌금의 형사처벌 대상에 해당할 소지가 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금).</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 14일이 지나면 미지급 금액에 자동으로 연 20% 이자가 붙습니다. 이를 포함하여 청구하세요.</blockquote>',
       },
       {
         title: '퇴사 후 임금 미지급 대처 절차',
@@ -617,6 +617,10 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
       { label: '대지급금 청구', href: '/guide/wage/wage-bankrupt-employer-how-to-claim' },
       { label: '진정서 작성법', href: '/guide/wage/unpaid-wage-petition-writing' },
       { label: '임금 소멸시효', href: '/guide/wage/unpaid-wage-3year-limitation' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

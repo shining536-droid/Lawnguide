@@ -292,7 +292,7 @@ export const spokesBatch35Labor: SpokePage[] = [
       {
         title: '단기 근로자도 임금 청구가 가능한 이유',
         content:
-          '<p><strong style="color:#1e3a5f">근로기준법은 근로 기간이나 근로계약서 작성 여부와 관계없이 실제로 근로를 제공한 모든 근로자의 임금 청구권을 보장합니다.</strong></p>\n<ul>\n<li><strong>근로자의 범위</strong> — 근로기준법 제2조에 따라 직업의 종류와 관계없이 임금을 목적으로 사업이나 사업장에서 근로를 제공하는 자는 모두 근로자입니다. 하루만 일했어도 해당됩니다</li>\n<li><strong>계약서 불요</strong> — 근로계약은 구두로도 성립할 수 있습니다. 근로계약서 미작성은 사용자의 의무 위반(근기법 제17조, 500만 원 이하 과태료)이지 근로자의 권리를 제한하는 사유가 아닙니다</li>\n<li><strong>임금 지급 원칙</strong> — 임금은 직접, 통화로, 전액을, 매월 1회 이상 일정 기일에 지급해야 합니다(근기법 제43조). 이를 위반하면 3년 이하 징역 또는 3천만 원 이하 벌금에 처할 수 있습니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;background:#f7f7f7;color:#555">핵심: "금액이 적으니까 신고해도 소용없다"는 잘못된 생각입니다. 고용노동부는 금액과 관계없이 모든 임금체불 진정을 접수합니다</blockquote>',
+          '<p><strong style="color:#1e3a5f">근로기준법은 근로 기간이나 근로계약서 작성 여부와 관계없이 실제로 근로를 제공한 모든 근로자의 임금 청구권을 보장합니다.</strong></p>\n<ul>\n<li><strong>근로자의 범위</strong> — 근로기준법 제2조에 따라 직업의 종류와 관계없이 임금을 목적으로 사업이나 사업장에서 근로를 제공하는 자는 모두 근로자입니다. 하루만 일했어도 해당됩니다</li>\n<li><strong>계약서 불요</strong> — 근로계약은 구두로도 성립할 수 있습니다. 근로계약서 미작성은 사용자의 의무 위반(근기법 제17조, 500만 원 이하 과태료)이지 근로자의 권리를 제한하는 사유가 아닙니다</li>\n<li><strong>임금 지급 원칙</strong> — 임금은 직접, 통화로, 전액을, 매월 1회 이상 일정 기일에 지급해야 합니다(근기법 제43조). 이를 위반하면 근기법 제107조 제1항에 따라 5년 이하 징역 또는 5천만 원 이하 벌금에 처해질 수 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3천만 원)</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;background:#f7f7f7;color:#555">핵심: "금액이 적으니까 신고해도 소용없다"는 잘못된 생각입니다. 고용노동부는 금액과 관계없이 모든 임금체불 진정을 접수합니다</blockquote>',
       },
       {
         title: '증거 확보 방법 (근로계약서 없어도)',
@@ -302,7 +302,7 @@ export const spokesBatch35Labor: SpokePage[] = [
       {
         title: '고용노동부 진정·고소 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부에 임금체불 진정을 제기하면 근로감독관이 조사하여 사업주에게 시정 명령을 내립니다.</strong></p>\n<ul>\n<li><strong>진정 접수</strong> — 고용노동부 홈페이지(온라인) 또는 관할 고용노동청 방문으로 접수합니다. 사업주 정보, 근무 기간, 미지급 금액, 증거 자료를 첨부합니다</li>\n<li><strong>조사 진행</strong> — 근로감독관이 사업주에게 출석 요구 또는 현장 조사를 합니다. 보통 접수 후 2~4주 내에 조사가 시작됩니다</li>\n<li><strong>시정 명령</strong> — 체불이 확인되면 14일 이내 시정을 명령합니다. 사업주가 불응하면 검찰에 송치됩니다</li>\n<li><strong>형사 고소 병행</strong> — 시정 명령에도 지급하지 않으면 근기법 제109조 위반으로 형사처벌(3년 이하 징역 또는 3천만 원 이하 벌금)이 가능합니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;background:#f7f7f7;color:#555">주의: 임금 청구권의 소멸시효는 3년입니다. 시효가 지나면 신고를 해도 법적 강제가 어렵습니다</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용노동부에 임금체불 진정을 제기하면 근로감독관이 조사하여 사업주에게 시정 명령을 내립니다.</strong></p>\n<ul>\n<li><strong>진정 접수</strong> — 고용노동부 홈페이지(온라인) 또는 관할 고용노동청 방문으로 접수합니다. 사업주 정보, 근무 기간, 미지급 금액, 증거 자료를 첨부합니다</li>\n<li><strong>조사 진행</strong> — 근로감독관이 사업주에게 출석 요구 또는 현장 조사를 합니다. 보통 접수 후 2~4주 내에 조사가 시작됩니다</li>\n<li><strong>시정 명령</strong> — 체불이 확인되면 14일 이내 시정을 명령합니다. 사업주가 불응하면 검찰에 송치됩니다</li>\n<li><strong>형사 고소 병행</strong> — 시정 명령에도 지급하지 않으면 근기법 제107조 제1항 위반으로 형사처벌(5년 이하 징역 또는 5천만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3천만 원)이 가능합니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;background:#f7f7f7;color:#555">주의: 임금 청구권의 소멸시효는 3년입니다. 시효가 지나면 신고를 해도 법적 강제가 어렵습니다</blockquote>',
       },
       {
         title: '소액재판과 대지급금제도',
@@ -351,6 +351,10 @@ export const spokesBatch35Labor: SpokePage[] = [
       { label: '외국인 근로자 임금체불', href: '/guide/wage/wage-unpaid-foreign-worker' },
       { label: '인턴·수습 임금 미지급', href: '/guide/wage/wage-unpaid-intern-trainee' },
       { label: '임금체불 증거 확보법', href: '/guide/wage/wage-complaint-kakao-bank-evidence-enough' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

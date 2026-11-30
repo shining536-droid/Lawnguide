@@ -115,7 +115,7 @@ export const spokesBatch49MiscA: SpokePage[] = [
       {
         title: '정통망법 제70조 vs 형법 제307조 — 5가지 차이',
         content:
-          '<p><strong style="color:#1e3a5f">두 조문은 매체·요건·처벌 수위가 모두 다릅니다.</strong></p>\n<ul>\n<li><strong>① 매체 — </strong>정통망법은 정보통신망(인터넷·SNS·메신저·앱) 한정. 형법은 모든 매체(말·종이 포함).</li>\n<li><strong>② 요건 — </strong>정통망법은 "비방 목적"이 별도 구성요건. 형법은 비방 목적 불요.</li>\n<li><strong>③ 처벌 — </strong>정통망법 사실적시 3년·1천만원, 허위 7년·5천만원. 형법 사실적시 2년·5백만원, 허위 5년·1천만원. 정통망법이 가중처벌.</li>\n<li><strong>④ 친고·반의사불벌 — </strong>정통망법은 반의사불벌죄(피해자 처벌의사 없으면 처벌 X). 형법 사실적시 명예훼손도 반의사불벌. 형법 허위 명예훼손은 친고·반의사불벌 모두 아님.</li>\n<li><strong>⑤ 공소시효 — </strong>정통망법 사실적시 5년·허위 7년. 형법 사실적시 5년·허위 7년. 시효는 비슷하나 적용 우선순위는 정통망법.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 인터넷 댓글은 정통망법이 1차 적용되며, 비방 목적이 인정되면 형법보다 1.5~2배 무거운 처벌이 검토될 수 있습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">두 조문은 매체·요건·처벌 수위가 모두 다릅니다.</strong></p>\n<ul>\n<li><strong>① 매체 — </strong>정통망법은 정보통신망(인터넷·SNS·메신저·앱) 한정. 형법은 모든 매체(말·종이 포함).</li>\n<li><strong>② 요건 — </strong>정통망법은 "비방 목적"이 별도 구성요건. 형법은 비방 목적 불요.</li>\n<li><strong>③ 처벌 — </strong>정통망법 제70조 제1항 사실적시 3년 이하 징역·3천만원 이하 벌금, 제2항 허위 7년 이하 징역·10년 이하 자격정지·7천만원 이하 벌금(2026. 7. 7. 시행 개정; 그 전 행위는 5천만원). 형법 사실적시 2년·5백만원, 허위 5년·1천만원. 정통망법이 가중처벌.</li>\n<li><strong>④ 친고·반의사불벌 — </strong>정통망법은 반의사불벌죄(피해자 처벌의사 없으면 처벌 X). 형법 사실적시 명예훼손도 반의사불벌. 형법 허위 명예훼손은 친고·반의사불벌 모두 아님.</li>\n<li><strong>⑤ 공소시효 — </strong>정통망법 사실적시 5년·허위 7년. 형법 사실적시 5년·허위 7년. 시효는 비슷하나 적용 우선순위는 정통망법.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 인터넷 댓글은 정통망법이 1차 적용되며, 비방 목적이 인정되면 형법보다 1.5~2배 무거운 처벌이 검토될 수 있습니다.</blockquote>',
       },
       {
         title: '📌 이렇게 진행됩니다 — 인터넷 댓글 고소 5단계',
@@ -176,6 +176,10 @@ export const spokesBatch49MiscA: SpokePage[] = [
       { label: '회사 단톡방 욕설 모욕 vs 명예훼손 5가지 구분', href: '/guide/defamation/defamation-company-chat-insult-vs-defamation' },
       { label: '거짓 후기 명예훼손 혐의 대응', href: '/guide/defamation/defamation-false-review-perpetrator-defense' },
       { label: '네이버카페 익명 ID 신원공개 청구', href: '/guide/defamation/defamation-cafe-id-disclosure-request' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 ①사실 3년/3천만원·②거짓 7년/자격정지 10년/7천만원 (국가법령정보센터, ② 벌금 2026-07-07 시행)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 (법률 제20678호, 2026-07-07 개정 전) — ② 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 

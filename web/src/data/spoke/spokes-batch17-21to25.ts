@@ -279,7 +279,7 @@ export const spokesBatch17_21to25: SpokePage[] = [
       {
         title: '셋째, 합의금은 원금 + 지연이자 + 위로금으로 산정하세요',
         content:
-          '<p><strong style="color:#1e3a5f">합의금에 지연이자와 정신적 손해를 포함해야 적정 금액입니다</strong></p>\n<p>임금체불 합의금의 적정 범위는 <strong>체불 원금 + 지연이자 + 위로금(원금의 10~30%)</strong>입니다. 위로금은 법적 의무는 아니지만, 노동청 진정이나 소송 시 사업주에게 <strong>형사처벌(3년 이하 징역 또는 3,000만 원 이하 벌금)</strong>이 가능하므로 합의 과정에서 협상력으로 작용합니다.</p>\n<p>예시: 체불 원금 900만 원 + 지연이자 90만 원(6개월) + 위로금 180만 원(원금의 20%) = <strong>합의금 1,170만 원</strong>. 사업주가 위로금을 거부하더라도 최소한 <strong>원금 + 지연이자</strong>는 가능한 한 받으세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">적정 합의금 = 체불 원금 + 지연이자(연 20%) + 위로금(원금의 10~30%)</blockquote>',
+          '<p><strong style="color:#1e3a5f">합의금에 지연이자와 정신적 손해를 포함해야 적정 금액입니다</strong></p>\n<p>임금체불 합의금의 적정 범위는 <strong>체불 원금 + 지연이자 + 위로금(원금의 10~30%)</strong>입니다. 위로금은 법적 의무는 아니지만, 노동청 진정이나 소송 시 사업주에게 <strong>형사처벌(근로기준법 제107조 제1항, 5년 이하 징역 또는 5,000만 원 이하 벌금; 2026. 10. 8. 시행 개정법, 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금)</strong>이 가능하므로 합의 과정에서 협상력으로 작용합니다.</p>\n<p>예시: 체불 원금 900만 원 + 지연이자 90만 원(6개월) + 위로금 180만 원(원금의 20%) = <strong>합의금 1,170만 원</strong>. 사업주가 위로금을 거부하더라도 최소한 <strong>원금 + 지연이자</strong>는 가능한 한 받으세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">적정 합의금 = 체불 원금 + 지연이자(연 20%) + 위로금(원금의 10~30%)</blockquote>',
       },
       {
         title: '넷째, 합의서 작성 시 반드시 포함해야 할 조항이 있습니다',
@@ -347,6 +347,10 @@ export const spokesBatch17_21to25: SpokePage[] = [
         label: '임금체불 소멸시효 완벽 정리',
         href: '/guide/wage/unpaid-wage-statute-of-limitations',
       },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·퇴직금 등 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

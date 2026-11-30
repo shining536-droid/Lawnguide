@@ -42,7 +42,7 @@ export const spokesBatch53WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 통상임금 재산정 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 정기상여 지급 자료 확보</strong> (즉시) — 단체협약·취업규칙·임금협정·최근 3년 급여명세서. 정기성·일률성·고정성 입증 자료 정리.</li>\n<li><strong>2단계 — 통상임금 재산정 + 차액 산출</strong> (즉시) — 정기상여를 통상임금 시급으로 환산해 연장·야간·휴일수당, 연차수당 차액 산출. 시효 3년치까지.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 통상임금 산입 + 차액 정산 요청. 14일 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 차액 + 연 20% 지연이자(퇴직자) + 연차수당 재산정까지 병합. 3,000만 원 이하면 소액심판으로 통상 2~3개월 판결. 인원 다수면 집단소송 형태도 검토 가능.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 정기상여 통상임금 산입 차액, AI로 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">지급 주기·산정 기준·근무일수 조건을 입력하면 통상임금 산입 판단과 차액 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 정기상여 지급 자료 확보</strong> (즉시) — 단체협약·취업규칙·임금협정·최근 3년 급여명세서. 정기성·일률성·고정성 입증 자료 정리.</li>\n<li><strong>2단계 — 통상임금 재산정 + 차액 산출</strong> (즉시) — 정기상여를 통상임금 시급으로 환산해 연장·야간·휴일수당, 연차수당 차액 산출. 시효 3년치까지.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 통상임금 산입 + 차액 정산 요청. 14일 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 차액 + 연 20% 지연이자(퇴직자) + 연차수당 재산정까지 병합. 3,000만 원 이하면 소액심판으로 통상 2~3개월 판결. 인원 다수면 집단소송 형태도 검토 가능.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 정기상여 통상임금 산입 차액, AI로 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">지급 주기·산정 기준·근무일수 조건을 입력하면 통상임금 산입 판단과 차액 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 / ⚠️ 다툼 포인트 / 🏛️ 신청·상담 경로',
@@ -93,6 +93,10 @@ export const spokesBatch53WageUnempRetire: SpokePage[] = [
       { label: '연차수당 통상임금 영향', href: '/guide/wage/wage-annual-leave-pay-calculation' },
       { label: '임금 지연이자 연 20% 청구', href: '/guide/wage/wage-late-payment-interest-claim' },
     ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
 
   // ─── 2. wage / wage-fixed-overtime-actual-mismatch ───
@@ -125,7 +129,7 @@ export const spokesBatch53WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 고정연장수당 초과분 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 약정 + 실근로 자료 확보</strong> (즉시) — 근로계약서·임금협정상 약정 시간 명시 부분 + 출퇴근 기록·근무표·메신저 로그·POS 등 실근로 자료.</li>\n<li><strong>2단계 — 약정 시간 초과분 산출</strong> (즉시) — 월별 실제 연장·야간·휴일 시간 - 약정 시간 = 초과분. 통상임금 시급 × 1.5(연장)·1.5(야간 가산 또는 합산 200%)·1.5(휴일) 곱해 차액 산출. 시효 3년치.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 약정 초과분 차액 정산 요청. 14일 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr). 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 본 차액 + 연 20% 지연이자(퇴직자). 3,000만 원 이하면 소액심판으로 빠른 판결 가능.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 고정연장수당 초과분, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">약정 시간·실근로 시간·시급을 입력하면 차액 산출과 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 약정 + 실근로 자료 확보</strong> (즉시) — 근로계약서·임금협정상 약정 시간 명시 부분 + 출퇴근 기록·근무표·메신저 로그·POS 등 실근로 자료.</li>\n<li><strong>2단계 — 약정 시간 초과분 산출</strong> (즉시) — 월별 실제 연장·야간·휴일 시간 - 약정 시간 = 초과분. 통상임금 시급 × 1.5(연장)·1.5(야간 가산 또는 합산 200%)·1.5(휴일) 곱해 차액 산출. 시효 3년치.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 약정 초과분 차액 정산 요청. 14일 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr). 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 본 차액 + 연 20% 지연이자(퇴직자). 3,000만 원 이하면 소액심판으로 빠른 판결 가능.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 고정연장수당 초과분, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">약정 시간·실근로 시간·시급을 입력하면 차액 산출과 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 / ⚠️ 다툼 포인트 / 🏛️ 신청·상담 경로',
@@ -176,6 +180,10 @@ export const spokesBatch53WageUnempRetire: SpokePage[] = [
       { label: '임금 지연이자 연 20% 청구', href: '/guide/wage/wage-late-payment-interest-claim' },
       { label: '퇴직 후 미지급 수당 청구', href: '/guide/wage/wage-resigned-unpaid-allowance-claim' },
       { label: '퇴직했는데 포괄임금 차액을 지금이라도 받을 수 있나요?', href: '/guide/wage/wage-pogual-retired-backpay' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 
@@ -458,7 +466,7 @@ export const spokesBatch53WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 평균임금 재산정 + 퇴직금 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 퇴직금 미지급 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 평균임금 산정 자료 확보</strong> (즉시) — 단체협약·취업규칙·급여규정·근로계약·최근 3년 급여명세서·연차사용내역. 정기상여·인센티브 지급 기준 자료.</li>\n<li><strong>2단계 — 평균임금 재산정</strong> (즉시) — 퇴직 직전 3개월 임금에 정기상여·연차수당 일정 비율 산입. 재산정 평균임금 × 30 × 근속연수 = 퇴직금 차액.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 평균임금 재산정 + 퇴직금 차액 정산 요청. 14일 회신 없으면 다음 단계.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr). 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 퇴직금 청구 (필요 시)</strong> — 차액 + 연 20% 지연이자(퇴직 후 14일 경과). 통상임금 재산정과 함께 묶어 청구하면 차액 규모 더 커질 수 있음.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 평균임금 재산정 차액, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">정기상여·연차수당·퇴직금 산정내역을 입력하면 평균임금 산입 판단과 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">퇴직금 계산과 청구 절차, AI로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 퇴직금 미지급 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 평균임금 산정 자료 확보</strong> (즉시) — 단체협약·취업규칙·급여규정·근로계약·최근 3년 급여명세서·연차사용내역. 정기상여·인센티브 지급 기준 자료.</li>\n<li><strong>2단계 — 평균임금 재산정</strong> (즉시) — 퇴직 직전 3개월 임금에 정기상여·연차수당 일정 비율 산입. 재산정 평균임금 × 30 × 근속연수 = 퇴직금 차액.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 평균임금 재산정 + 퇴직금 차액 정산 요청. 14일 회신 없으면 다음 단계.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr). 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(근로자퇴직급여 보장법 제43조: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 퇴직금 청구 (필요 시)</strong> — 차액 + 연 20% 지연이자(퇴직 후 14일 경과). 통상임금 재산정과 함께 묶어 청구하면 차액 규모 더 커질 수 있음.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 평균임금 재산정 차액, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">정기상여·연차수당·퇴직금 산정내역을 입력하면 평균임금 산입 판단과 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">퇴직금 계산과 청구 절차, AI로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 / ⚠️ 다툼 포인트 / 🏛️ 신청·상담 경로',
@@ -508,6 +516,10 @@ export const spokesBatch53WageUnempRetire: SpokePage[] = [
       { label: '퇴직금 항목 포함·제외', href: '/guide/retirement/retirement-pay-included-excluded-items' },
       { label: '폐업·도산 시 도산대지급금', href: '/guide/retirement/retirement-business-closure-substitute-payment' },
       { label: '퇴직 후 미지급 수당 청구', href: '/guide/wage/wage-resigned-unpaid-allowance-claim' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 

@@ -33,7 +33,7 @@ export const wagePages: SpokePage[] = [
       {
         title: '지급 불이행 시 형사처벌과 추가 구제 절차',
         content:
-          '<p><strong style="color:#1e3a5f">임금체불은 형사범죄입니다</strong></p>\n<p>근로기준법 제109조에 따라 임금체불은 <strong>3년 이하 징역 또는 3,000만원 이하 벌금</strong>에 해당할 소지가 있습니다. 사업주가 지급 지시에도 불구하고 지급하지 않으면 형사처벌이 진행됩니다.</p>\n<p>사업주가 지급 능력이 없는 경우 <strong>대지급금 제도</strong>(근로복지공단)를 통해 최대 1,000만원까지 국가가 대신 지급하는 것도 검토하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 형사처벌(3년/3,000만원) | 대지급금(최대 1,000만원) 제도 활용</blockquote>',
+          '<p><strong style="color:#1e3a5f">임금체불은 형사범죄입니다</strong></p>\n<p>근로기준법 제107조 제1항에 따라 임금체불은 <strong>5년 이하 징역 또는 5,000만원 이하 벌금</strong>에 해당할 소지가 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금). 사업주가 지급 지시에도 불구하고 지급하지 않으면 형사처벌이 진행됩니다.</p>\n<p>사업주가 지급 능력이 없는 경우 <strong>대지급금 제도</strong>(근로복지공단)를 통해 최대 1,000만원까지 국가가 대신 지급하는 것도 검토하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 형사처벌(근로기준법 제107조 제1항, 5년/5,000만원) | 대지급금(최대 1,000만원) 제도 활용</blockquote>',
       },
     ],
     cases: [
@@ -97,6 +97,10 @@ export const wagePages: SpokePage[] = [
       { label: '부당해고 당했을 때 먼저 할 3가지', href: '/guide/dismissal/unfair-dismissal-first-steps' },
       { label: '퇴직금 안 줄 때 신고하는 방법', href: '/guide/retirement/retirement-pay-complaint' },
     ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
   {
     domain: 'wage',
@@ -120,12 +124,12 @@ export const wagePages: SpokePage[] = [
       {
         title: '내용증명으로 공식 청구하세요',
         content:
-          '<p><strong style="color:#1e3a5f">서면으로 지급 요청 기록을 남기세요</strong></p>\n<p>전화나 문자 독촉만으로는 부족합니다. <strong>내용증명</strong>으로 "퇴직일 ○월 ○일, 미지급 임금 ○○만원을 ○일까지 지급 바랍니다"라고 공식 청구하세요.</p>\n<p>내용증명에는 <strong>근로기준법 제109조</strong>(임금체불 시 형사처벌)를 언급하면 사업주의 자발적 지급을 유도할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비: 내용증명 발송, 미지급 금액·기간 명시, 형사처벌 조항 언급</blockquote>',
+          '<p><strong style="color:#1e3a5f">서면으로 지급 요청 기록을 남기세요</strong></p>\n<p>전화나 문자 독촉만으로는 부족합니다. <strong>내용증명</strong>으로 "퇴직일 ○월 ○일, 미지급 임금 ○○만원을 ○일까지 지급 바랍니다"라고 공식 청구하세요.</p>\n<p>내용증명에는 <strong>근로기준법 제107조 제1항</strong>(임금체불 시 형사처벌, 5년 이하 징역 또는 5,000만원 이하 벌금)를 언급하면 사업주의 자발적 지급을 유도할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비: 내용증명 발송, 미지급 금액·기간 명시, 형사처벌 조항 언급</blockquote>',
       },
       {
         title: '노동청에 진정을 접수하세요',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동청 진정이 가장 효과적인 방법입니다</strong></p>\n<p>내용증명 후에도 지급하지 않으면 사업장 소재지 관할 <strong>고용노동청</strong>에 진정을 접수하세요. 근로감독관이 사업주를 출석시켜 조사합니다.</p>\n<p>사업주가 체불 사실을 인정하면 <strong>시정 지시</strong>가 나옵니다. 불이행 시 형사입건(3년 이하 징역/3,000만원 이하 벌금)됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">절차: 노동청 진정 → 조사 → 시정 지시 → 불이행 시 형사입건</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용노동청 진정이 가장 효과적인 방법입니다</strong></p>\n<p>내용증명 후에도 지급하지 않으면 사업장 소재지 관할 <strong>고용노동청</strong>에 진정을 접수하세요. 근로감독관이 사업주를 출석시켜 조사합니다.</p>\n<p>사업주가 체불 사실을 인정하면 <strong>시정 지시</strong>가 나옵니다. 불이행 시 형사입건(근로기준법 제107조 제1항: 5년 이하 징역/5,000만원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만원)될 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">절차: 노동청 진정 → 조사 → 시정 지시 → 불이행 시 형사입건</blockquote>',
       },
       {
         title: '그래도 안 주면 민사소송과 강제집행을 하세요',
@@ -194,6 +198,10 @@ export const wagePages: SpokePage[] = [
       { label: '부당해고 당했을 때 먼저 할 3가지', href: '/guide/dismissal/unfair-dismissal-first-steps' },
       { label: '퇴직금 안 줄 때 신고하는 방법', href: '/guide/retirement/retirement-pay-complaint' },
     ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
   {
     domain: 'wage',
@@ -217,12 +225,12 @@ export const wagePages: SpokePage[] = [
       {
         title: '내용증명으로 공식 청구 기록을 남기세요',
         content:
-          '<p><strong style="color:#1e3a5f">서면으로 지급 요청을 하면 법적 증거가 됩니다</strong></p>\n<p>전화나 문자 독촉만으로는 공식 기록이 부족합니다. <strong>우체국 내용증명</strong>으로 "퇴직일 ○월 ○일, 미지급 임금 ○○만원을 ○일까지 지급해주세요"라고 청구하세요.</p>\n<p><strong>근로기준법 제36조</strong>에 따라 사용자는 퇴직 후 <strong>14일 이내</strong>에 임금을 지급해야 합니다. 14일을 넘기면 <strong>연 20%의 지연이자</strong>도 청구할 수 있습니다(근로기준법 시행령 제17조). 내용증명에 형사처벌 조항(근로기준법 제109조)을 언급하면 자발적 지급을 유도하는 효과가 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비: 내용증명 3부 작성, 미지급 금액·퇴직일 명시, 지연이자 청구</blockquote>',
+          '<p><strong style="color:#1e3a5f">서면으로 지급 요청을 하면 법적 증거가 됩니다</strong></p>\n<p>전화나 문자 독촉만으로는 공식 기록이 부족합니다. <strong>우체국 내용증명</strong>으로 "퇴직일 ○월 ○일, 미지급 임금 ○○만원을 ○일까지 지급해주세요"라고 청구하세요.</p>\n<p><strong>근로기준법 제36조</strong>에 따라 사용자는 퇴직 후 <strong>14일 이내</strong>에 임금을 지급해야 합니다. 14일을 넘기면 <strong>연 20%의 지연이자</strong>도 청구할 수 있습니다(근로기준법 시행령 제17조). 내용증명에 형사처벌 조항(근로기준법 제107조 제1항, 5년 이하 징역 또는 5,000만원 이하 벌금)을 언급하면 자발적 지급을 유도하는 효과가 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비: 내용증명 3부 작성, 미지급 금액·퇴직일 명시, 지연이자 청구</blockquote>',
       },
       {
         title: '고용노동부에 임금체불 진정을 접수하세요',
         content:
-          '<p><strong style="color:#1e3a5f">노동청 진정이 가장 효과적인 방법입니다</strong></p>\n<p>내용증명 후에도 지급하지 않으면 사업장 소재지 관할 <strong>고용노동청</strong>에 진정을 접수하세요. 방문, 우편, 온라인(<strong>고용노동부 민원마당</strong> minwon.moel.go.kr) 모두 가능합니다.</p>\n<p>진정 접수 후 <strong>근로감독관</strong>이 사업주를 출석시켜 조사합니다. 체불 사실이 확인되면 시정 지시가 나옵니다. 시정 지시에도 불이행하면 <strong>형사입건</strong>됩니다. 근로기준법 제109조에 따라 임금체불은 <strong>3년 이하 징역 또는 3,000만원 이하 벌금</strong>에 해당할 소지가 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">접수: 고용노동청 방문/우편/온라인 → 근로감독관 조사 → 시정 지시 → 불이행 시 형사입건</blockquote>',
+          '<p><strong style="color:#1e3a5f">노동청 진정이 가장 효과적인 방법입니다</strong></p>\n<p>내용증명 후에도 지급하지 않으면 사업장 소재지 관할 <strong>고용노동청</strong>에 진정을 접수하세요. 방문, 우편, 온라인(<strong>고용노동부 민원마당</strong> minwon.moel.go.kr) 모두 가능합니다.</p>\n<p>진정 접수 후 <strong>근로감독관</strong>이 사업주를 출석시켜 조사합니다. 체불 사실이 확인되면 시정 지시가 나옵니다. 시정 지시에도 불이행하면 <strong>형사입건</strong>됩니다. 근로기준법 제107조 제1항에 따라 임금체불은 <strong>5년 이하 징역 또는 5,000만원 이하 벌금</strong>에 해당할 소지가 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금).</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">접수: 고용노동청 방문/우편/온라인 → 근로감독관 조사 → 시정 지시 → 불이행 시 형사입건</blockquote>',
       },
       {
         title: '사업주가 못 준다면 대지급금 제도와 소송을 검토하세요',
@@ -290,6 +298,10 @@ export const wagePages: SpokePage[] = [
       { label: '임금체불 신고 전에 준비할 서류', href: '/guide/wage/unpaid-wage-complaint-docs' },
       { label: '퇴사 후 밀린 월급 받는 방법', href: '/guide/wage/unpaid-salary-after-resignation' },
       { label: '최저임금 미달 급여 신고 방법과 차액 청구', href: '/guide/wage/minimum-wage-violation-complaint' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
   {
@@ -418,12 +430,12 @@ export const wagePages: SpokePage[] = [
       {
         title: '3단계: 조사·시정명령 — 처리 기간은 보통 30~60일입니다',
         content:
-          '<p><strong style="color:#1e3a5f">근로감독관이 사업주를 조사하고 시정을 명령합니다</strong></p>\n<p>배정된 근로감독관은 사업주에게 출석을 요구하거나 사업장을 방문하여 <strong>임금 지급 대장, 근로계약서, 출근부</strong> 등을 확인합니다. 사업주와 근로자 양측의 진술을 듣고 체불 사실을 확인합니다. 이 조사 과정이 통상 <strong>30~60일</strong> 소요됩니다. 사안이 복잡하거나 사업주가 비협조적이면 90일까지 늘어나기도 합니다.</p>\n<p>체불이 확인되면 근로감독관은 사업주에게 <strong>시정명령</strong>(시정기한 내 체불 임금 지급)을 내립니다. 근로기준법 제36조에 따르면 사용자는 퇴직일로부터 14일 이내에 임금을 지급해야 하고, 이를 위반하면 3년 이하의 징역 또는 3천만 원 이하의 벌금에 처해질 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">처리 기간: 접수 후 30~60일(복잡한 사안은 90일). 시정명령 불이행 시 형사처벌 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">근로감독관이 사업주를 조사하고 시정을 명령합니다</strong></p>\n<p>배정된 근로감독관은 사업주에게 출석을 요구하거나 사업장을 방문하여 <strong>임금 지급 대장, 근로계약서, 출근부</strong> 등을 확인합니다. 사업주와 근로자 양측의 진술을 듣고 체불 사실을 확인합니다. 이 조사 과정이 통상 <strong>30~60일</strong> 소요됩니다. 사안이 복잡하거나 사업주가 비협조적이면 90일까지 늘어나기도 합니다.</p>\n<p>체불이 확인되면 근로감독관은 사업주에게 <strong>시정명령</strong>(시정기한 내 체불 임금 지급)을 내립니다. 근로기준법 제36조에 따르면 사용자는 퇴직일로부터 14일 이내에 임금을 지급해야 하고, 이를 위반하면 근로기준법 제107조 제1항에 따라 5년 이하의 징역 또는 5천만 원 이하의 벌금에 처해질 수 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3천만 원).</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">처리 기간: 접수 후 30~60일(복잡한 사안은 90일). 시정명령 불이행 시 형사처벌 가능</blockquote>',
       },
       {
         title: '4단계: 형사고소 검토 — 시정명령에도 안 주면 처벌을 구합니다',
         content:
-          '<p><strong style="color:#1e3a5f">사업주가 시정명령을 이행하지 않으면 형사고소로 전환됩니다</strong></p>\n<p>시정명령을 받고도 기한 내에 임금을 지급하지 않으면, 근로감독관이 <strong>사법처리(검찰 송치)</strong>를 진행합니다. 근로자가 직접 경찰서에 형사고소를 할 수도 있습니다. 임금체불은 근로기준법 제109조에 따라 <strong>반의사불벌죄</strong>로, 근로자가 처벌을 원하지 않는다는 의사를 표시하면 공소를 제기할 수 없습니다.</p>\n<p>실무적으로 사업주는 형사처벌이 임박하면 합의를 시도하는 경우가 많습니다. 이 시점에서 <strong>체불 원금 + 지연이자(연 20%)</strong>를 포함하여 협상하세요. 근로기준법 제37조에 따라 임금채권은 다른 채권보다 우선 변제됩니다. 체불임금에 대한 지연이자는 근로기준법 제37조의2에 근거합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 시정명령 불이행 → 형사고소(반의사불벌죄). 합의 시 지연이자(연 20%)까지 포함</blockquote>',
+          '<p><strong style="color:#1e3a5f">사업주가 시정명령을 이행하지 않으면 형사고소로 전환됩니다</strong></p>\n<p>시정명령을 받고도 기한 내에 임금을 지급하지 않으면, 근로감독관이 <strong>사법처리(검찰 송치)</strong>를 진행합니다. 근로자가 직접 경찰서에 형사고소를 할 수도 있습니다. 임금체불은 근로기준법 제107조 제2항에 따라 <strong>반의사불벌죄</strong>로, 근로자가 처벌을 원하지 않는다는 의사를 표시하면 공소를 제기할 수 없습니다.</p>\n<p>실무적으로 사업주는 형사처벌이 임박하면 합의를 시도하는 경우가 많습니다. 이 시점에서 <strong>체불 원금 + 지연이자(연 20%)</strong>를 포함하여 협상하세요. 근로기준법 제37조에 따라 임금채권은 다른 채권보다 우선 변제됩니다. 체불임금에 대한 지연이자는 근로기준법 제37조의2에 근거합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 시정명령 불이행 → 형사고소(반의사불벌죄). 합의 시 지연이자(연 20%)까지 포함</blockquote>',
       },
     ],
     cases: [
@@ -495,6 +507,10 @@ export const wagePages: SpokePage[] = [
       { label: '퇴사 후 밀린 월급 받는 법', href: '/guide/wage/unpaid-salary-after-resignation' },
       { label: '임금체불 진단', href: '/diagnosis/wage' },
     ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
   {
     domain: 'wage',
@@ -529,7 +545,7 @@ export const wagePages: SpokePage[] = [
       {
         title: '형사처벌을 피하려면 빠른 지급이 최선입니다',
         content:
-          '<p><strong style="color:#1e3a5f">근로감독관 시정 기한 내에 체불 임금을 지급하면 처벌을 면할 수 있습니다</strong></p>\n<p>임금체불은 <strong>근로기준법 제109조</strong>에 따라 <strong>3년 이하 징역 또는 3,000만 원 이하 벌금</strong>에 해당하는 범죄입니다. 그러나 근로감독관이 지정한 <strong>시정 기한(통상 14일) 내에 전액 지급</strong>하면 형사 입건을 피할 수 있습니다.</p>\n<p>일시에 전액 지급이 어려운 경우, 근로자와 <strong>분할 지급 합의서</strong>를 작성하고 이를 근로감독관에게 제출하면 시정 기한을 연장받을 수 있습니다. 합의서에는 <strong>분할 금액, 지급 일자, 미이행 시 조건</strong>을 명시하세요. 성실한 태도가 근로감독관의 판단에 큰 영향을 미칩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">처벌: 3년 이하 징역/3,000만 원 이하 벌금 | 시정 기한 내 지급 시 형사 입건 회피 | 분할 합의 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">근로감독관 시정 기한 내에 체불 임금을 지급하면 처벌을 면할 수 있습니다</strong></p>\n<p>임금체불은 <strong>근로기준법 제107조 제1항</strong>에 따라 <strong>5년 이하 징역 또는 5,000만 원 이하 벌금</strong>에 해당하는 범죄입니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만 원 이하 벌금). 그러나 근로감독관이 지정한 <strong>시정 기한(통상 14일) 내에 전액 지급</strong>하면 형사 입건을 피할 수 있습니다.</p>\n<p>일시에 전액 지급이 어려운 경우, 근로자와 <strong>분할 지급 합의서</strong>를 작성하고 이를 근로감독관에게 제출하면 시정 기한을 연장받을 수 있습니다. 합의서에는 <strong>분할 금액, 지급 일자, 미이행 시 조건</strong>을 명시하세요. 성실한 태도가 근로감독관의 판단에 큰 영향을 미칩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">처벌: 3년 이하 징역/3,000만 원 이하 벌금 | 시정 기한 내 지급 시 형사 입건 회피 | 분할 합의 가능</blockquote>',
       },
     ],
     cases: [
@@ -592,6 +608,10 @@ export const wagePages: SpokePage[] = [
       { label: '임금체불 신고 절차와 기간', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
       { label: '임금체불 신고 전 준비 서류', href: '/guide/wage/unpaid-wage-complaint-docs' },
       { label: '임금체불 진단', href: '/diagnosis/wage' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
   {

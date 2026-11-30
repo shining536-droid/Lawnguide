@@ -94,7 +94,7 @@ export const spokesBatch14Pages31to35: SpokePage[] = [
       },
       {
         title: '2단계 — 형사 고소로 가해자를 압박하세요',
-        content: '<p><strong style="color:#1e3a5f">형법 제347조에 따르면 사기죄는 10년 이하의 징역 또는 2천만 원 이하의 벌금에 처할 수 있습니다. 피해 금액이 5억 원 이상이면 특정경제범죄 가중처벌법이 적용되어 3년 이상의 징역에 해당할 소지가 있습니다.</strong></p>\n<p>관할 경찰서(피해자 주소지 또는 범죄 발생지)에 고소장을 접수합니다. 사이버사기는 경찰청 사이버수사국(ecrm.police.go.kr)에서 온라인 접수도 가능합니다. 고소장에는 기망 행위(어떻게 속였는지), 처분 행위(어떻게 돈을 보냈는지), 편취 금액을 구체적으로 기재합니다.</p>\n<p>고소장 접수 후 통상 2~4주 내에 경찰로부터 첫 연락이 옵니다. 조사 시 1단계에서 확보한 증거를 함께 제출하세요. <strong>고소장을 넣으면 가해자에게 출석 요구가 나가므로</strong>, 합의 협상에서 유리한 위치를 점할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 형사 고소는 가해자를 처벌하는 것뿐 아니라, 합의와 피해 회수를 위한 가장 강력한 압박 수단입니다.</blockquote>'
+        content: '<p><strong style="color:#1e3a5f">형법 제347조에 따르면 사기죄는 20년 이하의 징역 또는 5천만 원 이하의 벌금에 처할 수 있습니다(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만 원 이하 벌금). 피해 금액이 5억 원 이상이면 특정경제범죄 가중처벌법이 적용되어 3년 이상의 징역에 해당할 소지가 있습니다.</strong></p>\n<p>관할 경찰서(피해자 주소지 또는 범죄 발생지)에 고소장을 접수합니다. 사이버사기는 경찰청 사이버수사국(ecrm.police.go.kr)에서 온라인 접수도 가능합니다. 고소장에는 기망 행위(어떻게 속였는지), 처분 행위(어떻게 돈을 보냈는지), 편취 금액을 구체적으로 기재합니다.</p>\n<p>고소장 접수 후 통상 2~4주 내에 경찰로부터 첫 연락이 옵니다. 조사 시 1단계에서 확보한 증거를 함께 제출하세요. <strong>고소장을 넣으면 가해자에게 출석 요구가 나가므로</strong>, 합의 협상에서 유리한 위치를 점할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 형사 고소는 가해자를 처벌하는 것뿐 아니라, 합의와 피해 회수를 위한 가장 강력한 압박 수단입니다.</blockquote>'
       },
       {
         title: '3단계 — 민사소송으로 돈을 돌려받으세요',
@@ -140,7 +140,11 @@ export const spokesBatch14Pages31to35: SpokePage[] = [
       { label: '온라인 쇼핑몰 사기 당했을 때 대응법', href: '/guide/fraud/online-shopping-fraud-response' },
       { label: '보이스피싱 피해 발생 시 즉시 대응법', href: '/guide/fraud/voice-phishing-immediate-response' },
       { label: '사기 피해 민사소송 진행 절차', href: '/guide/fraud/fraud-civil-lawsuit-procedure' }
-    ]
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
+    ],
   },
   {
     domain: 'jeonse-fraud',
@@ -174,7 +178,7 @@ export const spokesBatch14Pages31to35: SpokePage[] = [
       },
       {
         title: '5단계 — 형사 고소와 민사소송을 병행하세요',
-        content: '<p><strong style="color:#1e3a5f">형법 제347조에 따라 전세사기는 사기죄에 해당하며, 10년 이하의 징역 또는 2천만 원 이하의 벌금에 처할 수 있습니다. 형사 고소와 민사소송을 동시에 진행하는 것이 가장 효과적인 전략입니다.</strong></p>\n<p><strong>형사 고소</strong>: 관할 경찰서에 임대인을 사기죄로 고소합니다. 이중 근저당 설정, 허위 권리관계 고지, 전세금 반환 능력 없이 계약 체결 등의 기망 행위를 구체적으로 기재합니다. 동일 건물의 다른 피해자들과 함께 고소하면 수사가 신속하게 진행됩니다.</p>\n<p><strong>민사소송</strong>: 전세보증금 반환 청구소송을 제기합니다. 판결을 받은 후 임대인의 재산에 강제집행을 할 수 있습니다. 소송 전에 임대인의 다른 부동산이나 예금에 대해 가압류를 해두면 재산 도피를 방지할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 형사 고소로 임대인을 압박하면서, 민사소송과 가압류로 보증금 회수 경로를 동시에 확보하세요.</blockquote>'
+        content: '<p><strong style="color:#1e3a5f">형법 제347조에 따라 전세사기는 사기죄에 해당하며, 20년 이하의 징역 또는 5천만 원 이하의 벌금에 처할 수 있습니다(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만 원 이하 벌금). 형사 고소와 민사소송을 동시에 진행하는 것이 가장 효과적인 전략입니다.</strong></p>\n<p><strong>형사 고소</strong>: 관할 경찰서에 임대인을 사기죄로 고소합니다. 이중 근저당 설정, 허위 권리관계 고지, 전세금 반환 능력 없이 계약 체결 등의 기망 행위를 구체적으로 기재합니다. 동일 건물의 다른 피해자들과 함께 고소하면 수사가 신속하게 진행됩니다.</p>\n<p><strong>민사소송</strong>: 전세보증금 반환 청구소송을 제기합니다. 판결을 받은 후 임대인의 재산에 강제집행을 할 수 있습니다. 소송 전에 임대인의 다른 부동산이나 예금에 대해 가압류를 해두면 재산 도피를 방지할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 형사 고소로 임대인을 압박하면서, 민사소송과 가압류로 보증금 회수 경로를 동시에 확보하세요.</blockquote>'
       }
     ],
     cases: [
@@ -216,7 +220,11 @@ export const spokesBatch14Pages31to35: SpokePage[] = [
       { label: '깡통전세 확인하는 방법', href: '/guide/jeonse-fraud/empty-jeonse-verification-method' },
       { label: '전세보증금 못 돌려받을 때 대처법', href: '/guide/jeonse-fraud/jeonse-deposit-not-returned-response' },
       { label: '전세사기 vs 전세보증금 미반환 차이', href: '/guide/jeonse-fraud/jeonse-fraud-vs-deposit-default' }
-    ]
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
+    ],
   },
   {
     domain: 'child-sex-crime',

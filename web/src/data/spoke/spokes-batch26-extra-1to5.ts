@@ -111,7 +111,7 @@ export const spokesBatch26Extra_1to5: SpokePage[] = [
       {
         question: '회사에 시정을 요구했다가 불이익을 받으면 어떻게 하나요?',
         answer:
-          '<p>임금체불 신고를 이유로 한 해고·불이익 처우는 근로기준법 제109조에 따라 형사처벌 대상이 됩니다. 신고 전 증거를 충분히 확보하고, 신고 후 불이익이 발생하면 부당해고 또는 불이익 처우로 추가 신고할 수 있습니다.</p>',
+          '<p>임금체불 신고를 이유로 한 해고·불이익 처우는 근로기준법 제104조 제2항 위반으로, 같은 법 제110조에 따라 2년 이하의 징역 또는 2,000만원 이하의 벌금에 해당할 소지가 있습니다. 신고 전 증거를 충분히 확보하고, 신고 후 불이익이 발생하면 부당해고 또는 불이익 처우로 추가 신고할 수 있습니다.</p>',
       },
     ],
     cta: { text: '내 포괄임금 계약 위법 여부 AI로 무료 분석하기', link: '/chat?domain=wage' },
@@ -121,6 +121,10 @@ export const spokesBatch26Extra_1to5: SpokePage[] = [
       { label: '포괄임금제 무효 초과근무수당 청구', href: '/guide/wage/wage-pogualkeum-overtime-void-claim' },
       { label: '야근수당 청구 방법', href: '/guide/wage/wage-overtime-unpaid-claim' },
       { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
+    ],
+    sources: [
+      { label: '근로기준법 제104조 감독 기관에 대한 신고 — 신고를 이유로 한 해고·불리한 처우 금지 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제104조' },
+      { label: '근로기준법 제110조 벌칙 — 제104조제2항 위반 2년/2천만원 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제110조' },
     ],
   },
 
@@ -244,7 +248,7 @@ export const spokesBatch26Extra_1to5: SpokePage[] = [
       {
         title: '포괄임금 차액이 임금체불인 이유',
         content:
-          '<p><strong style="color:#1e3a5f">포괄임금 약정이 있어도 실제 법정수당이 약정액을 초과하면 차액을 지급하지 않은 것은 임금체불입니다.</strong></p>\n<p>2026년 4월 고용노동부 지침에 따르면, 포괄임금 약정이 있더라도 실제 연장·야간·휴일 근로수당이 약정된 포괄수당 금액보다 많으면 사용자는 차액을 지급해야 합니다. 이를 지급하지 않으면 근로기준법 제43조 위반(임금체불)으로 형사처벌(3년 이하 징역 또는 3,000만원 이하 벌금)의 대상이 됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 포괄임금은 "실제 수당보다 더 많은 금액을 줄 때"만 유효합니다. 실제 수당이 약정액을 초과하면 그 초과분은 가능한 한 추가 지급해야 합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">포괄임금 약정이 있어도 실제 법정수당이 약정액을 초과하면 차액을 지급하지 않은 것은 임금체불입니다.</strong></p>\n<p>2026년 4월 고용노동부 지침에 따르면, 포괄임금 약정이 있더라도 실제 연장·야간·휴일 근로수당이 약정된 포괄수당 금액보다 많으면 사용자는 차액을 지급해야 합니다. 이를 지급하지 않으면 근로기준법 제43조 위반(임금체불)으로 형사처벌(제107조 제1항, 5년 이하 징역 또는 5,000만원 이하 벌금; 2026. 10. 8. 시행 개정법, 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금)의 대상이 될 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 포괄임금은 "실제 수당보다 더 많은 금액을 줄 때"만 유효합니다. 실제 수당이 약정액을 초과하면 그 초과분은 가능한 한 추가 지급해야 합니다.</blockquote>',
       },
       {
         title: '차액 계산 방법 — 3단계 공식',
@@ -307,6 +311,10 @@ export const spokesBatch26Extra_1to5: SpokePage[] = [
       { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
       { label: '퇴직했는데 포괄임금 차액을 지금이라도 받을 수 있나요?', href: '/guide/wage/wage-pogual-retired-backpay' },
       { label: '간호사인데 3교대 야간근무를 해도 야간수당이 없습니다', href: '/guide/wage/wage-pogual-hospital-nurse' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·퇴직금 등 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

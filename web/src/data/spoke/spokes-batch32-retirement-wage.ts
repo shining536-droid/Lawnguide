@@ -356,7 +356,7 @@ export const spokesBatch32RetirementWage: SpokePage[] = [
       {
         title: '징계해고 시 퇴직금 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">징계해고를 당했더라도 퇴직금 청구 절차는 일반 퇴직과 동일합니다.</strong></p>\n<ol>\n<li><strong>퇴직금 지급 요청</strong> — 해고일로부터 14일 이내에 퇴직금이 지급되어야 합니다. 서면으로 지급을 요청하세요.</li>\n<li><strong>미지급 시 노동부 진정</strong> — 14일이 지나도 지급하지 않으면 관할 노동지청에 퇴직금 미지급 진정을 제기합니다.</li>\n<li><strong>지연이자 청구</strong> — 퇴직일로부터 14일이 지나면 연 20%의 지연이자가 발생합니다.</li>\n<li><strong>형사고소 병행</strong> — 퇴직금 미지급은 근로기준법 위반으로 3년 이하의 징역 또는 3천만원 이하의 벌금에 해당할 소지가 있습니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>징계해고 후 퇴직금 청구 방법, AI가 즉시 안내합니다</strong></p>\n<p style="margin:0;font-size:0.95em">해고 경위와 근무 기간을 입력하면 퇴직금 청구 절차와 예상 금액을 무료로 확인합니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">징계해고를 당했더라도 퇴직금 청구 절차는 일반 퇴직과 동일합니다.</strong></p>\n<ol>\n<li><strong>퇴직금 지급 요청</strong> — 해고일로부터 14일 이내에 퇴직금이 지급되어야 합니다. 서면으로 지급을 요청하세요.</li>\n<li><strong>미지급 시 노동부 진정</strong> — 14일이 지나도 지급하지 않으면 관할 노동지청에 퇴직금 미지급 진정을 제기합니다.</li>\n<li><strong>지연이자 청구</strong> — 퇴직일로부터 14일이 지나면 연 20%의 지연이자가 발생합니다.</li>\n<li><strong>형사고소 병행</strong> — 퇴직금 미지급은 근로자퇴직급여 보장법 제9조·제43조 위반으로 5년 이하의 징역 또는 5천만원 이하의 벌금에 해당할 소지가 있습니다(2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3천만원).</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>징계해고 후 퇴직금 청구 방법, AI가 즉시 안내합니다</strong></p>\n<p style="margin:0;font-size:0.95em">해고 경위와 근무 기간을 입력하면 퇴직금 청구 절차와 예상 금액을 무료로 확인합니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '부당 징계해고 시 추가 대응',
@@ -402,6 +402,10 @@ export const spokesBatch32RetirementWage: SpokePage[] = [
       { label: '퇴직금 지연이자 20%', href: '/guide/retirement/retirement-delay-interest-20percent' },
       { label: '퇴직금 계산 공식', href: '/guide/retirement/retirement-pay-formula-guide' },
       { label: '퇴직금 소멸시효', href: '/guide/retirement/retirement-statute-of-limitations' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 
@@ -583,7 +587,7 @@ export const spokesBatch32RetirementWage: SpokePage[] = [
       {
         title: '14일 경과 시 사용자에게 가해지는 제재',
         content:
-          '<p><strong style="color:#1e3a5f">14일이 지나면 연 20% 지연이자와 형사처벌이 동시에 가능합니다.</strong></p>\n<ul>\n<li><strong>지연이자</strong> — 근로기준법 제37조에 따라 미지급 금액에 대해 퇴직일로부터 14일이 지난 날부터 연 20%의 지연이자가 발생합니다. 100만원이 1개월 지연되면 약 16,667원의 이자가 추가됩니다.</li>\n<li><strong>형사처벌</strong> — 임금 미지급은 근로기준법 제109조 위반으로 3년 이하의 징역 또는 3,000만원 이하의 벌금에 해당할 소지가 있습니다.</li>\n<li><strong>사업주 명단 공개</strong> — 고용노동부는 임금체불 사업주 명단을 공개할 수 있으며, 이는 사업 운영에 큰 불이익이 됩니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>14일 초과 미지급 금액과 지연이자, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">퇴직일과 미지급 금액을 입력하면 지연이자와 대응 방법을 무료로 안내합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">14일이 지나면 연 20% 지연이자와 형사처벌이 동시에 가능합니다.</strong></p>\n<ul>\n<li><strong>지연이자</strong> — 근로기준법 제37조에 따라 미지급 금액에 대해 퇴직일로부터 14일이 지난 날부터 연 20%의 지연이자가 발생합니다. 100만원이 1개월 지연되면 약 16,667원의 이자가 추가됩니다.</li>\n<li><strong>형사처벌</strong> — 임금 미지급은 근로기준법 제107조 제1항 위반으로 5년 이하의 징역 또는 5,000만원 이하의 벌금에 해당할 소지가 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만원).</li>\n<li><strong>사업주 명단 공개</strong> — 고용노동부는 임금체불 사업주 명단을 공개할 수 있으며, 이는 사업 운영에 큰 불이익이 됩니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>14일 초과 미지급 금액과 지연이자, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">퇴직일과 미지급 금액을 입력하면 지연이자와 대응 방법을 무료로 안내합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '최종급여 미지급 시 대응 절차',
@@ -634,6 +638,10 @@ export const spokesBatch32RetirementWage: SpokePage[] = [
       { label: '지연이자 계산', href: '/guide/wage/unpaid-wage-delay-interest-calculation' },
       { label: '사업주 형사처벌', href: '/guide/wage/wage-employer-criminal-penalty' },
       { label: '임금체불 형사고소', href: '/guide/wage/unpaid-wage-criminal-complaint-procedure' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

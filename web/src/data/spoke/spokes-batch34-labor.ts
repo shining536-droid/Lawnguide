@@ -578,7 +578,7 @@ export const spokesBatch34Labor: SpokePage[] = [
       {
         title: '구두계약 임금체불 신고 절차 5단계',
         content:
-          '<p><strong style="color:#1e3a5f">증거를 확보한 후 고용노동부 진정 → 근로감독관 조사 → 시정지시 → 미이행 시 사법처리 순으로 진행합니다.</strong></p>\n<ol>\n<li><strong>1단계: 증거 정리</strong> — 위 7가지 간접 증거를 최대한 확보하고, 체불 금액을 근무일수 × 약정 일급(또는 시급)으로 산출합니다</li>\n<li><strong>2단계: 고용노동부 진정</strong> — 관할 고용노동지청에 진정서를 제출합니다. 진정서에 "구두로 약정한 임금 내역"과 증거 목록을 첨부합니다</li>\n<li><strong>3단계: 근로감독관 조사</strong> — 배정된 감독관이 사업주를 출석시켜 조사합니다. 사업주가 근로관계를 부인하면 근로자가 제출한 증거를 토대로 근로관계 존부를 판단합니다</li>\n<li><strong>4단계: 시정지시</strong> — 근로관계가 인정되면 체불 임금 지급을 지시합니다. 14일 이내에 지급해야 합니다</li>\n<li><strong>5단계: 사법처리</strong> — 시정지시를 불이행하면 검찰 송치. 근로기준법 제109조에 따라 3년 이하 징역 또는 3,000만 원 이하 벌금입니다</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;background:#f7f7f7;color:#555">주의: 진정 과정에서 합의 권유가 있을 수 있습니다. 체불 원금보다 낮은 금액으로 합의하기 전에 가능한 한 지연이자(연 20%)와 주휴수당 포함 여부를 따져보세요</blockquote>',
+          '<p><strong style="color:#1e3a5f">증거를 확보한 후 고용노동부 진정 → 근로감독관 조사 → 시정지시 → 미이행 시 사법처리 순으로 진행합니다.</strong></p>\n<ol>\n<li><strong>1단계: 증거 정리</strong> — 위 7가지 간접 증거를 최대한 확보하고, 체불 금액을 근무일수 × 약정 일급(또는 시급)으로 산출합니다</li>\n<li><strong>2단계: 고용노동부 진정</strong> — 관할 고용노동지청에 진정서를 제출합니다. 진정서에 "구두로 약정한 임금 내역"과 증거 목록을 첨부합니다</li>\n<li><strong>3단계: 근로감독관 조사</strong> — 배정된 감독관이 사업주를 출석시켜 조사합니다. 사업주가 근로관계를 부인하면 근로자가 제출한 증거를 토대로 근로관계 존부를 판단합니다</li>\n<li><strong>4단계: 시정지시</strong> — 근로관계가 인정되면 체불 임금 지급을 지시합니다. 14일 이내에 지급해야 합니다</li>\n<li><strong>5단계: 사법처리</strong> — 시정지시를 불이행하면 검찰 송치. 근로기준법 제107조 제1항에 따라 5년 이하 징역 또는 5,000만 원 이하 벌금에 해당할 소지가 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원)</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;background:#f7f7f7;color:#555">주의: 진정 과정에서 합의 권유가 있을 수 있습니다. 체불 원금보다 낮은 금액으로 합의하기 전에 가능한 한 지연이자(연 20%)와 주휴수당 포함 여부를 따져보세요</blockquote>',
       },
       {
         title: '약정 임금이 불분명할 때 최저임금 기준 청구',
@@ -627,6 +627,10 @@ export const spokesBatch34Labor: SpokePage[] = [
       { label: '임금체불 지연이자 계산 안내', href: '/guide/wage/wage-delay-interest-calculation-guide' },
       { label: '퇴직금 체불 진정 절차', href: '/guide/retirement/retirement-pay-complaint' },
       { label: '부당해고 구제 절차 가이드', href: '/guide/dismissal/unfair-dismissal-relief-procedure' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

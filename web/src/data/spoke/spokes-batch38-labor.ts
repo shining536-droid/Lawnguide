@@ -386,7 +386,7 @@ export const spokesBatch38Labor: SpokePage[] = [
       {
         title: '임금·퇴직금 전액지급 원칙과 강행규정',
         content:
-          '<p><strong style="color:#1e3a5f">근로기준법 제43조는 임금을 "통화·직접·전액·매월 1회 이상·정기일"로 지급하도록 규정하며, 이는 퇴직금에도 동일하게 적용됩니다.</strong></p>\n<ul>\n<li><strong>강행규정</strong> — 제43조는 당사자 합의로 배제할 수 없는 강행규정이며, 위반 시 형사 처벌까지 가능합니다.</li>\n<li><strong>상계 금지 원칙</strong> — 사용자가 근로자 동의 없이 퇴직금에서 임의로 채권을 상계하는 것은 전액지급 원칙 위반입니다.</li>\n<li><strong>관행·약정 무효</strong> — 취업규칙·관행에 "대출금 상계" 조항이 있어도 강행규정에 위배되는 부분은 무효가 될 수 있습니다.</li>\n<li><strong>형사 처벌</strong> — 사용자가 고의로 임금을 전액 지급하지 않으면 3년 이하 징역 또는 3,000만 원 이하 벌금.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 근로자의 자유로운 동의 없이 퇴직금에서 대출금을 공제하는 것은 법 위반입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">근로기준법 제43조는 임금을 "통화·직접·전액·매월 1회 이상·정기일"로 지급하도록 규정하며, 이는 퇴직금에도 동일하게 적용됩니다.</strong></p>\n<ul>\n<li><strong>강행규정</strong> — 제43조는 당사자 합의로 배제할 수 없는 강행규정이며, 위반 시 형사 처벌까지 가능합니다.</li>\n<li><strong>상계 금지 원칙</strong> — 사용자가 근로자 동의 없이 퇴직금에서 임의로 채권을 상계하는 것은 전액지급 원칙 위반입니다.</li>\n<li><strong>관행·약정 무효</strong> — 취업규칙·관행에 "대출금 상계" 조항이 있어도 강행규정에 위배되는 부분은 무효가 될 수 있습니다.</li>\n<li><strong>형사 처벌</strong> — 사용자가 고의로 임금을 전액 지급하지 않으면 근로기준법 제107조 제1항에 따라 5년 이하 징역 또는 5,000만 원 이하 벌금에 해당할 소지(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원). 퇴직금 미지급은 근로자퇴직급여 보장법 제43조에 따라 같은 수준(5년/5,000만 원, 2026. 9. 18. 시행)의 벌칙 대상.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 근로자의 자유로운 동의 없이 퇴직금에서 대출금을 공제하는 것은 법 위반입니다.</blockquote>',
       },
       {
         title: '예외적으로 상계가 허용되는 경우',
@@ -450,6 +450,12 @@ export const spokesBatch38Labor: SpokePage[] = [
       { label: '퇴직금 체불 대응 가이드', href: '/guide/retirement/retirement-pay-claim-where-to-start' },
       { label: '간이대지급금 신청', href: '/guide/retirement/retirement-unpaid-guarantee-fund-simple' },
       { label: '퇴직금 재계산 요구', href: '/guide/retirement/retirement-recalculation-wrong-amount' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 

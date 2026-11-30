@@ -595,7 +595,7 @@ export const jeonseFraudPages: SpokePage[] = [
       {
         title: '전세사기 — 처음부터 돌려줄 생각이 없었던 경우',
         content:
-          '<p><strong style="color:#1e3a5f">형법 제347조 사기죄는 계약 당시의 기망 의도를 처벌합니다</strong></p>\n<p>전세사기는 임대인이 <strong>계약 시점부터 보증금을 돌려줄 의사나 능력이 없었음에도</strong> 이를 숨기고 계약을 체결한 경우에 해당할 소지가 있습니다. 핵심은 "계약 당시의 기망 의도"입니다. 이미 과다 채무 상태이거나 다른 세입자 보증금으로 돌려막기를 하고 있었다면 사기에 해당할 수 있습니다.</p>\n<p>사기죄가 인정되면 <strong>10년 이하의 징역 또는 2,000만 원 이하의 벌금</strong>에 처해집니다. 형사 고소를 통해 수사가 시작되며, 구속 수사도 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심 구분: "계약할 때부터 속일 의도가 있었는가?"가 사기죄 성립의 관건입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">형법 제347조 사기죄는 계약 당시의 기망 의도를 처벌합니다</strong></p>\n<p>전세사기는 임대인이 <strong>계약 시점부터 보증금을 돌려줄 의사나 능력이 없었음에도</strong> 이를 숨기고 계약을 체결한 경우에 해당할 소지가 있습니다. 핵심은 "계약 당시의 기망 의도"입니다. 이미 과다 채무 상태이거나 다른 세입자 보증금으로 돌려막기를 하고 있었다면 사기에 해당할 수 있습니다.</p>\n<p>사기죄가 인정되면 <strong>20년 이하의 징역 또는 5,000만 원 이하의 벌금</strong>(2025. 12. 23. 개정·시행 형법 제347조; 그 전 행위는 10년 이하의 징역 또는 2,000만 원 이하의 벌금)에 처해집니다. 형사 고소를 통해 수사가 시작되며, 구속 수사도 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심 구분: "계약할 때부터 속일 의도가 있었는가?"가 사기죄 성립의 관건입니다.</blockquote>',
       },
       {
         title: '보증금 미반환 — 사정이 생겨 못 돌려주는 경우',
@@ -670,6 +670,10 @@ export const jeonseFraudPages: SpokePage[] = [
       { label: '전세사기 신고 절차 총정리', href: '/guide/jeonse-fraud/jeonse-fraud-report-procedure' },
       { label: '전세사기 진단', href: '/diagnosis/jeonse-fraud' },
     ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 법률 제21231호 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
+    ],
   },
   {
     domain: 'jeonse-fraud',
@@ -703,7 +707,7 @@ export const jeonseFraudPages: SpokePage[] = [
       {
         title: '기소 후 재판 — 선처 자료를 체계적으로 준비하세요',
         content:
-          '<p><strong style="color:#1e3a5f">기소되더라도 양형 자료에 따라 벌금형·집행유예·실형이 갈립니다</strong></p>\n<p>사기죄(형법 제347조)로 기소되면 <strong>10년 이하 징역 또는 2,000만 원 이하 벌금</strong>에 해당할 소지가 있습니다. 다만 실무에서는 보증금 규모, 피해자 수, 반환 노력, 합의 여부에 따라 양형이 크게 달라집니다. 보증금 <strong>1억 원 미만</strong>이고 초범이며 합의가 이루어진 경우 벌금형이나 집행유예가 선고되는 사례가 많습니다.</p>\n<p>재판에서 유리한 양형 자료를 준비하세요. ①<strong>반성문</strong>, ②보증금 반환 노력 증빙(매매 시도, 대출 상담), ③세입자와의 <strong>합의서 및 처벌불원서</strong>, ④계약 당시 정상적 재정 상태 증명, ⑤<strong>시세 하락 자료</strong>(감정원·KB 시세 추이). 보증금의 일부라도 공탁하면 반성의 진정성을 인정받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">양형 자료: 반성문, 합의서, 처벌불원서, 보증금 일부 공탁, 시세 하락 증빙, 반환 노력 기록</blockquote>',
+          '<p><strong style="color:#1e3a5f">기소되더라도 양형 자료에 따라 벌금형·집행유예·실형이 갈립니다</strong></p>\n<p>사기죄(형법 제347조)로 기소되면 <strong>20년 이하 징역 또는 5,000만 원 이하 벌금</strong>(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2,000만 원 이하 벌금)에 해당할 소지가 있습니다. 다만 실무에서는 보증금 규모, 피해자 수, 반환 노력, 합의 여부에 따라 양형이 크게 달라집니다. 보증금 <strong>1억 원 미만</strong>이고 초범이며 합의가 이루어진 경우 벌금형이나 집행유예가 선고되는 사례가 많습니다.</p>\n<p>재판에서 유리한 양형 자료를 준비하세요. ①<strong>반성문</strong>, ②보증금 반환 노력 증빙(매매 시도, 대출 상담), ③세입자와의 <strong>합의서 및 처벌불원서</strong>, ④계약 당시 정상적 재정 상태 증명, ⑤<strong>시세 하락 자료</strong>(감정원·KB 시세 추이). 보증금의 일부라도 공탁하면 반성의 진정성을 인정받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">양형 자료: 반성문, 합의서, 처벌불원서, 보증금 일부 공탁, 시세 하락 증빙, 반환 노력 기록</blockquote>',
       },
     ],
     cases: [
@@ -763,6 +767,10 @@ export const jeonseFraudPages: SpokePage[] = [
       { label: '이혼 소송 피고 대응 준비', href: '/guide/divorce/divorce-respondent-prep-checklist' },
       { label: '전세사기 진단', href: '/diagnosis/jeonse-fraud' },
     ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 법률 제21231호 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
+    ],
   },
   {
     domain: 'jeonse-fraud',
@@ -781,7 +789,7 @@ export const jeonseFraudPages: SpokePage[] = [
       {
         title: '형사고소 — 임대인의 사기 행위를 처벌받게 하는 절차입니다',
         content:
-          '<p><strong style="color:#1e3a5f">형사고소의 목적은 임대인의 형사 처벌이며, 보증금 회수는 별도입니다</strong></p>\n<p>형사고소는 임대인이 <strong>형법 제347조(사기죄)</strong>에 해당하는 행위를 했다고 수사기관에 처벌을 요청하는 절차입니다. 경찰서에 고소장을 접수하면 수사가 시작되고, 검찰 송치 후 기소 여부가 결정됩니다. 사기죄가 인정되면 <strong>10년 이하 징역 또는 2,000만 원 이하 벌금</strong>에 처해집니다.</p>\n<p>형사고소의 가장 큰 장점은 <strong>임대인에게 심리적 압박</strong>을 줄 수 있다는 점입니다. 구속 수사가 진행되거나 기소가 임박하면 합의에 응할 가능성이 높아집니다. 다만 형사 절차만으로는 보증금을 직접 돌려받을 수 없고, 별도로 민사소송이나 합의를 통해 회수해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사고소: 목적은 처벌 | 장점은 합의 압박 | 보증금 회수는 별도 절차 필요</blockquote>',
+          '<p><strong style="color:#1e3a5f">형사고소의 목적은 임대인의 형사 처벌이며, 보증금 회수는 별도입니다</strong></p>\n<p>형사고소는 임대인이 <strong>형법 제347조(사기죄)</strong>에 해당하는 행위를 했다고 수사기관에 처벌을 요청하는 절차입니다. 경찰서에 고소장을 접수하면 수사가 시작되고, 검찰 송치 후 기소 여부가 결정됩니다. 사기죄가 인정되면 <strong>20년 이하 징역 또는 5,000만 원 이하 벌금</strong>(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2,000만 원 이하 벌금)에 처해집니다.</p>\n<p>형사고소의 가장 큰 장점은 <strong>임대인에게 심리적 압박</strong>을 줄 수 있다는 점입니다. 구속 수사가 진행되거나 기소가 임박하면 합의에 응할 가능성이 높아집니다. 다만 형사 절차만으로는 보증금을 직접 돌려받을 수 없고, 별도로 민사소송이나 합의를 통해 회수해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사고소: 목적은 처벌 | 장점은 합의 압박 | 보증금 회수는 별도 절차 필요</blockquote>',
       },
       {
         title: '민사소송 — 보증금을 법적으로 돌려받는 절차입니다',
@@ -903,6 +911,10 @@ export const jeonseFraudPages: SpokePage[] = [
       { label: '전세사기 신고 절차 총정리', href: '/guide/jeonse-fraud/jeonse-fraud-report-procedure' },
       { label: '전세사기 가해자로 지목됐을 때 대응 기한', href: '/guide/jeonse-fraud/jeonse-fraud-landlord-accused-response' },
       { label: '전세사기 진단', href: '/diagnosis/jeonse-fraud' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 법률 제21231호 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
   {

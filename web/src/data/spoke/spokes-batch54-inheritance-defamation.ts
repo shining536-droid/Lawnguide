@@ -283,12 +283,12 @@ export const spokesBatch54InheritanceDefamation: SpokePage[] = [
         '유튜브 영상·라이브에 비방 댓글이 달려 평판이 훼손됐다면 캡처·임시조치·정통망법 제70조 고소 5단계를 지금 확인하세요.',
     },
     intro:
-      '<p>"제가 인터뷰로 출연한 유튜브 영상에 댓글로 제 실명·직장명을 박고 &lsquo;뇌물 받은 적 있다더라&rsquo;, &lsquo;사생활이 문란하다&rsquo;는 허위 비방이 50개 넘게 달렸어요. 댓글 닉네임은 모두 다르고 작성자가 누군지 모릅니다." 유튜브 댓글 명예훼손은 <strong>정통망법 제70조 사이버명예훼손</strong>이 적용됩니다. 사실 적시 3년 이하/2천만원, 허위 적시 7년 이하/5천만원. 댓글 캡처 + 임시조치(영상·댓글 삭제) + 형사 고소(작성자 IP 추적) 트랙을 정리해두면 도움이 됩니다.</p>',
+      '<p>"제가 인터뷰로 출연한 유튜브 영상에 댓글로 제 실명·직장명을 박고 &lsquo;뇌물 받은 적 있다더라&rsquo;, &lsquo;사생활이 문란하다&rsquo;는 허위 비방이 50개 넘게 달렸어요. 댓글 닉네임은 모두 다르고 작성자가 누군지 모릅니다." 유튜브 댓글 명예훼손은 <strong>정통망법 제70조 사이버명예훼손</strong>이 적용됩니다. 사실 적시 3년 이하/3천만원, 허위 적시 7년 이하/자격정지 10년 이하/7천만원(2026. 7. 7. 시행 개정; 그 전 행위는 5천만원). 댓글 캡처 + 임시조치(영상·댓글 삭제) + 형사 고소(작성자 IP 추적) 트랙을 정리해두면 도움이 됩니다.</p>',
     sections: [
       {
         title: '유튜브 댓글 명예훼손 — 4가지 적용 법조',
         content:
-          '<p><strong style="color:#1e3a5f">아래 4가지가 댓글 유형별 적용 법조입니다.</strong></p>\n<ul>\n<li><strong>정통망법 제70조 제1항(사실 적시)</strong> — 비방 목적 + 사실 적시 시 3년 이하/2천만원. 비방 목적 입증이 핵심.</li>\n<li><strong>정통망법 제70조 제2항(허위 적시)</strong> — 비방 목적 + 허위 적시 시 7년 이하/5천만원. 허위 입증 책임은 검사·고소인.</li>\n<li><strong>형법 제311조 모욕죄</strong> — 사실 적시 없이 욕설·인격 모욕만 한 댓글. 1년 이하/200만원. 친고죄(고소 6개월 시효).</li>\n<li><strong>정통망법 제44조의2 임시조치</strong> — 권리침해 정보 30일 차단 신청. 운영자(유튜브)에게 직접 또는 방심위에 신청.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 댓글 명예훼손은 사실/허위/욕설에 따라 적용 법조가 갈리고, 처벌 수준이 다릅니다. 캡처 시점에 분류해두면 절차가 빨라집니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">아래 4가지가 댓글 유형별 적용 법조입니다.</strong></p>\n<ul>\n<li><strong>정통망법 제70조 제1항(사실 적시)</strong> — 비방 목적 + 사실 적시 시 3년 이하/3천만원. 비방 목적 입증이 핵심.</li>\n<li><strong>정통망법 제70조 제2항(허위 적시)</strong> — 비방 목적 + 허위 적시 시 7년 이하/자격정지 10년 이하/7천만원(2026. 7. 7. 시행 개정; 그 전 행위는 5천만원). 허위 입증 책임은 검사·고소인.</li>\n<li><strong>형법 제311조 모욕죄</strong> — 사실 적시 없이 욕설·인격 모욕만 한 댓글. 1년 이하/200만원. 친고죄(고소 6개월 시효).</li>\n<li><strong>정통망법 제44조의2 임시조치</strong> — 권리침해 정보 30일 차단 신청. 운영자(유튜브)에게 직접 또는 방심위에 신청.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 댓글 명예훼손은 사실/허위/욕설에 따라 적용 법조가 갈리고, 처벌 수준이 다릅니다. 캡처 시점에 분류해두면 절차가 빨라집니다.</blockquote>',
       },
       {
         title: '📌 이렇게 진행됩니다 — 유튜브 댓글 고소 5단계',
@@ -348,6 +348,10 @@ export const spokesBatch54InheritanceDefamation: SpokePage[] = [
       { label: '익명 게시판 작성자 추적', href: '/guide/defamation/defamation-anonymous-board-tracking' },
       { label: '네이버카페 익명 아이디 신원공개 청구', href: '/guide/defamation/defamation-cafe-id-disclosure-request' },
       { label: '유튜브 댓글 실명 비방 신원조회 손해배상', href: '/guide/defamation/defamation-youtube-realname-attack-civil-damages-victim' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 

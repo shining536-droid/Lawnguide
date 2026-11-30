@@ -648,7 +648,7 @@ export const spokesBatch33Nonlabor: SpokePage[] = [
       {
         title: '기소 후 재판 단계 대응',
         content:
-          '<p><strong style="color:#1e3a5f">기소되더라도 법정에서의 방어가 결과를 바꿀 수 있습니다.</strong></p>\n<ul>\n<li><strong>약식명령 vs 정식재판</strong> — 검찰이 약식기소(벌금형 구형)하면 약식명령이 발부됩니다. 금액이 과하다고 느끼면 정식재판을 청구할 수 있습니다(약식명령 고지 후 7일 이내).</li>\n<li><strong>유리한 양형 자료</strong> — 합의서, 변제 내역, 초범 증명, 가정환경 등 유리한 양형 자료를 제출합니다.</li>\n<li><strong>무죄 주장</strong> — 편취 의사가 없었음을 입증할 수 있는 경우에는 적극적으로 무죄를 주장합니다. 거래 당시 재산 상태, 사업 계획서, 변제 의사를 보여주는 증거를 제출합니다.</li>\n<li><strong>형량 예측</strong> — 사기죄는 10년 이하 징역 또는 2천만원 이하 벌금입니다. 초범이고 합의가 된 경우 집행유예 또는 벌금형이 선고되는 경우가 많습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">주의: 수사 중 거짓 진술이 나중에 드러나면 오히려 불리해집니다. 사실대로 진술하되, 불리한 부분은 묵비권을 행사하세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">기소되더라도 법정에서의 방어가 결과를 바꿀 수 있습니다.</strong></p>\n<ul>\n<li><strong>약식명령 vs 정식재판</strong> — 검찰이 약식기소(벌금형 구형)하면 약식명령이 발부됩니다. 금액이 과하다고 느끼면 정식재판을 청구할 수 있습니다(약식명령 고지 후 7일 이내).</li>\n<li><strong>유리한 양형 자료</strong> — 합의서, 변제 내역, 초범 증명, 가정환경 등 유리한 양형 자료를 제출합니다.</li>\n<li><strong>무죄 주장</strong> — 편취 의사가 없었음을 입증할 수 있는 경우에는 적극적으로 무죄를 주장합니다. 거래 당시 재산 상태, 사업 계획서, 변제 의사를 보여주는 증거를 제출합니다.</li>\n<li><strong>형량 예측</strong> — 사기죄의 법정형은 20년 이하 징역 또는 5천만원 이하 벌금입니다(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만원 이하 벌금). 초범이고 합의가 된 경우 집행유예 또는 벌금형이 선고되는 경우가 많습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">주의: 수사 중 거짓 진술이 나중에 드러나면 오히려 불리해집니다. 사실대로 진술하되, 불리한 부분은 묵비권을 행사하세요.</blockquote>',
       },
     ],
     cases: [
@@ -695,6 +695,10 @@ export const spokesBatch33Nonlabor: SpokePage[] = [
       { label: '고소 필요 서류', href: '/guide/fraud/fraud-complaint-required-documents' },
       { label: '민사소송 절차', href: '/guide/fraud/fraud-civil-lawsuit-procedure' },
       { label: '사기 재판 중 법이 바뀌면 형이 가벼워질 수 있나요?', href: '/guide/fraud/fraud-law-change-lighter-penalty' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 

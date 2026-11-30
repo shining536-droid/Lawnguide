@@ -42,7 +42,7 @@ export const spokesBatch52WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 명절상여 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 지급 관행·산정 기준 자료 확보</strong> (즉시) — 단체협약·취업규칙·운영규정·과거 명절상여 지급 내역(최근 3년) 정리. 동료 지급 사실 입증 자료 함께 확보.</li>\n<li><strong>2단계 — 본인 누락·차별 사실 정리</strong> (즉시) — 본인 급여명세서에서 명절상여 항목 누락 확인, 동료 지급 자료와 비교 표 작성.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 누락·차별 사유 설명 + 정정 지급 요청. 14일 이내 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 본 차액 + 평균임금성 다툼 병합. 평균임금에 산입되면 퇴직금 영향까지 확장 청구 가능. 3,000만 원 이하면 소액심판으로 통상 2~3개월 판결.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 명절상여 누락 차액, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">지급 관행·동료 비교·산정 기준 자료를 입력하면 임금성 판단과 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 지급 관행·산정 기준 자료 확보</strong> (즉시) — 단체협약·취업규칙·운영규정·과거 명절상여 지급 내역(최근 3년) 정리. 동료 지급 사실 입증 자료 함께 확보.</li>\n<li><strong>2단계 — 본인 누락·차별 사실 정리</strong> (즉시) — 본인 급여명세서에서 명절상여 항목 누락 확인, 동료 지급 자료와 비교 표 작성.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 누락·차별 사유 설명 + 정정 지급 요청. 14일 이내 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 본 차액 + 평균임금성 다툼 병합. 평균임금에 산입되면 퇴직금 영향까지 확장 청구 가능. 3,000만 원 이하면 소액심판으로 통상 2~3개월 판결.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 명절상여 누락 차액, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">지급 관행·동료 비교·산정 기준 자료를 입력하면 임금성 판단과 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 체크리스트',
@@ -93,6 +93,10 @@ export const spokesBatch52WageUnempRetire: SpokePage[] = [
       { label: '연중 보너스 취소 회수', href: '/guide/wage/wage-bonus-cancel-mid-year-recover' },
       { label: '임금 지연이자 연 20% 청구', href: '/guide/wage/wage-late-payment-interest-claim' },
     ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
 
   // ─── 2. wage / wage-business-trip-perdiem-suddenly-stopped ───
@@ -125,7 +129,7 @@ export const spokesBatch52WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 출장 일비 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 일비 지급 관행·운영규정 자료 확보</strong> (즉시) — 단체협약·취업규칙·일비 운영규정·최근 3년 급여명세서. 영수증 제출 여부·정산 절차 부재 입증 자료.</li>\n<li><strong>2단계 — 폐지·중단 절차 점검</strong> (즉시) — 회사가 근로자 과반수 동의·개별 통지를 거쳤는지 점검. 절차 미이행이면 변경 자체 무효 주장.</li>\n<li><strong>3단계 — 차액 산출</strong> (즉시) — 폐지·중단 시점부터 누적 미지급액 + 통상임금 재산정 시 연장·야간·휴일수당·퇴직금 영향까지 합산. 시효 3년치.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일. 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 본 차액 + 통상임금 재산정 여파 + 연 20% 지연이자(퇴직자) 합산. 3,000만 원 이하면 소액심판으로 빠른 판결.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 출장 일비 중단 차액, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">지급 관행·정산 절차·폐지 통보를 입력하면 임금성 판단과 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 일비 지급 관행·운영규정 자료 확보</strong> (즉시) — 단체협약·취업규칙·일비 운영규정·최근 3년 급여명세서. 영수증 제출 여부·정산 절차 부재 입증 자료.</li>\n<li><strong>2단계 — 폐지·중단 절차 점검</strong> (즉시) — 회사가 근로자 과반수 동의·개별 통지를 거쳤는지 점검. 절차 미이행이면 변경 자체 무효 주장.</li>\n<li><strong>3단계 — 차액 산출</strong> (즉시) — 폐지·중단 시점부터 누적 미지급액 + 통상임금 재산정 시 연장·야간·휴일수당·퇴직금 영향까지 합산. 시효 3년치.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일. 시정지시 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 본 차액 + 통상임금 재산정 여파 + 연 20% 지연이자(퇴직자) 합산. 3,000만 원 이하면 소액심판으로 빠른 판결.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 출장 일비 중단 차액, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">지급 관행·정산 절차·폐지 통보를 입력하면 임금성 판단과 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 체크리스트',
@@ -176,6 +180,10 @@ export const spokesBatch52WageUnempRetire: SpokePage[] = [
       { label: '식대 통상임금 산입 다툼', href: '/guide/wage/wage-meal-expense-ordinary-wage' },
       { label: '식권·복리후생 통상임금', href: '/guide/wage/wage-meal-ticket-card-ordinary-wage' },
     ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
 
   // ─── 3. wage / wage-pogual-warehouse-logistics-shift-illegal ───
@@ -208,7 +216,7 @@ export const spokesBatch52WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 야간 포괄임금 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 근로시간 자료 보존</strong> (즉시) — 근태 시스템 캡처, 출입 카드 기록, 물류 시스템 로그, 근무표, 카카오톡 보고 등 실제 근로시간 입증 자료. 휴게시간 사용 여부도 정리.</li>\n<li><strong>2단계 — 차액 산출</strong> (즉시) — 통상시급 × 1.5(연장) + 야간 50% 가산 별도. 야간 + 연장 중첩 시 통상시급 × 2.0. 시효 3년치 합산. 회사가 지급한 포괄급여 차감해 미지급액 산정.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 정확한 산정 자료 + 차액 지급 요청. 14일 이내 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 노동청 시정지시 후에도 미지급이면 민사 청구. 3,000만 원 이하면 소액심판 → 통상 2~3개월 판결. 본 차액 + 연 20% 지연이자(퇴직자) 합산 가능성.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: 회사가 "포괄임금이니 청구 못 한다"고 단정해도 효력 한계는 법원 판단 영역입니다. 시간 산정이 가능했다면 다툴 여지가 충분히 열려 있어요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 근로시간 자료 보존</strong> (즉시) — 근태 시스템 캡처, 출입 카드 기록, 물류 시스템 로그, 근무표, 카카오톡 보고 등 실제 근로시간 입증 자료. 휴게시간 사용 여부도 정리.</li>\n<li><strong>2단계 — 차액 산출</strong> (즉시) — 통상시급 × 1.5(연장) + 야간 50% 가산 별도. 야간 + 연장 중첩 시 통상시급 × 2.0. 시효 3년치 합산. 회사가 지급한 포괄급여 차감해 미지급액 산정.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 정확한 산정 자료 + 차액 지급 요청. 14일 이내 회신 없으면 다음 단계로.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 노동청 시정지시 후에도 미지급이면 민사 청구. 3,000만 원 이하면 소액심판 → 통상 2~3개월 판결. 본 차액 + 연 20% 지연이자(퇴직자) 합산 가능성.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: 회사가 "포괄임금이니 청구 못 한다"고 단정해도 효력 한계는 법원 판단 영역입니다. 시간 산정이 가능했다면 다툴 여지가 충분히 열려 있어요.</blockquote>',
       },
       {
         title: '📋 준비서류 체크리스트',
@@ -258,6 +266,10 @@ export const spokesBatch52WageUnempRetire: SpokePage[] = [
       { label: '야간 휴일 연장근로수당 미지급 청구 판단', href: '/guide/wage/wage-night-holiday-overtime-allowance-unpaid-claim-track' },
       { label: '야간근로 50% 가산 청구', href: '/guide/wage/wage-night-work-50-percent-extra' },
       { label: '주 52시간 초과 연장수당', href: '/guide/wage/wage-overtime-over-weekly-52' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

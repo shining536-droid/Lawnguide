@@ -108,7 +108,7 @@ export const spokesBatch13Pages26to30: SpokePage[] = [
       },
       {
         title: '3단계 — 사법처리: 검찰 송치와 형사고소',
-        content: '<p><strong style="color:#1e3a5f">시정지시를 불이행하면 근로감독관이 사업주를 검찰에 송치합니다. 근로기준법 제109조에 따라 퇴직금 미지급은 3년 이하 징역 또는 3,000만 원 이하 벌금에 해당할 소지가 있습니다.</strong></p>\n<p>근로감독관은 시정 기한까지 불이행한 사업주를 검찰에 <strong>사법 송치</strong>합니다. 근로자도 별도로 경찰서에 형사고소장을 제출하여 수사를 촉진할 수 있습니다. 형사절차가 시작되면 사업주에게 상당한 심리적·법적 압박이 가해지므로, 이 단계에서 <strong>합의(퇴직금 전액 지급)</strong>가 이루어지는 경우가 많습니다.</p>\n<p>그러나 형사처벌은 사업주에 대한 제재일 뿐, 형사 절차만으로 퇴직금을 받을 수 있는 것은 아닙니다. 사업주가 벌금형을 받더라도 퇴직금 지급 의무가 자동으로 이행되는 것이 아니므로, 실제 금전 회수를 위해서는 민사절차를 병행해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 시정 불이행 → 검찰 송치 | 형사 압박으로 합의 가능성 높음 | 실제 회수는 민사 병행 필요</blockquote>'
+        content: '<p><strong style="color:#1e3a5f">시정지시를 불이행하면 근로감독관이 사업주를 검찰에 송치합니다. 근로자퇴직급여 보장법 제9조·제43조에 따라 퇴직금 미지급은 5년 이하 징역 또는 5,000만 원 이하 벌금에 해당할 소지가 있습니다(2026. 9. 18. 시행 개정법; 그 전 행위는 구 제44조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금).</strong></p>\n<p>근로감독관은 시정 기한까지 불이행한 사업주를 검찰에 <strong>사법 송치</strong>합니다. 근로자도 별도로 경찰서에 형사고소장을 제출하여 수사를 촉진할 수 있습니다. 형사절차가 시작되면 사업주에게 상당한 심리적·법적 압박이 가해지므로, 이 단계에서 <strong>합의(퇴직금 전액 지급)</strong>가 이루어지는 경우가 많습니다.</p>\n<p>그러나 형사처벌은 사업주에 대한 제재일 뿐, 형사 절차만으로 퇴직금을 받을 수 있는 것은 아닙니다. 사업주가 벌금형을 받더라도 퇴직금 지급 의무가 자동으로 이행되는 것이 아니므로, 실제 금전 회수를 위해서는 민사절차를 병행해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 시정 불이행 → 검찰 송치 | 형사 압박으로 합의 가능성 높음 | 실제 회수는 민사 병행 필요</blockquote>'
       },
       {
         title: '4단계 — 민사 회수: 지급명령·소송·대지급금',
@@ -125,7 +125,7 @@ export const spokesBatch13Pages26to30: SpokePage[] = [
     faq: [
       {
         question: '시정지시를 받고도 사장이 안 주면 어떻게 되나요?',
-        answer: '시정 기한이 지나면 근로감독관이 사업주를 <strong>검찰에 사법 송치</strong>합니다. 3년 이하 징역 또는 3,000만 원 이하 벌금에 해당하며, 형사 압박으로 이 단계에서 합의가 이루어지는 경우가 많습니다.'
+        answer: '시정 기한이 지나면 근로감독관이 사업주를 <strong>검찰에 사법 송치</strong>합니다. 근로자퇴직급여 보장법 제43조에 따라 5년 이하 징역 또는 5,000만 원 이하 벌금에 해당할 소지가 있으며(2026. 9. 18. 시행 개정법; 그 전 행위는 구 제44조 3년/3,000만원), 형사 압박으로 이 단계에서 합의가 이루어지는 경우가 많습니다.'
       },
       {
         question: '지급명령과 소액소송 중 어느 것이 유리한가요?',
@@ -159,7 +159,11 @@ export const spokesBatch13Pages26to30: SpokePage[] = [
       { label: '퇴직금 14일 규정 상세', href: '/guide/retirement/retirement-pay-14day-rule-detail' },
       { label: '퇴직금 체불 진정서 작성법', href: '/guide/retirement/retirement-pay-complaint-writing' },
       { label: '입사 시점별 사규 적용과 기득이익 보호 범위로 갈리는 퇴직급여 산정 기준', href: '/guide/retirement/retirement-work-rules-change-later-hire-payment-standard-track' },
-    ]
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
+    ],
   },
   {
     domain: 'sangga',

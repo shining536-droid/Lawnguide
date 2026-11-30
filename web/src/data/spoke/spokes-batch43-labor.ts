@@ -727,7 +727,7 @@ export const spokesBatch43Labor: SpokePage[] = [
         '5인 미만 소규모 사업장이라도 1년 이상 근무했다면 퇴직금 청구가 가능한 요건과 체불 시 직접 청구 절차를 지금 확인하세요.',
     },
     intro:
-      '<p>"5인 미만이라 근기법 일부가 적용 안 된다"며 퇴직금을 안 주는 사업주를 자주 만납니다. 근로자퇴직급여보장법은 상시 근로자 수와 무관하게 1주 15시간 이상·1년 이상 근무한 모든 근로자에게 퇴직금을 의무화합니다. 사업주가 "돈 없다"고 해도 법상 의무이며 미지급 시 3년 이하 징역·3천만원 이하 벌금 대상입니다.</p>',
+      '<p>"5인 미만이라 근기법 일부가 적용 안 된다"며 퇴직금을 안 주는 사업주를 자주 만납니다. 근로자퇴직급여보장법은 상시 근로자 수와 무관하게 1주 15시간 이상·1년 이상 근무한 모든 근로자에게 퇴직금을 의무화합니다. 사업주가 "돈 없다"고 해도 법상 의무이며 미지급 시 근로자퇴직급여 보장법 제43조에 따라 5년 이하 징역·5천만원 이하 벌금 대상에 해당할 소지가 있습니다(2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3천만원).</p>',
     sections: [
       {
         title: '5인 미만도 퇴직금 의무인 이유',
@@ -796,6 +796,10 @@ export const spokesBatch43Labor: SpokePage[] = [
       { label: '퇴직금 분할 지급 무효', href: '/guide/retirement/retirement-installment-payment-invalid' },
       { label: '연차수당 평균임금 포함 퇴직금 재산정 판단', href: '/guide/retirement/retirement-annual-leave-allowance-average-wage-recalc-track' },
       { label: '퇴직금 청구 방법 비교 노동청 법원', href: '/guide/retirement/retirement-claim-channel-comparison' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 

@@ -279,7 +279,7 @@ export const spokesBatch16Pages31to35: SpokePage[] = [
       {
         title: '2단계. 명예훼손 성립 요건을 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">모든 악플이 명예훼손은 아닙니다</strong></p>\n<p>형법상 명예훼손이 성립하려면 ①<strong>공연성</strong>(불특정 다수가 볼 수 있는 공간), ②<strong>사실 또는 허위사실의 적시</strong>, ③<strong>타인의 사회적 평가를 저하</strong>시키는 내용이어야 합니다. 단순한 욕설이나 감정 표현은 <strong>모욕죄</strong>(형법 제311조)에 해당할 수 있습니다.</p>\n<p>인터넷 게시판은 공연성이 인정되며, 정보통신망법 제70조에 따르면 정보통신망을 통한 명예훼손은 <strong>7년 이하의 징역 또는 5천만원 이하의 벌금</strong>(허위사실), <strong>3년 이하의 징역 또는 3천만원 이하의 벌금</strong>(사실 적시)에 처할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구분: 사실 적시 명예훼손 vs 허위사실 명예훼손 vs 모욕 | 인터넷 = 공연성 인정</blockquote>',
+          '<p><strong style="color:#1e3a5f">모든 악플이 명예훼손은 아닙니다</strong></p>\n<p>형법상 명예훼손이 성립하려면 ①<strong>공연성</strong>(불특정 다수가 볼 수 있는 공간), ②<strong>사실 또는 허위사실의 적시</strong>, ③<strong>타인의 사회적 평가를 저하</strong>시키는 내용이어야 합니다. 단순한 욕설이나 감정 표현은 <strong>모욕죄</strong>(형법 제311조)에 해당할 수 있습니다.</p>\n<p>인터넷 게시판은 공연성이 인정되며, 정보통신망법 제70조에 따르면 정보통신망을 통한 명예훼손은 <strong>7년 이하의 징역, 10년 이하의 자격정지 또는 7천만원 이하의 벌금</strong>(허위사실; 2026. 7. 7. 시행 개정, 그 전 행위는 5천만원), <strong>3년 이하의 징역 또는 3천만원 이하의 벌금</strong>(사실 적시)에 처할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구분: 사실 적시 명예훼손 vs 허위사실 명예훼손 vs 모욕 | 인터넷 = 공연성 인정</blockquote>',
       },
       {
         title: '3단계. 고소장을 작성하세요',
@@ -338,6 +338,10 @@ export const spokesBatch16Pages31to35: SpokePage[] = [
       { label: '온라인 명예훼손 대응법', href: '/guide/defamation/online-defamation-response' },
       { label: '명예훼손 고소장 준비 가이드', href: '/guide/defamation/defamation-complaint-prep' },
       { label: '명예훼손 손해배상 금액 기준', href: '/guide/defamation/defamation-damages-amount-standard' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
   {

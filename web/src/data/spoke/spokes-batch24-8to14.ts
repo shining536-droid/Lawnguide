@@ -294,7 +294,7 @@ export const spokesBatch24_8to14: SpokePage[] = [
       {
         title: '노동청 신고 접수부터 해결까지 타임라인',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 진정 접수 후 통상 4~8주 내에 결과가 나옵니다. 긴급한 경우 더 빠른 경로도 있습니다</strong></p>\n<ul>\n<li><strong>진정 접수(당일)</strong> — 관할 고용노동청에 방문하거나 온라인(민원마당)으로 접수합니다. 접수 비용은 무료이며, 본인 신분증과 증빙 서류만 있으면 됩니다</li>\n<li><strong>사업주 출석 요구(1~3주)</strong> — 근로감독관이 사업주에게 출석을 요구합니다. 이 단계에서 사업주가 체불 사실을 인정하고 임금을 지급하는 경우가 많습니다</li>\n<li><strong>시정 지시(3~6주)</strong> — 사업주가 체불을 인정하면 일정 기한 내 지급하도록 시정 지시합니다. 미이행 시 검찰에 송치되어 3년 이하 징역 또는 3,000만 원 이하 벌금에 처해집니다</li>\n<li><strong>긴급 생계 지원</strong> — 체불로 생계가 어려운 경우 고용노동부 긴급 생활안정자금(최대 150만 원, 무이자 대출)을 신청할 수 있습니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">타임라인: 접수(당일) → 사업주 출석(1~3주) → 시정 지시(3~6주) → 미이행 시 형사 송치</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용노동부 진정 접수 후 통상 4~8주 내에 결과가 나옵니다. 긴급한 경우 더 빠른 경로도 있습니다</strong></p>\n<ul>\n<li><strong>진정 접수(당일)</strong> — 관할 고용노동청에 방문하거나 온라인(민원마당)으로 접수합니다. 접수 비용은 무료이며, 본인 신분증과 증빙 서류만 있으면 됩니다</li>\n<li><strong>사업주 출석 요구(1~3주)</strong> — 근로감독관이 사업주에게 출석을 요구합니다. 이 단계에서 사업주가 체불 사실을 인정하고 임금을 지급하는 경우가 많습니다</li>\n<li><strong>시정 지시(3~6주)</strong> — 사업주가 체불을 인정하면 일정 기한 내 지급하도록 시정 지시합니다. 미이행 시 검찰에 송치되어 근로기준법 제107조 제1항에 따라 5년 이하 징역 또는 5,000만 원 이하 벌금에 처해질 수 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금)</li>\n<li><strong>긴급 생계 지원</strong> — 체불로 생계가 어려운 경우 고용노동부 긴급 생활안정자금(최대 150만 원, 무이자 대출)을 신청할 수 있습니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">타임라인: 접수(당일) → 사업주 출석(1~3주) → 시정 지시(3~6주) → 미이행 시 형사 송치</blockquote>',
       },
     ],
     cases: [
@@ -343,6 +343,10 @@ export const spokesBatch24_8to14: SpokePage[] = [
       { label: '임금체불 신고 절차와 타임라인', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
       { label: '임금체불 어디서부터 시작할까', href: '/guide/wage/unpaid-wage-where-to-start' },
       { label: '임금체불 증거 체크리스트', href: '/guide/wage/unpaid-wage-evidence-checklist' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·퇴직금 등 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

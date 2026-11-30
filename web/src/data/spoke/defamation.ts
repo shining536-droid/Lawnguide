@@ -28,7 +28,7 @@ export const defamationPages: SpokePage[] = [
       {
         title: '형사 고소를 진행하세요',
         content:
-          '<p><strong style="color:#1e3a5f">명예훼손죄 또는 모욕죄로 고소할 수 있습니다</strong></p>\n<p><strong>허위 사실</strong>에 의한 명예훼손은 형법 제307조 제2항(5년 이하 징역/10년 이하 자격정지/1,000만원 이하 벌금), <strong>사실 적시</strong>에 의한 명예훼손은 제307조 제1항(2년 이하 징역/500만원 이하 벌금)입니다.</p>\n<p><strong>정보통신망법 제70조</strong>에 의한 사이버 명예훼손은 더 무거운 처벌(허위 사실: 7년 이하 징역/10년 이하 자격정지/5,000만원 이하 벌금)이 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">처벌: 허위사실 사이버 명예훼손 → 7년 이하 징역/5,000만원 이하 벌금</blockquote>',
+          '<p><strong style="color:#1e3a5f">명예훼손죄 또는 모욕죄로 고소할 수 있습니다</strong></p>\n<p><strong>허위 사실</strong>에 의한 명예훼손은 형법 제307조 제2항(5년 이하 징역/10년 이하 자격정지/1,000만원 이하 벌금), <strong>사실 적시</strong>에 의한 명예훼손은 제307조 제1항(2년 이하 징역/500만원 이하 벌금)입니다.</p>\n<p><strong>정보통신망법 제70조</strong>에 의한 사이버 명예훼손은 더 무거운 처벌(사실 적시: 3년 이하 징역/3,000만원 이하 벌금, 허위 사실: 7년 이하 징역/10년 이하 자격정지/7,000만원 이하 벌금 — 2026. 7. 7. 시행 개정, 그 전 행위는 5,000만원)이 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">처벌: 허위사실 사이버 명예훼손 → 7년 이하 징역/7,000만원 이하 벌금(2026. 7. 7. 시행; 그 전 행위는 5,000만원)</blockquote>',
       },
       {
         title: '민사 손해배상도 청구할 수 있습니다',
@@ -96,6 +96,10 @@ export const defamationPages: SpokePage[] = [
       { label: '명예훼손 고소장 쓰기 전 준비할 것', href: '/guide/defamation/defamation-complaint-prep' },
       { label: '폭행 피해 증거 모으는 법', href: '/guide/assault/assault-evidence-collection' },
       { label: '사기 가이드', href: '/guide/fraud' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
   {
@@ -1308,7 +1312,7 @@ export const defamationPages: SpokePage[] = [
       },
       {
         question: '정보통신망법상 명예훼손과 형법상 명예훼손은 다른가요?',
-        answer: '인터넷·SNS를 통한 명예훼손은 <strong>정보통신망법 제70조</strong>가 적용되며, 형법보다 가중처벌 대상으로 검토될 수 있습니다. 허위사실의 경우 7년 이하 징역 또는 5,000만원 이하 벌금입니다.',
+        answer: '인터넷·SNS를 통한 명예훼손은 <strong>정보통신망법 제70조</strong>가 적용되며, 형법보다 가중처벌 대상으로 검토될 수 있습니다. 사실 적시는 3년 이하 징역 또는 3,000만원 이하 벌금, 허위사실의 경우 7년 이하 징역, 10년 이하 자격정지 또는 7,000만원 이하 벌금입니다(2026. 7. 7. 시행 개정; 그 전 행위는 5,000만원).',
       },
       {
         question: '명예훼손 무고로 반대고소가 가능한가요?',
@@ -1324,6 +1328,10 @@ export const defamationPages: SpokePage[] = [
       { label: '명예훼손 진단', href: '/diagnosis/defamation' },
       { label: '명예훼손 고소장 작성 준비', href: '/guide/defamation/defamation-complaint-prep' },
       { label: '명예훼손 성립 요건 체크리스트', href: '/guide/defamation/defamation-requirements-checklist' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 ];

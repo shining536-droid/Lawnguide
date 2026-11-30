@@ -42,7 +42,7 @@ export const spokesBatch54WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 동의 무효 다툼 + 가산수당 차액 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 동의서 사본·강요 정황 자료 확보</strong> (즉시) — 동의서 원본·서명 시점·이메일·메신저·면담 녹취·동료 증언. 1주 12시간 한도 초과·휴일 합산 52시간 초과 자료.</li>\n<li><strong>2단계 — 실근로 시간 입증 자료 정리</strong> (즉시) — 출퇴근 기록·근태 시스템·메신저·이메일·POS·CCTV·차량 운행기록 등 객관 자료로 실제 연장·야간·휴일 시간 입증.</li>\n<li><strong>3단계 — 가산수당 차액 산출</strong> (즉시) — 통상임금 시급 × 1.5(연장)·1.5(야간 가산 또는 합산 200%)·1.5(휴일) × 동의 범위 초과·한도 초과 시간. 시효 3년치까지.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 차액 + 연 20% 지연이자(퇴직자). 3,000만 원 이하면 소액심판으로 통상 2~3개월 판결.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 야근·휴일 동의서 강요, AI로 무효 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">동의서 작성 경위·실근로 시간·한도 초과 여부를 입력하면 무효 다툼과 차액 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 동의서 사본·강요 정황 자료 확보</strong> (즉시) — 동의서 원본·서명 시점·이메일·메신저·면담 녹취·동료 증언. 1주 12시간 한도 초과·휴일 합산 52시간 초과 자료.</li>\n<li><strong>2단계 — 실근로 시간 입증 자료 정리</strong> (즉시) — 출퇴근 기록·근태 시스템·메신저·이메일·POS·CCTV·차량 운행기록 등 객관 자료로 실제 연장·야간·휴일 시간 입증.</li>\n<li><strong>3단계 — 가산수당 차액 산출</strong> (즉시) — 통상임금 시급 × 1.5(연장)·1.5(야간 가산 또는 합산 200%)·1.5(휴일) × 동의 범위 초과·한도 초과 시간. 시효 3년치까지.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 임금 청구 (필요 시)</strong> — 차액 + 연 20% 지연이자(퇴직자). 3,000만 원 이하면 소액심판으로 통상 2~3개월 판결.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 야근·휴일 동의서 강요, AI로 무효 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">동의서 작성 경위·실근로 시간·한도 초과 여부를 입력하면 무효 다툼과 차액 청구 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 / ⚠️ 다툼 포인트 / 🏛️ 신청·상담 경로',
@@ -92,6 +92,10 @@ export const spokesBatch54WageUnempRetire: SpokePage[] = [
       { label: '취업규칙 불리 변경 다툼', href: '/guide/wage/wage-employment-rule-change-unfavorable' },
       { label: '휴일근로 가산수당 청구', href: '/guide/wage/wage-holiday-work-150-percent-calculation' },
       { label: '야간근로 50% 가산수당', href: '/guide/wage/wage-night-work-50-percent-extra' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 
@@ -457,7 +461,7 @@ export const spokesBatch54WageUnempRetire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 계속근로 통산 + 퇴직금 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 퇴직금 미지급 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 근로기간 통산 자료 확보</strong> (즉시) — 시용·수습계약서·본 근로계약서·재입사 통보서·계약갱신 자료. 4대 보험 가입이력·급여 입금내역으로 단절 여부 확인.</li>\n<li><strong>2단계 — 계속근로기간 산정 + 퇴직금 산출</strong> (즉시) — 통산 기간 1년 이상 확인. 평균임금 × 30 × 근속연수(통산) = 퇴직금. 시효 3년치까지.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 통산 + 퇴직금 정산 요청. 14일 회신 없으면 다음 단계.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr). 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 퇴직금 청구 (필요 시)</strong> — 차액 + 연 20% 지연이자(퇴직 후 14일 경과). 통산 다툼이 핵심이면 노동청 시정지시 결과를 우선 활용해 협상력 강화.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 1년 미만 퇴직금 계속근로 통산, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">시용·재입사·계약갱신 시점·근로 단절 여부를 입력하면 통산 가능성과 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">퇴직금 계산과 청구 절차, AI로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 퇴직금 미지급 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 근로기간 통산 자료 확보</strong> (즉시) — 시용·수습계약서·본 근로계약서·재입사 통보서·계약갱신 자료. 4대 보험 가입이력·급여 입금내역으로 단절 여부 확인.</li>\n<li><strong>2단계 — 계속근로기간 산정 + 퇴직금 산출</strong> (즉시) — 통산 기간 1년 이상 확인. 평균임금 × 30 × 근속연수(통산) = 퇴직금. 시효 3년치까지.</li>\n<li><strong>3단계 — 회사 정정 요청</strong> (선택) — 인사팀에 서면으로 통산 + 퇴직금 정산 요청. 14일 회신 없으면 다음 단계.</li>\n<li><strong>4단계 — 노동청 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr). 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(근로자퇴직급여 보장법 제43조: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 퇴직금 청구 (필요 시)</strong> — 차액 + 연 20% 지연이자(퇴직 후 14일 경과). 통산 다툼이 핵심이면 노동청 시정지시 결과를 우선 활용해 협상력 강화.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 1년 미만 퇴직금 계속근로 통산, AI로 청구 가능성을 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">시용·재입사·계약갱신 시점·근로 단절 여부를 입력하면 통산 가능성과 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">퇴직금 계산과 청구 절차, AI로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 / ⚠️ 다툼 포인트 / 🏛️ 신청·상담 경로',
@@ -507,6 +511,10 @@ export const spokesBatch54WageUnempRetire: SpokePage[] = [
       { label: '재입사 계속근로 산정', href: '/guide/retirement/retirement-rehire-continuous-service-calculation' },
       { label: '퇴직금 계산 가이드', href: '/guide/retirement/retirement-pay-calculation' },
       { label: '평균임금 상여·연차수당 산입', href: '/guide/retirement/retirement-average-wage-bonus-dispute' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 

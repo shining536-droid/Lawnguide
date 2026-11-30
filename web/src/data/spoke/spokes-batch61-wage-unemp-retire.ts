@@ -45,7 +45,7 @@ export const spokesBatch61WageUnempRetire: SpokePage[] = [
       {
         title: '⚠️ 다툼 포인트 + 🏛️ 신청·상담 경로',
         content:
-          '<p><strong style="color:#1e3a5f">A. 회사 측 자주 주장과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>"본인이 계약서에 동의했다" 주장 반박</strong> — 동의도 임의성·형식 갖춰야 효력. 위약 예정·전액불 위반은 동의로 우회 불가.</li>\n<li><strong>"인센티브는 임금 아니다" 주장 반박</strong> — 정기·고정적 지급이면 임금. 명칭 무관 영역.</li>\n<li><strong>"출근율 조건은 성과급" 주장 반박</strong> — 사전에 일정 조건 충족 시 받는 사례는 통상임금 자료(대법원 2010다100806 영역).</li>\n<li><strong>"본인 사유로 결근" 주장 반박</strong> — 결근 사유가 본인 책임이라도 임금 사후 차감과 별개 영역.</li>\n<li><strong>형사 처벌 자료</strong> — 임금체불은 3년 이하 징역 또는 3천만원 이하 벌금. 진정·고발 동시 트랙.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·구제 기관</strong></p>\n<ul>\n<li><strong>고용노동부 1350</strong> — 임금체불 진정.</li>\n<li><strong>대한법률구조공단 132</strong> — 임금·통상임금 무료 상담.</li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">A. 회사 측 자주 주장과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>"본인이 계약서에 동의했다" 주장 반박</strong> — 동의도 임의성·형식 갖춰야 효력. 위약 예정·전액불 위반은 동의로 우회 불가.</li>\n<li><strong>"인센티브는 임금 아니다" 주장 반박</strong> — 정기·고정적 지급이면 임금. 명칭 무관 영역.</li>\n<li><strong>"출근율 조건은 성과급" 주장 반박</strong> — 사전에 일정 조건 충족 시 받는 사례는 통상임금 자료(대법원 2010다100806 영역).</li>\n<li><strong>"본인 사유로 결근" 주장 반박</strong> — 결근 사유가 본인 책임이라도 임금 사후 차감과 별개 영역.</li>\n<li><strong>형사 처벌 자료</strong> — 임금체불은 근로기준법 제107조 제1항에 따라 5년 이하 징역 또는 5천만원 이하 벌금(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3천만원). 진정·고발 동시 트랙.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·구제 기관</strong></p>\n<ul>\n<li><strong>고용노동부 1350</strong> — 임금체불 진정.</li>\n<li><strong>대한법률구조공단 132</strong> — 임금·통상임금 무료 상담.</li>\n</ul>',
       },
     ],
     cases: [
@@ -86,6 +86,10 @@ export const spokesBatch61WageUnempRetire: SpokePage[] = [
       { label: '체불 진정 절차', href: '/guide/wage/wage-unpaid-one-year-statute-claim' },
       { label: '소액 임금체불 청구', href: '/guide/wage/wage-unpaid-small-under5' },
     ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
 
   // ─── 2. wage / wage-comprehensive-pay-overtime-cap-excess-track ───
@@ -123,7 +127,7 @@ export const spokesBatch61WageUnempRetire: SpokePage[] = [
       {
         title: '⚠️ 다툼 포인트 + 🏛️ 신청·상담 경로',
         content:
-          '<p><strong style="color:#1e3a5f">A. 회사 측 자주 주장과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>"포괄임금이라 더 줄 게 없다" 주장 반박</strong> — 약정 한도 초과분은 별도 영역(대법원 2008다6052).</li>\n<li><strong>"본인이 자발적으로 야근" 주장 반박</strong> — 메신저·이메일 지시 자료가 본인 자발 차단.</li>\n<li><strong>"근태 시스템 자료가 없다" 주장 반박</strong> — 본인이 백업한 출퇴근 캡처·이메일 시각이 자료. 사용자 측 자료 부재가 오히려 입증 부담 자료.</li>\n<li><strong>"정산은 매년 정산했다" 주장 반박</strong> — 정산 자료 공개 요구. 실근로시간 대조 가능.</li>\n<li><strong>형사 처벌 자료</strong> — 시간외수당 미지급은 임금체불 영역. 3년 이하 징역 또는 3천만원 이하 벌금.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·구제 기관</strong></p>\n<ul>\n<li><strong>고용노동부 1350</strong> — 임금체불 진정.</li>\n<li><strong>대한법률구조공단 132</strong> — 시간외수당 무료 상담.</li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">A. 회사 측 자주 주장과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>"포괄임금이라 더 줄 게 없다" 주장 반박</strong> — 약정 한도 초과분은 별도 영역(대법원 2008다6052).</li>\n<li><strong>"본인이 자발적으로 야근" 주장 반박</strong> — 메신저·이메일 지시 자료가 본인 자발 차단.</li>\n<li><strong>"근태 시스템 자료가 없다" 주장 반박</strong> — 본인이 백업한 출퇴근 캡처·이메일 시각이 자료. 사용자 측 자료 부재가 오히려 입증 부담 자료.</li>\n<li><strong>"정산은 매년 정산했다" 주장 반박</strong> — 정산 자료 공개 요구. 실근로시간 대조 가능.</li>\n<li><strong>형사 처벌 자료</strong> — 시간외수당 미지급은 임금체불 영역. 근로기준법 제107조 제1항에 따라 5년 이하 징역 또는 5천만원 이하 벌금(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3천만원).</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·구제 기관</strong></p>\n<ul>\n<li><strong>고용노동부 1350</strong> — 임금체불 진정.</li>\n<li><strong>대한법률구조공단 132</strong> — 시간외수당 무료 상담.</li>\n</ul>',
       },
     ],
     cases: [
@@ -163,6 +167,10 @@ export const spokesBatch61WageUnempRetire: SpokePage[] = [
       { label: '연차수당 청구', href: '/guide/wage/wage-unused-annual-leave-claim' },
       { label: '소규모 사업장 임금체불', href: '/guide/wage/wage-unpaid-small-under5' },
       { label: '임금체불 진정 절차', href: '/guide/wage/wage-training-period-unpaid-legal' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 
@@ -279,7 +287,7 @@ export const spokesBatch61WageUnempRetire: SpokePage[] = [
       {
         title: '⚠️ 다툼 포인트 + 🏛️ 신청·상담 경로',
         content:
-          '<p><strong style="color:#1e3a5f">A. 회사 측 자주 주장과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>"합의서 사인했으니 끝" 주장 반박</strong> — 강행규정 위반·명백한 산정 오류는 합의 효력 다툼.</li>\n<li><strong>"정기상여 통상임금 아님" 주장 반박</strong> — 정기·고정성 자료가 있으면 산입 영역(대법원 2010다100806).</li>\n<li><strong>"식대는 실비변상" 주장 반박</strong> — 일률·정기 지급이면 통상임금 자료.</li>\n<li><strong>"3년 지났다" 시효 주장 반박</strong> — 중간정산일 기준 3년. 청구 시점에 맞춰 시효 점검.</li>\n<li><strong>형사 처벌 자료</strong> — 차액 미지급은 임금체불 영역. 3년 이하 징역 또는 3천만원 이하 벌금.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·구제 기관</strong></p>\n<ul>\n<li><strong>고용노동부 1350</strong> — 임금체불 진정.</li>\n<li><strong>대한법률구조공단 132</strong> — 퇴직금·통상임금 무료 상담.</li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">A. 회사 측 자주 주장과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>"합의서 사인했으니 끝" 주장 반박</strong> — 강행규정 위반·명백한 산정 오류는 합의 효력 다툼.</li>\n<li><strong>"정기상여 통상임금 아님" 주장 반박</strong> — 정기·고정성 자료가 있으면 산입 영역(대법원 2010다100806).</li>\n<li><strong>"식대는 실비변상" 주장 반박</strong> — 일률·정기 지급이면 통상임금 자료.</li>\n<li><strong>"3년 지났다" 시효 주장 반박</strong> — 중간정산일 기준 3년. 청구 시점에 맞춰 시효 점검.</li>\n<li><strong>형사 처벌 자료</strong> — 차액 미지급은 임금체불 영역. 근로자퇴직급여 보장법 제43조에 따라 5년 이하 징역 또는 5천만원 이하 벌금(2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3천만원).</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·구제 기관</strong></p>\n<ul>\n<li><strong>고용노동부 1350</strong> — 임금체불 진정.</li>\n<li><strong>대한법률구조공단 132</strong> — 퇴직금·통상임금 무료 상담.</li>\n</ul>',
       },
     ],
     cases: [
@@ -319,6 +327,10 @@ export const spokesBatch61WageUnempRetire: SpokePage[] = [
       { label: '퇴직금 시효 도과', href: '/guide/retirement/retirement-statute-expired-revival' },
       { label: '근속연수 계산', href: '/guide/retirement/retirement-trial-period-included' },
       { label: '퇴직금 미지급 대지급금', href: '/guide/retirement/retirement-unpaid-guarantee-fund-simple' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 

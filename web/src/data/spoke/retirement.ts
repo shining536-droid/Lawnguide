@@ -33,7 +33,7 @@ export const retirementPages: SpokePage[] = [
       {
         title: '관할 고용노동지청에 접수하세요 — 3가지 방법',
         content:
-          '<p><strong style="color:#1e3a5f">방문·우편·온라인 3가지 방법으로 접수할 수 있으며 비용은 무료입니다</strong></p>\n<p>접수 방법: ① <strong>방문 접수</strong> — 사업장 소재지 관할 고용노동지청에 직접 방문. ② <strong>우편 접수</strong> — 진정서와 첨부 서류를 등기우편으로 발송. ③ <strong>온라인 접수</strong> — 고용노동부 민원마당(minwon.moel.go.kr)에서 전자 접수. 별도의 수수료나 인지대 없이 <strong>완전 무료</strong>입니다.</p>\n<p>접수 후 담당 근로감독관이 배정되며, 사업주에게 출석 요구가 발송됩니다. 퇴직금 미지급은 근로기준법 제109조에 따라 <strong>3년 이하 징역 또는 3,000만원 이하 벌금</strong>에 해당하는 범죄이므로, 근로감독관이 사업주에게 시정지시를 내립니다. 접수 전에 고용노동부 고객상담센터(1350)에 전화하면 관할 지청과 절차를 안내받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">접수: 방문·우편·온라인 모두 가능 | 비용 무료 | 1350 전화 상담</blockquote>',
+          '<p><strong style="color:#1e3a5f">방문·우편·온라인 3가지 방법으로 접수할 수 있으며 비용은 무료입니다</strong></p>\n<p>접수 방법: ① <strong>방문 접수</strong> — 사업장 소재지 관할 고용노동지청에 직접 방문. ② <strong>우편 접수</strong> — 진정서와 첨부 서류를 등기우편으로 발송. ③ <strong>온라인 접수</strong> — 고용노동부 민원마당(minwon.moel.go.kr)에서 전자 접수. 별도의 수수료나 인지대 없이 <strong>완전 무료</strong>입니다.</p>\n<p>접수 후 담당 근로감독관이 배정되며, 사업주에게 출석 요구가 발송됩니다. 퇴직금 미지급은 근로자퇴직급여 보장법 제9조·제43조에 따라 <strong>5년 이하 징역 또는 5,000만원 이하 벌금</strong>에 해당할 소지가 있으므로(2026. 9. 18. 시행 개정법; 그 전 행위는 구 제44조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금), 근로감독관이 사업주에게 시정지시를 내립니다. 접수 전에 고용노동부 고객상담센터(1350)에 전화하면 관할 지청과 절차를 안내받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">접수: 방문·우편·온라인 모두 가능 | 비용 무료 | 1350 전화 상담</blockquote>',
       },
     ],
     cases: [
@@ -88,6 +88,10 @@ export const retirementPages: SpokePage[] = [
       { label: '퇴직금 계산 기준과 확인 방법', href: '/guide/retirement/retirement-pay-calculation' },
       { label: '임금체불 신고 전에 준비할 서류', href: '/guide/wage/unpaid-wage-complaint-docs' },
       { label: '부당해고 당했을 때 먼저 할 3가지', href: '/guide/dismissal/unfair-dismissal-first-steps' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
   {

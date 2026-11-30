@@ -24,7 +24,7 @@ export const spokesBatch18_11to15: SpokePage[] = [
       {
         title: '첫째, 사기죄 공소시효는 10년입니다',
         content:
-          '<p><strong style="color:#1e3a5f">형법 제347조 사기죄의 법정형은 10년 이하 징역 또는 2천만원 이하 벌금이며, 공소시효는 10년입니다</strong></p>\n<p>형사소송법 제249조에 따라 <strong>장기 10년 이상의 징역에 해당하는 범죄</strong>의 공소시효는 10년입니다. 사기죄는 법정형 상한이 10년 이하 징역이므로 공소시효 10년이 적용됩니다.</p>\n<p>다만 <strong>특정경제범죄 가중처벌법</strong>이 적용되는 대규모 사기(이득액 5억원 이상)는 법정형이 더 높아 공소시효가 <strong>15년</strong>까지 늘어날 수 있습니다. 피해 규모에 따라 달라지므로 정확한 확인이 필요합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 일반 사기 = 10년 / 5억원 이상 특경법 사기 = 15년</blockquote>',
+          '<p><strong style="color:#1e3a5f">형법 제347조 사기죄의 법정형은 20년 이하 징역 또는 5천만원 이하 벌금(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만원 이하 벌금)이며, 공소시효는 10년입니다</strong></p>\n<p>형사소송법 제249조에 따라 <strong>장기 10년 이상의 징역에 해당하는 범죄</strong>의 공소시효는 10년입니다. 사기죄는 법정형 상한이 징역 20년(2025. 12. 23. 개정 전 행위는 10년)으로 어느 쪽이든 장기 10년 이상에 해당하므로 공소시효 10년이 적용됩니다.</p>\n<p>다만 <strong>특정경제범죄 가중처벌법</strong>이 적용되는 대규모 사기(이득액 5억원 이상)는 법정형이 더 높아 공소시효가 <strong>15년</strong>까지 늘어날 수 있습니다. 피해 규모에 따라 달라지므로 정확한 확인이 필요합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 일반 사기 = 10년 / 5억원 이상 특경법 사기 = 15년</blockquote>',
       },
       {
         title: '둘째, 공소시효 기산점은 범죄행위가 종료된 때입니다',
@@ -88,6 +88,10 @@ export const spokesBatch18_11to15: SpokePage[] = [
       { label: '사기죄 성립 요건 총정리', href: '/guide/fraud/fraud-crime-establishment-requirements' },
       { label: '사기 고소장 준비 체크리스트', href: '/guide/fraud/fraud-complaint-preparation' },
       { label: '사기 합의금 감형 기준', href: '/guide/fraud/fraud-penalty-settlement-reduction' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
   {

@@ -32,7 +32,7 @@ export const spokesBatch24_22to28: SpokePage[] = [
       {
         title: '1단계 — 형사고소와 민사소송의 핵심 차이를 이해하세요',
         content:
-          '<p><strong style="color:#1e3a5f">목적이 다르면 전략도 달라집니다</strong></p>\n<p><strong>형사고소</strong>는 수사기관에 가해자의 범죄사실을 신고하여 <strong>처벌을 구하는 절차</strong>입니다. 형법 제347조(사기죄)에 따라 10년 이하의 징역 또는 2천만원 이하의 벌금에 처해질 수 있습니다.</p>\n<p><strong>민사소송</strong>은 법원에 <strong>피해금 반환을 청구하는 절차</strong>입니다. 가해자가 처벌받더라도 돈이 자동으로 돌아오지 않기 때문에 별도로 진행해야 합니다.</p>\n<ul>\n<li><strong>형사고소</strong> — 가해자 처벌 + 수사과정에서 재산 추적 가능. 합의금 압박 효과</li>\n<li><strong>민사소송</strong> — 판결문으로 강제집행 가능. 부동산·예금·급여 압류 가능</li>\n<li><strong>동시 진행</strong> — 두 절차는 별개이므로 동시에 할 수 있습니다. 형사 수사 기록을 민사 소송 증거로 활용하면 입증이 수월합니다</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사 = 처벌 + 합의 압박 | 민사 = 돈 회수 + 강제집행 | 목적에 따라 순서가 달라집니다</blockquote>',
+          '<p><strong style="color:#1e3a5f">목적이 다르면 전략도 달라집니다</strong></p>\n<p><strong>형사고소</strong>는 수사기관에 가해자의 범죄사실을 신고하여 <strong>처벌을 구하는 절차</strong>입니다. 형법 제347조(사기죄)에 따라 20년 이하의 징역 또는 5천만원 이하의 벌금에 처해질 수 있습니다(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만원 이하 벌금).</p>\n<p><strong>민사소송</strong>은 법원에 <strong>피해금 반환을 청구하는 절차</strong>입니다. 가해자가 처벌받더라도 돈이 자동으로 돌아오지 않기 때문에 별도로 진행해야 합니다.</p>\n<ul>\n<li><strong>형사고소</strong> — 가해자 처벌 + 수사과정에서 재산 추적 가능. 합의금 압박 효과</li>\n<li><strong>민사소송</strong> — 판결문으로 강제집행 가능. 부동산·예금·급여 압류 가능</li>\n<li><strong>동시 진행</strong> — 두 절차는 별개이므로 동시에 할 수 있습니다. 형사 수사 기록을 민사 소송 증거로 활용하면 입증이 수월합니다</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사 = 처벌 + 합의 압박 | 민사 = 돈 회수 + 강제집행 | 목적에 따라 순서가 달라집니다</blockquote>',
       },
       {
         title: '2단계 — 상황별 우선순위를 확인하세요',
@@ -104,6 +104,10 @@ export const spokesBatch24_22to28: SpokePage[] = [
       { label: '사기/재산범죄 종합 가이드', href: '/guide/fraud' },
       { label: '사기 고소당했는데 합의하면 처벌 안 받나요', href: '/guide/fraud/fraud-accused-settlement-penalty' },
       { label: '가상화폐 투자사기 피해 대응 방법', href: '/guide/fraud/crypto-investment-fraud-response' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 

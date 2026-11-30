@@ -35,7 +35,7 @@ export const spokesBatch48WageUnemp: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 해외출장수당 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 출장 명령·약정 자료 정리</strong> (즉시) — 출장 명령서, 출장 결재 품의서, 사내 메신저·이메일에서 약속된 출장수당·체재비 금액 확인. 여권 출입국 도장·비행기 티켓·숙소 예약 내역도 함께 보관.</li>\n<li><strong>2단계 — 사내 정산 요청</strong> (귀국 후 30일 내 권장) — 인사팀·재무팀에 정산서 제출. 회사 응답 지연 시 메일·문자로 기록 남기기.</li>\n<li><strong>3단계 — 내용증명 발송 (선택)</strong> — 회사가 응답하지 않으면 미지급 금액과 지급 기한을 명시한 내용증명 발송. 시효 중단 효과 + 협상 압박.</li>\n<li><strong>4단계 — 고용노동부 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 온라인 또는 관할 지방고용노동지청 임금체불 진정 접수. 처리기간 25일(연장 가능).</li>\n<li><strong>5단계 — 시정지시·형사입건</strong> — 체불 확인 시 14일 내 지급 명령. 미이행 시 형사 송치, 3년 이하 징역 또는 3,000만 원 이하 벌금(근로기준법 제109조).</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 출장수당 미지급 대응 순서, AI로 정리해보세요</strong></p>\n<p style="margin:0;font-size:0.95em">출장 일수와 약속된 수당을 입력하면 청구 가능 금액과 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 흐름으로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 출장 명령·약정 자료 정리</strong> (즉시) — 출장 명령서, 출장 결재 품의서, 사내 메신저·이메일에서 약속된 출장수당·체재비 금액 확인. 여권 출입국 도장·비행기 티켓·숙소 예약 내역도 함께 보관.</li>\n<li><strong>2단계 — 사내 정산 요청</strong> (귀국 후 30일 내 권장) — 인사팀·재무팀에 정산서 제출. 회사 응답 지연 시 메일·문자로 기록 남기기.</li>\n<li><strong>3단계 — 내용증명 발송 (선택)</strong> — 회사가 응답하지 않으면 미지급 금액과 지급 기한을 명시한 내용증명 발송. 시효 중단 효과 + 협상 압박.</li>\n<li><strong>4단계 — 고용노동부 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 온라인 또는 관할 지방고용노동지청 임금체불 진정 접수. 처리기간 25일(연장 가능).</li>\n<li><strong>5단계 — 시정지시·형사입건</strong> — 체불 확인 시 14일 내 지급 명령. 미이행 시 형사 송치, 5년 이하 징역 또는 5,000만 원 이하 벌금(근로기준법 제107조 제1항, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 출장수당 미지급 대응 순서, AI로 정리해보세요</strong></p>\n<p style="margin:0;font-size:0.95em">출장 일수와 약속된 수당을 입력하면 청구 가능 금액과 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">임금체불 대응 순서, AI로 바로 정리하기 →</a>\n</div>',
       },
       {
         title: '회사가 "출장수당은 호의로 준 거다"라고 주장하면?',
@@ -92,6 +92,10 @@ export const spokesBatch48WageUnemp: SpokePage[] = [
       { label: '임금체불 신고 절차와 처리 기간', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
       { label: '수당 환수 일방 공제 위법', href: '/guide/wage/wage-commission-clawback-illegal' },
     ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
 
   // ─── 2. wage / meal-transport-suddenly-stopped ───
@@ -124,7 +128,7 @@ export const spokesBatch48WageUnemp: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 식대·교통비 중단 대응 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 순서로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 자료 수집</strong> (즉시) — 최근 12개월 급여명세서, 근로계약서, 취업규칙 식대·교통비 조항, 회사의 중단 통보 문서·메일.</li>\n<li><strong>2단계 — 사내 이의 제기</strong> (즉시) — 인사팀·노조에 서면 이의 제기. "근로계약 변경 동의한 적 없으니 종전대로 지급 요청" 명시. 회신 보존.</li>\n<li><strong>3단계 — 내용증명 발송 (선택)</strong> — 회사 무응답 시 내용증명. 미지급 금액 + 지급 요청 + 시효 중단 효과.</li>\n<li><strong>4단계 — 고용노동부 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지청. 임금체불 + 취업규칙 불이익 변경 절차 위반으로 진정.</li>\n<li><strong>5단계 — 시정지시·형사입건</strong> — 체불 확인 시 14일 내 차액 지급 명령. 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: "동의서에 서명 안 하면 불이익"이라는 압박을 받았다면 그 동의는 강박에 의한 것으로 다툴 여지가 있습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 절차를 참고하면 다음 순서로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 자료 수집</strong> (즉시) — 최근 12개월 급여명세서, 근로계약서, 취업규칙 식대·교통비 조항, 회사의 중단 통보 문서·메일.</li>\n<li><strong>2단계 — 사내 이의 제기</strong> (즉시) — 인사팀·노조에 서면 이의 제기. "근로계약 변경 동의한 적 없으니 종전대로 지급 요청" 명시. 회신 보존.</li>\n<li><strong>3단계 — 내용증명 발송 (선택)</strong> — 회사 무응답 시 내용증명. 미지급 금액 + 지급 요청 + 시효 중단 효과.</li>\n<li><strong>4단계 — 고용노동부 진정</strong> (3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지청. 임금체불 + 취업규칙 불이익 변경 절차 위반으로 진정.</li>\n<li><strong>5단계 — 시정지시·형사입건</strong> — 체불 확인 시 14일 내 차액 지급 명령. 미이행 시 형사 송치(근로기준법 제107조 제1항: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: "동의서에 서명 안 하면 불이익"이라는 압박을 받았다면 그 동의는 강박에 의한 것으로 다툴 여지가 있습니다.</blockquote>',
       },
       {
         title: '📋 준비서류 체크리스트',
@@ -175,6 +179,10 @@ export const spokesBatch48WageUnemp: SpokePage[] = [
       { label: '수당 환수 일방 공제 위법', href: '/guide/wage/wage-commission-clawback-illegal' },
       { label: '임금체불 진정 전 체크리스트', href: '/guide/wage/wage-complaint-pre-filing-checklist' },
       { label: '포괄임금 직책수당 분리 청구', href: '/guide/wage/wage-pogual-team-leader-allowance-claim' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

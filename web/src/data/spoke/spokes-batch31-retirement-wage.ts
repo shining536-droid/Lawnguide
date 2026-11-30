@@ -398,7 +398,7 @@ export const spokesBatch31RetirementWage: SpokePage[] = [
       {
         question: '회사가 퇴직금 지급을 거부하면 어떻게 하나요?',
         answer:
-          '<p>고용노동부에 퇴직금 미지급 진정을 제기하세요. 근로감독관이 조사하여 사업주에게 시정명령을 내립니다. 시정하지 않으면 형사처벌(3년 이하 징역 또는 3천만원 이하 벌금) 대상입니다.</p>',
+          '<p>고용노동부에 퇴직금 미지급 진정을 제기하세요. 근로감독관이 조사하여 사업주에게 시정명령을 내립니다. 시정하지 않으면 근로자퇴직급여 보장법 제9조·제43조에 따라 형사처벌(5년 이하 징역 또는 5천만원 이하 벌금, 2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3천만원) 대상에 해당할 소지가 있습니다.</p>',
       },
     ],
     cta: { text: '사망 퇴직금 유족 수령 자격 AI로 확인하기', link: '/chat?domain=retirement' },
@@ -408,6 +408,10 @@ export const spokesBatch31RetirementWage: SpokePage[] = [
       { label: '퇴직금 지연이자 20%', href: '/guide/retirement/retirement-delay-interest-20percent' },
       { label: '퇴직금 소멸시효', href: '/guide/retirement/retirement-statute-of-limitations' },
       { label: '퇴직금 IRP 이전', href: '/guide/retirement/retirement-irp-transfer-requirement' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 
@@ -741,7 +745,7 @@ export const spokesBatch31RetirementWage: SpokePage[] = [
       {
         title: '강제집행으로 실제 회수하기',
         content:
-          '<p><strong style="color:#1e3a5f">판결이나 지급명령을 받아도 사업주가 안 주면 강제집행으로 받아야 합니다.</strong></p>\n<ul>\n<li><strong>채권 압류</strong> — 사업주의 은행 예금, 매출채권 등을 압류하여 직접 추심합니다. 사업자등록번호를 알면 거래 은행을 조회할 수 있습니다.</li>\n<li><strong>재산 조회</strong> — 법원에 재산명시·재산조회를 신청하면 사업주의 부동산, 차량, 예금 등을 확인할 수 있습니다.</li>\n<li><strong>형사처벌 압박</strong> — 임금체불은 3년 이하 징역 또는 3천만원 이하 벌금의 형사처벌 대상으로 검토될 수 있습니다. 형사고소를 통해 실질적인 압박을 가할 수 있습니다.</li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">판결이나 지급명령을 받아도 사업주가 안 주면 강제집행으로 받아야 합니다.</strong></p>\n<ul>\n<li><strong>채권 압류</strong> — 사업주의 은행 예금, 매출채권 등을 압류하여 직접 추심합니다. 사업자등록번호를 알면 거래 은행을 조회할 수 있습니다.</li>\n<li><strong>재산 조회</strong> — 법원에 재산명시·재산조회를 신청하면 사업주의 부동산, 차량, 예금 등을 확인할 수 있습니다.</li>\n<li><strong>형사처벌 압박</strong> — 임금체불은 근로기준법 제107조 제1항에 따라 5년 이하 징역 또는 5천만원 이하 벌금의 형사처벌 대상으로 검토될 수 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3천만원). 형사고소를 통해 실질적인 압박을 가할 수 있습니다.</li>\n</ul>',
       },
     ],
     cases: [
@@ -782,6 +786,10 @@ export const spokesBatch31RetirementWage: SpokePage[] = [
       { label: '임금체불 소멸시효', href: '/guide/wage/unpaid-wage-statute-of-limitations' },
       { label: '임금체불 증거 체크리스트', href: '/guide/wage/unpaid-wage-evidence-checklist' },
       { label: '3년 소멸시효', href: '/guide/wage/unpaid-wage-3year-limitation' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

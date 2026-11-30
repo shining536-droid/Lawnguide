@@ -131,7 +131,7 @@ export const spokesBatch43Nonlabor1: SpokePage[] = [
       {
         title: '형사 고소 — 관할 경찰서 제출',
         content:
-          '<p><strong style="color:#1e3a5f">사기죄와 자동차관리법 위반은 별개 죄이므로 병행 고소 가능합니다.</strong></p>\n<ul>\n<li><strong>형법 제347조 사기</strong> — 10년 이하 징역 또는 2천만 원 이하 벌금.</li>\n<li><strong>자동차관리법 제80조</strong> — 허위 주행거리 표시, 3년 이하 징역 또는 3천만 원 이하 벌금.</li>\n<li><strong>필요 증거</strong> — 매매계약서, 판매 광고 캡처, 자동차365 조회 결과, 정비업체 소견서.</li>\n<li><strong>판매자 다수 피해</strong> — 자동차매매조합 문의 또는 자동차365 신고 이력 조회.</li>\n<li><strong>공소시효</strong> — 사기 10년, 자동차관리법 5년, 조작 시점부터 기산.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 판매자가 동일 수법으로 다른 피해자 있으면 상습사기로 가중, 합의 성사율 상승.</blockquote>',
+          '<p><strong style="color:#1e3a5f">사기죄와 자동차관리법 위반은 별개 죄이므로 병행 고소 가능합니다.</strong></p>\n<ul>\n<li><strong>형법 제347조 사기</strong> — 20년 이하 징역 또는 5천만 원 이하 벌금(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만 원 이하 벌금).</li>\n<li><strong>자동차관리법 제80조</strong> — 허위 주행거리 표시, 3년 이하 징역 또는 3천만 원 이하 벌금.</li>\n<li><strong>필요 증거</strong> — 매매계약서, 판매 광고 캡처, 자동차365 조회 결과, 정비업체 소견서.</li>\n<li><strong>판매자 다수 피해</strong> — 자동차매매조합 문의 또는 자동차365 신고 이력 조회.</li>\n<li><strong>공소시효</strong> — 사기 10년, 자동차관리법 5년, 조작 시점부터 기산.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 판매자가 동일 수법으로 다른 피해자 있으면 상습사기로 가중, 합의 성사율 상승.</blockquote>',
       },
       {
         title: '민사 소송 — 손해배상 청구',
@@ -185,6 +185,10 @@ export const spokesBatch43Nonlabor1: SpokePage[] = [
       { label: '사기 민사·형사 순서', href: '/guide/fraud/fraud-civil-criminal-sequence-decision' },
       { label: '사기죄 공소시효 기간표', href: '/guide/fraud/fraud-statute-of-limitations-period' },
       { label: '사기 신고 후 수사 절차', href: '/guide/fraud/fraud-prosecution-procedure-overview' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 

@@ -40,7 +40,7 @@ export const spokesBatch47WageUnemp: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 봉사료 통상임금 청구 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 진정 기준 절차를 참고하면 다음 순서로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 봉사료 지급 내역 수집</strong> (즉시) — 최근 3년치 급여명세서·통장 이체 내역에서 봉사료 항목 정리. 지급 주기·금액 일관성 확인.</li>\n<li><strong>2단계 — 통상임금 포함 여부 판단</strong> (즉시) — 정기성·일률성·고정성 체크리스트 적용. 불명확하면 고용노동부 1350 전화 상담 가능.</li>\n<li><strong>3단계 — 미지급 차액 계산</strong> (즉시) — 봉사료 포함 통상시급 × 연장·야간·휴일 근로시간으로 차액 산정.</li>\n<li><strong>4단계 — 사업주에 지급 요청 (내용증명 선택)</strong> — 회사 미응답 시 고용노동부 노동포털(labor.moel.go.kr) 또는 관할 노동지청에 진정 접수. 처리기간 25일(연장 가능).</li>\n<li><strong>5단계 — 형사입건·시정지시</strong> — 체불 확인 시 14일 내 지급 명령 → 미이행 시 형사 송치. 3년 이하 징역 또는 3,000만 원 이하 벌금 대상.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: 퇴직 후 3년이 지나면 임금채권 시효 소멸. 지금 재직 중이라면 미지급 기간이 누적되기 전에 진정을 검토해보는 것이 좋습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용노동부 진정 기준 절차를 참고하면 다음 순서로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 봉사료 지급 내역 수집</strong> (즉시) — 최근 3년치 급여명세서·통장 이체 내역에서 봉사료 항목 정리. 지급 주기·금액 일관성 확인.</li>\n<li><strong>2단계 — 통상임금 포함 여부 판단</strong> (즉시) — 정기성·일률성·고정성 체크리스트 적용. 불명확하면 고용노동부 1350 전화 상담 가능.</li>\n<li><strong>3단계 — 미지급 차액 계산</strong> (즉시) — 봉사료 포함 통상시급 × 연장·야간·휴일 근로시간으로 차액 산정.</li>\n<li><strong>4단계 — 사업주에 지급 요청 (내용증명 선택)</strong> — 회사 미응답 시 고용노동부 노동포털(labor.moel.go.kr) 또는 관할 노동지청에 진정 접수. 처리기간 25일(연장 가능).</li>\n<li><strong>5단계 — 형사입건·시정지시</strong> — 체불 확인 시 14일 내 지급 명령 → 미이행 시 형사 송치. 근로기준법 제107조 제1항에 따라 5년 이하 징역 또는 5,000만 원 이하 벌금 대상(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원).</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 주의: 퇴직 후 3년이 지나면 임금채권 시효 소멸. 지금 재직 중이라면 미지급 기간이 누적되기 전에 진정을 검토해보는 것이 좋습니다.</blockquote>',
       },
       {
         title: 'Q. 회사가 "봉사료는 고객 자발적 팁이라 우리 임금이 아니다"라고 주장하면?',
@@ -96,6 +96,10 @@ export const spokesBatch47WageUnemp: SpokePage[] = [
       { label: '임금체불 진정 전 체크리스트', href: '/guide/wage/wage-complaint-pre-filing-checklist' },
       { label: '퇴직금 평균임금 산정 기준', href: '/guide/wage/wage-annual-leave-pay-calculation' },
       { label: '최저임금 위반 신고 절차', href: '/guide/wage/wage-piece-rate-minimum-violation' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

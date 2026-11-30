@@ -210,7 +210,7 @@ export const spokesBatch24_15to21: SpokePage[] = [
       {
         title: '퇴직금 소멸시효와 지연이자',
         content:
-          '<p><strong style="color:#1e3a5f">퇴직금 청구권의 소멸시효는 3년이며, 14일 초과 지연 시 연 20% 지연이자가 발생합니다</strong></p>\n<ul>\n<li><strong>소멸시효 3년</strong> — 퇴직일 다음 날부터 3년 이내에 청구해야 합니다(「근로기준법」 제49조). 3년이 지나면 청구권이 소멸하므로 빠른 대응이 중요합니다. 다만 대법원 판례에 따르면 사용자의 시효 주장이 신의성실 원칙에 반하면 권리남용으로 볼 수 있습니다</li>\n<li><strong>지연이자 연 20%</strong> — 퇴직일로부터 14일 이후부터 지급일까지 미지급 퇴직금에 대해 연 20%의 지연이자가 발생합니다(「근로기준법」 제37조). 예를 들어 퇴직금 1,000만 원을 6개월 체불하면 약 100만 원의 지연이자가 추가됩니다</li>\n<li><strong>형사처벌</strong> — 퇴직금 체불은 「근로기준법」 제109조에 따라 3년 이하 징역 또는 3천만 원 이하 벌금에 해당할 소지가 있습니다. 노동청 진정 후에도 미지급 시 사업주가 형사처벌 대상이 됩니다</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기한: 14일 이내 지급 의무 / 3년 소멸시효 / 지연이자 연 20%</blockquote>',
+          '<p><strong style="color:#1e3a5f">퇴직금 청구권의 소멸시효는 3년이며, 14일 초과 지연 시 연 20% 지연이자가 발생합니다</strong></p>\n<ul>\n<li><strong>소멸시효 3년</strong> — 퇴직일 다음 날부터 3년 이내에 청구해야 합니다(「근로기준법」 제49조). 3년이 지나면 청구권이 소멸하므로 빠른 대응이 중요합니다. 다만 대법원 판례에 따르면 사용자의 시효 주장이 신의성실 원칙에 반하면 권리남용으로 볼 수 있습니다</li>\n<li><strong>지연이자 연 20%</strong> — 퇴직일로부터 14일 이후부터 지급일까지 미지급 퇴직금에 대해 연 20%의 지연이자가 발생합니다(「근로기준법」 제37조). 예를 들어 퇴직금 1,000만 원을 6개월 체불하면 약 100만 원의 지연이자가 추가됩니다</li>\n<li><strong>형사처벌</strong> — 퇴직금 체불은 「근로자퇴직급여 보장법」 제9조·제43조에 따라 5년 이하 징역 또는 5천만 원 이하 벌금에 해당할 소지가 있습니다(2026. 9. 18. 시행 개정법; 그 전 행위는 구 제44조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금). 노동청 진정 후에도 미지급 시 사업주가 형사처벌 대상이 됩니다</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기한: 14일 이내 지급 의무 / 3년 소멸시효 / 지연이자 연 20%</blockquote>',
       },
     ],
     cases: [
@@ -259,6 +259,10 @@ export const spokesBatch24_15to21: SpokePage[] = [
       { label: '퇴직금 산정 공식 가이드', href: '/guide/retirement/retirement-pay-formula-guide' },
       { label: '퇴직금 미지급 신고 절차', href: '/guide/retirement/unpaid-retirement-report-procedure' },
       { label: '임금체불 진정서 작성법', href: '/guide/wage/unpaid-wage-petition-writing' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 
@@ -553,7 +557,7 @@ export const spokesBatch24_15to21: SpokePage[] = [
       {
         title: '2~3단계: 경찰 신고와 합의·민사소송',
         content:
-          '<p><strong style="color:#1e3a5f">계좌 지급정지 후 경찰에 신고하고, 상대방에게 합의를 요청하거나 민사소송을 준비하세요</strong></p>\n<ul>\n<li><strong>경찰 사이버수사대 신고</strong> — 사이버범죄 신고 시스템(ecrm.police.go.kr)에서 온라인 신고하거나, 경찰서 사이버수사팀에 직접 방문 신고합니다. 확보한 증거(대화 캡처, 송금 내역, 계좌 정보)를 함께 제출하세요. 피해금액이 소액이라도 사기죄(「형법」 제347조, 10년 이하 징역 또는 2천만 원 이하 벌금)에 해당할 소지가 있습니다</li>\n<li><strong>합의 요청</strong> — 경찰 수사가 시작되면 상대방에게 "합의하면 고소를 취하하겠다"고 제안할 수 있습니다. 사기죄는 반의사불벌죄가 아니므로 고소 취하가 처벌을 면하게 하지는 않지만, 실무상 합의가 이루어지면 기소유예·집행유예 가능성이 높아 상대방이 합의에 응할 유인이 있습니다</li>\n<li><strong>민사소송(소액사건심판)</strong> — 피해금액이 3,000만 원 이하이면 소액사건심판으로 간소하게 진행할 수 있습니다. 소장은 대법원 전자소송 사이트(ecfs.scourt.go.kr)에서 온라인으로 제출 가능합니다. 인지대(소가의 0.5%)와 송달료만 있으면 변호사 없이도 진행할 수 있습니다</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 환불 가능성과 최적 대응 전략을 분석해드립니다.</p>\n<a href="/chat?domain=fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">계좌 지급정지 후 경찰에 신고하고, 상대방에게 합의를 요청하거나 민사소송을 준비하세요</strong></p>\n<ul>\n<li><strong>경찰 사이버수사대 신고</strong> — 사이버범죄 신고 시스템(ecrm.police.go.kr)에서 온라인 신고하거나, 경찰서 사이버수사팀에 직접 방문 신고합니다. 확보한 증거(대화 캡처, 송금 내역, 계좌 정보)를 함께 제출하세요. 피해금액이 소액이라도 사기죄(「형법」 제347조, 20년 이하 징역 또는 5천만 원 이하 벌금; 2025. 12. 23. 개정·시행, 그 전 행위는 10년 이하 징역 또는 2천만 원 이하 벌금)에 해당할 소지가 있습니다</li>\n<li><strong>합의 요청</strong> — 경찰 수사가 시작되면 상대방에게 "합의하면 고소를 취하하겠다"고 제안할 수 있습니다. 사기죄는 반의사불벌죄가 아니므로 고소 취하가 처벌을 면하게 하지는 않지만, 실무상 합의가 이루어지면 기소유예·집행유예 가능성이 높아 상대방이 합의에 응할 유인이 있습니다</li>\n<li><strong>민사소송(소액사건심판)</strong> — 피해금액이 3,000만 원 이하이면 소액사건심판으로 간소하게 진행할 수 있습니다. 소장은 대법원 전자소송 사이트(ecfs.scourt.go.kr)에서 온라인으로 제출 가능합니다. 인지대(소가의 0.5%)와 송달료만 있으면 변호사 없이도 진행할 수 있습니다</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 환불 가능성과 최적 대응 전략을 분석해드립니다.</p>\n<a href="/chat?domain=fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '4단계: 강제집행과 피해금 환급 제도',
@@ -607,6 +611,10 @@ export const spokesBatch24_15to21: SpokePage[] = [
       { label: '사기/재산범죄 종합 가이드', href: '/guide/fraud' },
       { label: '사기 혐의 방어 전략 총정리', href: '/guide/fraud/fraud-accused-defense-strategy-guide' },
       { label: '투자 사기 피해 증거 모으는 법', href: '/guide/fraud/investment-fraud-evidence-collection' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년/5천만원 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년/2천만원', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 ];

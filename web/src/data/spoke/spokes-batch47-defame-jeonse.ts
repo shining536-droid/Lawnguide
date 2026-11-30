@@ -45,7 +45,7 @@ export const spokesBatch47DefameJeonse: SpokePage[] = [
       {
         title: '신원 파악 후 — 형사·민사 대응 선택지',
         content:
-          '<p><strong style="color:#1e3a5f">작성자 신원을 확인했다면 두 갈래 대응을 동시에 검토할 수 있습니다.</strong></p>\n<ul>\n<li><strong>형사 고소</strong> — 정보통신망법 제70조(사이버 명예훼손, 3년 이하 징역 또는 2천만원 이하 벌금). 허위 사실 적시는 7년 이하 징역 또는 5천만원 이하 벌금.</li>\n<li><strong>민사 손해배상</strong> — 불법행위(민법 제750조)로 위자료 청구. 재산적·정신적 손해 모두 포함.</li>\n<li><strong>삭제 청구</strong> — 인격권 침해를 이유로 게시글 삭제 가처분 동시 신청.</li>\n<li><strong>합의 진행</strong> — 형사 고소 후 작성자가 합의 요청 시, 삭제 확인 + 위자료 수령 조건으로 협상 가능.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 개인정보 침해(주소·전화번호 무단 공개)가 동반된 경우 개인정보분쟁조정을 통해 별도 배상도 검토할 수 있습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">작성자 신원을 확인했다면 두 갈래 대응을 동시에 검토할 수 있습니다.</strong></p>\n<ul>\n<li><strong>형사 고소</strong> — 정보통신망법 제70조(사이버 명예훼손, 사실 적시는 제1항 3년 이하 징역 또는 3천만원 이하 벌금). 허위 사실 적시는 제2항 7년 이하 징역, 10년 이하 자격정지 또는 7천만원 이하 벌금(2026. 7. 7. 시행 개정; 그 전 행위는 5천만원).</li>\n<li><strong>민사 손해배상</strong> — 불법행위(민법 제750조)로 위자료 청구. 재산적·정신적 손해 모두 포함.</li>\n<li><strong>삭제 청구</strong> — 인격권 침해를 이유로 게시글 삭제 가처분 동시 신청.</li>\n<li><strong>합의 진행</strong> — 형사 고소 후 작성자가 합의 요청 시, 삭제 확인 + 위자료 수령 조건으로 협상 가능.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 개인정보 침해(주소·전화번호 무단 공개)가 동반된 경우 개인정보분쟁조정을 통해 별도 배상도 검토할 수 있습니다.</blockquote>',
       },
     ],
     cases: [
@@ -91,6 +91,10 @@ export const spokesBatch47DefameJeonse: SpokePage[] = [
       { label: '명예훼손 손해배상 금액 기준과 판례', href: '/guide/defamation/defamation-damages-amount-standard' },
       { label: '온라인 폭로글 신상공개', href: '/guide/defamation/defamation-online-exposure-personal-info-track' },
       { label: '명예훼손 증거 수집 체크리스트', href: '/guide/defamation/online-defamation-evidence-collection' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 
@@ -208,7 +212,7 @@ export const spokesBatch47DefameJeonse: SpokePage[] = [
       {
         title: 'Q. 단톡방 유출이 형사처벌까지 이어지나요?',
         content:
-          '<p><strong style="color:#1e3a5f">A. 처벌 가능성은 전파 범위와 비방 목적 여부에 따라 달라집니다.</strong></p>\n<ul>\n<li><strong>형법 제307조(명예훼손)</strong> — 사실 적시 2년 이하 징역·500만원 이하 벌금, 허위 사실 5년 이하 징역·1천만원 이하 벌금.</li>\n<li><strong>정보통신망법 제70조(사이버 명예훼손)</strong> — 사실 적시 3년 이하 징역·3천만원 이하 벌금, 허위 7년 이하 징역·5천만원 이하 벌금.</li>\n<li><strong>비공개 대화 무단 유출</strong> — 별도로 통신비밀보호법 위반(10년 이하 징역) 소지도 있으니 확인 필요.</li>\n<li><strong>실무 경향</strong> — 초범·재유포 범위가 제한적·합의 이력이 있는 경우 불기소 처분이 나오는 사례가 있습니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 유포 당시 단톡방 멤버 수·스크린샷 원본 소스·유포 동기를 상세히 정리해두면 수사 대응에 도움이 됩니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 처벌 가능성은 전파 범위와 비방 목적 여부에 따라 달라집니다.</strong></p>\n<ul>\n<li><strong>형법 제307조(명예훼손)</strong> — 사실 적시 2년 이하 징역·500만원 이하 벌금, 허위 사실 5년 이하 징역·1천만원 이하 벌금.</li>\n<li><strong>정보통신망법 제70조(사이버 명예훼손)</strong> — 사실 적시 3년 이하 징역·3천만원 이하 벌금, 허위 7년 이하 징역·10년 이하 자격정지·7천만원 이하 벌금(2026. 7. 7. 시행 개정; 그 전 행위는 5천만원).</li>\n<li><strong>비공개 대화 무단 유출</strong> — 별도로 통신비밀보호법 위반(10년 이하 징역) 소지도 있으니 확인 필요.</li>\n<li><strong>실무 경향</strong> — 초범·재유포 범위가 제한적·합의 이력이 있는 경우 불기소 처분이 나오는 사례가 있습니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 유포 당시 단톡방 멤버 수·스크린샷 원본 소스·유포 동기를 상세히 정리해두면 수사 대응에 도움이 됩니다.</blockquote>',
       },
       {
         title: 'Q. 합의를 통해 사건을 마무리할 수 있나요?',
@@ -254,6 +258,10 @@ export const spokesBatch47DefameJeonse: SpokePage[] = [
       { label: '카카오톡 캡처 증거 수집 방법', href: '/guide/defamation/online-defamation-evidence-collection' },
       { label: '명예훼손 합의금 협상 기준', href: '/guide/defamation/defamation-settlement-amount-guide' },
       { label: '직장 내 허위 소문 명예훼손 입증', href: '/guide/defamation/defamation-false-rumor-workplace-claim' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 

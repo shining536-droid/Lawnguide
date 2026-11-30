@@ -558,7 +558,7 @@ export const spokesBatch31DismissalFraud: SpokePage[] = [
       {
         title: '누범 가중처벌이 적용되는 요건',
         content:
-          '<p><strong style="color:#1e3a5f">금고 이상의 형 집행 종료(또는 면제) 후 3년 이내에 금고 이상에 해당하는 죄를 범하면 누범입니다.</strong></p>\n<ul>\n<li><strong>형법 제35조</strong> — 금고 이상의 형을 선고받아 집행이 종료되거나 면제된 후 3년 내에 금고 이상에 해당하는 죄를 지으면 누범으로 가중합니다.</li>\n<li><strong>가중 범위</strong> — 해당 죄에 정한 형의 장기의 2배까지 가중됩니다. 사기죄(10년 이하 징역)라면 누범 적용 시 최대 20년까지 가능합니다.</li>\n<li><strong>형의 실효와 무관</strong> — 형이 실효(형실효법 제7조)되었더라도, 집행 종료 후 3년 내에 재범한 사실이 있으면 누범에 여전히 해당합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 형이 실효되었다 해도, "형 집행 종료 후 3년 내 재범"이라는 사실 자체는 남으므로 누범 가중을 피할 수 없습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">금고 이상의 형 집행 종료(또는 면제) 후 3년 이내에 금고 이상에 해당하는 죄를 범하면 누범입니다.</strong></p>\n<ul>\n<li><strong>형법 제35조</strong> — 금고 이상의 형을 선고받아 집행이 종료되거나 면제된 후 3년 내에 금고 이상에 해당하는 죄를 지으면 누범으로 가중합니다.</li>\n<li><strong>가중 범위</strong> — 해당 죄에 정한 형의 장기의 2배까지 가중됩니다. 사기죄(20년 이하 징역, 2025. 12. 23. 개정·시행)라면 누범 적용 시 최대 40년까지 가능합니다(개정 전 행위는 10년 이하 징역이라 최대 20년).</li>\n<li><strong>형의 실효와 무관</strong> — 형이 실효(형실효법 제7조)되었더라도, 집행 종료 후 3년 내에 재범한 사실이 있으면 누범에 여전히 해당합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 형이 실효되었다 해도, "형 집행 종료 후 3년 내 재범"이라는 사실 자체는 남으므로 누범 가중을 피할 수 없습니다.</blockquote>',
       },
       {
         title: '누범 적용 시 실형 가능성과 양형 요소',
@@ -604,7 +604,7 @@ export const spokesBatch31DismissalFraud: SpokePage[] = [
       {
         question: '누범 가중으로 형량이 2배가 되면 벌금형은 안 되나요?',
         answer:
-          '<p>사기죄는 원래 "10년 이하 징역 또는 2천만원 이하 벌금"이므로, 누범 가중 시 징역의 장기가 20년까지 올라가지만 벌금형 선택 가능성이 완전히 배제되지는 않습니다. 다만 누범 상태에서 벌금형이 선고되는 경우는 매우 드뭅니다.</p>',
+          '<p>사기죄의 법정형은 "20년 이하 징역 또는 5천만원 이하 벌금"(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만원 이하 벌금)이므로, 누범 가중 시 징역의 장기가 40년(개정 전 행위는 20년)까지 올라가지만 벌금형 선택 가능성이 완전히 배제되지는 않습니다. 다만 누범 상태에서 벌금형이 선고되는 경우는 매우 드뭅니다.</p>',
       },
     ],
     cta: { text: '사기 누범 가중처벌 대응 전략 AI로 확인하기', link: '/chat?domain=fraud' },
@@ -614,6 +614,10 @@ export const spokesBatch31DismissalFraud: SpokePage[] = [
       { label: '사기죄 성립 요건', href: '/guide/fraud/fraud-crime-establishment-requirements' },
       { label: '사기 피해 어디서부터', href: '/guide/fraud/fraud-victim-where-to-start' },
       { label: '사기 공소시효', href: '/guide/fraud/fraud-statute-of-limitations-period' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 ];

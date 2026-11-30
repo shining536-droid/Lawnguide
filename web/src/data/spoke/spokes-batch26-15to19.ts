@@ -40,7 +40,7 @@ export const spokesBatch26_15to19: SpokePage[] = [
       {
         title: '최저임금 위반 또는 주휴수당 미지급 시 구제 절차',
         content:
-          '<p><strong style="color:#1e3a5f">최저임금 위반과 주휴수당 미지급은 임금체불과 동일하게 처리됩니다.</strong></p>\n<p>근로기준법 제109조에 따라 임금체불은 3년 이하 징역 또는 3,000만 원 이하 벌금입니다. 최저임금법 제28조는 최저임금 위반 시 3년 이하 징역 또는 2,000만 원 이하 벌금을 규정합니다.</p>\n<ul>\n<li><strong>1단계</strong> — 급여명세서·통장 내역으로 주휴수당 지급 여부와 금액을 확인하고, 체불 금액을 계산합니다</li>\n<li><strong>2단계</strong> — 사업주에게 서면(내용증명·이메일)으로 미지급 임금 지급을 요청합니다</li>\n<li><strong>3단계</strong> — 사업장 관할 고용노동청에 임금체불 진정을 접수합니다(온라인: 고용노동부 민원마당)</li>\n<li><strong>4단계</strong> — 사업주가 지급하지 않으면 형사처벌과 함께 지급명령·민사소송으로 청구합니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 임금채권 소멸시효는 3년입니다. 퇴직일로부터 3년 이내에 청구해야 합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">최저임금 위반과 주휴수당 미지급은 임금체불과 동일하게 처리됩니다.</strong></p>\n<p>근로기준법 제107조 제1항에 따라 임금체불은 5년 이하 징역 또는 5,000만 원 이하 벌금에 해당할 소지가 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금). 최저임금법 제28조는 최저임금 위반 시 3년 이하 징역 또는 2,000만 원 이하 벌금을 규정합니다.</p>\n<ul>\n<li><strong>1단계</strong> — 급여명세서·통장 내역으로 주휴수당 지급 여부와 금액을 확인하고, 체불 금액을 계산합니다</li>\n<li><strong>2단계</strong> — 사업주에게 서면(내용증명·이메일)으로 미지급 임금 지급을 요청합니다</li>\n<li><strong>3단계</strong> — 사업장 관할 고용노동청에 임금체불 진정을 접수합니다(온라인: 고용노동부 민원마당)</li>\n<li><strong>4단계</strong> — 사업주가 지급하지 않으면 형사처벌과 함께 지급명령·민사소송으로 청구합니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 임금채권 소멸시효는 3년입니다. 퇴직일로부터 3년 이내에 청구해야 합니다.</blockquote>',
       },
     ],
     cases: [
@@ -89,6 +89,10 @@ export const spokesBatch26_15to19: SpokePage[] = [
       { label: '퇴직금 청구 어디부터 시작해야 하나', href: '/guide/retirement/retirement-pay-claim-where-to-start' },
       { label: '부당해고 구제신청서 작성 방법 양식', href: '/guide/dismissal/unfair-dismissal-relief-application-form' },
       { label: '로앤가이드 홈', href: '/' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·퇴직금 등 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 

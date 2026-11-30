@@ -34,7 +34,7 @@ export const spokesBatch18_21to25: SpokePage[] = [
       {
         title: '셋째, 14일 규정 위반 시 사용자에게 형사 처벌이 가능합니다',
         content:
-          '<p><strong style="color:#1e3a5f">근로기준법 제109조에 따라 퇴직금 미지급 시 3년 이하 징역 또는 3천만원 이하 벌금에 처해질 수 있습니다</strong></p>\n<p>퇴직금을 기한 내에 지급하지 않는 것은 <strong>형사범죄</strong>에 해당할 소지가 있습니다. 고용노동부에 진정을 제기하면 근로감독관이 사업장을 조사하고, 시정명령에도 불구하고 미지급이 계속되면 <strong>검찰 송치(사법처리)</strong>로 진행됩니다.</p>\n<p>진정 접수 방법은 3가지입니다. <strong>①고용노동부 민원마당 홈페이지(온라인) ②관할 고용노동지청 방문 ③우편 접수</strong>. 접수 후 통상 25일 이내에 처리되며, 사업주가 즉시 지급하면 종결됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사처벌: 3년 이하 징역 또는 3천만원 이하 벌금 → 고용노동부 진정으로 시작</blockquote>',
+          '<p><strong style="color:#1e3a5f">근로자퇴직급여 보장법 제9조·제43조에 따라 퇴직금 미지급 시 5년 이하 징역 또는 5천만원 이하 벌금에 처해질 수 있습니다</strong></p>\n<p>퇴직금을 기한 내에 지급하지 않는 것은 <strong>형사범죄</strong>에 해당할 소지가 있습니다(2026. 9. 18. 시행 개정법; 그 전 행위는 구 제44조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금). 고용노동부에 진정을 제기하면 근로감독관이 사업장을 조사하고, 시정명령에도 불구하고 미지급이 계속되면 <strong>검찰 송치(사법처리)</strong>로 진행됩니다.</p>\n<p>진정 접수 방법은 3가지입니다. <strong>①고용노동부 민원마당 홈페이지(온라인) ②관할 고용노동지청 방문 ③우편 접수</strong>. 접수 후 통상 25일 이내에 처리되며, 사업주가 즉시 지급하면 종결됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">형사처벌: 5년 이하 징역 또는 5천만원 이하 벌금(퇴직급여법 제43조) → 고용노동부 진정으로 시작</blockquote>',
       },
       {
         title: '넷째, 평균임금 산정 시 포함되는 항목을 반드시 확인하세요',
@@ -88,6 +88,10 @@ export const spokesBatch18_21to25: SpokePage[] = [
       { label: '퇴직금 체불 진정서 작성법', href: '/guide/retirement/retirement-pay-complaint-writing' },
       { label: '퇴직금 중간정산 요건과 절차', href: '/guide/retirement/interim-retirement-pay-requirements' },
       { label: '퇴직금 계산 방법 총정리', href: '/guide/retirement/retirement-pay-calculation' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
   {

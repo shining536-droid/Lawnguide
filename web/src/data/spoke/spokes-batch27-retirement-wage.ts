@@ -76,7 +76,7 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
         content: '<p><strong style="color:#1e3a5f">지연이자는 퇴직금과 함께 청구할 수 있습니다.</strong></p>\n<ol>\n<li><strong>내용증명 발송</strong> — 퇴직금 원금 + 지연이자를 구체적으로 산정하여 회사에 서면 요구합니다.</li>\n<li><strong>고용노동청 진정</strong> — 14일 이내 미지급은 임금체불에 해당하므로 진정 접수가 가능합니다.</li>\n<li><strong>민사소송</strong> — 진정으로 해결되지 않으면 민사소송을 제기합니다. 지연이자도 함께 청구합니다.</li>\n</ol>',
       },
     ],
-    cases: [{ title: '판례 — 퇴직금 14일 규정', summary: '근로기준법 제36조는 사용자에게 근로자가 사망 또는 퇴직한 경우 14일 이내에 임금, 보상금, 그 밖의 모든 금품을 지급하도록 의무화하고 있으며, 이를 위반하면 3년 이하의 징역 또는 3,000만원 이하의 벌금에 처할 수 있습니다.', takeaway: '비슷한 상황이라면 14일이 지났다면 지연이자와 함께 청구하세요. 사업주의 형사처벌 사유이기도 합니다.' }],
+    cases: [{ title: '판례 — 퇴직금 14일 규정', summary: '근로기준법 제36조는 사용자에게 근로자가 사망 또는 퇴직한 경우 14일 이내에 임금, 보상금, 그 밖의 모든 금품을 지급하도록 의무화하고 있으며, 이를 위반하면 같은 법 제107조 제1항에 따라 5년 이하의 징역 또는 5,000만원 이하의 벌금에 처해질 수 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금).', takeaway: '비슷한 상황이라면 14일이 지났다면 지연이자와 함께 청구하세요. 사업주의 형사처벌 사유이기도 합니다.' }],
     faq: [
       { question: '14일 계산 시 공휴일도 포함되나요?', answer: '<p>네, 달력일 기준 14일입니다. 공휴일, 주말을 포함합니다.</p>' },
       { question: '지연이자 20%는 복리인가요?', answer: '<p>단리입니다. 미지급 원금에 대해 연 20%의 단리가 적용됩니다.</p>' },
@@ -88,6 +88,10 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
       { label: '홈', href: '/' }, { label: '퇴직금 가이드', href: '/guide/retirement' }, { label: '퇴직금 14일 규정', href: '/guide/retirement/retirement-pay-14day-rule-detail' }, { label: '퇴직금 미지급 신고', href: '/guide/retirement/retirement-pay-complaint' }, { label: '퇴직금 계산법', href: '/guide/retirement/retirement-pay-calculation' },
       { label: '회사 대출 있는 직원 퇴직금에서 바로 빼도 되나요?', href: '/guide/retirement/retirement-severance-offset-company-loan' },
       { label: '명예퇴직 합의 후 승인 철회 명예퇴직금 청구 판단', href: '/guide/retirement/retirement-honorary-retirement-approval-rescission-payment-track' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·퇴직금 등 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 
@@ -317,7 +321,7 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
     sections: [
       {
         title: '14일 내 미지급은 임금체불',
-        content: '<p><strong style="color:#1e3a5f">근로기준법 제36조는 퇴직 후 14일 이내에 임금, 퇴직금, 기타 금품을 전액 지급하도록 의무화합니다.</strong></p>\n<ul>\n<li><strong>위반 시 처벌</strong> — 3년 이하 징역 또는 3,000만원 이하 벌금</li>\n<li><strong>지연이자</strong> — 14일 초과 시 연 20% 지연이자 발생</li>\n<li><strong>지급 대상</strong> — 기본급, 상여금, 미사용 연차수당, 퇴직금 등 모든 금품</li>\n</ul>',
+        content: '<p><strong style="color:#1e3a5f">근로기준법 제36조는 퇴직 후 14일 이내에 임금, 퇴직금, 기타 금품을 전액 지급하도록 의무화합니다.</strong></p>\n<ul>\n<li><strong>위반 시 처벌</strong> — 근로기준법 제107조 제1항, 5년 이하 징역 또는 5,000만원 이하 벌금(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금)</li>\n<li><strong>지연이자</strong> — 14일 초과 시 연 20% 지연이자 발생</li>\n<li><strong>지급 대상</strong> — 기본급, 상여금, 미사용 연차수당, 퇴직금 등 모든 금품</li>\n</ul>',
       },
       {
         title: '대처 4단계',
@@ -337,6 +341,10 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
     ],
     cta: { text: '퇴직 후 미지급 급여 + 지연이자 AI로 계산하기', link: '/chat?domain=wage' },
     internalLinks: [{ label: '홈', href: '/' }, { label: '임금체불 가이드', href: '/guide/wage' }, { label: '퇴직금 14일 규정', href: '/guide/retirement/retirement-pay-14day-rule-detail' }, { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' }, { label: '퇴직금 지연이자', href: '/guide/retirement/retirement-delay-interest-20percent' }],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·퇴직금 등 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+    ],
   },
 
   // ── 10. 임금체불 사업주 형사처벌 ──
@@ -350,14 +358,14 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
     perspective: 'victim',
     meta: {
       title: '임금체불 사업주 형사처벌 기준과 절차 | 로앤가이드',
-      description: '임금체불은 3년 이하 징역 또는 3,000만원 이하 벌금에 해당할 소지가 있습니다. 형사처벌 절차를 지금 확인하세요.',
+      description: '임금체불은 5년 이하 징역 또는 5,000만원 이하 벌금에 해당할 소지가 있습니다. 형사처벌 절차를 지금 확인하세요.',
     },
-    intro: '<p>6개월째 월급이 밀리고 있는데 사장님은 "곧 준다"만 반복합니다. 더 이상 기다릴 수 없어 형사 고소를 고려하고 있습니다. 임금체불은 근로기준법 제109조에 따라 3년 이하의 징역 또는 3,000만원 이하의 벌금에 처하는 범죄입니다.</p>',
+    intro: '<p>6개월째 월급이 밀리고 있는데 사장님은 "곧 준다"만 반복합니다. 더 이상 기다릴 수 없어 형사 고소를 고려하고 있습니다. 임금체불은 근로기준법 제107조 제1항에 따라 5년 이하의 징역 또는 5,000만원 이하의 벌금에 해당할 소지가 있는 범죄입니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금).</p>',
     timelineSteps: ['1단계: 임금체불 증거 확보', '2단계: 고용노동청 진정 접수', '3단계: 근로감독관 수사', '4단계: 검찰 송치·기소'],
     sections: [
       {
         title: '임금체불 형사처벌 기준',
-        content: '<p><strong style="color:#1e3a5f">근로기준법 제109조에 따른 처벌 기준입니다.</strong></p>\n<ul>\n<li><strong>임금·퇴직금 미지급</strong> — 3년 이하 징역 또는 3,000만원 이하 벌금</li>\n<li><strong>반의사불벌죄</strong> — 근로자가 처벌을 원하지 않으면 처벌하지 않습니다. 단, 체불 상태가 계속되면 반의사불벌죄 조항이 적용되지 않습니다(2022년 개정).</li>\n<li><strong>반복 체불 가중처벌</strong> — 3년 이내 2회 이상 체불한 사업주는 반의사불벌죄 적용이 배제됩니다.</li>\n</ul>\n<p>프리랜서 계약이라도 근로자성이 인정되면 같은 처벌 규정이 적용됩니다. 인정 기준은 <a href="/guide/wage/wage-freelancer-worker-status-claim">프리랜서 근로자성 인정 기준</a>에서 확인할 수 있습니다.</p>',
+        content: '<p><strong style="color:#1e3a5f">근로기준법 제107조에 따른 처벌 기준입니다.</strong></p>\n<ul>\n<li><strong>임금·퇴직금 미지급</strong> — 5년 이하 징역 또는 5,000만원 이하 벌금(제107조 제1항; 2026. 10. 8. 시행 개정법, 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금)</li>\n<li><strong>반의사불벌죄(제107조 제2항)</strong> — 근로자가 처벌을 원하지 않으면 공소를 제기할 수 없습니다. 단, 제43조의2에 따라 명단이 공개된 체불사업주가 공개 기간 중 다시 체불하면 반의사불벌이 적용되지 않습니다(2026. 10. 8. 시행).</li>\n<li><strong>반복 체불 제재</strong> — 3년 이내 체불로 2회 이상 유죄가 확정되고 1년 내 체불총액이 3,000만원 이상이면 명단 공개 대상(제43조의2)이 될 수 있고, 상습체불사업주(제43조의4)는 정부 보조·지원 제한과 입찰 불이익을 받을 수 있습니다.</li>\n</ul>\n<p>프리랜서 계약이라도 근로자성이 인정되면 같은 처벌 규정이 적용됩니다. 인정 기준은 <a href="/guide/wage/wage-freelancer-worker-status-claim">프리랜서 근로자성 인정 기준</a>에서 확인할 수 있습니다.</p>',
       },
       {
         title: '형사 절차 흐름',
@@ -377,5 +385,10 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
     ],
     cta: { text: '임금체불 형사고소 가능 여부 AI로 확인하기', link: '/chat?domain=wage' },
     internalLinks: [{ label: '홈', href: '/' }, { label: '임금체불 가이드', href: '/guide/wage' }, { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' }, { label: '퇴직 후 급여 미지급', href: '/guide/wage/wage-resignation-final-pay-delay' }, { label: '사업주 도산 시 대지급금', href: '/guide/wage/wage-bankrupt-employer-how-to-claim' }],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·퇴직금 등 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
+      { label: '근로기준법 제43조의2 체불사업주 명단 공개 — 3년 내 2회 이상 유죄·1년 내 3천만원 이상 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제43조의2' },
+    ],
   },
 ];

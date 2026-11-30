@@ -37,7 +37,7 @@ export const spokesBatch55Retire: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 퇴직금 청구 5단계 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 근로자성·계속근로 입증 자료 확보</strong> (즉시) — 근로계약서·급여이체 내역·업무 지시 메신저·동료 증언·출퇴근 기록.</li>\n<li><strong>2단계 — 퇴직금액 산출</strong> (즉시) — 퇴직 직전 3개월 임금 총액 ÷ 근무일수 = 평균임금 일액 × 30 × 근속연수. 9년이면 약 9개월치 평균임금 수준.</li>\n<li><strong>3단계 — 사용자에게 지급 요구 (내용증명)</strong> (퇴직 후 14일 이내 지급 원칙) — 근로기준법 제36조에 따라 퇴직 후 14일 이내 지급 의무. 미지급 시 연 20% 지연이자 발생.</li>\n<li><strong>4단계 — 노동청 진정</strong> (퇴직 후 3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>5단계 — 민사 청구 또는 대지급금 (필요 시)</strong> — 사업주 자력 있으면 민사 임금 청구(소액심판 통상 2~3개월). 폐업·도산이면 근로복지공단 대지급금 신청을 검토할 수 있습니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 5인 미만 9년 근속 퇴직금, AI로 청구 절차를 정리하세요</strong></p>\n<p style="margin:0;font-size:0.95em">근속 형태·임금 자료·사업주 상태를 입력하면 청구액 산정과 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">퇴직금 계산과 청구 절차, AI로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용노동부 임금체불 진정 + 민사 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 근로자성·계속근로 입증 자료 확보</strong> (즉시) — 근로계약서·급여이체 내역·업무 지시 메신저·동료 증언·출퇴근 기록.</li>\n<li><strong>2단계 — 퇴직금액 산출</strong> (즉시) — 퇴직 직전 3개월 임금 총액 ÷ 근무일수 = 평균임금 일액 × 30 × 근속연수. 9년이면 약 9개월치 평균임금 수준.</li>\n<li><strong>3단계 — 사용자에게 지급 요구 (내용증명)</strong> (퇴직 후 14일 이내 지급 원칙) — 근로기준법 제36조에 따라 퇴직 후 14일 이내 지급 의무. 미지급 시 연 20% 지연이자 발생.</li>\n<li><strong>4단계 — 노동청 진정</strong> (퇴직 후 3년 이내) — 노동포털(labor.moel.go.kr) 또는 관할 지방고용노동지청. 처리기간 25일(연장 가능). 시정지시 미이행 시 형사 송치(근로자퇴직급여 보장법 제43조: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3,000만 원).</li>\n<li><strong>5단계 — 민사 청구 또는 대지급금 (필요 시)</strong> — 사업주 자력 있으면 민사 임금 청구(소액심판 통상 2~3개월). 폐업·도산이면 근로복지공단 대지급금 신청을 검토할 수 있습니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 5인 미만 9년 근속 퇴직금, AI로 청구 절차를 정리하세요</strong></p>\n<p style="margin:0;font-size:0.95em">근속 형태·임금 자료·사업주 상태를 입력하면 청구액 산정과 절차를 확인할 수 있습니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">퇴직금 계산과 청구 절차, AI로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 / ⚠️ 다툼 포인트 / 🏛️ 신청·상담 경로',
@@ -87,6 +87,10 @@ export const spokesBatch55Retire: SpokePage[] = [
       { label: '아르바이트·계약직 퇴직금 적용', href: '/guide/retirement/retirement-part-time-eligibility' },
       { label: '폐업 도산 도산대지급금', href: '/guide/retirement/retirement-business-closure-substitute-payment' },
       { label: '퇴직급여 종합 가이드', href: '/guide/retirement' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 

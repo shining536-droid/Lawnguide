@@ -124,7 +124,7 @@ export const spokesBatch33Labor: SpokePage[] = [
       {
         title: '방법 1: 고용노동부 진정 — 비용 0원, 가장 빠른 출발',
         content:
-          '<p><strong style="color:#1e3a5f">고용노동부 진정은 비용이 들지 않고 평균 25일 내에 처리되는 가장 접근성이 높은 방법입니다.</strong></p>\n<ul>\n<li><strong>비용</strong> — 무료. 진정서 작성 후 관할 고용노동지청에 제출하거나 온라인(민원마당)으로 접수합니다</li>\n<li><strong>처리 기간</strong> — 접수 후 근로감독관이 배정되어 사업주를 출석 요구하고 조사합니다. 평균 25일, 복잡한 사안은 1~2개월 소요됩니다</li>\n<li><strong>강제력</strong> — 시정지시(14일 이내 지급 명령)를 내리며, 불이행 시 사법처리(벌금·징역)로 전환됩니다. 근로기준법 제109조에 따라 3년 이하 징역 또는 3,000만 원 이하 벌금입니다</li>\n<li><strong>적합한 경우</strong> — 체불 사실이 명확하고 사업주가 지급 능력이 있지만 고의로 미지급하는 경우에 가장 효과적입니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;background:#f7f7f7;color:#555">핵심: 진정만으로 해결되지 않으면 민사소송으로 전환할 수 있으며, 진정 과정에서 확보한 조사 자료가 소송 증거로 활용됩니다</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용노동부 진정은 비용이 들지 않고 평균 25일 내에 처리되는 가장 접근성이 높은 방법입니다.</strong></p>\n<ul>\n<li><strong>비용</strong> — 무료. 진정서 작성 후 관할 고용노동지청에 제출하거나 온라인(민원마당)으로 접수합니다</li>\n<li><strong>처리 기간</strong> — 접수 후 근로감독관이 배정되어 사업주를 출석 요구하고 조사합니다. 평균 25일, 복잡한 사안은 1~2개월 소요됩니다</li>\n<li><strong>강제력</strong> — 시정지시(14일 이내 지급 명령)를 내리며, 불이행 시 사법처리(벌금·징역)로 전환됩니다. 근로자퇴직급여 보장법 제9조·제43조에 따라 5년 이하 징역 또는 5,000만 원 이하 벌금에 해당할 소지가 있습니다(2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3,000만 원)</li>\n<li><strong>적합한 경우</strong> — 체불 사실이 명확하고 사업주가 지급 능력이 있지만 고의로 미지급하는 경우에 가장 효과적입니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;background:#f7f7f7;color:#555">핵심: 진정만으로 해결되지 않으면 민사소송으로 전환할 수 있으며, 진정 과정에서 확보한 조사 자료가 소송 증거로 활용됩니다</blockquote>',
       },
       {
         title: '방법 2: 지급명령(독촉절차) — 소송보다 빠르고 비용 절반',
@@ -189,6 +189,10 @@ export const spokesBatch33Labor: SpokePage[] = [
       { label: '퇴직금 계산 방법 안내', href: '/guide/retirement/retirement-pay-calculation' },
       { label: '퇴직금 지연이자 20% 안내', href: '/guide/retirement/retirement-delay-interest-20percent' },
     ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
+    ],
   },
 
   // ───────────────────────────────────────────
@@ -228,7 +232,7 @@ export const spokesBatch33Labor: SpokePage[] = [
       {
         title: '4~5단계: 사법처리와 강제집행 (D+40 이후)',
         content:
-          '<p><strong style="color:#1e3a5f">시정지시 불이행 시 검찰 송치, 그래도 미지급이면 민사소송과 강제집행으로 회수합니다.</strong></p>\n<ul>\n<li><strong>4단계: 사법처리</strong> — 근로감독관이 사업주를 검찰에 송치합니다. 근로기준법 제109조에 따라 3년 이하 징역 또는 3,000만 원 이하 벌금에 처해질 수 있습니다. 이 단계에서 사업주가 지급하는 경우가 많습니다</li>\n<li><strong>5단계: 민사소송·강제집행</strong> — 형사처벌에도 미지급이면 민사소송 또는 지급명령을 통해 판결을 받고 강제집행(예금 압류, 부동산 강제경매)에 착수합니다</li>\n<li><strong>대지급금 대체</strong> — 사업주가 도산·폐업했으면 고용노동부 대지급금 제도(도산대지급금 최대 1,000만 원, 간이대지급금 최대 400만 원)를 활용합니다</li>\n<li><strong>소요 기간</strong> — 전체 과정은 빠르면 1개월, 사법처리까지 가면 3~6개월, 강제집행까지 포함하면 6개월~1년 이상 소요될 수 있습니다</li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">시정지시 불이행 시 검찰 송치, 그래도 미지급이면 민사소송과 강제집행으로 회수합니다.</strong></p>\n<ul>\n<li><strong>4단계: 사법처리</strong> — 근로감독관이 사업주를 검찰에 송치합니다. 근로기준법 제107조 제1항에 따라 5년 이하 징역 또는 5,000만 원 이하 벌금에 처해질 수 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조 3년/3,000만 원). 이 단계에서 사업주가 지급하는 경우가 많습니다</li>\n<li><strong>5단계: 민사소송·강제집행</strong> — 형사처벌에도 미지급이면 민사소송 또는 지급명령을 통해 판결을 받고 강제집행(예금 압류, 부동산 강제경매)에 착수합니다</li>\n<li><strong>대지급금 대체</strong> — 사업주가 도산·폐업했으면 고용노동부 대지급금 제도(도산대지급금 최대 1,000만 원, 간이대지급금 최대 400만 원)를 활용합니다</li>\n<li><strong>소요 기간</strong> — 전체 과정은 빠르면 1개월, 사법처리까지 가면 3~6개월, 강제집행까지 포함하면 6개월~1년 이상 소요될 수 있습니다</li>\n</ul>',
       },
     ],
     cases: [
@@ -282,6 +286,10 @@ export const spokesBatch33Labor: SpokePage[] = [
       { label: '임금체불 사업주 형사처벌', href: '/guide/wage/wage-employer-criminal-penalty' },
       { label: '임금체불 지연이자 계산', href: '/guide/wage/unpaid-wage-delay-interest-calculation' },
       { label: '임금체불 신고 절차 타임라인', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
+    ],
+    sources: [
+      { label: '근로기준법 제107조 벌칙 — 임금·수당 체불 5년/5천만원 (국가법령정보센터, 2026-10-08 시행)', url: 'https://www.law.go.kr/법령/근로기준법/제107조' },
+      { label: '구 근로기준법 제109조 (법률 제21857호, 2026-10-08 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로기준법/(21857,20260804)/제109조' },
     ],
   },
 
@@ -507,7 +515,7 @@ export const spokesBatch33Labor: SpokePage[] = [
       {
         title: '청구 절차와 지급 기한 정리',
         content:
-          '<p><strong style="color:#1e3a5f">퇴직금과 해고예고수당의 지급 기한과 청구 방법을 정리합니다.</strong></p>\n<ul>\n<li><strong>퇴직금 지급 기한</strong> — 해고일(퇴직일)로부터 14일 이내. 미지급 시 연 20% 지연이자 + 형사처벌(3년 이하 징역 또는 3,000만 원 이하 벌금)</li>\n<li><strong>해고예고수당 지급 기한</strong> — 해고 시 즉시 지급해야 합니다. 미지급 시 근로기준법 제110조에 따라 2년 이하 징역 또는 2,000만 원 이하 벌금</li>\n<li><strong>청구 방법</strong> — 두 가지 모두 고용노동부 진정, 지급명령, 민사소송으로 청구할 수 있습니다</li>\n<li><strong>소멸시효</strong> — 퇴직금은 3년, 해고예고수당은 3년의 소멸시효가 적용됩니다</li>\n<li><strong>대지급금</strong> — 사업주 도산 시 퇴직금은 대지급금으로 받을 수 있지만, 해고예고수당은 대지급금 대상이 아닙니다</li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">퇴직금과 해고예고수당의 지급 기한과 청구 방법을 정리합니다.</strong></p>\n<ul>\n<li><strong>퇴직금 지급 기한</strong> — 해고일(퇴직일)로부터 14일 이내. 미지급 시 연 20% 지연이자 + 형사처벌(근로자퇴직급여 보장법 제43조: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3,000만 원)</li>\n<li><strong>해고예고수당 지급 기한</strong> — 해고 시 즉시 지급해야 합니다. 미지급 시 근로기준법 제110조에 따라 2년 이하 징역 또는 2,000만 원 이하 벌금</li>\n<li><strong>청구 방법</strong> — 두 가지 모두 고용노동부 진정, 지급명령, 민사소송으로 청구할 수 있습니다</li>\n<li><strong>소멸시효</strong> — 퇴직금은 3년, 해고예고수당은 3년의 소멸시효가 적용됩니다</li>\n<li><strong>대지급금</strong> — 사업주 도산 시 퇴직금은 대지급금으로 받을 수 있지만, 해고예고수당은 대지급금 대상이 아닙니다</li>\n</ul>',
       },
     ],
     cases: [
@@ -556,6 +564,10 @@ export const spokesBatch33Labor: SpokePage[] = [
       { label: '부당해고 구제절차 안내', href: '/guide/dismissal/unfair-dismissal-relief-procedure' },
       { label: '해고 어디서부터 시작할까', href: '/guide/dismissal/dismissed-where-to-start' },
       { label: '부당해고 증거 수집 방법', href: '/guide/dismissal/dismissal-unfair-evidence-collection' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 ];

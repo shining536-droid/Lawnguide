@@ -395,7 +395,7 @@ export const spokesBatch54FairAllowance: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 공정수당 + 계속근로 다툼 5단계',
         content:
-          '<p><strong style="color:#1e3a5f">반복계약으로 퇴직금을 받지 못한 경우, 두 트랙을 다음 5단계로 진행해볼 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 반복계약 자료 정리</strong> (즉시) — 모든 근로계약서·인사발령·근태기록·업무분장표·메일·면담 자료. 시점별 시간순 정리.</li>\n<li><strong>2단계 — 공정수당 청구</strong> (2027년 이후 만료 시) — 인사팀에 발표안 기준 공정수당 청구. 6단계 구간별 38.2만~248.8만원.</li>\n<li><strong>3단계 — 계속근로 인정 다툼</strong> (퇴직 후 3년 내) — 관할 지방고용노동지청에 임금체불(퇴직금 미지급) 진정. 시정지시 미이행 시 형사 송치(3년 이하 징역 또는 3,000만 원 이하 벌금).</li>\n<li><strong>4단계 — 민사 퇴직금 청구</strong> (병행) — 평균임금 30일 × 계속근로연수 + 연 20% 지연이자(퇴직자). 3,000만 원 이하면 소액심판 통상 2~3개월 판결.</li>\n<li><strong>5단계 — 정부 정기실태조사 신고</strong> (병행) — 364일 계약 등 회피 정황을 노동포털·노동지청에 신고. 정부 지도·시정 명령 트랙.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 본인 반복계약, 공정수당+퇴직금 두 트랙 가능성 점검</strong></p>\n<p style="margin:0;font-size:0.95em">계약 횟수·공백 기간·업무 동일성·갱신 관행을 입력하면 두 트랙 동시 활용 가능성을 정리해볼 수 있습니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">퇴직금 계산과 청구 절차, AI로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">반복계약으로 퇴직금을 받지 못한 경우, 두 트랙을 다음 5단계로 진행해볼 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 반복계약 자료 정리</strong> (즉시) — 모든 근로계약서·인사발령·근태기록·업무분장표·메일·면담 자료. 시점별 시간순 정리.</li>\n<li><strong>2단계 — 공정수당 청구</strong> (2027년 이후 만료 시) — 인사팀에 발표안 기준 공정수당 청구. 6단계 구간별 38.2만~248.8만원.</li>\n<li><strong>3단계 — 계속근로 인정 다툼</strong> (퇴직 후 3년 내) — 관할 지방고용노동지청에 임금체불(퇴직금 미지급) 진정. 시정지시 미이행 시 형사 송치(근로자퇴직급여 보장법 제43조: 5년 이하 징역 또는 5,000만 원 이하 벌금, 2026. 9. 18. 시행; 그 전 행위는 구 제44조 3년/3,000만 원).</li>\n<li><strong>4단계 — 민사 퇴직금 청구</strong> (병행) — 평균임금 30일 × 계속근로연수 + 연 20% 지연이자(퇴직자). 3,000만 원 이하면 소액심판 통상 2~3개월 판결.</li>\n<li><strong>5단계 — 정부 정기실태조사 신고</strong> (병행) — 364일 계약 등 회피 정황을 노동포털·노동지청에 신고. 정부 지도·시정 명령 트랙.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 본인 반복계약, 공정수당+퇴직금 두 트랙 가능성 점검</strong></p>\n<p style="margin:0;font-size:0.95em">계약 횟수·공백 기간·업무 동일성·갱신 관행을 입력하면 두 트랙 동시 활용 가능성을 정리해볼 수 있습니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">퇴직금 계산과 청구 절차, AI로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비·확인 체크리스트 / ⚠️ 자주 하는 오해 / 🏛️ 안내·상담 경로',
@@ -450,6 +450,10 @@ export const spokesBatch54FairAllowance: SpokePage[] = [
       { label: '공정수당 vs 실업급여', href: '/guide/unemployment/fixed-term-contract-1year-vs-fair-allowance' },
       { label: '퇴직금 평균임금 재산정', href: '/guide/retirement/retirement-average-wage-bonus-dispute' },
       { label: '도산대지급금 신청', href: '/guide/retirement/retirement-business-closure-substitute-payment' },
+    ],
+    sources: [
+      { label: '근로자퇴직급여 보장법 제43조 벌칙 — 퇴직금·퇴직연금 급여 미지급 5년/5천만원 (국가법령정보센터, 2026-09-18 시행)', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/제43조' },
+      { label: '구 근로자퇴직급여 보장법 제44조 (법률 제21135호, 2026-09-18 개정 전) — 3년/3천만원', url: 'https://www.law.go.kr/법령/근로자퇴직급여보장법/(21135,20251111)/제44조' },
     ],
   },
 ];

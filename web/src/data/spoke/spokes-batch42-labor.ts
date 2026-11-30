@@ -487,7 +487,7 @@ export const spokesBatch42Labor: SpokePage[] = [
       {
         title: '재직 중 신고 — 불이익 대응',
         content:
-          '<p><strong style="color:#1e3a5f">신고 후 보복 조치가 있으면 별개로 부당해고·불법행위로 다툴 수 있습니다.</strong></p>\n<ul>\n<li><strong>근기법 제104조</strong> — 근로자의 감독관 신고를 이유로 한 불이익 처분 금지.</li>\n<li><strong>위반 시</strong> — 3년 이하 징역 또는 3천만원 이하 벌금.</li>\n<li><strong>익명 진정 불가</strong> — 실명 진정만 조사 대상이나 진정인 정보 회사에 직접 전달 안 됨.</li>\n<li><strong>퇴사 후도 가능</strong> — 퇴사 후 3년 내 진정 가능.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 보복성 해고·감봉이 있으면 3개월 내 지노위 구제신청과 별도로 근기법 제104조 형사 고소도 가능합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">신고 후 보복 조치가 있으면 별개로 부당해고·불법행위로 다툴 수 있습니다.</strong></p>\n<ul>\n<li><strong>근기법 제104조</strong> — 근로자의 감독관 신고를 이유로 한 불이익 처분 금지.</li>\n<li><strong>위반 시</strong> — 근기법 제110조에 따라 2년 이하 징역 또는 2천만원 이하 벌금에 해당할 소지가 있습니다.</li>\n<li><strong>익명 진정 불가</strong> — 실명 진정만 조사 대상이나 진정인 정보 회사에 직접 전달 안 됨.</li>\n<li><strong>퇴사 후도 가능</strong> — 퇴사 후 3년 내 진정 가능.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 보복성 해고·감봉이 있으면 3개월 내 지노위 구제신청과 별도로 근기법 제104조 형사 고소도 가능합니다.</blockquote>',
       },
     ],
     cases: [
@@ -536,6 +536,10 @@ export const spokesBatch42Labor: SpokePage[] = [
       { label: '포괄임금 수당 미지급', href: '/guide/wage/comprehensive-wage-overtime-response' },
       { label: '연차수당 미지급 대응', href: '/guide/wage/annual-leave-pay-unpaid-response' },
       { label: '4대보험 미가입 + 임금체불', href: '/guide/wage/no-social-insurance-wage-complaint-together' },
+    ],
+    sources: [
+      { label: '근로기준법 제104조 제2항 — 감독기관 신고를 이유로 한 해고·불리한 처우 금지 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제104조' },
+      { label: '근로기준법 제110조 벌칙 — 제104조 제2항 위반 2년/2천만원 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제110조' },
     ],
   },
 

@@ -492,7 +492,7 @@ export const spokesBatch38Nonlabor: SpokePage[] = [
       {
         title: '형사 고소 전략',
         content:
-          '<p><strong style="color:#1e3a5f">사기죄·정보통신망법 위반·전자금융법 위반 등으로 형사 고소하면 수사기관 강제 수사로 범인 검거·재산 보전이 가능합니다.</strong></p>\n<ul>\n<li><strong>사기죄(형법 제347조)</strong> — 10년 이하 징역 또는 2,000만 원 이하 벌금. 금액 크면 특경법 가중.</li>\n<li><strong>정보통신망법 위반</strong> — 기망으로 재산상 이익 취득 시 별도 처벌.</li>\n<li><strong>고소장 작성</strong> — 피해 경위·송금 시각·계좌 번호·SNS 대화 내용 등 구체적 기재.</li>\n<li><strong>관할</strong> — 본인 거주지 또는 송금지 경찰서. 사이버수사대 접수가 효율적.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: SNS 계정 ID·프로필·채팅 내역을 고소장에 상세히 첨부하면 수사 속도가 빨라집니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">사기죄·정보통신망법 위반·전자금융법 위반 등으로 형사 고소하면 수사기관 강제 수사로 범인 검거·재산 보전이 가능합니다.</strong></p>\n<ul>\n<li><strong>사기죄(형법 제347조)</strong> — 20년 이하 징역 또는 5,000만 원 이하 벌금(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2,000만 원 이하 벌금). 금액 크면 특경법 가중.</li>\n<li><strong>정보통신망법 위반</strong> — 기망으로 재산상 이익 취득 시 별도 처벌.</li>\n<li><strong>고소장 작성</strong> — 피해 경위·송금 시각·계좌 번호·SNS 대화 내용 등 구체적 기재.</li>\n<li><strong>관할</strong> — 본인 거주지 또는 송금지 경찰서. 사이버수사대 접수가 효율적.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: SNS 계정 ID·프로필·채팅 내역을 고소장에 상세히 첨부하면 수사 속도가 빨라집니다.</blockquote>',
       },
       {
         title: '회수 경로 — 형사 + 민사 병행',
@@ -546,6 +546,10 @@ export const spokesBatch38Nonlabor: SpokePage[] = [
       { label: '피싱 앱 긴급 대응', href: '/guide/fraud/fraud-phishing-app-immediate-response' },
       { label: '사기 고소장 작성', href: '/guide/fraud/fraud-complaint-required-documents' },
       { label: '투자 사기 형사·민사', href: '/guide/fraud/investment-fraud-criminal-vs-civil' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 

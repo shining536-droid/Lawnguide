@@ -67,7 +67,7 @@ export const spokesBatch27Pogual_1to5: SpokePage[] = [
       {
         title: '신고 후 보복이 걱정된다면',
         content:
-          '<p><strong style="color:#1e3a5f">임금체불 신고를 이유로 한 불이익 처우는 형사처벌 대상입니다.</strong></p>\n<ul>\n<li><strong>근로기준법 제109조</strong> — 임금체불 신고를 이유로 해고하거나 불이익을 주면 5년 이하의 징역 또는 5천만원 이하의 벌금에 처할 수 있습니다.</li>\n<li><strong>부당해고 구제신청</strong> — 불이익이 발생하면 노동위원회에 부당해고 구제신청을 할 수 있습니다(해고일로부터 3개월 이내).</li>\n<li><strong>공익신고자 보호법</strong> — 포괄임금 오남용 신고는 공익신고에 해당하여 국민권익위원회의 보호를 받을 수 있습니다.</li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">임금체불 신고를 이유로 한 불이익 처우는 형사처벌 대상입니다.</strong></p>\n<ul>\n<li><strong>근로기준법 제104조 제2항·제110조</strong> — 임금체불 신고를 이유로 해고하거나 불이익을 주면 2년 이하의 징역 또는 2천만원 이하의 벌금에 처해질 수 있습니다.</li>\n<li><strong>부당해고 구제신청</strong> — 불이익이 발생하면 노동위원회에 부당해고 구제신청을 할 수 있습니다(해고일로부터 3개월 이내).</li>\n<li><strong>공익신고자 보호법</strong> — 포괄임금 오남용 신고는 공익신고에 해당하여 국민권익위원회의 보호를 받을 수 있습니다.</li>\n</ul>',
       },
     ],
     cases: [
@@ -113,6 +113,10 @@ export const spokesBatch27Pogual_1to5: SpokePage[] = [
       { label: '2026 포괄임금 지침 체크리스트', href: '/guide/wage/wage-pogual-2026-guideline-checklist' },
       { label: '포괄임금 근무시간 미기록 신고', href: '/guide/wage/wage-pogual-no-timesheet-report' },
       { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
+    ],
+    sources: [
+      { label: '근로기준법 제104조 감독 기관에 대한 신고 — 신고를 이유로 한 해고·불리한 처우 금지 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제104조' },
+      { label: '근로기준법 제110조 벌칙 — 제104조제2항 위반 2년/2천만원 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/근로기준법/제110조' },
     ],
   },
 

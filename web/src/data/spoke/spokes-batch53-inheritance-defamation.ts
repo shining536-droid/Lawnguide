@@ -288,7 +288,7 @@ export const spokesBatch53InheritanceDefamation: SpokePage[] = [
       {
         title: 'Q. 사내 메신저·구두 험담도 명예훼손인가요?',
         content:
-          '<p><strong style="color:#1e3a5f">A. 매체별로 적용 법조가 갈립니다.</strong></p>\n<ul>\n<li><strong>구두 험담(회식·외부 모임)</strong> — 형법 제307조 명예훼손 적용. 사실 적시 2년 이하/500만원, 허위 적시 5년 이하/1천만원. 공연성 입증 필요.</li>\n<li><strong>사내 메신저·단체 채팅</strong> — 정통망법 제70조 사이버명예훼손 적용. 사실 3년 이하/2천만원, 허위 7년 이하/5천만원. 형법보다 가중.</li>\n<li><strong>1대1 대화방</strong> — 다른 동료에게 전파될 수 있다는 점에서 공연성 인정 가능(전파가능성 이론). 다만 다툼 여지 있음.</li>\n<li><strong>업무평가·인사고과 발언</strong> — 정당한 업무 평가는 공익성 항변 대상. 다만 허위·인격모욕은 명예훼손/모욕죄.</li>\n<li><strong>모욕죄(형법 제311조)</strong> — 사실 적시 없이 욕설·인격 모욕만 한 경우. 1년 이하/200만원.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 매체와 발언 내용에 따라 형법·정통망법·모욕죄 적용이 갈립니다. 캡처·녹음·증인 진술이 핵심 증거입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 매체별로 적용 법조가 갈립니다.</strong></p>\n<ul>\n<li><strong>구두 험담(회식·외부 모임)</strong> — 형법 제307조 명예훼손 적용. 사실 적시 2년 이하/500만원, 허위 적시 5년 이하/1천만원. 공연성 입증 필요.</li>\n<li><strong>사내 메신저·단체 채팅</strong> — 정통망법 제70조 사이버명예훼손 적용. 사실 3년 이하/3천만원, 허위 7년 이하/자격정지 10년 이하/7천만원(2026. 7. 7. 시행 개정; 그 전 행위는 5천만원). 형법보다 가중.</li>\n<li><strong>1대1 대화방</strong> — 다른 동료에게 전파될 수 있다는 점에서 공연성 인정 가능(전파가능성 이론). 다만 다툼 여지 있음.</li>\n<li><strong>업무평가·인사고과 발언</strong> — 정당한 업무 평가는 공익성 항변 대상. 다만 허위·인격모욕은 명예훼손/모욕죄.</li>\n<li><strong>모욕죄(형법 제311조)</strong> — 사실 적시 없이 욕설·인격 모욕만 한 경우. 1년 이하/200만원.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 매체와 발언 내용에 따라 형법·정통망법·모욕죄 적용이 갈립니다. 캡처·녹음·증인 진술이 핵심 증거입니다.</blockquote>',
       },
       {
         title: 'Q. 어떻게 증거를 모으나요?',
@@ -348,6 +348,10 @@ export const spokesBatch53InheritanceDefamation: SpokePage[] = [
       { label: '직장 동료 허위 소문 명예훼손 신고', href: '/guide/defamation/defamation-workplace-coworker-false-rumor-report-track' },
       { label: '고객 공개항의 명예훼손 무고', href: '/guide/defamation/defamation-customer-public-complaint-falsely-accused-defense' },
       { label: '유튜브 댓글 실명 비방 신원조회 손해배상', href: '/guide/defamation/defamation-youtube-realname-attack-civil-damages-victim' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 
@@ -454,7 +458,7 @@ export const spokesBatch53InheritanceDefamation: SpokePage[] = [
       {
         title: 'Q. 본인이 대화 당사자였는데 그것도 처벌되나요?',
         content:
-          '<p><strong style="color:#1e3a5f">A. 통신비밀보호법은 면책되지만 정통망법은 별개로 검토됩니다.</strong></p>\n<ul>\n<li><strong>통신비밀보호법 제3조·제16조</strong> — "공개되지 아니한 타인 간의 대화 녹음·청취" 금지. 본인이 대화 당사자면 적용 안 됨. 카톡 캡처도 본인 참여 대화면 통신비밀보호법 적용 어려움.</li>\n<li><strong>정통망법 제70조 사이버명예훼손</strong> — 캡처를 다수에게 유포해 상대방 명예를 훼손하면 처벌 가능. 사실 적시 3년 이하/2천만원, 허위 7년 이하/5천만원.</li>\n<li><strong>정통망법 제49조 타인 비밀 침해</strong> — 정보통신망에서 알게 된 타인의 비밀을 누설·도용 시 처벌(5년 이하/5천만원). 캡처 내용이 사적 비밀이면 적용 가능.</li>\n<li><strong>형법 제316조 비밀침해죄</strong> — 봉함된 문서·전자기록 등 비밀 누설. 사적 대화도 적용 다툼.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 본인 참여 대화 캡처는 통신비밀보호법은 면책 가능하지만, 정통망법 제70조·제49조는 별도로 검토됩니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 통신비밀보호법은 면책되지만 정통망법은 별개로 검토됩니다.</strong></p>\n<ul>\n<li><strong>통신비밀보호법 제3조·제16조</strong> — "공개되지 아니한 타인 간의 대화 녹음·청취" 금지. 본인이 대화 당사자면 적용 안 됨. 카톡 캡처도 본인 참여 대화면 통신비밀보호법 적용 어려움.</li>\n<li><strong>정통망법 제70조 사이버명예훼손</strong> — 캡처를 다수에게 유포해 상대방 명예를 훼손하면 처벌 가능. 사실 적시 3년 이하/3천만원, 허위 7년 이하/자격정지 10년 이하/7천만원(2026. 7. 7. 시행 개정; 그 전 행위는 5천만원).</li>\n<li><strong>정통망법 제49조 타인 비밀 침해</strong> — 정보통신망에서 알게 된 타인의 비밀을 누설·도용 시 처벌(5년 이하/5천만원). 캡처 내용이 사적 비밀이면 적용 가능.</li>\n<li><strong>형법 제316조 비밀침해죄</strong> — 봉함된 문서·전자기록 등 비밀 누설. 사적 대화도 적용 다툼.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 본인 참여 대화 캡처는 통신비밀보호법은 면책 가능하지만, 정통망법 제70조·제49조는 별도로 검토됩니다.</blockquote>',
       },
       {
         title: 'Q. 어떤 항변이 가능한가요?',
@@ -514,6 +518,10 @@ export const spokesBatch53InheritanceDefamation: SpokePage[] = [
       { label: '명예훼손 합의금 적정 금액 기준', href: '/guide/defamation/defamation-settlement-amount-guide' },
       { label: '투표지 사진 촬영 처벌', href: '/guide/defamation/voting-booth-photo-prohibition-punishment' },
       { label: '헬스 트레이너 항의 명예훼손', href: '/guide/defamation/defamation-fitness-trainer-online-complaint-accused-track' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 ];

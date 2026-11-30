@@ -141,7 +141,7 @@ export const spokesBatch44Nonlabor1: SpokePage[] = [
       {
         title: '형사 고소 — 사기죄 + 건산법 위반 병합',
         content:
-          '<p><strong style="color:#1e3a5f">편취의사만 인정되면 사기죄, 무등록 공사면 건산법 제96조 5년 이하 징역.</strong></p>\n<ul>\n<li><strong>형법 제347조 사기</strong> — 편취의사 입증 시 10년 이하 징역 또는 2천만 원 벌금.</li>\n<li><strong>건산법 제96조</strong> — 건설업 등록 없이 1,500만 원 이상 공사 수주, 5년 이하.</li>\n<li><strong>필요 증거</strong> — 계약서·입금내역·공사 미착공 증빙·대화 캡처.</li>\n<li><strong>피해자 공동 고소</strong> — 동일 업자 피해자 3명 이상, 상습성 가중 적용.</li>\n<li><strong>배상명령</strong> — 형사 1심 변론종결 전 제출, 판결문 즉시 집행권원.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: "공사 진행 중 자금난"이라며 추가 송금 요구는 100% 재기망, 절대 응하지 말 것.</blockquote>',
+          '<p><strong style="color:#1e3a5f">편취의사만 인정되면 사기죄, 무등록 공사면 건산법 제96조 5년 이하 징역.</strong></p>\n<ul>\n<li><strong>형법 제347조 사기</strong> — 편취의사 입증 시 20년 이하 징역 또는 5천만 원 이하 벌금(2025. 12. 23. 개정·시행; 그 전 행위는 10년 이하 징역 또는 2천만 원 이하 벌금).</li>\n<li><strong>건산법 제96조</strong> — 건설업 등록 없이 1,500만 원 이상 공사 수주, 5년 이하.</li>\n<li><strong>필요 증거</strong> — 계약서·입금내역·공사 미착공 증빙·대화 캡처.</li>\n<li><strong>피해자 공동 고소</strong> — 동일 업자 피해자 3명 이상, 상습성 가중 적용.</li>\n<li><strong>배상명령</strong> — 형사 1심 변론종결 전 제출, 판결문 즉시 집행권원.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: "공사 진행 중 자금난"이라며 추가 송금 요구는 100% 재기망, 절대 응하지 말 것.</blockquote>',
       },
     ],
     cases: [
@@ -190,6 +190,10 @@ export const spokesBatch44Nonlabor1: SpokePage[] = [
       { label: '사기 민사·형사 순서', href: '/guide/fraud/fraud-civil-criminal-sequence-decision' },
       { label: '사기/재산범죄 종합 가이드', href: '/guide/fraud' },
       { label: '사기죄 공소시효 기간표', href: '/guide/fraud/fraud-statute-of-limitations-period' },
+    ],
+    sources: [
+      { label: '형법 제347조 사기 — 20년 이하 징역 또는 5천만원 이하 벌금 (국가법령정보센터, 2025-12-23 개정·시행)', url: 'https://www.law.go.kr/법령/형법/제347조' },
+      { label: '구 형법 제347조 (법률 제20908호, 2025-12-23 개정 전) — 10년 이하 징역 또는 2천만원 이하 벌금', url: 'https://www.law.go.kr/법령/형법/(20908,20250408)/제347조' },
     ],
   },
 

@@ -129,7 +129,7 @@ export const spokesBatch55Defamation: SpokePage[] = [
       {
         title: '⚠️ 다툼 포인트 / 흔한 실수',
         content:
-          '<p><strong style="color:#1e3a5f">아래 4가지는 사실적시 명예훼손 방어 단계에서 가장 자주 보고되는 함정입니다.</strong></p>\n<ul>\n<li><strong>"사실이니까 처벌 안 된다" 오해</strong> — 사실이라도 형법 307조·정통망법 70조 1항으로 처벌 가능. 형법 310조 위법성 조각 입증이 별도 필요.</li>\n<li><strong>공익성 입증 부족</strong> — "내가 피해봐서 적었다"만 강조하면 사적 동기로 평가. 다른 소비자 보호·재발 방지 같은 공공성 자료가 핵심.</li>\n<li><strong>허위사실 적시(307조 2항·70조 2항) 적용 위험</strong> — 적시 사실에 일부 과장·추정이 섞이면 허위사실로 격상. 1항 5배 형량(7년·5천만원). 단정형 표현 자제 + 사실 한정 표현.</li>\n<li><strong>합의 시점 놓침</strong> — 정통망법 70조·형법 307조 모두 반의사불벌. 1심 변론종결 전까지가 마지노선. 항소심 합의해도 공소기각 못 받음(양형 참작).</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">🏛️ 신청·상담 경로: 대한법률구조공단 132 / KISA 인터넷침해사고 118 / 방송통신심의위원회 권익보호국(불법정보 심의) / 경찰청 사이버범죄 신고시스템 ECRM.</blockquote>',
+          '<p><strong style="color:#1e3a5f">아래 4가지는 사실적시 명예훼손 방어 단계에서 가장 자주 보고되는 함정입니다.</strong></p>\n<ul>\n<li><strong>"사실이니까 처벌 안 된다" 오해</strong> — 사실이라도 형법 307조·정통망법 70조 1항으로 처벌 가능. 형법 310조 위법성 조각 입증이 별도 필요.</li>\n<li><strong>공익성 입증 부족</strong> — "내가 피해봐서 적었다"만 강조하면 사적 동기로 평가. 다른 소비자 보호·재발 방지 같은 공공성 자료가 핵심.</li>\n<li><strong>허위사실 적시(307조 2항·70조 2항) 적용 위험</strong> — 적시 사실에 일부 과장·추정이 섞이면 허위사실로 격상. 법정형이 크게 상향(7년 이하·자격정지 10년 이하·7천만원 이하; 2026. 7. 7. 시행 개정, 그 전 행위는 5천만원). 단정형 표현 자제 + 사실 한정 표현.</li>\n<li><strong>합의 시점 놓침</strong> — 정통망법 70조·형법 307조 모두 반의사불벌. 1심 변론종결 전까지가 마지노선. 항소심 합의해도 공소기각 못 받음(양형 참작).</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">🏛️ 신청·상담 경로: 대한법률구조공단 132 / KISA 인터넷침해사고 118 / 방송통신심의위원회 권익보호국(불법정보 심의) / 경찰청 사이버범죄 신고시스템 ECRM.</blockquote>',
       },
     ],
     cases: [
@@ -174,6 +174,10 @@ export const spokesBatch55Defamation: SpokePage[] = [
       { label: '딥페이크 피해 신속삭제', href: '/guide/defamation/defamation-deepfake-victim-takedown-procedure' },
       { label: '명예훼손 합의금 산정', href: '/guide/defamation/defamation-settlement-amount-guide' },
       { label: '네이버카페 익명 아이디 신원공개 청구', href: '/guide/defamation/defamation-cafe-id-disclosure-request' },
+    ],
+    sources: [
+      { label: '정보통신망법 제70조 벌칙 — ① 사실 적시 3년/3천만원, ② 거짓 사실 7년/자격정지 10년/7천만원 (국가법령정보센터, 2026-07-07 시행 개정)', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/제70조' },
+      { label: '구 정보통신망법 제70조 제2항 (법률 제20678호, 2026-07-07 개정 전) — 5천만원', url: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률/(20678,20250121)/제70조' },
     ],
   },
 

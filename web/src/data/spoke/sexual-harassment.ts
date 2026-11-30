@@ -30,7 +30,7 @@ export const sexualHarassmentPages: SpokePage[] = [
       {
         title: '사내 신고를 하고 사업주의 조치 의무를 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">사업주는 성희롱 신고 시 지체 없이 조사하고 조치해야 할 의무가 있습니다</strong></p>\n<p>남녀고용평등법 제14조에 따라 사업주는 성희롱 신고를 받으면 ①<strong>지체 없이 조사</strong>를 실시하고, ②조사 기간 중 <strong>피해자 보호조치</strong>(근무 장소 변경, 유급휴가 등)를 해야 하며, ③조사 결과 확인 시 <strong>행위자에 대한 징계</strong> 등 조치를 해야 합니다.</p>\n<p>사업주가 조사를 하지 않거나 피해자에게 <strong>불이익 조치</strong>(해고, 전보, 징계, 임금 차별 등)를 하면 <strong>3년 이하 징역 또는 3,000만원 이하 벌금</strong>에 처해집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">사업주 의무: 즉시 조사, 피해자 보호, 행위자 징계 | 불이익 시 3년/3,000만원</blockquote>',
+          '<p><strong style="color:#1e3a5f">사업주는 성희롱 신고 시 지체 없이 조사하고 조치해야 할 의무가 있습니다</strong></p>\n<p>남녀고용평등법 제14조에 따라 사업주는 성희롱 신고를 받으면 ①<strong>지체 없이 조사</strong>를 실시하고, ②조사 기간 중 <strong>피해자 보호조치</strong>(근무 장소 변경, 유급휴가 등)를 해야 하며, ③조사 결과 확인 시 <strong>행위자에 대한 징계</strong> 등 조치를 해야 합니다.</p>\n<p>사업주가 조사를 하지 않으면 500만원 이하의 과태료(남녀고용평등법 제39조 제3항), 피해자에게 <strong>불이익 조치</strong>(해고, 전보, 징계, 임금 차별 등)를 하면 <strong>3년 이하 징역 또는 3,000만원 이하 벌금</strong>(같은 법 제37조 제2항)에 해당할 소지가 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">사업주 의무: 즉시 조사, 피해자 보호, 행위자 징계 | 불이익 시 3년/3,000만원</blockquote>',
       },
       {
         title: '외부 기관에 신고하여 권리를 구제받으세요',
@@ -106,6 +106,10 @@ export const sexualHarassmentPages: SpokePage[] = [
       { label: '폭행 피해 증거 모으는 법', href: '/guide/assault/assault-evidence-collection' },
       { label: '부당해고 가이드', href: '/guide/dismissal' },
       { label: '임금체불 가이드', href: '/guide/wage' },
+    ],
+    sources: [
+      { label: '남녀고용평등법 제39조 과태료 — 제14조제2항 조사 미실시·제14조의2제2항 고객 성희롱 피해 주장 이유 불이익 조치 500만원 이하 (국가법령정보센터, 2026-11-27 시행)', url: 'https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률/제39조' },
+      { label: '남녀고용평등법 제37조 벌칙 — 제14조제6항(성희롱 신고·피해 근로자 불리한 처우) 위반 3년/3천만원 (국가법령정보센터, 2026-11-27 시행)', url: 'https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률/제37조' },
     ],
   },
 ];
