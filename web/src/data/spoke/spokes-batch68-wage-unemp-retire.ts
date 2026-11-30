@@ -173,6 +173,7 @@ export const spokesBatch68WageUnempRetire: SpokePage[] = [
       { label: '대기명령 평균임금', href: '/guide/wage/wage-standby-order-average-wage-restoration' },
       { label: '조기 단축 휴업', href: '/guide/wage/wage-employer-early-dismissal-shutdown-pay' },
       { label: '체불임금 소멸시효 3년 — 기한 전 반드시 할 일', href: '/guide/wage/unpaid-wage-statute-of-limitations' },
+      { label: '평균임금 특수 우연 사정 현저한 변동 휴업수당 산정 판단', href: '/guide/wage/wage-average-wage-special-contingent-fluctuation-shutdown-allowance-track' },
     ],
   },
 

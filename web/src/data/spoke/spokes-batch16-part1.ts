@@ -434,6 +434,7 @@ export const spokesBatch16Part1Pages: SpokePage[] = [
       { label: '경매 낙찰 후 명도소송 절차', href: '/guide/real-estate-auction/auction-eviction-lawsuit-process' },
       { label: '전세보증금 반환 청구 방법', href: '/guide/jeonse/deposit-return-process' },
       { label: '전세사기 피해 대응 가이드', href: '/guide/jeonse-fraud/jeonse-fraud-first-check' },
+      { label: '경매 낙찰 후 취소하면 보증금을 돌려받을 수 있나요?', href: '/guide/real-estate-auction/auction-cancellation-deposit-recovery' },
     ],
   },
 ];

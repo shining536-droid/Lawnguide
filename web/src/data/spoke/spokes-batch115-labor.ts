@@ -510,6 +510,8 @@ export const spokesBatch115Labor: SpokePage[] = [
       { label: '사업장 이전 통근곤란 퇴사', href: '/guide/unemployment/unemployment-company-move-long-commute-resignation-just-cause-track' },
       { label: '계약만료 갱신거절 퇴사', href: '/guide/unemployment/unemployment-contract-expiry-nonrenewal-just-cause-track' },
       { label: '계약 갱신거절 정당사유', href: '/guide/unemployment/unemployment-contract-non-renewal-just-cause' },
+      { label: '저는 배우자가 다른 지역으로 발령받아 함께 살기 위해 이주해야 해서 부득이하게 자진퇴사한 근로자예요. 스스로', href: '/guide/unemployment/unemployment-spouse-relocation-cohabitation-just-cause-track' },
+      { label: '저는 기간을 정한 근로계약이 만료되어 더 이상 근무하지 못하고 이직한 근로자예요. 계약이 끝나 그만둔 건데 ', href: '/guide/unemployment/unemployment-contract-expiry-termination-just-cause-track' },
     ],
   },
 
@@ -760,6 +762,7 @@ export const spokesBatch115Labor: SpokePage[] = [
       { label: '경영성과급 평균임금 재산정', href: '/guide/retirement/retirement-management-bonus-average-wage-recalc-track' },
       { label: '상여금 평균임금 산입 재산정', href: '/guide/retirement/retirement-pay-average-wage-bonus-inclusion-recalc-track' },
       { label: '상여금 평균임금 포함 재산정', href: '/guide/retirement/retirement-pay-bonus-average-wage-inclusion-recalc-track' },
+      { label: '퇴직금 차등제도 금지 임시직 정규직 차별 재산정 판단', href: '/guide/retirement/retirement-differential-severance-system-prohibition-temp-worker-track' },
     ],
   },
 

@@ -358,6 +358,8 @@ export const spokesBatch27Unemployment_1to5: SpokePage[] = [
       { label: '이직확인서 분쟁', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' },
       { label: '자발적 퇴직 수급 가능 유형', href: '/guide/unemployment/unemployment-voluntary-quit-benefits' },
       { label: '실업급여 조건·금액 종합 정리', href: '/guide/unemployment/unemployment-benefit-guide' },
+      { label: '인턴이나 수습 종료 후 정규직 전환이 안 됐는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-internship-training-end' },
+      { label: '실업급여 대기기간 7일은 무엇인가요?', href: '/guide/unemployment/unemployment-waiting-7days' },
     ],
   },
 

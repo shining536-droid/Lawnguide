@@ -807,6 +807,7 @@ export const spokesBatch28PogualDismissal: SpokePage[] = [
       { label: '해고예고수당', href: '/guide/dismissal/dismissal-notice-pay' },
       { label: '권고사직 대응법', href: '/guide/dismissal/forced-resignation-defense' },
       { label: '부당해고 무효 판례', href: '/guide/dismissal/unfair-dismissal-void-cases' },
+      { label: '부당해고 무효 판정 손해배상 위자료 사용자 고의 과실', href: '/guide/dismissal/dismissal-void-dismissal-employer-tort-damages-fault-track' },
     ],
   },
 ];

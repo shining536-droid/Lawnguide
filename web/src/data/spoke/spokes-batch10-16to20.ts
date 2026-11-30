@@ -272,7 +272,9 @@ export const spokesBatch10Pages16to20: SpokePage[] = [
       { label: '퇴직금 진단하기', href: '/diagnosis/retirement' },
       { label: '퇴직금 계산 방법 가이드', href: '/guide/retirement/retirement-pay-calculation' },
       { label: '퇴직금 체불 신고 절차', href: '/guide/retirement/retirement-pay-complaint' },
-      { label: '퇴직금 계산 공식 가이드', href: '/guide/retirement/retirement-pay-formula-guide' }
+      { label: '퇴직금 계산 공식 가이드', href: '/guide/retirement/retirement-pay-formula-guide' },
+      { label: '파견근로자인데 퇴직금을 누구에게 청구하나요?', href: '/guide/retirement/retirement-temp-agency-worker-claim' },
+      { label: '퇴직 시기에 따라 퇴직금이 달라지나요?', href: '/guide/retirement/retirement-resignation-timing-impact' },
     ]
   },
   {

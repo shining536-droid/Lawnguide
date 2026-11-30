@@ -166,6 +166,8 @@ export const spokesBatch96Labor: SpokePage[] = [
       { label: '구두 통보 서면통지 누락 해고 효력 판단', href: '/guide/dismissal/dismissal-verbal-notice-written-procedure-omission-track' },
       { label: '징계절차 위반 해고', href: '/guide/dismissal/dismissal-disciplinary-procedure-track' },
       { label: '과중 징계해고 무효 구제', href: '/guide/dismissal/dismissal-disciplinary-excessive' },
+      { label: '징계해고 양정 과중 부당해고 판단', href: '/guide/dismissal/dismissal-disciplinary-excessive-penalty-proportion-track' },
+      { label: '온라인 후기 회사 비판 징계해고 정당성 판단', href: '/guide/dismissal/dismissal-online-review-employer-criticism-disciplinary-track' },
     ],
   },
 
@@ -414,6 +416,7 @@ export const spokesBatch96Labor: SpokePage[] = [
       { label: '임금체불 형사고소 절차', href: '/guide/wage/unpaid-wage-criminal-complaint-procedure' },
       { label: '성과급제·도급 최저임금 위반', href: '/guide/wage/wage-piece-rate-minimum-violation' },
       { label: '임금체불 소멸시효 신의칙', href: '/guide/wage/unpaid-wage-employer-statute-bad-faith' },
+      { label: '임금 지급 부관 정지조건 불확정기한 미지급 청구 판단', href: '/guide/wage/wage-conditional-payment-uncertain-time-limit-claim-track' },
     ],
   },
 

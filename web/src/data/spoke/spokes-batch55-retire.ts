@@ -170,6 +170,7 @@ export const spokesBatch55Retire: SpokePage[] = [
       { label: '명예퇴직 후 퇴직급여 미청구 소멸시효', href: '/guide/retirement/retirement-honorary-retire-unclaimed-benefit-statute-track' },
       { label: '퇴직금 미지급 신고 절차 4단계 타임라인', href: '/guide/retirement/unpaid-retirement-report-procedure' },
       { label: '계속근로기간 단절 퇴직금', href: '/guide/retirement/retirement-continuous-service-interruption-track' },
+      { label: 'DC형에서 DB형으로 바꿀 때 퇴직금은 어떻게 되나요?', href: '/guide/retirement/retirement-dc-to-db-conversion-settlement' },
     ],
   },
 ];

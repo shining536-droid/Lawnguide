@@ -452,6 +452,8 @@ export const spokesBatch20_1to7: SpokePage[] = [
       { label: '등기부등본 확인 체크리스트', href: '/guide/real-estate-sale/registry-check-before-contract' },
       { label: '매매계약 해제와 계약금 반환', href: '/guide/real-estate-sale/contract-cancel-deposit-return' },
       { label: '매매계약서 필수 조항', href: '/guide/real-estate-sale/sale-contract-essential-clauses' },
+      { label: '매도인의 근저당이나 가압류는 언제 말소되나요?', href: '/guide/real-estate-sale/seller-lien-mortgage-clearing' },
+      { label: '신축 아파트에 하자가 있으면 어떻게 청구하나요?', href: '/guide/real-estate-sale/new-apartment-defect-claim' },
     ],
   },
 

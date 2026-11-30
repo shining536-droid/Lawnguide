@@ -84,6 +84,7 @@ export const smallClaimsPages: SpokePage[] = [
       { label: '소액소송 진단', href: '/diagnosis/small-claims' },
       { label: '민사소송 가이드', href: '/guide/small-claims' },
       { label: '강제집행 절차', href: '/guide/small-claims' },
+      { label: '소장에 청구 원인을 빠뜨리면 어떻게 되나요?', href: '/guide/small-claims/missing-cause-of-action-leads-to-dismissal' },
     ],
   },
 ];

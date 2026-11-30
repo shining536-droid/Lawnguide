@@ -396,6 +396,7 @@ export const spokesBatch40Labor1: SpokePage[] = [
       { label: '임금 종합 가이드', href: '/guide/wage' },
       { label: '실업급여 신청 전체 절차', href: '/guide/unemployment/application-to-payment-full-procedure' },
       { label: '실업급여 종합 가이드', href: '/guide/unemployment' },
+      { label: '번아웃이나 우울증으로 퇴사해도 실업급여 받을 수 있나요?', href: '/guide/unemployment/unemployment-burnout-mental-health-quit' },
     ],
   },
 

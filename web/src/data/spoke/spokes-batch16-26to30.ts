@@ -447,6 +447,8 @@ export const spokesBatch16Pages26to30: SpokePage[] = [
       { label: '임금체불 신고 절차 타임라인', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
       { label: '야근수당 미지급 청구 방법', href: '/guide/wage/wage-overtime-unpaid-claim' },
       { label: '최저임금 위반 신고 방법', href: '/guide/wage/minimum-wage-violation-complaint' },
+      { label: '임금체불 신고 후 회사가 보복하면 어떻게 대응하나요?', href: '/guide/wage/wage-complaint-retaliation-protection' },
+      { label: '포괄임금제 폐지되면 월급이 줄어드나요? 근로자에게 불리한가요?', href: '/guide/wage/wage-pogual-abolition-salary-impact' },
     ],
   },
 ];

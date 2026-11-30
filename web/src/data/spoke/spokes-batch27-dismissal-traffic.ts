@@ -84,7 +84,10 @@ export const spokesBatch27DismissalTraffic: SpokePage[] = [
       { question: '정리해고 위로금을 받으면 구제신청을 못하나요?', answer: '<p>위로금 수령이 해고에 대한 동의로 볼 수 있으므로 신중해야 합니다. 다만 "해고에 대한 이의를 포기하지 않는다"는 유보를 하면 구제신청이 가능합니다.</p>' },
     ],
     cta: { text: '정리해고 부당성 여부 AI로 분석하기', link: '/chat?domain=dismissal' },
-    internalLinks: [{ label: '홈', href: '/' }, { label: '해고 가이드', href: '/guide/dismissal' }, { label: '부당해고 구제신청서 작성 방법 양식', href: '/guide/dismissal/unfair-dismissal-relief-application-form' }, { label: '해고사유서 요청', href: '/guide/dismissal/dismissal-reason-request-template' }, { label: '해고예고수당', href: '/guide/dismissal/dismissal-notice-pay' }],
+    internalLinks: [
+      { label: '홈', href: '/' }, { label: '해고 가이드', href: '/guide/dismissal' }, { label: '부당해고 구제신청서 작성 방법 양식', href: '/guide/dismissal/unfair-dismissal-relief-application-form' }, { label: '해고사유서 요청', href: '/guide/dismissal/dismissal-reason-request-template' }, { label: '해고예고수당', href: '/guide/dismissal/dismissal-notice-pay' },
+      { label: '부당해고 무효 판정 손해배상 위자료 사용자 고의 과실', href: '/guide/dismissal/dismissal-void-dismissal-employer-tort-damages-fault-track' },
+    ],
   },
 
   // ── 3. 구두 해고 대처 ──

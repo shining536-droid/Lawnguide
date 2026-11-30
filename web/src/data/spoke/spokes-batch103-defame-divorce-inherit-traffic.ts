@@ -852,6 +852,7 @@ export const spokesBatch103DefameDivorceInheritTraffic: SpokePage[] = [
       { label: '보행자 횡단보도 과실', href: '/guide/traffic-accident/traffic-accident-pedestrian-crosswalk-fault-track' },
       { label: '횡단보도 보행자 사고', href: '/guide/traffic-accident/traffic-accident-crosswalk-pedestrian-track' },
       { label: '횡단보도 신호 보행자', href: '/guide/traffic-accident/traffic-accident-crosswalk-signal-pedestrian-track' },
+      { label: '횡단보도 별도 신호등 없는 교차로 우회전 신호위반 사고', href: '/guide/traffic-accident/traffic-accident-crosswalk-no-separate-signal-rightturn-violation-track' },
     ],
   },
 ];

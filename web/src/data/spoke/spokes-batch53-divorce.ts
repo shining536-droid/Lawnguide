@@ -256,6 +256,7 @@ export const spokesBatch53Divorce: SpokePage[] = [
       { label: '국제 양육 관할', href: '/guide/divorce/divorce-foreign-spouse-custody-jurisdiction' },
       { label: '해외 자산 분할', href: '/guide/divorce/divorce-overseas-asset-division' },
       { label: '이혼 준비 종합 가이드', href: '/guide/divorce/divorce-preparation-guide' },
+      { label: '이혼 후 상대방 동의 없이 자녀 여권 발급 가능한가요?', href: '/guide/divorce/divorce-child-passport-single-parent' },
     ],
   },
 

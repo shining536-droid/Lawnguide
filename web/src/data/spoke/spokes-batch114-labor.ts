@@ -178,6 +178,8 @@ export const spokesBatch114Labor: SpokePage[] = [
       { label: '잦은 결근·지각 징계', href: '/guide/dismissal/dismissal-frequent-absence-tardiness-disciplinary-track' },
       { label: '결근 과중 징계', href: '/guide/dismissal/dismissal-absence-rule-excessive-punishment' },
       { label: '결근·지각 비위', href: '/guide/dismissal/dismissal-absence-tardiness-misconduct-track' },
+      { label: '경력 허위기재 징계해고 정당성 판단', href: '/guide/dismissal/dismissal-career-history-false-statement-disciplinary-termination-track' },
+      { label: '무단 겸직 부업 징계해고 정당성 판단', href: '/guide/dismissal/dismissal-unauthorized-side-job-concurrent-work-termination-track' },
     ],
   },
 
@@ -261,6 +263,7 @@ export const spokesBatch114Labor: SpokePage[] = [
       { label: 'SNS 사생활 게시물 해고', href: '/guide/dismissal/dismissal-social-media-private-post-fired' },
       { label: 'SNS 회사 명예', href: '/guide/dismissal/dismissal-social-media-post-company-reputation-track' },
       { label: 'SNS 게시물 트랙', href: '/guide/dismissal/dismissal-social-media-post-track' },
+      { label: '무단 겸직 부업 징계해고 정당성 판단', href: '/guide/dismissal/dismissal-unauthorized-side-job-concurrent-work-termination-track' },
     ],
   },
 
@@ -344,6 +347,7 @@ export const spokesBatch114Labor: SpokePage[] = [
       { label: '휴일근로 가산수당', href: '/guide/wage/wage-holiday-work-premium-unpaid-claim-track' },
       { label: '휴일근로수당 미지급', href: '/guide/wage/wage-holiday-work-unpaid-claim' },
       { label: '야간·휴일·연장수당', href: '/guide/wage/wage-night-holiday-overtime-allowance-unpaid-claim-track' },
+      { label: '단체협약 해고예고수당 60일분 회사 해산 지연이자 체불', href: '/guide/wage/wage-collective-agreement-dismissal-notice-allowance-delay-interest-track' },
     ],
   },
 
@@ -510,6 +514,8 @@ export const spokesBatch114Labor: SpokePage[] = [
       { label: '가족돌봄 통근곤란 퇴사', href: '/guide/unemployment/unemployment-family-care-commute-difficulty-resignation-track' },
       { label: '가족돌봄 퇴사 트랙', href: '/guide/unemployment/unemployment-family-care-resignation-track' },
       { label: '질병 치료 퇴사', href: '/guide/unemployment/unemployment-illness-treatment-resignation-just-cause-track' },
+      { label: '저는 배우자가 다른 지역으로 발령받아 함께 살기 위해 이주해야 해서 부득이하게 자진퇴사한 근로자예요. 스스로', href: '/guide/unemployment/unemployment-spouse-relocation-cohabitation-just-cause-track' },
+      { label: '저는 기간을 정한 근로계약이 만료되어 더 이상 근무하지 못하고 이직한 근로자예요. 계약이 끝나 그만둔 건데 ', href: '/guide/unemployment/unemployment-contract-expiry-termination-just-cause-track' },
     ],
   },
 
@@ -593,6 +599,8 @@ export const spokesBatch114Labor: SpokePage[] = [
       { label: '질병 치료 퇴사', href: '/guide/unemployment/unemployment-illness-treatment-resignation-just-cause-track' },
       { label: '원거리 전근 퇴사', href: '/guide/unemployment/unemployment-long-distance-transfer-resignation-just-cause-track' },
       { label: '임신·육아 퇴사', href: '/guide/unemployment/unemployment-pregnancy-childcare-resignation-just-cause-track' },
+      { label: '고용장려금 부정수급 환수 증명책임', href: '/guide/unemployment/unemployment-spouse-relocation-cohabit-track' },
+      { label: '구직급여 수급 중 대표이사 취임 취업 신고 절차', href: '/guide/unemployment/unemployment-benefit-recipient-ceo-appointment-employment-report-track' },
     ],
   },
 
@@ -759,6 +767,7 @@ export const spokesBatch114Labor: SpokePage[] = [
       { label: '중간정산 유효 재산정', href: '/guide/retirement/retirement-pay-interim-settlement-validity-recalculation-track' },
       { label: '중간정산 무효 재계산', href: '/guide/retirement/retirement-pay-intermediate-settlement-invalid-recalc-track' },
       { label: '중간정산 유효 재계산', href: '/guide/retirement/retirement-pay-intermediate-settlement-validity-recalc-track' },
+      { label: '퇴직금 지급기일 연장합의 후 미지급 형사책임 판단', href: '/guide/retirement/retirement-pay-deadline-extension-agreement-unpaid-criminal-track' },
     ],
   },
 

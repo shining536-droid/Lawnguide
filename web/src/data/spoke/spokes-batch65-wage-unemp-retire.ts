@@ -339,6 +339,7 @@ export const spokesBatch65WageUnempRetire: SpokePage[] = [
       { label: '평균임금 산정 기준 퇴직금 판단', href: '/guide/retirement/retirement-pay-average-wage-base-calculation-track' },
       { label: '퇴직금 중간정산', href: '/guide/retirement/retirement-interim-settlement-track' },
       { label: '퇴직금 시효', href: '/guide/retirement/retirement-statute-of-limitations' },
+      { label: 'DC형에서 DB형으로 바꿀 때 퇴직금은 어떻게 되나요?', href: '/guide/retirement/retirement-dc-to-db-conversion-settlement' },
     ],
   },
 

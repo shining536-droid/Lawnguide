@@ -166,6 +166,7 @@ export const spokesBatch95Labor: SpokePage[] = [
       { label: '영업양도 고용승계 거부', href: '/guide/dismissal/dismissal-business-transfer-employment-succession-refused' },
       { label: '권고사직 합의서 불리한 조항', href: '/guide/dismissal/resignation-agreement-5-unfavorable-clauses' },
       { label: '서면 해고통지 사유 부실기재', href: '/guide/dismissal/dismissal-written-notice-vague-reason-track' },
+      { label: '법률 제정 특수법인 설립 근로관계 승계 해고 판단', href: '/guide/dismissal/dismissal-statutory-special-corporation-succession-track' },
     ],
   },
 

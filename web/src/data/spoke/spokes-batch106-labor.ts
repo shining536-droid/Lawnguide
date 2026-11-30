@@ -178,6 +178,7 @@ export const spokesBatch106Labor: SpokePage[] = [
       { label: '잦은 지각 출근율', href: '/guide/dismissal/dismissal-frequent-tardiness-attendance-track' },
       { label: '지각·결근 누적', href: '/guide/dismissal/dismissal-tardiness-absence-accumulation-track' },
       { label: '결근 과중 징계', href: '/guide/dismissal/dismissal-absence-rule-excessive-punishment' },
+      { label: '징계시효 도과 후 수사 언론보도 징계해고 정당성 판단', href: '/guide/dismissal/dismissal-disciplinary-time-limit-expired-investigation-media-track' },
     ],
   },
 
@@ -261,6 +262,7 @@ export const spokesBatch106Labor: SpokePage[] = [
       { label: '과중 징계 방어', href: '/guide/dismissal/dismissal-disciplinary-excessive' },
       { label: '징계양정 과중', href: '/guide/dismissal/dismissal-disciplinary-excessive-penalty-track' },
       { label: '징계 절차 흠결', href: '/guide/dismissal/dismissal-disciplinary-procedure-defect-track' },
+      { label: '경력 허위기재 징계해고 정당성 판단', href: '/guide/dismissal/dismissal-career-history-false-statement-disciplinary-termination-track' },
     ],
   },
 

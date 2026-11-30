@@ -709,6 +709,8 @@ export const spokesBatch30RetirementWage: SpokePage[] = [
       { label: '임금체불 어디서부터', href: '/guide/wage/unpaid-wage-where-to-start' },
       { label: '임금체불 지연이자', href: '/guide/wage/unpaid-wage-settlement-delayed-interest' },
       { label: '대지급금 신청', href: '/guide/wage/wage-bankrupt-employer-how-to-claim' },
+      { label: '재택근무인데 포괄임금에 초과근로수당이 포함된다고 합니다. 적법한가요?', href: '/guide/wage/wage-pogual-remote-work-overtime' },
+      { label: '퇴직 후 14일이 지났는데 최종 급여를 안 주면 어떻게 하나요?', href: '/guide/wage/wage-final-pay-delay-penalty' },
     ],
   },
 

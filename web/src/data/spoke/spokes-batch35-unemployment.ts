@@ -175,6 +175,7 @@ export const spokesBatch35Unemployment: SpokePage[] = [
       { label: '실업급여 신청 전 체크리스트', href: '/guide/unemployment/pre-application-checklist' },
       { label: '실업급여 부정수급 적발 사례', href: '/guide/unemployment/benefit-fraud-top-5-cases' },
       { label: '실업급여 수급 기간과 일일 지급액 기준', href: '/guide/unemployment/benefit-duration-and-daily-amount' },
+      { label: '실업급여 대기기간 7일은 무엇인가요?', href: '/guide/unemployment/unemployment-waiting-7days' },
     ],
   },
 

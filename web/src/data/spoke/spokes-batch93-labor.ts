@@ -494,6 +494,7 @@ export const spokesBatch93Labor: SpokePage[] = [
       { label: '자영업 폐업 후 실업급여', href: '/guide/unemployment/unemployment-self-employed-closure-eligibility' },
       { label: '실업급여 신청에서 수급까지 전체 절차', href: '/guide/unemployment/application-to-payment-full-procedure' },
       { label: '부정수급 반환 추가징수', href: '/guide/unemployment/unemployment-fraud-additional-collection-discretion-track' },
+      { label: '구직급여 수급 중 대표이사 취임 취업 신고 절차', href: '/guide/unemployment/unemployment-benefit-recipient-ceo-appointment-employment-report-track' },
     ],
   },
 

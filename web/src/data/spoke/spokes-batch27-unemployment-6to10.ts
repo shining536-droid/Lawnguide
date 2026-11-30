@@ -314,6 +314,7 @@ export const spokesBatch27Unemployment_6to10: SpokePage[] = [
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '50세 이상 수급기간 연장', href: '/guide/unemployment/unemployment-50plus-extended-period' },
       { label: '실업급여 불승인 이의신청', href: '/guide/unemployment/unemployment-appeal-rejection' },
+      { label: '계절근로나 단기반복 일을 해도 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-seasonal-short-repeat' },
     ],
   },
 ];

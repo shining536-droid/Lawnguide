@@ -178,6 +178,8 @@ export const spokesBatch111Labor: SpokePage[] = [
       { label: '갱신기대권 거절', href: '/guide/dismissal/dismissal-fixed-term-renewal-expectation-refusal-track' },
       { label: '갱신기대 거부', href: '/guide/dismissal/dismissal-fixed-term-renewal-expectation-refused-track' },
       { label: '갱신기대권 인정', href: '/guide/dismissal/dismissal-fixed-term-renewal-expectation-right-track' },
+      { label: '프로젝트 종료 계약직 갱신 거절 정당성 판단', href: '/guide/dismissal/dismissal-project-completion-fixed-term-nonrenewal-track' },
+      { label: '부당 갱신거절 근로 미제공 기간 2년 사용제한기간 산입 무기전환 판단', href: '/guide/dismissal/dismissal-wrongful-nonrenewal-nonworked-period-2year-inclusion-track' },
     ],
   },
 
@@ -344,6 +346,8 @@ export const spokesBatch111Labor: SpokePage[] = [
       { label: '미사용 연차수당', href: '/guide/wage/wage-unused-annual-leave-allowance-unpaid-claim-track' },
       { label: '연차수당 청구', href: '/guide/wage/wage-annual-leave-allowance-unpaid-claim-track' },
       { label: '연차수당 미사용', href: '/guide/wage/wage-annual-leave-allowance-unused-unpaid-track' },
+      { label: '휴일에 일한 수당은 어떻게 계산하나요?', href: '/guide/wage/wage-holiday-work-calculation-method' },
+      { label: '정기상여 통상임금 포함 가산수당 재산정 청구 판단', href: '/guide/wage/wage-regular-bonus-ordinary-wage-inclusion-recalc-claim-track' },
     ],
   },
 

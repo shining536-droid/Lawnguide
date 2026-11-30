@@ -511,6 +511,7 @@ export const spokesBatch24_8to14: SpokePage[] = [
       { label: '임금체불 신고 절차와 타임라인', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
       { label: '체불 임금 진정서 작성법', href: '/guide/wage/unpaid-wage-complaint-docs' },
       { label: '임금체불 어디서부터 시작할까', href: '/guide/wage/unpaid-wage-where-to-start' },
+      { label: '임금체불 진정 후 사업주 부당제소 응소 변호사비용', href: '/guide/wage/wage-employer-groundless-lawsuit-against-worker-defense-cost-track' },
     ],
   },
 
@@ -595,6 +596,8 @@ export const spokesBatch24_8to14: SpokePage[] = [
       { label: '해고예고수당 계산과 청구', href: '/guide/dismissal/dismissal-notice-pay' },
       { label: '해고 사유 요구 템플릿', href: '/guide/dismissal/dismissal-reason-request-template' },
       { label: '임금체불 진정서 양식과 작성 팁', href: '/guide/wage/unpaid-wage-petition-writing' },
+      { label: '계약직 근로계약서 자동연장 조항 해석 기간만료 판단', href: '/guide/dismissal/dismissal-fixed-term-auto-renewal-clause-interpretation-track' },
+      { label: '저는 같은 회사와 기간제 근로계약을 여러 번 반복해 체결하며 일해 왔는데, 계약 사이에 며칠에서 몇 주 정도', href: '/guide/dismissal/dismissal-fixed-term-gap-period-continuous-service-conversion-track' },
     ],
   },
 ];

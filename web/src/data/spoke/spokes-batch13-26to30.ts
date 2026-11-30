@@ -71,7 +71,9 @@ export const spokesBatch13Pages26to30: SpokePage[] = [
       { label: '퇴직금 가이드', href: '/guide/retirement' },
       { label: '퇴직금 미지급 시 신고 절차', href: '/guide/retirement/unpaid-retirement-report-procedure' },
       { label: '퇴직금 14일 지급 기한 규정', href: '/guide/retirement/retirement-pay-14day-rule-detail' },
-      { label: '퇴직금 체불 진정서 작성법', href: '/guide/retirement/retirement-pay-complaint-writing' }
+      { label: '퇴직금 체불 진정서 작성법', href: '/guide/retirement/retirement-pay-complaint-writing' },
+      { label: '퇴직 시기에 따라 퇴직금이 달라지나요?', href: '/guide/retirement/retirement-resignation-timing-impact' },
+      { label: '회사 대출 있는 직원 퇴직금에서 바로 빼도 되나요?', href: '/guide/retirement/retirement-severance-offset-company-loan' },
     ]
   },
   {
@@ -147,7 +149,8 @@ export const spokesBatch13Pages26to30: SpokePage[] = [
       { label: '퇴직금 가이드', href: '/guide/retirement' },
       { label: '퇴직금 계산 방법과 공식', href: '/guide/retirement/retirement-pay-formula-guide' },
       { label: '퇴직금 14일 규정 상세', href: '/guide/retirement/retirement-pay-14day-rule-detail' },
-      { label: '퇴직금 체불 진정서 작성법', href: '/guide/retirement/retirement-pay-complaint-writing' }
+      { label: '퇴직금 체불 진정서 작성법', href: '/guide/retirement/retirement-pay-complaint-writing' },
+      { label: '입사 시점별 사규 적용과 기득이익 보호 범위로 갈리는 퇴직급여 산정 기준', href: '/guide/retirement/retirement-work-rules-change-later-hire-payment-standard-track' },
     ]
   },
   {

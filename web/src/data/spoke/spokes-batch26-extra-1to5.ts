@@ -305,6 +305,8 @@ export const spokesBatch26Extra_1to5: SpokePage[] = [
       { label: '2026 포괄임금 지침 체크리스트', href: '/guide/wage/wage-pogual-2026-guideline-checklist' },
       { label: '포괄임금제 무효 초과근무수당 청구', href: '/guide/wage/wage-pogualkeum-overtime-void-claim' },
       { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
+      { label: '퇴직했는데 포괄임금 차액을 지금이라도 받을 수 있나요?', href: '/guide/wage/wage-pogual-retired-backpay' },
+      { label: '간호사인데 3교대 야간근무를 해도 야간수당이 없습니다', href: '/guide/wage/wage-pogual-hospital-nurse' },
     ],
   },
 

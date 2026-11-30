@@ -594,6 +594,7 @@ export const spokesBatch105Labor: SpokePage[] = [
       { label: '기초일액 산정 곤란', href: '/guide/unemployment/unemployment-base-daily-wage-calc-difficulty-track' },
       { label: '구직급여 금액 안내', href: '/guide/unemployment/unemployment-comprehensive-benefit-amount-guide' },
       { label: '계약만료 급여 산정', href: '/guide/unemployment/unemployment-fixed-term-expiry-apply-benefit-amount-track' },
+      { label: '저는 택시운전 근로자인데, 구직급여 기초가 되는 평균임금을 산정할 때 회사가 사납금을 공제한 나머지 초과운송', href: '/guide/unemployment/unemployment-taxi-driver-payment-deduction-benefit-base-track' },
     ],
   },
 
@@ -677,6 +678,7 @@ export const spokesBatch105Labor: SpokePage[] = [
       { label: '평균임금 상여 분쟁', href: '/guide/retirement/retirement-average-wage-bonus-dispute' },
       { label: '평균임금 상여 재산정', href: '/guide/retirement/retirement-average-wage-bonus-inclusion-recalculation-track' },
       { label: '평균임금 산입 분쟁', href: '/guide/retirement/retirement-average-wage-dispute' },
+      { label: '폐업 사업장 퇴직 후 직업병 진단 평균임금 산정 특례', href: '/guide/retirement/retirement-occupational-disease-closure-average-wage-special-rule-track' },
     ],
   },
 

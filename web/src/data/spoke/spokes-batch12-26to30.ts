@@ -218,7 +218,8 @@ export const spokesBatch12Pages26to30: SpokePage[] = [
       { label: '학교폭력 진단하기', href: '/diagnosis/school-violence' },
       { label: '학교폭력 가이드', href: '/guide/school-violence' },
       { label: '학교폭력 가해자 지목 부모 초기 대응', href: '/guide/school-violence/accused-as-perpetrator-parent-response' },
-      { label: '학교폭력 가해학생 생기부 기록 삭제', href: '/guide/school-violence/perpetrator-school-record-deletion' }
+      { label: '학교폭력 가해학생 생기부 기록 삭제', href: '/guide/school-violence/perpetrator-school-record-deletion' },
+      { label: '학교폭력 가해학생으로 지목되어 심의위원회에 출석해야 하는데 어떻게 대비하나요?', href: '/guide/school-violence/school-violence-accused-committee' },
     ]
   },
 ];

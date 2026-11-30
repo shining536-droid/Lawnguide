@@ -341,6 +341,7 @@ export const spokesBatch48Traffic: SpokePage[] = [
       { label: '뺑소니 사실과 다른 신고 방어', href: '/guide/traffic-accident/traffic-accident-hit-and-run-falsely-accused' },
       { label: '음주운전 혈액검사 시점 다툼', href: '/guide/traffic-accident/traffic-accident-dui-blood-test-timing' },
       { label: '자전거 보행자 충돌 합의', href: '/guide/traffic-accident/traffic-accident-bicycle-pedestrian-settlement' },
+      { label: '좌회전 유턴 허용 백색점선 구간 중앙선 침범 예외 판단', href: '/guide/traffic-accident/traffic-accident-left-turn-uturn-white-dotted-centerline-violation-exception-track' },
     ],
   },
 

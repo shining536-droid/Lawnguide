@@ -265,6 +265,7 @@ export const divorcePages: SpokePage[] = [
         href: '/guide/divorce/consensual-vs-trial-divorce',
       },
       { label: '이혼 준비 종합 가이드', href: '/guide/divorce/divorce-preparation-guide' },
+      { label: '배우자가 허위로 가정폭력 신고를 했는데 어떻게 대응하나요?', href: '/guide/divorce/false-domestic-violence-report-defense' },
     ],
   },
   {
@@ -722,6 +723,7 @@ export const divorcePages: SpokePage[] = [
         label: '재산분할 비율은 어떻게 정해지나요',
         href: '/guide/divorce/property-division-ratio',
       },
+      { label: '배우자가 허위로 가정폭력 신고를 했는데 어떻게 대응하나요?', href: '/guide/divorce/false-domestic-violence-report-defense' },
     ],
   },
   {

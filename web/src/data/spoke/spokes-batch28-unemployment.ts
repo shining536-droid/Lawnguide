@@ -124,6 +124,7 @@ export const spokesBatch28Unemployment: SpokePage[] = [
       { label: '고용센터 첫 방문 체크리스트', href: '/guide/unemployment/first-application-employment-center-checklist' },
       { label: '부정수급 유형 5가지', href: '/guide/unemployment/benefit-fraud-top-5-cases' },
       { label: '구직활동 인정 절차', href: '/guide/unemployment/job-search-activity-recognition-procedure' },
+      { label: '파견근로 계약이 끝났는데 실업급여 받을 수 있나요?', href: '/guide/unemployment/unemployment-dispatch-contract-end' },
     ],
   },
 
@@ -736,6 +737,8 @@ export const spokesBatch28Unemployment: SpokePage[] = [
       { label: '이직확인서 분쟁 해결', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' },
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '고용센터 첫 방문 체크리스트', href: '/guide/unemployment/first-application-employment-center-checklist' },
+      { label: '직장 내 성희롱 피해로 퇴사했는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-sexual-harassment-quit-benefit' },
+      { label: '재택근무가 폐지되어 출퇴근이 어려워지면 실업급여 받을 수 있나요?', href: '/guide/unemployment/unemployment-remote-cancelled-commute' },
     ],
   },
 ];

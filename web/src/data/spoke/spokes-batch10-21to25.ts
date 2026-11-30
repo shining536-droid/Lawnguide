@@ -108,6 +108,8 @@ export const spokesBatch10Pages21to25: SpokePage[] = [
       { label: '교통사고 합의 전 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
       { label: '교통사고 과실비율 다툼 방법', href: '/guide/traffic-accident/traffic-accident-fault-dispute-evidence' },
       { label: '교통사고 부상 보상 기준', href: '/guide/traffic-accident/traffic-accident-injury-compensation' },
+      { label: '공사 구간에서 교통사고가 나면 누구 책임인가요?', href: '/guide/traffic-accident/traffic-construction-zone-accident-liability' },
+      { label: '무보험 차량 사고 다른 자동차 운전담보 특별약관 교특법 특례', href: '/guide/traffic-accident/traffic-accident-uninsured-driver-other-car-special-clause-track' },
     ],
   },
 

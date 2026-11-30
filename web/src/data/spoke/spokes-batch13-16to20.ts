@@ -72,7 +72,9 @@ export const spokesBatch13Pages16to20: SpokePage[] = [
       { label: '임금체불 어디부터 시작해야 하나', href: '/guide/wage/unpaid-wage-where-to-start' },
       { label: '퇴직 후 밀린 임금 청구 방법', href: '/guide/wage/unpaid-salary-after-resignation' },
       { label: '임금체불 증거 수집 체크리스트', href: '/guide/wage/unpaid-wage-evidence-checklist' },
-      { label: '임금체불 가이드', href: '/guide/wage' }
+      { label: '임금체불 가이드', href: '/guide/wage' },
+      { label: '재택근무인데 포괄임금에 초과근로수당이 포함된다고 합니다. 적법한가요?', href: '/guide/wage/wage-pogual-remote-work-overtime' },
+      { label: '퇴직 후 14일이 지났는데 최종 급여를 안 주면 어떻게 하나요?', href: '/guide/wage/wage-final-pay-delay-penalty' },
     ]
   },
 
@@ -147,7 +149,9 @@ export const spokesBatch13Pages16to20: SpokePage[] = [
       { label: '��금체불 신고 절차와 처리 기간', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
       { label: '퇴직 후 밀린 임금 청구 방법', href: '/guide/wage/unpaid-salary-after-resignation' },
       { label: '임금체불 필요 서류 목록', href: '/guide/wage/unpaid-wage-complaint-docs' },
-      { label: '임금체불 가이드', href: '/guide/wage' }
+      { label: '임금체불 가이드', href: '/guide/wage' },
+      { label: '임금체불 신고 후 회사가 보복하면 어떻게 대응하나요?', href: '/guide/wage/wage-complaint-retaliation-protection' },
+      { label: '포괄임금제 폐지되면 월급이 줄어드나요? 근로자에게 불리한가요?', href: '/guide/wage/wage-pogual-abolition-salary-impact' },
     ]
   },
 
@@ -223,6 +227,8 @@ export const spokesBatch13Pages16to20: SpokePage[] = [
       { label: '실업급여 신청 필요 서류 6가지', href: '/guide/unemployment/application-required-documents-checklist' },
       { label: '실업급여 가이드', href: '/guide/unemployment' },
       { label: '수급자격·신청 한눈에 보기', href: '/guide/unemployment/unemployment-benefit-guide' },
+      { label: '65세가 넘었는데도 실업급여를 받을 수 있는 경우가 있나요?', href: '/guide/unemployment/unemployment-over65-exclusion-exception' },
+      { label: '인턴이나 수습 종료 후 정규직 전환이 안 됐는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-internship-training-end' },
     ]
   },
 
@@ -298,6 +304,7 @@ export const spokesBatch13Pages16to20: SpokePage[] = [
       { label: '실업급여 신청 필요 서류 6가지', href: '/guide/unemployment/application-required-documents-checklist' },
       { label: '실업급여 가이드', href: '/guide/unemployment' },
       { label: '실업급여 종합 가이드', href: '/guide/unemployment/unemployment-benefit-guide' },
+      { label: '임금이 밀려서 퇴사했는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-unpaid-salary-quit' },
     ]
   }
 ];

@@ -375,6 +375,7 @@ export const spokesBatch22_8to14: SpokePage[] = [
       { label: '악취·반려동물·주차 분쟁 해결법', href: '/guide/neighbor-dispute/neighbor-dispute-smell-pet-parking' },
       { label: '층간소음 피해 어디부터 시작하나', href: '/guide/neighbor-dispute/floor-noise-victim-where-to-start' },
       { label: '층간소음 데시벨 기준', href: '/guide/neighbor-dispute/floor-noise-decibel-standard' },
+      { label: '이웃이 내 주차 공간을 계속 침범하는데 어떻게 하나요?', href: '/guide/neighbor-dispute/illegal-parking-dispute-response' },
     ],
   },
 

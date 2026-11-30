@@ -165,6 +165,7 @@ export const spokesTrafficHub: SpokePage[] = [
       { label: '합의금 항목별 적정 금액 산정법', href: '/guide/traffic-accident/settlement-amount-calculation' },
       { label: '과실비율 이의절차와 증거 확보', href: '/guide/traffic-accident/traffic-accident-fault-ratio-dispute' },
       { label: '합의 후 후유증 추가 청구 가능성', href: '/guide/traffic-accident/traffic-accident-post-settlement-additional-claim' },
+      { label: '고령 운전자 사고에서 과실비율이나 처벌이 더 엄격한가요?', href: '/guide/traffic-accident/traffic-accident-elderly-driver-fault' },
     ],
   },
 

@@ -95,6 +95,8 @@ export const spokesBatch102Labor: SpokePage[] = [
       { label: '징계 절차 흠결', href: '/guide/dismissal/dismissal-disciplinary-procedure-track' },
       { label: '소명기회 미부여 무효', href: '/guide/dismissal/dismissal-disciplinary-no-statement-opportunity-procedural-void-track' },
       { label: '징계 양정 과도', href: '/guide/dismissal/dismissal-disciplinary-excessive-track' },
+      { label: '부당 갱신거절 근로 미제공 기간 2년 사용제한기간 산입 무기전환 판단', href: '/guide/dismissal/dismissal-wrongful-nonrenewal-nonworked-period-2year-inclusion-track' },
+      { label: '정년 단축 취업규칙 변경 당연퇴직 부당해고', href: '/guide/dismissal/dismissal-retirement-age-shortened-work-rule-auto-termination-track' },
     ],
   },
 

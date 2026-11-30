@@ -178,6 +178,7 @@ export const spokesBatch83Labor: SpokePage[] = [
       { label: '징계 절차 위반 해고 정당성 판단', href: '/guide/dismissal/dismissal-disciplinary-procedure-defect-track' },
       { label: '서면 해고통지 사유 부실기재', href: '/guide/dismissal/dismissal-written-notice-vague-reason-track' },
       { label: '퇴직금 계산', href: '/guide/retirement/retirement-pay-calculation' },
+      { label: '징계시효 도과 후 수사 언론보도 징계해고 정당성 판단', href: '/guide/dismissal/dismissal-disciplinary-time-limit-expired-investigation-media-track' },
     ],
   },
 

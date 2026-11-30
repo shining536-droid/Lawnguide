@@ -178,6 +178,7 @@ export const spokesBatch100Labor: SpokePage[] = [
       { label: '구두 해고 통보', href: '/guide/dismissal/dismissal-verbal-notice-track' },
       { label: '징계 양정 과도', href: '/guide/dismissal/dismissal-disciplinary-excessive-track' },
       { label: '병가·결근 해고', href: '/guide/dismissal/dismissal-sick-leave-absence-track' },
+      { label: '저성과 업무능력 부족 통상해고 정당성 판단', href: '/guide/dismissal/dismissal-low-performance-incompetence-ordinary-termination-track' },
     ],
   },
 

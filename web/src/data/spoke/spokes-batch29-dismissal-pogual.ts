@@ -304,6 +304,8 @@ export const spokesBatch29DismissalPogual: SpokePage[] = [
       { label: '부당해고 구제', href: '/guide/dismissal/dismissal-restructuring-unfair-criteria' },
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '해고예고수당', href: '/guide/dismissal/dismissal-notice-pay' },
+      { label: '직무 바꾸라고 해서 못하겠다 했더니 해고됐는데요?', href: '/guide/dismissal/dismissal-unilateral-role-change-then-fired' },
+      { label: '용역업체 변경 신규 업체 고용승계 거절 기대권 판단', href: '/guide/dismissal/dismissal-service-contractor-change-employment-succession-expectation-track' },
     ],
   },
 

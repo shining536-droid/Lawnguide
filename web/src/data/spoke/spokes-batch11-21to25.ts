@@ -304,6 +304,8 @@ export const spokesBatch11Pages21to25: SpokePage[] = [
       { label: '해고 보상금 계산', href: '/guide/dismissal/dismissal-notice-pay-calculation' },
       { label: '부당해고 증거 확보', href: '/guide/dismissal' },
       { label: '부당해고 가이드', href: '/guide/dismissal' },
+      { label: '직무 바꾸라고 해서 못하겠다 했더니 해고됐는데요?', href: '/guide/dismissal/dismissal-unilateral-role-change-then-fired' },
+      { label: '프로젝트 종료 계약직 갱신 거절 정당성 판단', href: '/guide/dismissal/dismissal-project-completion-fixed-term-nonrenewal-track' },
     ],
   },
 

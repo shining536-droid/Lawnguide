@@ -636,6 +636,7 @@ export const spokesBatch22_15to21: SpokePage[] = [
       { label: '상가 권리금 분쟁 대응', href: '/guide/sangga/commercial-lease-key-money' },
       { label: '상가 임대차 갱신 거절 대응', href: '/guide/sangga/commercial-lease-renewal-rejection' },
       { label: '상가 임대차 해지 절차', href: '/guide/sangga/commercial-lease-termination-procedure' },
+      { label: '상가를 전대(전차)하려면 어떤 조건이 필요한가요?', href: '/guide/sangga/commercial-sublease-conditions' },
     ],
   },
 ];

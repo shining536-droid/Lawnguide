@@ -508,6 +508,7 @@ export const spokesBatch82Labor: SpokePage[] = [
       { label: '계약직 만료 실업급여 신청 순서 5단계', href: '/guide/unemployment/contract-expiry-benefit-application-order' },
       { label: '실업급여 종합 가이드', href: '/guide/unemployment' },
       { label: '일용직 반복근로 실업급여 수급', href: '/guide/unemployment/unemployment-daily-worker-repeat-eligibility-track' },
+      { label: '조기재취업수당 대표이사 취임', href: '/guide/unemployment/unemployment-workplace-harassment-resign-track' },
     ],
   },
 

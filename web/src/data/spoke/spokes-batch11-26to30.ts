@@ -419,7 +419,8 @@ export const spokesBatch11Pages26to30: SpokePage[] = [
       { label: '부동산 경매 진단하기', href: '/diagnosis/real-estate-auction' },
       { label: '부동산 경매 가이드', href: '/guide/real-estate-auction' },
       { label: '전세보증금 반환 소송 준비', href: '/guide/jeonse/deposit-lawsuit-docs' },
-      { label: '부동산 매매 가이드', href: '/guide/real-estate-sale' }
+      { label: '부동산 매매 가이드', href: '/guide/real-estate-sale' },
+      { label: '경매 낙찰 후 취소하면 보증금을 돌려받을 수 있나요?', href: '/guide/real-estate-auction/auction-cancellation-deposit-recovery' },
     ]
   }
 ];

@@ -512,6 +512,7 @@ export const spokesBatch78DivorceInheritTraffic: SpokePage[] = [
       { label: '보험사 저가 합의 대응', href: '/guide/traffic-accident/insurance-lowball-settlement-response' },
       { label: '무보험 차량 정부 보장', href: '/guide/traffic-accident/traffic-accident-uninsured-victim-government-fund' },
       { label: '합의 전 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
+      { label: '임기 정해진 직업 사망 교통사고 일실수입 산정 판단', href: '/guide/traffic-accident/traffic-accident-fixed-term-job-fatality-lost-income-statistical-track' },
     ],
   },
 ];

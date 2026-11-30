@@ -175,6 +175,7 @@ export const spokesBatch17_11to15: SpokePage[] = [
       { label: '층간소음 피해 대응법', href: '/guide/neighbor-dispute/floor-noise-dispute-response' },
       { label: '옆집 신축 일조권 침해 대응법', href: '/guide/neighbor-dispute/new-building-blocking-sunlight-response' },
       { label: '소액소송 직접 하는 법', href: '/guide/small-claims/small-claims-self-filing-guide' },
+      { label: '이웃이 내 주차 공간을 계속 침범하는데 어떻게 하나요?', href: '/guide/neighbor-dispute/illegal-parking-dispute-response' },
     ],
   },
 
@@ -256,6 +257,8 @@ export const spokesBatch17_11to15: SpokePage[] = [
       { label: '매매계약서 필수 특약 체크리스트', href: '/guide/real-estate-sale/sale-contract-essential-clauses' },
       { label: '매매계약 해제와 계약금 반환', href: '/guide/real-estate-sale/contract-cancel-deposit-return' },
       { label: '부동산 하자 손해배상 청구 절차', href: '/guide/real-estate-sale/real-estate-defect-damage-claim' },
+      { label: '매도인의 근저당이나 가압류는 언제 말소되나요?', href: '/guide/real-estate-sale/seller-lien-mortgage-clearing' },
+      { label: '신축 아파트에 하자가 있으면 어떻게 청구하나요?', href: '/guide/real-estate-sale/new-apartment-defect-claim' },
     ],
   },
 

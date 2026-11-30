@@ -96,6 +96,7 @@ export const jeonseFraudPages: SpokePage[] = [
       { label: '전세사기 피해자 인정 신청 전 준비 서류', href: '/guide/jeonse-fraud/jeonse-fraud-victim-application-docs' },
       { label: '깡통전세 확인하는 방법과 대처법', href: '/guide/jeonse-fraud/shell-jeonse-check-response' },
       { label: '주택임대차 가이드', href: '/guide/jeonse' },
+      { label: '깡통전세인지 확인하려면 계약 전에 뭘 체크해야 하나요?', href: '/guide/jeonse-fraud/shell-jeonse-verification-checklist' },
     ],
   },
   {
@@ -385,6 +386,7 @@ export const jeonseFraudPages: SpokePage[] = [
       { label: '전세사기 의심될 때 가장 먼저 확인할 것', href: '/guide/jeonse-fraud/jeonse-fraud-first-check' },
       { label: '깡통전세 확인하는 방법과 대처법', href: '/guide/jeonse-fraud/shell-jeonse-check-response' },
       { label: '전세사기 피해자 인정 신청 전 준비 서류', href: '/guide/jeonse-fraud/jeonse-fraud-victim-application-docs' },
+      { label: '깡통전세인지 확인하려면 계약 전에 뭘 체크해야 하나요?', href: '/guide/jeonse-fraud/shell-jeonse-verification-checklist' },
     ],
   },
   {

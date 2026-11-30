@@ -324,6 +324,8 @@ export const spokesBatch10Part2Pages: SpokePage[] = [
       { label: '교통사고 합의 전 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
       { label: '교통사고 과실비율 다툼 방법', href: '/guide/traffic-accident/traffic-accident-fault-dispute-evidence' },
       { label: '교통사고 상해 보상 기준', href: '/guide/traffic-accident/traffic-accident-injury-compensation' },
+      { label: '아파트 단지 내 통행로 사고 도로 해당성과 경상 도주 성립 판단 기준', href: '/guide/traffic-accident/traffic-accident-apartment-complex-road-minor-injury-hitandrun-scope-track' },
+      { label: '귀책 없는 운전자에게도 구호 조치와 신고 의무가 인정되는 범위 확인', href: '/guide/traffic-accident/traffic-accident-no-fault-driver-rescue-report-duty-scene-departure-track' },
     ],
   },
 

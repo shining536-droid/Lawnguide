@@ -842,6 +842,7 @@ export const spokesBatch90DefameDivorceInheritTraffic: SpokePage[] = [
       { label: '야간 무단횡단 과실', href: '/guide/traffic-accident/traffic-accident-night-pedestrian-jaywalk-fault-track' },
       { label: '교통사고 보상금 산정 기준 총정리', href: '/guide/traffic-accident/traffic-accident-compensation-calculation-guide' },
       { label: '교통사고 합의 전 확인해야 할 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
+      { label: '임기 정해진 직업 사망 교통사고 일실수입 산정 판단', href: '/guide/traffic-accident/traffic-accident-fixed-term-job-fatality-lost-income-statistical-track' },
     ],
   },
 ];

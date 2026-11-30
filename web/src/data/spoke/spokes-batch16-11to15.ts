@@ -87,6 +87,8 @@ export const spokesBatch16_11to15: SpokePage[] = [
       { label: '소액소송 FAQ 가이드', href: '/guide/small-claims/small-claims-faq-guide' },
       { label: '지급명령 신청 방법과 이의 시 대처법', href: '/guide/small-claims/payment-order-application-guide' },
       { label: '임금체불 신고 전에 준비할 서류', href: '/guide/wage/unpaid-wage-complaint-docs' },
+      { label: '소장에 청구 원인을 빠뜨리면 어떻게 되나요?', href: '/guide/small-claims/missing-cause-of-action-leads-to-dismissal' },
+      { label: '소액소송은 어떤 순서로 진행되나요?', href: '/guide/small-claims/full-process-checklist' },
     ],
   },
 
@@ -348,6 +350,8 @@ export const spokesBatch16_11to15: SpokePage[] = [
       { label: '실업급여 부정수급 적발 시 대처 방법', href: '/guide/unemployment/unemployment-fraud-penalty-response' },
       { label: '권고사직 강요받을 때 거부하는 법', href: '/guide/dismissal/forced-resignation-defense' },
       { label: '실업급여 조건·금액 종합 정리', href: '/guide/unemployment/unemployment-benefit-guide' },
+      { label: '몸이 아파서 퇴사했는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-health-quit' },
+      { label: '임금이 밀려서 퇴사했는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-unpaid-salary-quit' },
     ],
   },
 

@@ -178,6 +178,7 @@ export const spokesBatch90Labor: SpokePage[] = [
       { label: '계약직 갱신거절 부당해고', href: '/guide/dismissal/dismissal-contract-worker-refusal-renew-track' },
       { label: '이메일 해고통보 서면통지 효력 판단', href: '/guide/dismissal/dismissal-email-notice-written-procedure-effect-track' },
       { label: '퇴직금 계산', href: '/guide/retirement/retirement-pay-calculation' },
+      { label: '온라인 후기 회사 비판 징계해고 정당성 판단', href: '/guide/dismissal/dismissal-online-review-employer-criticism-disciplinary-track' },
     ],
   },
 
@@ -261,6 +262,7 @@ export const spokesBatch90Labor: SpokePage[] = [
       { label: '온라인 회사비방 징계해고', href: '/guide/dismissal/dismissal-online-company-criticism-track' },
       { label: '구두 해고 서면통지 누락 효력 판단', href: '/guide/dismissal/dismissal-verbal-notice-no-written-document-track' },
       { label: '퇴직금 계산', href: '/guide/retirement/retirement-pay-calculation' },
+      { label: '자원봉사자 위촉 근로자성 재위촉 거부 부당해고 판단', href: '/guide/dismissal/dismissal-volunteer-appointment-worker-status-reappointment-refusal-track' },
     ],
   },
 

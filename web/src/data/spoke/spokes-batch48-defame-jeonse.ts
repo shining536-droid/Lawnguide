@@ -343,6 +343,8 @@ export const spokesBatch48DefameJeonse: SpokePage[] = [
       { label: '보증금 반환 지연 월 12% 이자', href: '/guide/jeonse/jeonse-deposit-return-delay-monthly-interest-claim-track' },
       { label: '주택임대차 종합 가이드', href: '/guide/jeonse' },
       { label: '임대인 파산 시 보증금 우선변제', href: '/guide/jeonse/jeonse-landlord-bankruptcy-priority-payment' },
+      { label: '전세 만료 후 집주인이 연락이 안 되면 어떻게 해야 하나요?', href: '/guide/jeonse/landlord-no-contact-after-expiry' },
+      { label: '전대차(전전세)로 들어왔는데 보증금을 보호받을 수 있나요?', href: '/guide/jeonse/jeonse-sublet-sublease-protection' },
     ],
   },
 

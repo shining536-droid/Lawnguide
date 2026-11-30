@@ -105,6 +105,7 @@ export const childSexCrimePages: SpokePage[] = [
       { label: '불법촬영 증거 확보와 신고', href: '/guide/digital-sex-crime/hidden-camera-evidence-report' },
       { label: '스토킹 즉시 대응법', href: '/guide/stalking/stalking-immediate-response' },
       { label: '폭행 피해 증거 모으는 법', href: '/guide/assault/assault-evidence-collection' },
+      { label: '아동성범죄를 알게 됐는데 신고 안 하면 처벌받나요?', href: '/guide/child-sex-crime/penalty-for-not-reporting' },
     ],
   },
 ];

@@ -678,6 +678,8 @@ export const spokesBatch117Labor: SpokePage[] = [
       { label: '계속근로 단절 트랙', href: '/guide/retirement/retirement-continuous-service-interruption-track' },
       { label: '계속근로기간 트랙', href: '/guide/retirement/retirement-continuous-service-period-track' },
       { label: '재고용 계속근로 트랙', href: '/guide/retirement/retirement-continuous-service-rehire-track' },
+      { label: '가족수당 상여금 평균임금 퇴직금', href: '/guide/retirement/retirement-merger-continuous-service-track' },
+      { label: '퇴직금 미지급 형사재판 피해 근로자 누락 공소사실 추가', href: '/guide/retirement/retirement-unpaid-criminal-trial-omitted-victim-charge-addition-track' },
     ],
   },
 
@@ -761,6 +763,8 @@ export const spokesBatch117Labor: SpokePage[] = [
       { label: '기간제 갱신 계속근로', href: '/guide/retirement/retirement-pay-fixed-term-renewal-continuous-service-track' },
       { label: '기간제 반복갱신 통산', href: '/guide/retirement/retirement-pay-fixed-term-repeated-renewal-continuous-track' },
       { label: '반복 기간제 계속근로', href: '/guide/retirement/retirement-repeated-fixed-term-continuous-service-track' },
+      { label: '퇴직금 미지급 형사재판 피해 근로자 누락 공소사실 추가', href: '/guide/retirement/retirement-unpaid-criminal-trial-omitted-victim-charge-addition-track' },
+      { label: '입사 시점별 사규 적용과 기득이익 보호 범위로 갈리는 퇴직급여 산정 기준', href: '/guide/retirement/retirement-work-rules-change-later-hire-payment-standard-track' },
     ],
   },
 

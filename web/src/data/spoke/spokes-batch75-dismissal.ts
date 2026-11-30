@@ -255,6 +255,7 @@ export const spokesBatch75Dismissal: SpokePage[] = [
       { label: '부당해고 증거 수집', href: '/guide/dismissal/dismissal-unfair-evidence-collection' },
       { label: '권고사직 거부 후 압박 해고', href: '/guide/dismissal/dismissal-recommended-resignation-refused-pressure' },
       { label: '퇴직금 계산과 청구', href: '/guide/retirement/retirement-pay-calculation' },
+      { label: '용역업체 변경 신규 업체 고용승계 거절 기대권 판단', href: '/guide/dismissal/dismissal-service-contractor-change-employment-succession-expectation-track' },
     ],
   },
 

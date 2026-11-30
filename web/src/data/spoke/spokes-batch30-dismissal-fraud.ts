@@ -234,6 +234,8 @@ export const spokesBatch30DismissalFraud: SpokePage[] = [
       { label: '구두 해고 대응', href: '/guide/dismissal/dismissal-verbal-only-no-document' },
       { label: '권고사직 서류 함정', href: '/guide/dismissal/dismissal-recommended-resign-trap' },
       { label: '즉시해고 요건', href: '/guide/dismissal/dismissal-immediate-fire-conditions' },
+      { label: '저는 초·중등학교에서 초·중등교육법령에 따라 임용된 영어회화 전문강사로 기간제 근로계약을 매년 반복해 체결하', href: '/guide/dismissal/dismissal-english-conversation-instructor-4year-conversion-track' },
+      { label: '법률 제정 특수법인 설립 근로관계 승계 해고 판단', href: '/guide/dismissal/dismissal-statutory-special-corporation-succession-track' },
     ],
   },
 

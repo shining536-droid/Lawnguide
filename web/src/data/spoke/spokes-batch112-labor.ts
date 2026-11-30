@@ -178,6 +178,7 @@ export const spokesBatch112Labor: SpokePage[] = [
       { label: '징계 절차 하자', href: '/guide/dismissal/dismissal-disciplinary-procedure-defect-track' },
       { label: '징계 절차 트랙', href: '/guide/dismissal/dismissal-disciplinary-procedure-track' },
       { label: '징계 절차 위반', href: '/guide/dismissal/dismissal-disciplinary-procedure-violation-track' },
+      { label: '정년 기산일 실제 생년월일 60세 미만 정년 부당해고 판단', href: '/guide/dismissal/dismissal-mandatory-retirement-birthdate-basis-under60-void-track' },
     ],
   },
 
@@ -344,6 +345,8 @@ export const spokesBatch112Labor: SpokePage[] = [
       { label: '야간·휴일·연장수당', href: '/guide/wage/wage-night-holiday-overtime-allowance-unpaid-claim-track' },
       { label: '연차수당 미지급', href: '/guide/wage/wage-annual-leave-allowance-unpaid-claim-track' },
       { label: '미사용 연차수당', href: '/guide/wage/wage-annual-leave-allowance-unused-unpaid-claim-track' },
+      { label: '이사 보수 주주총회 결의 미비 미지급 청구 판단', href: '/guide/wage/wage-director-remuneration-shareholder-resolution-unpaid-claim-track' },
+      { label: '평균임금 특수 우연 사정 현저한 변동 휴업수당 산정 판단', href: '/guide/wage/wage-average-wage-special-contingent-fluctuation-shutdown-allowance-track' },
     ],
   },
 
@@ -427,6 +430,8 @@ export const spokesBatch112Labor: SpokePage[] = [
       { label: '최저임금 위반 신고', href: '/guide/wage/minimum-wage-violation-complaint' },
       { label: '임금체불 최저임금', href: '/guide/wage/unpaid-wage-minimum-wage-violation' },
       { label: '최저임금 미달 차액', href: '/guide/wage/wage-below-minimum-difference-track' },
+      { label: '단체협약 해고예고수당 60일분 회사 해산 지연이자 체불', href: '/guide/wage/wage-collective-agreement-dismissal-notice-allowance-delay-interest-track' },
+      { label: '임금체불 진정 후 사업주 부당제소 응소 변호사비용', href: '/guide/wage/wage-employer-groundless-lawsuit-against-worker-defense-cost-track' },
     ],
   },
 

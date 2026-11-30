@@ -175,6 +175,7 @@ export const spokesBatch53WageUnempRetire: SpokePage[] = [
       { label: '연차수당 통상임금 영향', href: '/guide/wage/wage-annual-leave-pay-calculation' },
       { label: '임금 지연이자 연 20% 청구', href: '/guide/wage/wage-late-payment-interest-claim' },
       { label: '퇴직 후 미지급 수당 청구', href: '/guide/wage/wage-resigned-unpaid-allowance-claim' },
+      { label: '퇴직했는데 포괄임금 차액을 지금이라도 받을 수 있나요?', href: '/guide/wage/wage-pogual-retired-backpay' },
     ],
   },
 

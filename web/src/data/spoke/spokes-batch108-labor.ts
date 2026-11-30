@@ -344,6 +344,8 @@ export const spokesBatch108Labor: SpokePage[] = [
       { label: '야간·휴일수당 미지급', href: '/guide/wage/wage-night-holiday-premium-unpaid-claim-track' },
       { label: '휴일근로수당 트랙', href: '/guide/wage/wage-holiday-work-premium-track' },
       { label: '주휴수당 미지급 청구', href: '/guide/wage/wage-weekly-holiday-allowance-unpaid-claim-track' },
+      { label: '우리 회사가 포괄임금 기획감독 대상이 되면 어떻게 해야 하나요?', href: '/guide/wage/wage-pogual-inspection-prepare' },
+      { label: '택배 배달기사인데 포괄임금제가 적용되면 수당을 더 받을 수 있나요?', href: '/guide/wage/wage-pogual-delivery-courier' },
     ],
   },
 
@@ -427,6 +429,8 @@ export const spokesBatch108Labor: SpokePage[] = [
       { label: '포괄임금 고정연장 부족분', href: '/guide/wage/wage-comprehensive-salary-fixed-overtime-shortfall-track' },
       { label: '포괄임금 연장 미포함 청구', href: '/guide/wage/wage-comprehensive-pay-overtime-not-included-claim-track' },
       { label: '연장근로수당 청구', href: '/guide/wage/unpaid-wage-overtime-claim' },
+      { label: '택배 배달기사인데 포괄임금제가 적용되면 수당을 더 받을 수 있나요?', href: '/guide/wage/wage-pogual-delivery-courier' },
+      { label: '휴일에 일한 수당은 어떻게 계산하나요?', href: '/guide/wage/wage-holiday-work-calculation-method' },
     ],
   },
 
@@ -510,6 +514,7 @@ export const spokesBatch108Labor: SpokePage[] = [
       { label: '직장 괴롭힘 정당사유', href: '/guide/unemployment/unemployment-workplace-bullying-just-cause' },
       { label: '괴롭힘 자진퇴사 트랙', href: '/guide/unemployment/unemployment-harassment-resignation-track' },
       { label: '원거리 전근 자진퇴사', href: '/guide/unemployment/unemployment-long-distance-transfer-resignation-just-cause-track' },
+      { label: '조기재취업수당 대표이사 취임', href: '/guide/unemployment/unemployment-workplace-harassment-resign-track' },
     ],
   },
 
@@ -759,6 +764,8 @@ export const spokesBatch108Labor: SpokePage[] = [
       { label: '5인 미만 9년 청구', href: '/guide/retirement/retirement-under-five-9years-claim' },
       { label: '위탁·임원 근로자성 트랙', href: '/guide/retirement/retirement-corporate-officer-deemed-employee-track' },
       { label: '임원 근로자 지위 트랙', href: '/guide/retirement/retirement-executive-employee-status-track' },
+      { label: '퇴직금 지급기일 연장합의 후 미지급 형사책임 판단', href: '/guide/retirement/retirement-pay-deadline-extension-agreement-unpaid-criminal-track' },
+      { label: '퇴직금 미지급 지급의무 다툼 근거 형사 고의 민사 청구', href: '/guide/retirement/retirement-pay-employer-disputable-grounds-criminal-intent-civil-track' },
     ],
   },
 

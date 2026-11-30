@@ -178,6 +178,7 @@ export const spokesBatch103Labor: SpokePage[] = [
       { label: 'PIP 저성과 방어', href: '/guide/dismissal/dismissal-pip-low-performance-defense' },
       { label: '대기발령 후 저성과 해고', href: '/guide/dismissal/dismissal-standby-then-low-performance-discharge-track' },
       { label: '저성과 평가 공정성', href: '/guide/dismissal/dismissal-low-performance-ordinary-evaluation-fairness-track' },
+      { label: '저성과 업무능력 부족 통상해고 정당성 판단', href: '/guide/dismissal/dismissal-low-performance-incompetence-ordinary-termination-track' },
     ],
   },
 

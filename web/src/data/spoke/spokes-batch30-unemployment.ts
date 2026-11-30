@@ -126,6 +126,8 @@ export const spokesBatch30Unemployment: SpokePage[] = [
       { label: '통근 곤란 퇴사 실업급여', href: '/guide/unemployment/unemployment-commute-hardship-quit' },
       { label: '이직확인서 분쟁 해결', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' },
       { label: '실업급여 거부 시 불복 방법', href: '/guide/unemployment/unemployment-appeal-rejection' },
+      { label: '직장 내 성희롱 피해로 퇴사했는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-sexual-harassment-quit-benefit' },
+      { label: '번아웃이나 우울증으로 퇴사해도 실업급여 받을 수 있나요?', href: '/guide/unemployment/unemployment-burnout-mental-health-quit' },
     ],
   },
 
@@ -654,6 +656,8 @@ export const spokesBatch30Unemployment: SpokePage[] = [
       { label: '고용보험 미가입 대응', href: '/guide/unemployment/unemployment-employer-no-insurance' },
       { label: '이직확인서 분쟁', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' },
       { label: '자영업자 폐업 실업급여', href: '/guide/unemployment/unemployment-self-employed-closure' },
+      { label: '징계해고를 당했는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-disciplinary-fired-benefit' },
+      { label: '계절근로나 단기반복 일을 해도 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-seasonal-short-repeat' },
     ],
   },
 

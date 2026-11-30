@@ -104,6 +104,7 @@ export const digitalSexCrimePages: SpokePage[] = [
       { label: '디지털성범죄 진단', href: '/diagnosis/digital-sex-crime' },
       { label: '악플로 명예훼손 당했을 때 대응법', href: '/guide/defamation/online-defamation-response' },
       { label: '스토킹 즉시 대응법', href: '/guide/stalking/stalking-immediate-response' },
+      { label: '헤어진 연인이 사적 영상을 유포하겠다고 협박하면 어떻게 해야 하나요?', href: '/guide/digital-sex-crime/ex-threatens-to-share-intimate-video' },
     ],
   },
   {

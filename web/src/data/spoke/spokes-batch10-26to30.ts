@@ -169,7 +169,9 @@ export const spokesBatch10Pages26to30: SpokePage[] = [
       { label: '소액소송 진단하기', href: '/diagnosis/small-claims' },
       { label: '지급명령 신청 가이드', href: '/guide/small-claims/payment-order-application-guide' },
       { label: '강제집행 절차 안내', href: '/guide/small-claims' },
-      { label: '대여금 청구 소장 작성법', href: '/guide/small-claims' }
+      { label: '대여금 청구 소장 작성법', href: '/guide/small-claims' },
+      { label: '소액소송은 어떤 순서로 진행되나요?', href: '/guide/small-claims/full-process-checklist' },
+      { label: '중고거래에서 사기 당했는데 소액소송으로 돈을 돌려받을 수 있나요?', href: '/guide/small-claims/used-goods-fraud-small-claims' },
     ]
   },
   {
@@ -350,6 +352,8 @@ export const spokesBatch10Pages26to30: SpokePage[] = [
       { label: '구직활동 인정 유형 가이드', href: '/guide/unemployment/unemployment-job-search-recognized-types' },
       { label: '부정수급 제재와 대응법', href: '/guide/unemployment/unemployment-fraud-penalty-response' },
       { label: '수급자격·신청 한눈에 보기', href: '/guide/unemployment/unemployment-benefit-guide' },
+      { label: '몸이 아파서 퇴사했는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-health-quit' },
+      { label: '부당해고 구제 후 복직했는데 받은 실업급여를 돌려줘야 하나요?', href: '/guide/unemployment/unemployment-dismissal-reinstated' },
     ]
   },
 ];

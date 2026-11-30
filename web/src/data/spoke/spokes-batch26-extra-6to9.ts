@@ -112,6 +112,7 @@ export const spokesBatch26Extra_6to9: SpokePage[] = [
       { label: '포괄임금 무효 초과근무수당 청구', href: '/guide/wage/wage-pogualkeum-overtime-void-claim' },
       { label: '부당해고 가이드', href: '/guide/dismissal' },
       { label: '퇴직금 가이드', href: '/guide/retirement' },
+      { label: '회사가 4대보험을 안 넣었는데 신고할 수 있나요?', href: '/guide/wage/no-social-insurance-employer-report' },
     ],
     cta: {
       text: '내 근로시간 미기록 상황, AI가 신고 가능성을 분석해드립니다.',

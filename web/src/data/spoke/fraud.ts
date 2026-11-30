@@ -96,6 +96,7 @@ export const fraudPages: SpokePage[] = [
       { label: '사기죄 고소장 쓰기 전에 정리할 것', href: '/guide/fraud/fraud-complaint-preparation' },
       { label: '투자 사기 의심될 때 먼저 확인할 3가지', href: '/guide/fraud/investment-fraud-checklist' },
       { label: '주택임대차 가이드', href: '/guide/jeonse' },
+      { label: '중고거래 사기를 당했는데 경찰 신고 전에 뭘 준비해야 하나요?', href: '/guide/fraud/used-market-fraud-police-prep' },
     ],
   },
   {
@@ -192,6 +193,7 @@ export const fraudPages: SpokePage[] = [
       { label: '중고거래 사기 당했을 때 증거 모으는 법', href: '/guide/fraud/used-market-fraud-evidence' },
       { label: '투자 사기 의심될 때 먼저 확인할 3가지', href: '/guide/fraud/investment-fraud-checklist' },
       { label: '이혼 가이드', href: '/guide/divorce' },
+      { label: '중고거래 사기를 당했는데 경찰 신고 전에 뭘 준비해야 하나요?', href: '/guide/fraud/used-market-fraud-police-prep' },
     ],
   },
   {

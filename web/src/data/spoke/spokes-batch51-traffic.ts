@@ -256,6 +256,7 @@ export const spokesBatch51Traffic: SpokePage[] = [
       { label: '쌍방과실 비율 다툼 절차', href: '/guide/traffic-accident/traffic-accident-rear-end-fault-ratio' },
       { label: '보행자 무단횡단 사고 처벌', href: '/guide/traffic-accident/traffic-accident-pedestrian-cross-jaywalk' },
       { label: '교통사고 인적 손해 배상 청구', href: '/guide/traffic-accident/traffic-accident-passenger-injury-claim' },
+      { label: '고령 운전자 사고에서 과실비율이나 처벌이 더 엄격한가요?', href: '/guide/traffic-accident/traffic-accident-elderly-driver-fault' },
     ],
   },
 

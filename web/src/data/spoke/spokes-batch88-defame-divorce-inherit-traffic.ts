@@ -841,6 +841,7 @@ export const spokesBatch88DefameDivorceInheritTraffic: SpokePage[] = [
       { label: '교통사고 보상금 산정 기준 총정리', href: '/guide/traffic-accident/traffic-accident-compensation-calculation-guide' },
       { label: '이륜차 차로변경 사고 과실', href: '/guide/traffic-accident/traffic-accident-motorcycle-lanechange-track' },
       { label: '교통사고 합의 전 확인해야 할 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
+      { label: '무보험 차량 사고 다른 자동차 운전담보 특별약관 교특법 특례', href: '/guide/traffic-accident/traffic-accident-uninsured-driver-other-car-special-clause-track' },
     ],
   },
 ];

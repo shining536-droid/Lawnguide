@@ -96,6 +96,7 @@ export const sanggaPages: SpokePage[] = [
       { label: '상가 계약 갱신 거절 시 대처법', href: '/guide/sangga/commercial-lease-renewal-rejection' },
       { label: '상가임대차 보증금 반환 절차', href: '/guide/sangga/commercial-deposit-return-process' },
       { label: '전세보증금 반환 절차', href: '/guide/jeonse/deposit-return-process' },
+      { label: '상가 환산보증금은 어떻게 계산하고 기준은 얼마인가요?', href: '/guide/sangga/commercial-converted-deposit-calculation' },
     ],
   },
   {
@@ -290,6 +291,7 @@ export const sanggaPages: SpokePage[] = [
       { label: '상가 권리금 못 받았을 때 대응 방법', href: '/guide/sangga/commercial-lease-key-money' },
       { label: '상가 계약 갱신 거절 시 대처법', href: '/guide/sangga/commercial-lease-renewal-rejection' },
       { label: '전세보증금 반환 절차', href: '/guide/jeonse/deposit-return-process' },
+      { label: '상가 환산보증금은 어떻게 계산하고 기준은 얼마인가요?', href: '/guide/sangga/commercial-converted-deposit-calculation' },
     ],
   },
 ];

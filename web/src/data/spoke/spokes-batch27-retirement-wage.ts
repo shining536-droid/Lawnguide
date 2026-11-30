@@ -84,7 +84,11 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
       { question: '지연이자를 포기하라는 합의서에 서명했으면?', answer: '<p>근로기준법 제36조는 강행규정이므로, 이에 반하는 합의는 무효입니다. 지연이자를 별도로 청구할 수 있습니다.</p>' },
     ],
     cta: { text: '퇴직금 지연이자 계산 AI로 즉시 확인하기', link: '/chat?domain=retirement' },
-    internalLinks: [{ label: '홈', href: '/' }, { label: '퇴직금 가이드', href: '/guide/retirement' }, { label: '퇴직금 14일 규정', href: '/guide/retirement/retirement-pay-14day-rule-detail' }, { label: '퇴직금 미지급 신고', href: '/guide/retirement/retirement-pay-complaint' }, { label: '퇴직금 계산법', href: '/guide/retirement/retirement-pay-calculation' }],
+    internalLinks: [
+      { label: '홈', href: '/' }, { label: '퇴직금 가이드', href: '/guide/retirement' }, { label: '퇴직금 14일 규정', href: '/guide/retirement/retirement-pay-14day-rule-detail' }, { label: '퇴직금 미지급 신고', href: '/guide/retirement/retirement-pay-complaint' }, { label: '퇴직금 계산법', href: '/guide/retirement/retirement-pay-calculation' },
+      { label: '회사 대출 있는 직원 퇴직금에서 바로 빼도 되나요?', href: '/guide/retirement/retirement-severance-offset-company-loan' },
+      { label: '명예퇴직 합의 후 승인 철회 명예퇴직금 청구 판단', href: '/guide/retirement/retirement-honorary-retirement-approval-rescission-payment-track' },
+    ],
   },
 
   // ── 4. 사업양도·합병 시 퇴직금 ──
@@ -206,7 +210,10 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
       { question: '야간수당과 연장수당을 동시에 받을 수 있나요?', answer: '<p>네, 야간시간대에 연장근로를 하면 야간수당(50%) + 연장수당(50%) = 통상임금의 200%를 받을 수 있습니다.</p>' },
     ],
     cta: { text: '미지급 야간수당 금액 AI로 계산하기', link: '/chat?domain=wage' },
-    internalLinks: [{ label: '홈', href: '/' }, { label: '임금체불 가이드', href: '/guide/wage' }, { label: '포괄임금 초과근무 청구', href: '/guide/wage/wage-pogualkeum-overtime-void-claim' }, { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' }, { label: '야근수당 청구', href: '/guide/wage/wage-overtime-unpaid-claim' }],
+    internalLinks: [
+      { label: '홈', href: '/' }, { label: '임금체불 가이드', href: '/guide/wage' }, { label: '포괄임금 초과근무 청구', href: '/guide/wage/wage-pogualkeum-overtime-void-claim' }, { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' }, { label: '야근수당 청구', href: '/guide/wage/wage-overtime-unpaid-claim' },
+      { label: '단기 알바나 일용직도 밀린 임금을 청구할 수 있나요?', href: '/guide/wage/wage-short-term-daily-unpaid-claim' },
+    ],
   },
 
   // ── 7. 5인 미만 사업장 임금 권리 ──
@@ -286,7 +293,10 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
       { question: '5인 미만 사업장은 휴일수당이 없나요?', answer: '<p>5인 미만 사업장에서는 휴일근로 가산수당 규정이 적용되지 않습니다. 다만 별도 약정이 있으면 그에 따릅니다.</p>' },
     ],
     cta: { text: '미지급 휴일수당 청구 절차 AI로 확인하기', link: '/chat?domain=wage' },
-    internalLinks: [{ label: '홈', href: '/' }, { label: '임금체불 가이드', href: '/guide/wage' }, { label: '야간수당 미지급 청구', href: '/guide/wage/wage-night-shift-premium-claim' }, { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' }, { label: '5인 미만 임금 권리', href: '/guide/wage/wage-under5-employees-rights' }],
+    internalLinks: [
+      { label: '홈', href: '/' }, { label: '임금체불 가이드', href: '/guide/wage' }, { label: '야간수당 미지급 청구', href: '/guide/wage/wage-night-shift-premium-claim' }, { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' }, { label: '5인 미만 임금 권리', href: '/guide/wage/wage-under5-employees-rights' },
+      { label: '단기 알바나 일용직도 밀린 임금을 청구할 수 있나요?', href: '/guide/wage/wage-short-term-daily-unpaid-claim' },
+    ],
   },
 
   // ── 9. 퇴직 후 마지막 급여 미지급 ──

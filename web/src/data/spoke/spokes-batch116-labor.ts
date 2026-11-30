@@ -759,6 +759,8 @@ export const spokesBatch116Labor: SpokePage[] = [
       { label: '경영성과급 평균임금 재산정', href: '/guide/retirement/retirement-management-bonus-average-wage-recalc-track' },
       { label: '연차수당 평균임금 재산정', href: '/guide/retirement/retirement-annual-leave-allowance-average-wage-recalc-track' },
       { label: '상여금 평균임금 산입 재산정', href: '/guide/retirement/retirement-pay-average-wage-bonus-inclusion-recalc-track' },
+      { label: '가족수당 상여금 평균임금 퇴직금', href: '/guide/retirement/retirement-merger-continuous-service-track' },
+      { label: '퇴직 직전 임금 의도적 증대 평균임금 산정 부적당 판단', href: '/guide/retirement/retirement-average-wage-improper-intentional-increase-allocation-track' },
     ],
   },
 

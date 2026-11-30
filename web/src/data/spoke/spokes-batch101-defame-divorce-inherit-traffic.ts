@@ -852,6 +852,7 @@ export const spokesBatch101DefameDivorceInheritTraffic: SpokePage[] = [
       { label: '교차로 좌회전 사고', href: '/guide/traffic-accident/traffic-accident-intersection-left-turn' },
       { label: '신호위반 교차로 사고 과실', href: '/guide/traffic-accident/traffic-accident-signal-violation-fault-track' },
       { label: '과실비율 산정 기준', href: '/guide/traffic-accident/fault-ratio-calculation-criteria' },
+      { label: '좌회전 유턴 허용 백색점선 구간 중앙선 침범 예외 판단', href: '/guide/traffic-accident/traffic-accident-left-turn-uturn-white-dotted-centerline-violation-exception-track' },
     ],
   },
 ];

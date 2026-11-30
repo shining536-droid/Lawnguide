@@ -589,6 +589,7 @@ export const spokesBatch32Unemployment: SpokePage[] = [
       { label: '자발적 퇴사 실업급여', href: '/guide/unemployment/unemployment-voluntary-quit-benefits' },
       { label: '실업급여 거부 시 불복 방법', href: '/guide/unemployment/unemployment-appeal-rejection' },
       { label: '실업급여 종합 가이드', href: '/guide/unemployment/unemployment-benefit-guide' },
+      { label: '징계해고를 당했는데 실업급여를 받을 수 있나요?', href: '/guide/unemployment/unemployment-disciplinary-fired-benefit' },
     ],
   },
 

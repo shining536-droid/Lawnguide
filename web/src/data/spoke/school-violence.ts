@@ -105,6 +105,7 @@ export const schoolViolencePages: SpokePage[] = [
       { label: '학교폭력 진단', href: '/diagnosis/school-violence' },
       { label: '폭행 피해 증거 모으는 법', href: '/guide/assault/assault-evidence-collection' },
       { label: '악플로 명예훼손 당했을 때 대응법', href: '/guide/defamation/online-defamation-response' },
+      { label: '카카오톡 단체방에서 따돌림 당하면 학교폭력인가요?', href: '/guide/school-violence/group-chat-bullying-qualification' },
     ],
   },
   {
@@ -200,6 +201,7 @@ export const schoolViolencePages: SpokePage[] = [
       { label: '학교폭력 피해 신고 후 자치위원회 절차', href: '/guide/school-violence/school-violence-committee-procedure' },
       { label: '폭행 피해 증거 모으는 법', href: '/guide/assault/assault-evidence-collection' },
       { label: '악플로 명예훼손 당했을 때 대응법', href: '/guide/defamation/online-defamation-response' },
+      { label: '카카오톡 단체방에서 따돌림 당하면 학교폭력인가요?', href: '/guide/school-violence/group-chat-bullying-qualification' },
     ],
   },
   {

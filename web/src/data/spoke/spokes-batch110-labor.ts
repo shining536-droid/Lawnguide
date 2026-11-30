@@ -344,6 +344,8 @@ export const spokesBatch110Labor: SpokePage[] = [
       { label: '포괄임금 연장수당 재산정', href: '/guide/wage/wage-comprehensive-salary-overtime-recalc-claim-track' },
       { label: '포괄임금 초과 연장 청구', href: '/guide/wage/wage-comprehensive-cap-overtime-over-claim-track' },
       { label: '포괄임금 연장 차액', href: '/guide/wage/wage-pogual-overtime-difference-claim' },
+      { label: '간호사인데 3교대 야간근무를 해도 야간수당이 없습니다', href: '/guide/wage/wage-pogual-hospital-nurse' },
+      { label: '사업주가 임금을 안 주는데 재산을 압류해서 받아낼 수 있나요?', href: '/guide/wage/wage-asset-seizure-recovery' },
     ],
   },
 
@@ -427,6 +429,7 @@ export const spokesBatch110Labor: SpokePage[] = [
       { label: '휴일근로수당 미지급', href: '/guide/wage/wage-holiday-work-unpaid-claim' },
       { label: '휴일근로 가산수당 트랙', href: '/guide/wage/wage-holiday-work-premium-track' },
       { label: '야간·휴일수당 미지급', href: '/guide/wage/wage-night-holiday-premium-unpaid-claim-track' },
+      { label: '정기상여 통상임금 포함 가산수당 재산정 청구 판단', href: '/guide/wage/wage-regular-bonus-ordinary-wage-inclusion-recalc-claim-track' },
     ],
   },
 

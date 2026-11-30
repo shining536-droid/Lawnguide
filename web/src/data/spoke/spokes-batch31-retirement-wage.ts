@@ -104,6 +104,8 @@ export const spokesBatch31RetirementWage: SpokePage[] = [
       { label: '퇴직금 지연이자 20%', href: '/guide/retirement/retirement-delay-interest-20percent' },
       { label: '퇴직금 청구 시작', href: '/guide/retirement/retirement-pay-claim-where-to-start' },
       { label: '퇴직금 소멸시효', href: '/guide/retirement/retirement-statute-of-limitations' },
+      { label: '명예퇴직 합의 후 승인 철회 명예퇴직금 청구 판단', href: '/guide/retirement/retirement-honorary-retirement-approval-rescission-payment-track' },
+      { label: '퇴직 후 소급 인상 단체협약 퇴직금 차액 노사관행 판단', href: '/guide/retirement/retirement-retroactive-collective-agreement-already-retired-track' },
     ],
   },
 
@@ -331,6 +333,7 @@ export const spokesBatch31RetirementWage: SpokePage[] = [
       { label: '퇴직금 포함·제외 항목', href: '/guide/retirement/retirement-pay-included-excluded-items' },
       { label: '퇴직금 지연이자 20%', href: '/guide/retirement/retirement-delay-interest-20percent' },
       { label: '퇴직금 IRP 이전', href: '/guide/retirement/retirement-irp-transfer-requirement' },
+      { label: '파견근로자인데 퇴직금을 누구에게 청구하나요?', href: '/guide/retirement/retirement-temp-agency-worker-claim' },
     ],
   },
 

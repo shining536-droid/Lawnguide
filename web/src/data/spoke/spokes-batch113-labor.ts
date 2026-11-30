@@ -427,6 +427,8 @@ export const spokesBatch113Labor: SpokePage[] = [
       { label: '미사용 연차수당 청구', href: '/guide/wage/wage-unused-annual-leave-allowance-claim-track' },
       { label: '연차수당 미지급', href: '/guide/wage/wage-annual-leave-allowance-unpaid-claim-track' },
       { label: '미사용 연차 정산', href: '/guide/wage/wage-annual-leave-unused-payout-claim-track' },
+      { label: '이사 보수 주주총회 결의 미비 미지급 청구 판단', href: '/guide/wage/wage-director-remuneration-shareholder-resolution-unpaid-claim-track' },
+      { label: '임금 지급 부관 정지조건 불확정기한 미지급 청구 판단', href: '/guide/wage/wage-conditional-payment-uncertain-time-limit-claim-track' },
     ],
   },
 
@@ -594,6 +596,8 @@ export const spokesBatch113Labor: SpokePage[] = [
       { label: '임신·육아 퇴사', href: '/guide/unemployment/unemployment-pregnancy-childcare-resignation-just-cause-track' },
       { label: '임금체불 퇴사', href: '/guide/unemployment/unemployment-wage-arrears-resignation-just-cause-track' },
       { label: '괴롭힘 퇴사 정당사유', href: '/guide/unemployment/unemployment-workplace-harassment-resignation-just-cause-track' },
+      { label: '부당해고 구제 후 복직했는데 받은 실업급여를 돌려줘야 하나요?', href: '/guide/unemployment/unemployment-dismissal-reinstated' },
+      { label: '고용장려금 부정수급 환수 증명책임', href: '/guide/unemployment/unemployment-spouse-relocation-cohabit-track' },
     ],
   },
 

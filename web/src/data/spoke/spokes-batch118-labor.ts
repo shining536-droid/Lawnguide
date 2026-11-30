@@ -678,6 +678,8 @@ export const spokesBatch118Labor: SpokePage[] = [
       { label: '임원 근로자성 퇴직금', href: '/guide/retirement/retirement-executive-worker-status-track' },
       { label: '임원 근로자성 판단', href: '/guide/retirement/retirement-pay-executive-worker-status-track' },
       { label: '등기이사 근로자성 통산', href: '/guide/retirement/retirement-registered-director-continued-employee-status-tenure-track' },
+      { label: '퇴직금 차등제도 금지 임시직 정규직 차별 재산정 판단', href: '/guide/retirement/retirement-differential-severance-system-prohibition-temp-worker-track' },
+      { label: '퇴직금 미지급 지급의무 다툼 근거 형사 고의 민사 청구', href: '/guide/retirement/retirement-pay-employer-disputable-grounds-criminal-intent-civil-track' },
     ],
   },
 

@@ -178,6 +178,7 @@ export const spokesBatch98Labor: SpokePage[] = [
       { label: '결근 규정 과도 징계', href: '/guide/dismissal/dismissal-absence-rule-excessive-punishment' },
       { label: '기간제 갱신기대권', href: '/guide/dismissal/dismissal-acquisition-fixed-term-rights' },
       { label: '잦은 병가 출근 해고', href: '/guide/dismissal/dismissal-attendance-medical-frequent-sick-leave-track' },
+      { label: '징계해고 양정 과중 부당해고 판단', href: '/guide/dismissal/dismissal-disciplinary-excessive-penalty-proportion-track' },
     ],
   },
 
@@ -261,6 +262,7 @@ export const spokesBatch98Labor: SpokePage[] = [
       { label: '결근 규정 과도 징계', href: '/guide/dismissal/dismissal-absence-rule-excessive-punishment' },
       { label: '기간제 갱신기대권', href: '/guide/dismissal/dismissal-acquisition-fixed-term-rights' },
       { label: '잦은 병가 출근 해고', href: '/guide/dismissal/dismissal-attendance-medical-frequent-sick-leave-track' },
+      { label: '자원봉사자 위촉 근로자성 재위촉 거부 부당해고 판단', href: '/guide/dismissal/dismissal-volunteer-appointment-worker-status-reappointment-refusal-track' },
     ],
   },
 

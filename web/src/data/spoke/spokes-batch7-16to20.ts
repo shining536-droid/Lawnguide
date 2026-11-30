@@ -329,6 +329,7 @@ export const spokesBatch7Pages16to20: SpokePage[] = [
     internalLinks: [
       { label: '홈', href: '/' },
       { label: '소액소송 진단', href: '/diagnosis/small-claims' },
+      { label: '중고거래에서 사기 당했는데 소액소송으로 돈을 돌려받을 수 있나요?', href: '/guide/small-claims/used-goods-fraud-small-claims' },
     ],
   },
 

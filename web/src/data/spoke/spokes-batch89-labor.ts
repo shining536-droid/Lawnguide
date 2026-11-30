@@ -594,6 +594,7 @@ export const spokesBatch89Labor: SpokePage[] = [
       { label: '계약만료 이직 수급', href: '/guide/unemployment/unemployment-contract-expiry-resignation-track' },
       { label: '실업급여 신청에서 수급까지 전체 절차', href: '/guide/unemployment/application-to-payment-full-procedure' },
       { label: '퇴직금 계산', href: '/guide/retirement/retirement-pay-calculation' },
+      { label: '저는 택시운전 근로자인데, 구직급여 기초가 되는 평균임금을 산정할 때 회사가 사납금을 공제한 나머지 초과운송', href: '/guide/unemployment/unemployment-taxi-driver-payment-deduction-benefit-base-track' },
     ],
   },
 

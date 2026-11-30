@@ -261,6 +261,7 @@ export const spokesBatch91Labor: SpokePage[] = [
       { label: '계약직 갱신거절 부당해고', href: '/guide/dismissal/dismissal-contract-worker-refusal-renew-track' },
       { label: '온라인 회사비방 징계해고', href: '/guide/dismissal/dismissal-online-company-criticism-track' },
       { label: '이메일 해고통보 서면통지 효력 판단', href: '/guide/dismissal/dismissal-email-notice-written-procedure-effect-track' },
+      { label: '저는 초·중등학교에서 초·중등교육법령에 따라 임용된 영어회화 전문강사로 기간제 근로계약을 매년 반복해 체결하', href: '/guide/dismissal/dismissal-english-conversation-instructor-4year-conversion-track' },
     ],
   },
 
@@ -676,6 +677,8 @@ export const spokesBatch91Labor: SpokePage[] = [
       { label: '퇴직금 중간정산 다툼', href: '/guide/retirement/retirement-interim-settlement-track' },
       { label: '퇴직금 미지급 신고 절차 4단계 타임라인', href: '/guide/retirement/unpaid-retirement-report-procedure' },
       { label: '계속근로기간 산정 퇴직금', href: '/guide/retirement/retirement-continuous-service-period-track' },
+      { label: '저는 회사와 월급에 퇴직금을 포함시키고 퇴직 때 별도 퇴직금을 주지 않는다는 약정을 맺었는데, 임금과 구별되', href: '/guide/retirement/retirement-fixedterm-repeated-renewal-track' },
+      { label: '퇴직 직전 임금 의도적 증대 평균임금 산정 부적당 판단', href: '/guide/retirement/retirement-average-wage-improper-intentional-increase-allocation-track' },
     ],
   },
 

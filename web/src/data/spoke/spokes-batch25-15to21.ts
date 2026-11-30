@@ -91,6 +91,7 @@ export const spokesBatch25_15to21: SpokePage[] = [
       { label: '임금체불 증거 체크리스트', href: '/guide/wage/unpaid-wage-evidence-checklist' },
       { label: '퇴직금 체불 신고 절차', href: '/guide/retirement/retirement-pay-complaint' },
       { label: '부당해고 대응 첫걸음', href: '/guide/dismissal/unfair-dismissal-first-steps' },
+      { label: '회사가 4대보험을 안 넣었는데 신고할 수 있나요?', href: '/guide/wage/no-social-insurance-employer-report' },
     ],
   },
 
@@ -175,6 +176,8 @@ export const spokesBatch25_15to21: SpokePage[] = [
       { label: '퇴직금 계산 공식 가이드', href: '/guide/retirement/retirement-pay-formula-guide' },
       { label: '퇴직금 청구 어디서부터', href: '/guide/retirement/retirement-pay-claim-where-to-start' },
       { label: '임금체불 진정서 작성법', href: '/guide/wage/unpaid-wage-petition-writing' },
+      { label: '퇴직 후 소급 인상 단체협약 퇴직금 차액 노사관행 판단', href: '/guide/retirement/retirement-retroactive-collective-agreement-already-retired-track' },
+      { label: '사립학교 사무직원 재직 중 금고 이상 형 퇴직급여 감액 준용', href: '/guide/retirement/retirement-private-school-administrative-staff-criminal-conviction-nonreduction-track' },
     ],
   },
 

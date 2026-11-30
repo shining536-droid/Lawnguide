@@ -852,6 +852,7 @@ export const spokesBatch98DefameDivorceInheritTraffic: SpokePage[] = [
       { label: '합의 전 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
       { label: '합의 절차', href: '/guide/traffic-accident/accident-settlement-process' },
       { label: '보험금 청구 필요서류', href: '/guide/traffic-accident/insurance-claim-required-docs' },
+      { label: '횡단보도 별도 신호등 없는 교차로 우회전 신호위반 사고', href: '/guide/traffic-accident/traffic-accident-crosswalk-no-separate-signal-rightturn-violation-track' },
     ],
   },
 ];

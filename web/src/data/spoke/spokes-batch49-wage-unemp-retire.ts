@@ -93,6 +93,8 @@ export const spokesBatch49WageUnempRetire: SpokePage[] = [
       { label: '식대·교통비 임의 중단 대응', href: '/guide/wage/wage-meal-transport-suddenly-stopped' },
       { label: '해외출장수당 미지급 청구', href: '/guide/wage/wage-overseas-business-trip-allowance-recovery' },
       { label: '연봉 동결 일방 통보 대응', href: '/guide/wage/wage-salary-freeze-unilateral-notice' },
+      { label: '사업주가 임금을 안 주는데 재산을 압류해서 받아낼 수 있나요?', href: '/guide/wage/wage-asset-seizure-recovery' },
+      { label: '우리 회사가 포괄임금 기획감독 대상이 되면 어떻게 해야 하나요?', href: '/guide/wage/wage-pogual-inspection-prepare' },
     ],
   },
 

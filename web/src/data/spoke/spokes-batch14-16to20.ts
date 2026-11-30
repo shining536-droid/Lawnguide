@@ -290,7 +290,8 @@ export const spokesBatch14Pages16to20: SpokePage[] = [
       { label: '아동성범죄 신고 시 필요 서류 정리', href: '/guide/child-sex-crime/child-victim-report-required-documents' },
       { label: '아이가 피해를 말했을 때 어디부터', href: '/guide/child-sex-crime/child-disclosed-abuse-where-to-start' },
       { label: '아동성범죄 피해 대응 부모용 체크리스트', href: '/guide/child-sex-crime/parent-response-checklist' },
-      { label: '아동성범죄 가이드', href: '/guide/child-sex-crime' }
+      { label: '아동성범죄 가이드', href: '/guide/child-sex-crime' },
+      { label: '아동성범죄를 알게 됐는데 신고 안 하면 처벌받나요?', href: '/guide/child-sex-crime/penalty-for-not-reporting' },
     ]
   },
 

@@ -95,6 +95,7 @@ export const spokesBatch92Labor: SpokePage[] = [
       { label: '임금피크 개별동의 필요', href: '/guide/dismissal/dismissal-wage-peak-age-extension-fired' },
       { label: '징계 양정 과중 다툼', href: '/guide/dismissal/dismissal-disciplinary-severity-excessive-track' },
       { label: '구두 해고 서면통지 누락 효력 판단', href: '/guide/dismissal/dismissal-verbal-notice-no-written-document-track' },
+      { label: '정년 단축 취업규칙 변경 당연퇴직 부당해고', href: '/guide/dismissal/dismissal-retirement-age-shortened-work-rule-auto-termination-track' },
     ],
   },
 
@@ -759,6 +760,7 @@ export const spokesBatch92Labor: SpokePage[] = [
       { label: '퇴직금 14일 지급 규정', href: '/guide/retirement/retirement-pay-14day-rule-detail' },
       { label: '퇴직금 청구 시효 정리', href: '/guide/retirement/retirement-statute-of-limitations' },
       { label: '퇴직금 청구 어디부터', href: '/guide/retirement/retirement-pay-claim-where-to-start' },
+      { label: '사립학교 사무직원 재직 중 금고 이상 형 퇴직급여 감액 준용', href: '/guide/retirement/retirement-private-school-administrative-staff-criminal-conviction-nonreduction-track' },
     ],
   },
 

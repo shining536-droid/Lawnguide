@@ -82,6 +82,7 @@ export const spokesBatch26_1to8: SpokePage[] = [
       { label: '자진퇴사 실업급여 인정 사유', href: '/unemployment/voluntary-quit-easy-approval-reasons' },
       { label: '부당해고 가이드', href: '/guide/dismissal' },
       { label: '퇴직금 가이드', href: '/guide/retirement' },
+      { label: '재택근무가 폐지되어 출퇴근이 어려워지면 실업급여 받을 수 있나요?', href: '/guide/unemployment/unemployment-remote-cancelled-commute' },
     ],
   },
 

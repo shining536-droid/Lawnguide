@@ -260,6 +260,7 @@ export const spokesBatch97Labor: SpokePage[] = [
       { label: '부당해고 구제 절차', href: '/guide/dismissal/unfair-dismissal-relief-procedure' },
       { label: '구두 해고 서면통지 누락 효력 판단', href: '/guide/dismissal/dismissal-verbal-notice-no-written-document-track' },
       { label: '노조 가입 노조활동 사유 해고', href: '/guide/dismissal/dismissal-union-membership-activity-cause' },
+      { label: '정년 기산일 실제 생년월일 60세 미만 정년 부당해고 판단', href: '/guide/dismissal/dismissal-mandatory-retirement-birthdate-basis-under60-void-track' },
     ],
   },
 
@@ -674,6 +675,7 @@ export const spokesBatch97Labor: SpokePage[] = [
       { label: '해외파견 근로자 퇴직금 청구', href: '/guide/retirement/retirement-overseas-dispatch-claim' },
       { label: '퇴직금 분할 월지급 약정 효력 판단', href: '/guide/retirement/retirement-pay-monthly-divided-agreement-validity-track' },
       { label: 'DB DC 전환 손실 부담금 차액', href: '/guide/retirement/retirement-db-to-dc-conversion-loss-shortfall' },
+      { label: '저는 회사와 월급에 퇴직금을 포함시키고 퇴직 때 별도 퇴직금을 주지 않는다는 약정을 맺었는데, 임금과 구별되', href: '/guide/retirement/retirement-fixedterm-repeated-renewal-track' },
     ],
   },
 
@@ -757,6 +759,7 @@ export const spokesBatch97Labor: SpokePage[] = [
       { label: '임원 근로자성 퇴직금 산정 판단', href: '/guide/retirement/retirement-pay-executive-worker-status-track' },
       { label: '평균임금 산정 상여금 포함 퇴직금 재산정 판단', href: '/guide/retirement/retirement-pay-average-wage-bonus-inclusion-recalc-track' },
       { label: '퇴직금 잘못 계산 재계산 차액', href: '/guide/retirement/retirement-recalculation-wrong-amount' },
+      { label: '폐업 사업장 퇴직 후 직업병 진단 평균임금 산정 특례', href: '/guide/retirement/retirement-occupational-disease-closure-average-wage-special-rule-track' },
     ],
   },
 

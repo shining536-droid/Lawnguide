@@ -237,6 +237,7 @@ export const spokesBatch32Misc: SpokePage[] = [
       { label: '합의 체크리스트', href: '/guide/traffic-accident/accident-settlement-checklist' },
       { label: '부상 보상금 청구', href: '/guide/traffic-accident/traffic-accident-injury-compensation' },
       { label: '과실 다툼 증거', href: '/guide/traffic-accident/traffic-accident-fault-dispute-evidence' },
+      { label: '귀책 없는 운전자에게도 구호 조치와 신고 의무가 인정되는 범위 확인', href: '/guide/traffic-accident/traffic-accident-no-fault-driver-rescue-report-duty-scene-departure-track' },
     ],
   },
 

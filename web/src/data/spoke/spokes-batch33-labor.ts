@@ -465,6 +465,8 @@ export const spokesBatch33Labor: SpokePage[] = [
       { label: '부당해고 구제절차 안내', href: '/guide/dismissal/unfair-dismissal-relief-procedure' },
       { label: '해고예고수당 계산 방법', href: '/guide/dismissal/dismissal-notice-pay-calculation' },
       { label: '부당해고 증거 수집 방법', href: '/guide/dismissal/dismissal-unfair-evidence-collection' },
+      { label: '계약직 근로계약서 자동연장 조항 해석 기간만료 판단', href: '/guide/dismissal/dismissal-fixed-term-auto-renewal-clause-interpretation-track' },
+      { label: '저는 같은 회사와 기간제 근로계약을 여러 번 반복해 체결하며 일해 왔는데, 계약 사이에 며칠에서 몇 주 정도', href: '/guide/dismissal/dismissal-fixed-term-gap-period-continuous-service-conversion-track' },
     ],
   },
 

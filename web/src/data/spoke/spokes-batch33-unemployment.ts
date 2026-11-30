@@ -196,6 +196,7 @@ export const spokesBatch33Unemployment: SpokePage[] = [
       { label: '실업급여 거부 시 불복', href: '/guide/unemployment/unemployment-appeal-rejection' },
       { label: '고용보험 미가입 대응', href: '/guide/unemployment/unemployment-employer-no-insurance' },
       { label: '조기재취업수당', href: '/guide/unemployment/unemployment-early-reemployment-bonus' },
+      { label: '65세가 넘었는데도 실업급여를 받을 수 있는 경우가 있나요?', href: '/guide/unemployment/unemployment-over65-exclusion-exception' },
     ],
   },
 ];
