@@ -20,7 +20,7 @@ export const spokesBatch16Pages31to35: SpokePage[] = [
       {
         title: '1단계. 유포된 영상의 증거를 즉시 확보하세요',
         content:
-          '<p><strong style="color:#1e3a5f">삭제 요청 전에 증거부터 남겨야 합니다</strong></p>\n<p>유포된 영상의 <strong>URL, 게시자 아이디, 게시 일시</strong>를 캡처하세요. 화면 녹화로 해당 페이지 전체를 기록해두면 더 확실합니다. 메신저로 유포된 경우에는 대화방 캡처와 함께 <strong>발신자 정보</strong>를 가능한 한 저장하세요.</p>\n<p>증거 확보 없이 삭제만 요청하면 나중에 고소·손해배상 청구 시 <strong>피해 입증이 어려워집니다</strong>. 성폭력범죄의 처벌 등에 관한 특례법 제14조의3에 따라 딥페이크 영상 유포는 5년 이하의 징역 또는 5천만원 이하의 벌금에 해당할 소지가 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: URL 캡처, 게시자 ID 기록, 화면 녹화, 메신저 대화 저장</blockquote>',
+          '<p><strong style="color:#1e3a5f">삭제 요청 전에 증거부터 남겨야 합니다</strong></p>\n<p>유포된 영상의 <strong>URL, 게시자 아이디, 게시 일시</strong>를 캡처하세요. 화면 녹화로 해당 페이지 전체를 기록해두면 더 확실합니다. 메신저로 유포된 경우에는 대화방 캡처와 함께 <strong>발신자 정보</strong>를 가능한 한 저장하세요.</p>\n<p>증거 확보 없이 삭제만 요청하면 나중에 고소·손해배상 청구 시 <strong>피해 입증이 어려워집니다</strong>. 성폭력범죄의 처벌 등에 관한 특례법 제14조의2에 따라 딥페이크 영상 유포는 7년 이하의 징역 또는 5천만원 이하의 벌금에 해당할 소지가 있습니다(2024. 10. 16. 개정).</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: URL 캡처, 게시자 ID 기록, 화면 녹화, 메신저 대화 저장</blockquote>',
       },
       {
         title: '2단계. 방송통신심의위원회에 삭제 요청을 신청하세요',
@@ -84,6 +84,10 @@ export const spokesBatch16Pages31to35: SpokePage[] = [
       { label: '딥페이크 피해 초기 대응법', href: '/guide/digital-sex-crime/deepfake-pornography-report-removal' },
       { label: '불법촬영물 삭제 지원 절차', href: '/guide/digital-sex-crime/illegal-filming-deletion-support' },
       { label: '성범죄 피해자 국선변호사 제도', href: '/guide/sex-crime/sexual-assault-procedure-trial' },
+    ],
+    sources: [
+      { label: '성폭력처벌법 제14조의2 ①②허위영상물 편집·반포 7년/5천만 ③영리 목적 정보통신망 반포 3년 이상 유기징역 ④소지·시청 3년/3천만 (국가법령정보센터 현행, 2024-10-16 시행)', url: 'https://www.law.go.kr/법령/성폭력범죄의처벌등에관한특례법/제14조의2' },
+      { label: '구 성폭력처벌법 제14조의2 (법률 제19743호, 2024-10-16 개정 전) — ①② 5년/5천만, 반포 목적 요건', url: 'https://www.law.go.kr/법령/성폭력범죄의처벌등에관한특례법/(19743,20231024)/제14조의2' },
     ],
   },
   {

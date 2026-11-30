@@ -255,7 +255,7 @@ export const spokesBatch14Part2Pages: SpokePage[] = [
       {
         question: '딥페이크 합성물도 디지털성범죄에 해당하나요?',
         answer:
-          '성폭력처벌법 제14조의2에 따라 <strong>성적 수치심을 유발할 수 있는 허위영상물(딥페이크)의 편집·반포</strong>는 5년 이하의 징역 또는 5,000만 원 이하의 벌금에 처해집니다. 2020년 개정으로 딥페이크도 명확히 처벌 대상에 포함되었습니다.',
+          '성폭력처벌법 제14조의2에 따라 <strong>성적 수치심을 유발할 수 있는 허위영상물(딥페이크)의 편집·반포</strong>는 7년 이하의 징역 또는 5,000만 원 이하의 벌금에 해당할 수 있습니다. 2020년 개정으로 딥페이크가 처벌 대상에 포함됐고, 2024. 10. 16. 개정으로 법정형이 5년에서 7년으로 상향됐습니다.',
       },
       {
         question: '피해 사실을 가족에게 알려야 하나요?',
@@ -278,6 +278,10 @@ export const spokesBatch14Part2Pages: SpokePage[] = [
       { label: '딥페이크 합성물 법적 대응', href: '/guide/digital-sex-crime/deepfake-distribution-legal-response' },
       { label: '불법촬영 증거 캡처 시 실수', href: '/guide/digital-sex-crime/screenshot-evidence-common-mistakes' },
       { label: '디지털성범죄 피해 대응 체크리스트', href: '/guide/digital-sex-crime/victim-response-complete-checklist' },
+    ],
+    sources: [
+      { label: '성폭력처벌법 제14조의2 ①②허위영상물 편집·반포 7년/5천만 ③영리 목적 정보통신망 반포 3년 이상 유기징역 ④소지·시청 3년/3천만 (국가법령정보센터 현행, 2024-10-16 시행)', url: 'https://www.law.go.kr/법령/성폭력범죄의처벌등에관한특례법/제14조의2' },
+      { label: '구 성폭력처벌법 제14조의2 (법률 제19743호, 2024-10-16 개정 전) — ①② 5년/5천만, 반포 목적 요건', url: 'https://www.law.go.kr/법령/성폭력범죄의처벌등에관한특례법/(19743,20231024)/제14조의2' },
     ],
   },
 ];

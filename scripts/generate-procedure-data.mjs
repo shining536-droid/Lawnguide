@@ -14,6 +14,38 @@ const __dirname = path.dirname(__filename);
 const ROOT = path.join(__dirname, '..');
 const KB_DIR = path.join(ROOT, 'kb');
 const OUT = path.join(ROOT, 'web', 'src', 'data', 'procedure-data-generated.ts');
+const REGISTRY = path.join(ROOT, 'scripts', 'legal_volatile_registry.json');
+
+// 검증 법률정보 Override (2026-12-01): kb/ 원본은 보존하고, registry.overrides[kind=procedure] 를 빌드 시 적용한다.
+// from 문자열이 원본에 없으면(원본이 바뀜) 즉시 실패 → 구법/신법이 조용히 섞이지 않게 한다.
+// 각 override 의 법령·조문·현행 법정형·시행일·구법 적용기간·법제처 출처는 registry.entries[override.entry] 에 있다.
+const REG = JSON.parse(fs.readFileSync(REGISTRY, 'utf-8'));
+const PROC_OVERRIDES = (REG.overrides || []).filter((o) => o.kind === 'procedure');
+const OVERRIDE_LOG = [];
+
+function applyLegalOverrides(domain, filename, data) {
+  const rel = `kb/${domain}/${filename}`;
+  for (const ov of PROC_OVERRIDES) {
+    if (!ov.files.includes(rel)) continue;
+    const loc = ov.locator;
+    let container, key;
+    if (loc.procedure_id) {
+      const proc = (data.procedures || []).find((p) => p && p.id === loc.procedure_id);
+      const step = proc && (proc.steps || []).find((s) => s && s.step === loc.step);
+      if (!step) throw new Error(`${ov.id}: ${rel} 에 procedure ${loc.procedure_id} step ${loc.step} 없음`);
+      container = step; key = loc.field;
+    } else {
+      container = data[loc.list]; key = loc.index;
+    }
+    const before = container[key];
+    if (typeof before !== 'string' || !before.includes(ov.from)) {
+      throw new Error(`${ov.id}: ${rel} 원문에 from 문자열이 없음 — 원본이 바뀌었으면 registry override 를 갱신하세요. 현재값: ${String(before).slice(0, 120)}`);
+    }
+    container[key] = before.replace(ov.from, ov.to);
+    OVERRIDE_LOG.push({ id: ov.id, entry: ov.entry, file: rel, field: ov.kb_field, before, after: container[key] });
+  }
+  return data;
+}
 
 const DOMAIN_FILES = {
   jeonse: ['hug_procedure.json', 'jeonsesagi_procedure.json', 'klac_procedure.json'],
@@ -51,7 +83,7 @@ function aggregate(domain, files) {
     if (!fs.existsSync(filePath)) continue;
     try {
       const raw = fs.readFileSync(filePath, 'utf-8');
-      sources.push(JSON.parse(raw));
+      sources.push(applyLegalOverrides(domain, filename, JSON.parse(raw)));
     } catch (e) {
       console.error(`  ⚠️ ${domain}/${filename}:`, e.message);
     }
@@ -219,6 +251,16 @@ export interface DomainProcedure {
   fs.writeFileSync(OUT, out, 'utf-8');
 
   const counts = Object.entries(result).map(([d, v]) => `  - ${d}: ${v.all_flows.length} flows / ${v.required_documents.length} doc-cats / ${v.key_deadlines.length} deadlines / ${v.common_mistakes.length} mistakes`);
+  // 소비되는 필드에 걸린 override 는 반드시 1회 이상 적용돼야 한다 (0회 = registry 와 KB 가 어긋남)
+  const expected = PROC_OVERRIDES.filter((o) => o.locator.procedure_id);
+  for (const ov of expected) {
+    const n = OVERRIDE_LOG.filter((l) => l.id === ov.id).length;
+    if (n === 0) throw new Error(`${ov.id}: 적용 0회 — DOMAIN_FILES 와 registry.files 불일치`);
+  }
+  console.log(`⚖️  legal overrides applied: ${OVERRIDE_LOG.length} (registry schema ${REG.schema_version})`);
+  for (const l of OVERRIDE_LOG) {
+    console.log(`   [${l.id}→${l.entry}] ${l.file} ${l.field}\n      전: ${l.before}\n      후: ${l.after}`);
+  }
   console.log(`✅ Wrote ${OUT}`);
   console.log(`   ${Object.keys(result).length} domains:`);
   console.log(counts.join('\n'));

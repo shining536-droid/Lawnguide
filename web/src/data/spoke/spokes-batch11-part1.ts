@@ -287,7 +287,7 @@ export const spokesBatch11Part1Pages: SpokePage[] = [
       {
         question: '이혼 후에도 폭력이 계속되면 어떻게 하나요?',
         answer:
-          '이혼 후에도 전 배우자의 폭력이 계속되면 <strong>스토킹처벌법이나 형법상 폭행·협박죄</strong>로 처벌이 가능합니다. 112에 신고하고, 법원에 접근금지 가처분을 신청하세요. 피해자보호명령 제도를 활용하여 전 배우자의 주거지·직장 인근 접근을 금지할 수 있습니다. 지속적인 폭력 위험이 있으면 경찰에 신변보호를 요청하세요.',
+          '이혼 후에도 전 배우자의 폭력이 계속되면 <strong>스토킹처벌법이나 형법상 폭행·협박죄</strong>로 처벌이 가능합니다. 112에 신고하고, 법원에 접근금지 가처분을 신청하세요. 가정폭력처벌법상 피해자보호명령(전 배우자도 가정구성원에 포함)을 활용하여 전 배우자의 주거지·직장 인근 접근을 금지할 수 있습니다. 지속적인 폭력 위험이 있으면 경찰에 신변보호를 요청하세요.',
       },
       {
         question: '가정폭력 가해자도 양육권을 주장할 수 있나요?',
@@ -305,6 +305,10 @@ export const spokesBatch11Part1Pages: SpokePage[] = [
       { label: '위자료 산정 기준', href: '/guide/divorce/divorce-alimony-false-claim-defense' },
       { label: '재판 이혼 절차', href: '/guide/divorce/consensual-divorce-process' },
       { label: '이혼 가이드', href: '/guide/divorce' },
+    ],
+    sources: [
+      { label: '가정폭력처벌법 제55조의2 피해자보호명령(배우자였던 사람 포함 가정구성원) (국가법령정보센터 현행)', url: 'https://www.law.go.kr/법령/가정폭력범죄의처벌등에관한특례법/제55조의2' },
+      { label: '스토킹처벌법 제17조의6 피해자보호명령 — 2027-04-22 시행 예정(법률 제21556호)', url: 'https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/(21556,20260422)/제17조의6' },
     ],
   },
 ];

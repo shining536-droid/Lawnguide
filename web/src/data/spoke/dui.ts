@@ -308,7 +308,7 @@ export const duiPages: SpokePage[] = [
       {
         title: '2회 이상 음주운전은 처벌이 대폭 강화됩니다',
         content:
-          '<p><strong style="color:#1e3a5f">2회 이상 적발 시 2~5년 징역 또는 1,000만~2,000만원 벌금입니다</strong></p>\n<p><strong>도로교통법 제148조의2제1항</strong>에 따라 음주운전 2회 이상 위반 시 <strong>2년 이상 5년 이하 징역</strong> 또는 <strong>1,000만원 이상 2,000만원 이하 벌금</strong>에 처해집니다. 1회 때와는 법정형 자체가 다릅니다.</p>\n<p>여기서 "2회 이상"이란 과거 음주운전 전력이 1회 이상 있는 상태에서 다시 적발된 경우를 말합니다. 과거 음주측정 거부도 전력에 포함됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">1회: 1~2년 징역 또는 500~1,000만원 벌금 | 2회 이상: 2~5년 징역 또는 1,000~2,000만원 벌금</blockquote>',
+          '<p><strong style="color:#1e3a5f">10년 내 2회 이상 적발 시 농도에 따라 최대 6년 징역 또는 3,000만원 벌금까지 가중됩니다</strong></p>\n<p><strong>도로교통법 제148조의2제1항</strong>에 따라 벌금 이상의 형이 확정된 날부터 10년 내 다시 위반하면 <strong>0.2% 이상은 2년 이상 6년 이하 징역 또는 1,000만원 이상 3,000만원 이하 벌금</strong>, <strong>0.03% 이상 0.2% 미만은 1년 이상 5년 이하 징역 또는 500만원 이상 2,000만원 이하 벌금</strong>, 측정거부는 1년 이상 6년 이하 징역 또는 500만원 이상 3,000만원 이하 벌금에 해당할 수 있습니다(2023. 4. 4. 개정). 1회 때와는 법정형 자체가 다릅니다.</p>\n<p>여기서 "2회 이상"이란 과거 음주운전으로 벌금 이상의 형을 받고 확정된 날부터 10년 안에 다시 적발된 경우를 말합니다. 과거 음주측정 거부도 전력에 포함됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">1회(0.08~0.2%): 1~2년 징역 또는 500~1,000만원 벌금 | 10년 내 2회 이상: 농도별 1~6년 징역 또는 500~3,000만원 벌금</blockquote>',
       },
       {
         title: '면허 취소와 결격기간이 길어집니다',
@@ -427,6 +427,10 @@ export const duiPages: SpokePage[] = [
       { label: '음주운전 초범 처벌 수준과 대응 방법', href: '/guide/dui/dui-first-offense' },
       { label: '음주운전 적발 후 면허 취소 기준과 대응', href: '/guide/dui/dui-license-revocation' },
       { label: '음주측정 거부했을 때 어떻게 되나요', href: '/guide/dui/dui-breathalyzer-refusal' },
+    ],
+    sources: [
+      { label: '도로교통법 제148조의2 ①10년 내 재위반 농도별(측정거부 1~6년/500만~3천만, 0.2%↑ 2~6년/1천만~3천만, 0.03~0.2% 1~5년/500만~2천만) ②측정거부 1~5년/500만~2천만 ③초범 농도별 (국가법령정보센터 현행, 2023-04-04·2024-12-03 개정)', url: 'https://www.law.go.kr/법령/도로교통법/제148조의2' },
+      { label: '구 도로교통법 제148조의2 (법률 제18522호, 2023-04-04 개정 전) — ① 2회 이상 일괄 2~5년/1천만~2천만, ② 측정거부 1~5년/500만~2천만', url: 'https://www.law.go.kr/법령/도로교통법/(18522,20211130)/제148조의2' },
     ],
   },
   {

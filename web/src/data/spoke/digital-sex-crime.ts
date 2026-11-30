@@ -321,7 +321,7 @@ export const digitalSexCrimePages: SpokePage[] = [
       {
         title: '증거를 먼저 확보한 뒤 경찰에 신고하세요',
         content:
-          '<p><strong style="color:#1e3a5f">삭제 요청 전에 가능한 한 증거 화면을 캡처해두어야 합니다</strong></p>\n<p>딥페이크 영상의 <strong>URL, 게시자 계정명, 게시 날짜, 화면 캡처</strong>를 먼저 저장하세요. 삭제 후에는 증거 확보가 어려우므로 이 단계를 절대 건너뛰지 마세요. 스크린 녹화도 함께 해두면 더 확실합니다.</p>\n<p>증거를 확보했으면 가까운 <strong>경찰서 사이버수사팀</strong>에 방문하거나 <strong>사이버범죄 신고시스템(ECRM)</strong>을 통해 온라인으로 신고하세요. <strong>성폭력범죄의 처벌 등에 관한 특례법 제14조의2</strong>(허위영상물 등의 반포)에 따라 가해자는 <strong>5년 이하 징역 또는 5,000만 원 이하 벌금</strong>에 처해집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">증거 확보: URL · 계정명 · 캡처 · 녹화 | 신고: 경찰서 사이버수사팀 또는 ECRM | 처벌: 5년 이하 징역/5,000만 원 이하 벌금</blockquote>',
+          '<p><strong style="color:#1e3a5f">삭제 요청 전에 가능한 한 증거 화면을 캡처해두어야 합니다</strong></p>\n<p>딥페이크 영상의 <strong>URL, 게시자 계정명, 게시 날짜, 화면 캡처</strong>를 먼저 저장하세요. 삭제 후에는 증거 확보가 어려우므로 이 단계를 절대 건너뛰지 마세요. 스크린 녹화도 함께 해두면 더 확실합니다.</p>\n<p>증거를 확보했으면 가까운 <strong>경찰서 사이버수사팀</strong>에 방문하거나 <strong>사이버범죄 신고시스템(ECRM)</strong>을 통해 온라인으로 신고하세요. <strong>성폭력범죄의 처벌 등에 관한 특례법 제14조의2</strong>(허위영상물 등의 반포)에 따라 가해자는 <strong>7년 이하 징역 또는 5,000만 원 이하 벌금</strong>(2024. 10. 16. 개정)에 처해질 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">증거 확보: URL · 계정명 · 캡처 · 녹화 | 신고: 경찰서 사이버수사팀 또는 ECRM | 처벌: 7년 이하 징역/5,000만 원 이하 벌금(2024. 10. 16. 개정)</blockquote>',
       },
       {
         title: '디지털성범죄피해자지원센터에 삭제를 요청하세요',
@@ -374,7 +374,7 @@ export const digitalSexCrimePages: SpokePage[] = [
       },
       {
         question: '딥페이크 제작만 하고 유포하지 않아도 처벌되나요?',
-        answer: '성폭력처벌법 개정으로 <strong>허위영상물을 제작만 해도 5년 이하 징역 또는 5,000만 원 이하 벌금</strong>에 처해집니다.',
+        answer: '성폭력처벌법 개정으로 <strong>허위영상물을 제작만 해도 7년 이하 징역 또는 5,000만 원 이하 벌금</strong>에 해당할 수 있습니다(2024. 10. 16. 개정).',
       },
       {
         question: '삭제 요청을 했는데 사이트가 응하지 않으면 어떻게 하나요?',
@@ -399,6 +399,10 @@ export const digitalSexCrimePages: SpokePage[] = [
       { label: '불법촬영물 삭제 지원', href: '/guide/digital-sex-crime/illegal-filming-deletion-support' },
       { label: '몰래카메라 발견 시 즉시 대응법', href: '/guide/digital-sex-crime/hidden-camera-found-immediate-response' },
       { label: '디지털성범죄 진단', href: '/diagnosis/digital-sex-crime' },
+    ],
+    sources: [
+      { label: '성폭력처벌법 제14조의2 ①②허위영상물 편집·반포 7년/5천만 ③영리 목적 정보통신망 반포 3년 이상 유기징역 ④소지·시청 3년/3천만 (국가법령정보센터 현행, 2024-10-16 시행)', url: 'https://www.law.go.kr/법령/성폭력범죄의처벌등에관한특례법/제14조의2' },
+      { label: '구 성폭력처벌법 제14조의2 (법률 제19743호, 2024-10-16 개정 전) — ①② 5년/5천만, 반포 목적 요건', url: 'https://www.law.go.kr/법령/성폭력범죄의처벌등에관한특례법/(19743,20231024)/제14조의2' },
     ],
   },
   {
