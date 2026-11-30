@@ -1,0 +1,3352 @@
+{
+ "/": {
+  "clicks": 12,
+  "impr": 33,
+  "pos": 1.3
+ },
+ "/guide/dismissal/dismissal-pip-low-performance-defense": {
+  "clicks": 5,
+  "impr": 16,
+  "pos": 14.2
+ },
+ "/guide/traffic-accident/insurance-claim-required-docs": {
+  "clicks": 3,
+  "impr": 169,
+  "pos": 8.1
+ },
+ "/guide/jeonse-fraud/jeonse-fraud-auction-bidding-guide": {
+  "clicks": 4,
+  "impr": 107,
+  "pos": 7.3
+ },
+ "/guide/stalking/stalking-accused-where-to-start": {
+  "clicks": 4,
+  "impr": 96,
+  "pos": 11.0
+ },
+ "/guide/assault/assault-evidence-collection": {
+  "clicks": 2,
+  "impr": 99,
+  "pos": 9.7
+ },
+ "/guide/defamation/public-interest-defamation-defense": {
+  "clicks": 2,
+  "impr": 67,
+  "pos": 8.5
+ },
+ "/guide/unemployment/unemployment-burnout-mental-health-quit": {
+  "clicks": 2,
+  "impr": 44,
+  "pos": 11.8
+ },
+ "/guide/unemployment/unemployment-overseas-job-return-benefit": {
+  "clicks": 2,
+  "impr": 29,
+  "pos": 5.3
+ },
+ "/guide/traffic-accident/traffic-accident-bicycle-car-damage": {
+  "clicks": 2,
+  "impr": 20,
+  "pos": 6.8
+ },
+ "/guide/unemployment/benefit-application-rejection-5-reasons": {
+  "clicks": 2,
+  "impr": 14,
+  "pos": 4.9
+ },
+ "/guide/unemployment/voluntary-quit-approved-case-types": {
+  "clicks": 2,
+  "impr": 8,
+  "pos": 5.2
+ },
+ "/guide/school-violence/school-violence-false-report-response": {
+  "clicks": 2,
+  "impr": 10,
+  "pos": 6.8
+ },
+ "/guide/school-violence/perpetrator-sanction-defense": {
+  "clicks": 2,
+  "impr": 5,
+  "pos": 3.6
+ },
+ "/guide/wage/wage-overtime-unpaid-claim": {
+  "clicks": 1,
+  "impr": 101,
+  "pos": 7.4
+ },
+ "/guide/divorce/consensual-divorce-timeline-docs": {
+  "clicks": 1,
+  "impr": 89,
+  "pos": 22.0
+ },
+ "/guide/dismissal/dismissal-tardiness-repeated-discipline": {
+  "clicks": 1,
+  "impr": 86,
+  "pos": 7.3
+ },
+ "/guide/dui/dui-leniency-petition-documents": {
+  "clicks": 1,
+  "impr": 56,
+  "pos": 15.8
+ },
+ "/guide/defamation/workplace-defamation-by-colleague": {
+  "clicks": 1,
+  "impr": 53,
+  "pos": 9.3
+ },
+ "/guide/unemployment/unemployment-military-discharge-eligibility": {
+  "clicks": 1,
+  "impr": 46,
+  "pos": 8.0
+ },
+ "/guide/dui/dui-bac-penalty-reference-table": {
+  "clicks": 1,
+  "impr": 44,
+  "pos": 14.1
+ },
+ "/guide/traffic-accident/traffic-accident-bus-sudden-stop-passenger-claim": {
+  "clicks": 1,
+  "impr": 43,
+  "pos": 9.9
+ },
+ "/guide/unemployment/unemployment-sexual-harassment-quit-benefit": {
+  "clicks": 1,
+  "impr": 39,
+  "pos": 6.9
+ },
+ "/guide/dui/dui-settlement": {
+  "clicks": 1,
+  "impr": 35,
+  "pos": 11.3
+ },
+ "/guide/assault/assault-complaint-template": {
+  "clicks": 1,
+  "impr": 34,
+  "pos": 8.2
+ },
+ "/guide/unemployment/contract-expiry-benefit-eligibility": {
+  "clicks": 1,
+  "impr": 34,
+  "pos": 8.6
+ },
+ "/guide/dismissal/dismissal-performance-improvement-plan": {
+  "clicks": 1,
+  "impr": 27,
+  "pos": 6.2
+ },
+ "/guide/fraud/fraud-report-deadline-amounts": {
+  "clicks": 1,
+  "impr": 27,
+  "pos": 8.2
+ },
+ "/guide/unemployment/unemployment-side-income-during-benefit": {
+  "clicks": 1,
+  "impr": 25,
+  "pos": 8.2
+ },
+ "/guide/retirement/retirement-company-merger-split-succession": {
+  "clicks": 1,
+  "impr": 24,
+  "pos": 8.3
+ },
+ "/guide/fraud/voice-phishing-immediate-5steps": {
+  "clicks": 1,
+  "impr": 24,
+  "pos": 11.1
+ },
+ "/guide/traffic-accident/accident-settlement-process": {
+  "clicks": 1,
+  "impr": 22,
+  "pos": 6.8
+ },
+ "/guide/unemployment/unemployment-multiple-workplace-combined": {
+  "clicks": 1,
+  "impr": 21,
+  "pos": 7.6
+ },
+ "/guide/retirement/retirement-dispatch-worker-employer": {
+  "clicks": 1,
+  "impr": 21,
+  "pos": 9.2
+ },
+ "/guide/unemployment/unemployment-remote-cancelled-commute": {
+  "clicks": 1,
+  "impr": 20,
+  "pos": 7.9
+ },
+ "/guide/wage/unpaid-wage-employer-response": {
+  "clicks": 1,
+  "impr": 19,
+  "pos": 9.2
+ },
+ "/guide/retirement/retirement-rehire-continuous-service-calculation": {
+  "clicks": 1,
+  "impr": 19,
+  "pos": 10.3
+ },
+ "/guide/stalking/stalking-false-report-defense": {
+  "clicks": 1,
+  "impr": 18,
+  "pos": 7.2
+ },
+ "/guide/defamation/defamation-accused-response": {
+  "clicks": 1,
+  "impr": 17,
+  "pos": 10.2
+ },
+ "/guide/traffic-accident/traffic-accident-door-opening-fault": {
+  "clicks": 1,
+  "impr": 17,
+  "pos": 12.8
+ },
+ "/guide/defamation/defamation-group-chat-requirements-4items": {
+  "clicks": 1,
+  "impr": 16,
+  "pos": 18.2
+ },
+ "/guide/unemployment/unemployment-business-transfer-quit": {
+  "clicks": 1,
+  "impr": 15,
+  "pos": 7.1
+ },
+ "/guide/stalking/normal-contact-stalking-accusation": {
+  "clicks": 1,
+  "impr": 15,
+  "pos": 7.6
+ },
+ "/guide/unemployment/unemployment-wage-cut-voluntary-quit": {
+  "clicks": 1,
+  "impr": 14,
+  "pos": 6.6
+ },
+ "/guide/drug-crime/positive-urine-test-response": {
+  "clicks": 1,
+  "impr": 14,
+  "pos": 7.3
+ },
+ "/guide/traffic-accident/traffic-delay-settlement-additional-treatment": {
+  "clicks": 1,
+  "impr": 14,
+  "pos": 7.9
+ },
+ "/guide/wage/wage-pogual-abolition-salary-impact": {
+  "clicks": 1,
+  "impr": 14,
+  "pos": 9.5
+ },
+ "/guide/dui/dui-caught-where-to-start": {
+  "clicks": 1,
+  "impr": 15,
+  "pos": 8.4
+ },
+ "/guide/dismissal/dismissal-probation-repeated-extension-unfair": {
+  "clicks": 1,
+  "impr": 12,
+  "pos": 5.2
+ },
+ "/guide/dismissal": {
+  "clicks": 1,
+  "impr": 11,
+  "pos": 2.7
+ },
+ "/guide/jeonse/jeonse-insurance-claim-checklist": {
+  "clicks": 1,
+  "impr": 10,
+  "pos": 10.4
+ },
+ "/guide/jeonse/jeonse-landlord-tax-delinquent-risk": {
+  "clicks": 1,
+  "impr": 10,
+  "pos": 11.3
+ },
+ "/guide/stalking/blocked-then-contacted-stalking-criteria": {
+  "clicks": 1,
+  "impr": 9,
+  "pos": 7.8
+ },
+ "/guide/real-estate-auction": {
+  "clicks": 1,
+  "impr": 6,
+  "pos": 2.5
+ },
+ "/guide/fraud/fraud-false-accusation-defense": {
+  "clicks": 1,
+  "impr": 18,
+  "pos": 4.8
+ },
+ "/guide/retirement/retirement-director-promotion-continuous-service": {
+  "clicks": 1,
+  "impr": 6,
+  "pos": 9.0
+ },
+ "/guide/traffic-accident/traffic-construction-zone-accident-liability": {
+  "clicks": 1,
+  "impr": 6,
+  "pos": 12.5
+ },
+ "/chat": {
+  "clicks": 1,
+  "impr": 5,
+  "pos": 4.4
+ },
+ "/guide/jeonse-fraud/jeonse-fraud-civil-vs-criminal": {
+  "clicks": 1,
+  "impr": 4,
+  "pos": 10.8
+ },
+ "/guide/retirement/retirement-wage-peak-severance": {
+  "clicks": 1,
+  "impr": 4,
+  "pos": 33.2
+ },
+ "/guide/wage/wage-pogual-deemed-working-hours": {
+  "clicks": 1,
+  "impr": 3,
+  "pos": 6.0
+ },
+ "/guide/jeonse": {
+  "clicks": 1,
+  "impr": 4,
+  "pos": 10.5
+ },
+ "/guide/unemployment/unemployment-training-extended-benefit": {
+  "clicks": 1,
+  "impr": 3,
+  "pos": 19.0
+ },
+ "/guide/prostitution/prostitution-entrapment-response": {
+  "clicks": 1,
+  "impr": 3,
+  "pos": 25.0
+ },
+ "/guide/small-claims/small-claims-faq-guide": {
+  "clicks": 1,
+  "impr": 2,
+  "pos": 3.0
+ },
+ "/guide/defamation/online-defamation-complaint-evidence": {
+  "clicks": 1,
+  "impr": 2,
+  "pos": 18.5
+ },
+ "/guide/small-claims/used-goods-fraud-small-claims": {
+  "clicks": 1,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/sex-crime/sex-crime-false-accusation-defense": {
+  "clicks": 1,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/wage/wage-pogual-academy-teacher": {
+  "clicks": 1,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/wage/wage-pogual-2026-guideline-checklist": {
+  "clicks": 1,
+  "impr": 1,
+  "pos": 12.0
+ },
+ "/guide/retirement/retirement-irp-transfer-requirement": {
+  "clicks": 0,
+  "impr": 295,
+  "pos": 8.3
+ },
+ "/guide/unemployment/unemployment-over65-exclusion-exception": {
+  "clicks": 0,
+  "impr": 260,
+  "pos": 7.0
+ },
+ "/guide/divorce/child-support-calculation-standard": {
+  "clicks": 0,
+  "impr": 170,
+  "pos": 6.8
+ },
+ "/guide/unemployment/unemployment-pension-simultaneous": {
+  "clicks": 0,
+  "impr": 104,
+  "pos": 6.3
+ },
+ "/guide/neighbor-dispute/floor-noise-report-to-mediation-procedure": {
+  "clicks": 0,
+  "impr": 100,
+  "pos": 8.4
+ },
+ "/guide/inheritance/limited-inheritance-acceptance-process": {
+  "clicks": 0,
+  "impr": 93,
+  "pos": 9.3
+ },
+ "/guide/defamation/fact-vs-false-defamation": {
+  "clicks": 0,
+  "impr": 77,
+  "pos": 12.4
+ },
+ "/guide/fraud/fraud-penalty-settlement-reduction": {
+  "clicks": 0,
+  "impr": 71,
+  "pos": 8.0
+ },
+ "/guide/stalking/stalking-report-and-restraining-order": {
+  "clicks": 0,
+  "impr": 104,
+  "pos": 9.3
+ },
+ "/guide/sex-crime/sex-crime-statute-of-limitations": {
+  "clicks": 0,
+  "impr": 93,
+  "pos": 9.9
+ },
+ "/guide/assault/self-defense-criteria": {
+  "clicks": 0,
+  "impr": 56,
+  "pos": 10.7
+ },
+ "/guide/small-claims/small-claims-vs-payment-order": {
+  "clicks": 0,
+  "impr": 55,
+  "pos": 9.8
+ },
+ "/guide/traffic-accident/traffic-accident-injury-compensation": {
+  "clicks": 0,
+  "impr": 52,
+  "pos": 8.9
+ },
+ "/guide/unemployment/unemployment-voluntary-quit-benefits": {
+  "clicks": 0,
+  "impr": 51,
+  "pos": 9.8
+ },
+ "/guide/unemployment/unemployment-workplace-bullying-evidence-quit": {
+  "clicks": 0,
+  "impr": 50,
+  "pos": 8.5
+ },
+ "/guide/child-support/child-support-lawsuit-procedure": {
+  "clicks": 0,
+  "impr": 49,
+  "pos": 4.1
+ },
+ "/guide/child-support/child-support-enforcement-method": {
+  "clicks": 0,
+  "impr": 47,
+  "pos": 5.0
+ },
+ "/guide/stalking/cyber-stalking-repeated-dm": {
+  "clicks": 0,
+  "impr": 47,
+  "pos": 6.8
+ },
+ "/guide/unemployment/unemployment-late-application-rescue": {
+  "clicks": 0,
+  "impr": 47,
+  "pos": 8.2
+ },
+ "/guide/rehabilitation/personal-rehabilitation-eligibility": {
+  "clicks": 0,
+  "impr": 45,
+  "pos": 15.8
+ },
+ "/guide/school-violence/school-violence-false-report-evidence": {
+  "clicks": 0,
+  "impr": 43,
+  "pos": 6.4
+ },
+ "/guide/unemployment/voluntary-resignation-benefit-possible": {
+  "clicks": 0,
+  "impr": 42,
+  "pos": 7.4
+ },
+ "/guide/jeonse/lease-expiry-deposit-return-steps": {
+  "clicks": 0,
+  "impr": 42,
+  "pos": 9.9
+ },
+ "/guide/digital-sex-crime/deepfake-distribution-legal-response": {
+  "clicks": 0,
+  "impr": 41,
+  "pos": 11.7
+ },
+ "/guide/child-support/child-support-modification-income-change": {
+  "clicks": 0,
+  "impr": 39,
+  "pos": 4.1
+ },
+ "/guide/defamation/anonymous-post-identify-method": {
+  "clicks": 0,
+  "impr": 39,
+  "pos": 6.3
+ },
+ "/guide/jeonse/jeonse-rent-increase-dispute": {
+  "clicks": 0,
+  "impr": 38,
+  "pos": 8.5
+ },
+ "/guide/jeonse/no-move-in-report-deposit-protection": {
+  "clicks": 0,
+  "impr": 39,
+  "pos": 6.1
+ },
+ "/guide/traffic-accident/traffic-accident-settlement-mistakes": {
+  "clicks": 0,
+  "impr": 37,
+  "pos": 7.3
+ },
+ "/guide/digital-sex-crime/ex-threatens-to-share-intimate-video": {
+  "clicks": 0,
+  "impr": 37,
+  "pos": 7.3
+ },
+ "/guide/assault/assault-accused-where-to-start": {
+  "clicks": 0,
+  "impr": 37,
+  "pos": 10.8
+ },
+ "/guide/divorce/consensual-divorce-required-documents-checklist": {
+  "clicks": 0,
+  "impr": 36,
+  "pos": 8.0
+ },
+ "/guide/unemployment/unemployment-repeat-claim-limit": {
+  "clicks": 0,
+  "impr": 36,
+  "pos": 11.4
+ },
+ "/guide/assault/mutual-assault-self-defense-distinction": {
+  "clicks": 0,
+  "impr": 35,
+  "pos": 16.8
+ },
+ "/guide/traffic-accident/traffic-accident-rental-car-accident": {
+  "clicks": 0,
+  "impr": 34,
+  "pos": 8.6
+ },
+ "/guide/stalking/stalking-complaint-withdrawal-effect": {
+  "clicks": 0,
+  "impr": 33,
+  "pos": 6.1
+ },
+ "/guide/traffic-accident/traffic-accident-fault-ratio-dispute": {
+  "clicks": 0,
+  "impr": 33,
+  "pos": 8.3
+ },
+ "/guide/retirement/retirement-dc-to-db-conversion-settlement": {
+  "clicks": 0,
+  "impr": 33,
+  "pos": 8.4
+ },
+ "/guide/retirement/retirement-pay-formula-guide": {
+  "clicks": 0,
+  "impr": 57,
+  "pos": 17.1
+ },
+ "/guide/child-support/child-support-enforcement-contempt-order": {
+  "clicks": 0,
+  "impr": 32,
+  "pos": 6.9
+ },
+ "/guide/traffic-accident/traffic-accident-post-settlement-additional-claim": {
+  "clicks": 0,
+  "impr": 32,
+  "pos": 7.4
+ },
+ "/guide/jeonse/jeonse-monthly-conversion-tenant-rights": {
+  "clicks": 0,
+  "impr": 32,
+  "pos": 8.4
+ },
+ "/guide/defamation/online-insult-lawsuit-penalty": {
+  "clicks": 0,
+  "impr": 63,
+  "pos": 9.0
+ },
+ "/guide/wage/wage-training-period-unpaid-legal": {
+  "clicks": 0,
+  "impr": 31,
+  "pos": 6.8
+ },
+ "/guide/unemployment/unemployment-separation-confirmation-dispute": {
+  "clicks": 0,
+  "impr": 31,
+  "pos": 6.8
+ },
+ "/guide/neighbor-dispute/neighbor-noise-evidence-app-recording": {
+  "clicks": 0,
+  "impr": 30,
+  "pos": 13.0
+ },
+ "/guide/assault/assault-evidence-checklist": {
+  "clicks": 0,
+  "impr": 50,
+  "pos": 6.8
+ },
+ "/guide/assault/injury-settlement-calculation": {
+  "clicks": 0,
+  "impr": 42,
+  "pos": 11.9
+ },
+ "/guide/assault/assault-medical-cost-timeline": {
+  "clicks": 0,
+  "impr": 36,
+  "pos": 7.8
+ },
+ "/guide/retirement/retirement-temp-agency-worker-claim": {
+  "clicks": 0,
+  "impr": 27,
+  "pos": 8.8
+ },
+ "/guide/traffic-accident/traffic-accident-dashcam-evidence-guide": {
+  "clicks": 0,
+  "impr": 27,
+  "pos": 12.2
+ },
+ "/guide/wage/wage-holiday-work-150-percent-calculation": {
+  "clicks": 0,
+  "impr": 26,
+  "pos": 5.0
+ },
+ "/guide/unemployment/unemployment-internship-training-end": {
+  "clicks": 0,
+  "impr": 26,
+  "pos": 7.9
+ },
+ "/guide/rehabilitation/rehabilitation-repayment-plan-comprehensive": {
+  "clicks": 0,
+  "impr": 26,
+  "pos": 8.0
+ },
+ "/guide/unemployment/unemployment-commute-hardship-quit": {
+  "clicks": 0,
+  "impr": 26,
+  "pos": 8.7
+ },
+ "/guide/bankruptcy/application-to-discharge-full-procedure": {
+  "clicks": 0,
+  "impr": 26,
+  "pos": 12.5
+ },
+ "/guide/dismissal/dismissal-nonface-notification-validity": {
+  "clicks": 0,
+  "impr": 25,
+  "pos": 7.3
+ },
+ "/guide/stalking/stalking-workplace-supervisor-report": {
+  "clicks": 0,
+  "impr": 25,
+  "pos": 11.8
+ },
+ "/guide/industrial-accident2/subcontractor-accident-main-employer-duty": {
+  "clicks": 0,
+  "impr": 24,
+  "pos": 6.0
+ },
+ "/guide/retirement/retirement-incentive-bonus-average-wage-inclusion": {
+  "clicks": 0,
+  "impr": 24,
+  "pos": 8.5
+ },
+ "/guide/unemployment/unemployment-family-care-quit": {
+  "clicks": 0,
+  "impr": 24,
+  "pos": 9.7
+ },
+ "/guide/unemployment/voluntary-quit-unemployment-eligibility": {
+  "clicks": 0,
+  "impr": 23,
+  "pos": 7.2
+ },
+ "/guide/unemployment/unemployment-benefit-reduction-penalty": {
+  "clicks": 0,
+  "impr": 23,
+  "pos": 9.8
+ },
+ "/guide/jeonse-fraud/jeonse-fraud-victim-recognition-process": {
+  "clicks": 0,
+  "impr": 23,
+  "pos": 15.7
+ },
+ "/guide/industrial-accident1/employer-criminal-liability-accident": {
+  "clicks": 0,
+  "impr": 22,
+  "pos": 6.4
+ },
+ "/guide/wage/unpaid-salary-after-quit-guide": {
+  "clicks": 0,
+  "impr": 22,
+  "pos": 7.4
+ },
+ "/guide/unemployment/unemployment-dispatch-contract-end": {
+  "clicks": 0,
+  "impr": 22,
+  "pos": 8.6
+ },
+ "/guide/unemployment/unemployment-job-search-recognized-types": {
+  "clicks": 0,
+  "impr": 22,
+  "pos": 8.6
+ },
+ "/guide/dui/dui-ignition-interlock-guide": {
+  "clicks": 0,
+  "impr": 21,
+  "pos": 3.3
+ },
+ "/guide/wage/wage-complaint-kakao-bank-evidence-enough": {
+  "clicks": 0,
+  "impr": 21,
+  "pos": 5.0
+ },
+ "/guide/wage/minimum-wage-violation-complaint": {
+  "clicks": 0,
+  "impr": 21,
+  "pos": 6.5
+ },
+ "/guide/unemployment/voluntary-resignation-benefit-eligible-cases": {
+  "clicks": 0,
+  "impr": 21,
+  "pos": 8.2
+ },
+ "/guide/industrial-accident2/workplace-safety-violation-penalty": {
+  "clicks": 0,
+  "impr": 21,
+  "pos": 15.3
+ },
+ "/guide/dui/dui-administrative-license-hearing": {
+  "clicks": 0,
+  "impr": 21,
+  "pos": 17.3
+ },
+ "/guide/unemployment/unemployment-waiting-7days": {
+  "clicks": 0,
+  "impr": 20,
+  "pos": 5.0
+ },
+ "/guide/sex-crime/sex-crime-settlement-vs-no-settlement": {
+  "clicks": 0,
+  "impr": 20,
+  "pos": 6.1
+ },
+ "/guide/dui/dui-accident-victim-fault-dispute": {
+  "clicks": 0,
+  "impr": 20,
+  "pos": 7.8
+ },
+ "/guide/unemployment/reemployment-during-benefits-remaining": {
+  "clicks": 0,
+  "impr": 19,
+  "pos": 9.7
+ },
+ "/guide/unemployment/unemployment-health-quit": {
+  "clicks": 0,
+  "impr": 19,
+  "pos": 13.0
+ },
+ "/guide/traffic-accident/traffic-accident-insurance-claim-comprehensive": {
+  "clicks": 0,
+  "impr": 18,
+  "pos": 6.8
+ },
+ "/guide/traffic-accident/how-much-settlement-appropriate-qa": {
+  "clicks": 0,
+  "impr": 21,
+  "pos": 7.6
+ },
+ "/guide/digital-sex-crime/hidden-camera-evidence-report": {
+  "clicks": 0,
+  "impr": 18,
+  "pos": 8.4
+ },
+ "/guide/retirement/retirement-stock-option-included": {
+  "clicks": 0,
+  "impr": 18,
+  "pos": 8.5
+ },
+ "/guide/retirement/retirement-teachers-honorary-retirement": {
+  "clicks": 0,
+  "impr": 18,
+  "pos": 8.7
+ },
+ "/guide/inheritance/inheritance-order-legal-share": {
+  "clicks": 0,
+  "impr": 30,
+  "pos": 9.5
+ },
+ "/guide/divorce/divorce-property-concealment-defense": {
+  "clicks": 0,
+  "impr": 18,
+  "pos": 10.9
+ },
+ "/guide/defamation/defamation-reverse-false-accusation": {
+  "clicks": 0,
+  "impr": 18,
+  "pos": 11.5
+ },
+ "/guide/stalking/ex-contact-after-breakup-stalking": {
+  "clicks": 0,
+  "impr": 18,
+  "pos": 12.3
+ },
+ "/guide/digital-sex-crime/hidden-camera-found-immediate-response": {
+  "clicks": 0,
+  "impr": 17,
+  "pos": 4.9
+ },
+ "/guide/retirement/retirement-resignation-timing-impact": {
+  "clicks": 0,
+  "impr": 17,
+  "pos": 7.0
+ },
+ "/guide/wage/wage-holiday-work-unpaid-claim": {
+  "clicks": 0,
+  "impr": 17,
+  "pos": 7.1
+ },
+ "/guide/wage/wage-complaint-retaliation-protection": {
+  "clicks": 0,
+  "impr": 17,
+  "pos": 7.5
+ },
+ "/guide/stalking/stalking-emergency-protective-measures": {
+  "clicks": 0,
+  "impr": 17,
+  "pos": 7.5
+ },
+ "/guide/defamation/defamation-online-post-deletion-request-procedure": {
+  "clicks": 0,
+  "impr": 17,
+  "pos": 8.0
+ },
+ "/guide/divorce/decided-divorce-where-to-begin": {
+  "clicks": 0,
+  "impr": 17,
+  "pos": 9.2
+ },
+ "/guide/real-estate-sale/seller-lien-mortgage-clearing": {
+  "clicks": 0,
+  "impr": 17,
+  "pos": 9.2
+ },
+ "/guide/traffic-accident/traffic-accident-pet-hit-civil-claim": {
+  "clicks": 0,
+  "impr": 16,
+  "pos": 6.7
+ },
+ "/guide/divorce/property-division-vs-alimony-comparison": {
+  "clicks": 0,
+  "impr": 16,
+  "pos": 6.9
+ },
+ "/guide/retirement/retirement-monthly-split-invalid": {
+  "clicks": 0,
+  "impr": 16,
+  "pos": 7.5
+ },
+ "/guide/traffic-accident/traffic-accident-delivery-rider-workers-comp": {
+  "clicks": 0,
+  "impr": 16,
+  "pos": 7.6
+ },
+ "/guide/sangga/commercial-rent-increase-notification": {
+  "clicks": 0,
+  "impr": 16,
+  "pos": 8.1
+ },
+ "/guide/retirement/retirement-bonus-included-calculation": {
+  "clicks": 0,
+  "impr": 16,
+  "pos": 14.9
+ },
+ "/guide/divorce/divorce-property-division-scope-faq": {
+  "clicks": 0,
+  "impr": 16,
+  "pos": 46.3
+ },
+ "/guide/sangga/commercial-lease-management-fee-dispute": {
+  "clicks": 0,
+  "impr": 15,
+  "pos": 6.2
+ },
+ "/guide/wage/wage-night-work-50-percent-extra": {
+  "clicks": 0,
+  "impr": 15,
+  "pos": 6.3
+ },
+ "/guide/school-violence/child-beaten-at-school-response": {
+  "clicks": 0,
+  "impr": 15,
+  "pos": 6.7
+ },
+ "/guide/dismissal/dismissal-probation-extension-legality": {
+  "clicks": 0,
+  "impr": 15,
+  "pos": 6.7
+ },
+ "/guide/wage/wage-meal-expense-ordinary-wage": {
+  "clicks": 0,
+  "impr": 15,
+  "pos": 7.3
+ },
+ "/guide/unemployment/employer-wont-send-employment-verification": {
+  "clicks": 0,
+  "impr": 15,
+  "pos": 8.7
+ },
+ "/guide/retirement/retirement-night-overtime-included-calculation": {
+  "clicks": 0,
+  "impr": 15,
+  "pos": 10.7
+ },
+ "/guide/retirement/retirement-bonus-performance-included": {
+  "clicks": 0,
+  "impr": 14,
+  "pos": 5.9
+ },
+ "/guide/divorce/divorce-visitation-denied-enforcement-apply": {
+  "clicks": 0,
+  "impr": 14,
+  "pos": 6.6
+ },
+ "/guide/child-support/child-support-lawsuit-process": {
+  "clicks": 0,
+  "impr": 14,
+  "pos": 6.9
+ },
+ "/guide/unemployment/unemployment-disciplinary-fired-benefit": {
+  "clicks": 0,
+  "impr": 14,
+  "pos": 7.4
+ },
+ "/guide/unemployment/unemployment-contract-breach-quit": {
+  "clicks": 0,
+  "impr": 14,
+  "pos": 8.1
+ },
+ "/guide/school-violence/can-school-record-be-deleted": {
+  "clicks": 0,
+  "impr": 14,
+  "pos": 11.2
+ },
+ "/guide/drug-crime/use-vs-possession-vs-dealing-penalty": {
+  "clicks": 0,
+  "impr": 14,
+  "pos": 11.9
+ },
+ "/guide/dismissal/dismissal-severance-calculation-fired": {
+  "clicks": 0,
+  "impr": 14,
+  "pos": 21.9
+ },
+ "/guide/divorce/trial-divorce-lawsuit-procedure": {
+  "clicks": 0,
+  "impr": 15,
+  "pos": 44.1
+ },
+ "/guide/bankruptcy/bankruptcy-fresh-start-requirements": {
+  "clicks": 0,
+  "impr": 18,
+  "pos": 5.5
+ },
+ "/guide/school-violence/group-chat-bullying-qualification": {
+  "clicks": 0,
+  "impr": 13,
+  "pos": 8.2
+ },
+ "/guide/school-violence/victim-response-complete-checklist": {
+  "clicks": 0,
+  "impr": 13,
+  "pos": 8.2
+ },
+ "/guide/inheritance/inheritance-limited-vs-renounce": {
+  "clicks": 0,
+  "impr": 13,
+  "pos": 11.2
+ },
+ "/guide/wage/wage-pogual-overtime-calculation-method": {
+  "clicks": 0,
+  "impr": 13,
+  "pos": 12.9
+ },
+ "/guide/traffic-accident/traffic-settlement-dont-agree-immediately": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 4.8
+ },
+ "/guide/traffic-accident/traffic-accident-taxi-passenger-claim": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 7.8
+ },
+ "/guide/wage/wage-pogual-anon-report-how": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 7.9
+ },
+ "/guide/sex-crime/forced-molestation-standard": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 9.1
+ },
+ "/guide/jeonse/jeonse-tenant-registration-requirement": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 10.5
+ },
+ "/guide/unemployment/job-search-activity-recognition-procedure": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 10.5
+ },
+ "/guide/unemployment/unemployment-workplace-relocation-forced-quit": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 12.5
+ },
+ "/guide/real-estate-auction/eviction-after-winning-bid": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 12.8
+ },
+ "/guide/assault/assault-first-offense-penalty": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 13.6
+ },
+ "/guide/sangga/commercial-lease-renewal-rejection": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 14.9
+ },
+ "/guide/wage/comprehensive-wage-overtime-response": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 20.4
+ },
+ "/guide/traffic-accident/outpatient-treatment-count-settlement-impact": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 4.1
+ },
+ "/guide/real-estate-auction/auction-cancellation-deposit-recovery": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 5.1
+ },
+ "/guide/divorce/divorce-overseas-spouse-process": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 6.9
+ },
+ "/guide/small-claims/payment-order-application-guide": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 8.3
+ },
+ "/guide/jeonse-fraud/jeonse-fraud-report-procedure": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 8.6
+ },
+ "/guide/wage/unpaid-wage-labor-inspector-timeline": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 8.9
+ },
+ "/guide/defamation/defamation-employer-review-response": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 9.0
+ },
+ "/guide/unemployment/unemployment-freelancer-artist-benefit": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 9.8
+ },
+ "/guide/divorce/domestic-violence-divorce-protection": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 10.1
+ },
+ "/guide/dismissal/dismissal-during-sick-leave": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 12.2
+ },
+ "/guide/inheritance/inheritance-renunciation-deadline": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 19.7
+ },
+ "/guide/prostitution/prostitution-arrest-response": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 32.8
+ },
+ "/guide/jeonse/jeonse-monthly-rent-conversion-dispute": {
+  "clicks": 0,
+  "impr": 10,
+  "pos": 6.9
+ },
+ "/guide/unemployment/unemployment-training-allowance": {
+  "clicks": 0,
+  "impr": 10,
+  "pos": 7.3
+ },
+ "/guide/jeonse/jeonse-deposit-guarantee-insurance-guide": {
+  "clicks": 0,
+  "impr": 10,
+  "pos": 8.0
+ },
+ "/guide/divorce/divorce-mental-abuse-evidence-collection": {
+  "clicks": 0,
+  "impr": 10,
+  "pos": 8.3
+ },
+ "/guide/traffic-accident/traffic-accident-electric-scooter-collision-response": {
+  "clicks": 0,
+  "impr": 10,
+  "pos": 9.3
+ },
+ "/guide/small-claims/small-claims-online-filing-guide": {
+  "clicks": 0,
+  "impr": 10,
+  "pos": 14.0
+ },
+ "/guide/dui/dui-victim-compensation-checklist": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 5.6
+ },
+ "/guide/bankruptcy/bankruptcy-discharged-debt-registry": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 7.0
+ },
+ "/guide/wage/wage-short-term-daily-unpaid-claim": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 7.0
+ },
+ "/guide/traffic-accident/traffic-accident-fault-dispute-evidence": {
+  "clicks": 0,
+  "impr": 10,
+  "pos": 6.9
+ },
+ "/guide/fraud/fraud-gift-card-resale-scam-response": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 8.1
+ },
+ "/guide/school-violence/school-violence-social-media-bullying": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 8.6
+ },
+ "/guide/unemployment/unemployment-gig-platform-worker": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 8.7
+ },
+ "/guide/rehabilitation/rehabilitation-application-procedure-atoz": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 9.9
+ },
+ "/guide/fraud/crypto-investment-fraud-response": {
+  "clicks": 0,
+  "impr": 10,
+  "pos": 13.8
+ },
+ "/guide/unemployment/unemployment-small-biz-closure-daily": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 13.1
+ },
+ "/guide/retirement/retirement-executive-cap-excess-tax-treatment": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 16.7
+ },
+ "/guide/stalking/stalking-emergency-measure-violation-response": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 30.3
+ },
+ "/guide/bankruptcy/bankruptcy-cryptocurrency-holdings-disclosure": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 3.5
+ },
+ "/guide/retirement/retirement-pay-claim-where-to-start": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 4.9
+ },
+ "/guide/unemployment/unemployment-online-class-job-search": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 5.2
+ },
+ "/guide/traffic-accident/traffic-settlement-agreement-checklist": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 5.4
+ },
+ "/guide/bankruptcy/bankruptcy-seizure-release-process": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 6.9
+ },
+ "/guide/small-claims/small-claims-vs-payment-order-comparison": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 6.9
+ },
+ "/guide/unemployment/unemployment-extended-illness-caring": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 7.1
+ },
+ "/guide/jeonse/jeonse-monthly-rent-conversion-deposit-return": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 8.2
+ },
+ "/guide/industrial-accident1": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 9.0
+ },
+ "/guide/unemployment/unemployment-self-employed-closure": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 9.4
+ },
+ "/guide/dismissal/forced-resignation-defense": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 9.6
+ },
+ "/guide/retirement/retirement-no-contract-proof-method": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 10.0
+ },
+ "/guide/dismissal/dismissal-small-business-under5-options": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 11.0
+ },
+ "/guide/assault/assault-criminal-vs-civil-claim": {
+  "clicks": 0,
+  "impr": 10,
+  "pos": 9.6
+ },
+ "/guide/industrial-accident1/disability-benefit-grade-process": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 12.8
+ },
+ "/guide/wage/wage-weekly-holiday-public-holiday-overlap": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 16.5
+ },
+ "/guide/dismissal/dismissal-notice-pay-calculation": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 18.1
+ },
+ "/guide/dismissal/dismissal-bullying-report-retaliation": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 24.1
+ },
+ "/guide/fraud/fraud-crime-establishment-requirements": {
+  "clicks": 0,
+  "impr": 8,
+  "pos": 24.8
+ },
+ "/guide/wage/wage-pogual-remote-work-overtime": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 3.4
+ },
+ "/guide/child-sex-crime/mandatory-reporting-and-procedure": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 4.1
+ },
+ "/guide/small-claims/small-claims-complaint-template": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 4.7
+ },
+ "/guide/divorce/divorce-child-passport-single-parent": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 5.1
+ },
+ "/guide/sex-crime/common-mistakes-when-accused": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 5.7
+ },
+ "/guide/divorce/divorce-business-asset-division": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 6.3
+ },
+ "/guide/divorce/divorce-sns-kakao-evidence-validity": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 6.3
+ },
+ "/guide/jeonse-fraud/empty-jeonse-verification-method": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 6.3
+ },
+ "/guide/neighbor-dispute/illegal-parking-dispute-response": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 6.3
+ },
+ "/guide/dismissal/dismissal-smoking-break-performance": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 7.1
+ },
+ "/guide/dismissal/dismissal-sick-leave-return-fired": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 7.9
+ },
+ "/guide/wage/wage-pogual-overtime-difference-claim": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.3
+ },
+ "/guide/traffic-accident/traffic-accident-elderly-driver-fault": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.4
+ },
+ "/guide/unemployment/unemployment-foreign-worker-eligibility": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.6
+ },
+ "/guide/sex-crime/sexual-assault-report-to-trial": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.7
+ },
+ "/guide/fraud/fraud-secondhand-settlement-accept-criteria": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.7
+ },
+ "/guide/assault/assault-accusation-defense": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.9
+ },
+ "/guide/defamation/defamation-review-platform-malicious-removal": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.9
+ },
+ "/guide/dismissal/dismissal-whistleblower-retaliation-protection": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.9
+ },
+ "/guide/fraud/fraud-subscription-autorenewal-deceptive": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.9
+ },
+ "/guide/jeonse/jeonse-house-sold-new-landlord-deposit": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 9.0
+ },
+ "/guide/unemployment/contract-expiry-benefit-application-order": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 10.1
+ },
+ "/guide/retirement/retirement-labor-commission-mediation": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 17.9
+ },
+ "/guide/dismissal/dismissed-where-to-start": {
+  "clicks": 0,
+  "impr": 9,
+  "pos": 23.6
+ },
+ "/guide/unemployment/contract-expiry-unemployment-benefit": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 21.0
+ },
+ "/guide/retirement/retirement-contract-worker-under-1year": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 24.6
+ },
+ "/guide/jeonse/jeonse-contract-termination-procedure": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 26.0
+ },
+ "/guide/defamation/defamation-workplace-group-chat-screenshot-leak": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 29.9
+ },
+ "/guide/neighbor-dispute/neighbor-shared-facility-dispute": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 4.7
+ },
+ "/guide/traffic-accident/no-dashcam-fault-proof": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 5.7
+ },
+ "/guide/jeonse-fraud/jeonse-fraud-landlord-accused-response": {
+  "clicks": 0,
+  "impr": 11,
+  "pos": 7.3
+ },
+ "/guide/unemployment/unemployment-employer-forced-resignation": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.0
+ },
+ "/guide/small-claims/lending-money-not-returned-lawsuit": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.2
+ },
+ "/guide/retirement/retirement-pay-included-excluded-items": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.2
+ },
+ "/guide/digital-sex-crime/digital-sex-crime-sextortion-response": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.7
+ },
+ "/guide/fraud/fraud-accused-response": {
+  "clicks": 0,
+  "impr": 12,
+  "pos": 7.9
+ },
+ "/guide/neighbor-dispute/floor-noise-decibel-standard": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.8
+ },
+ "/guide/stalking/ex-persistent-contact-legal-action": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 7.0
+ },
+ "/guide/retirement/retirement-freelancer-eligibility": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 7.3
+ },
+ "/guide/dui/dui-administrative-appeal-required-docs": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 7.5
+ },
+ "/guide/dui/dui-repeat-offense-aggravation": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 7.5
+ },
+ "/guide/jeonse/no-move-in-report-protection": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 8.3
+ },
+ "/guide/stalking/stalking-first-offense-investigation-prep": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 8.5
+ },
+ "/guide/divorce/false-domestic-violence-report-defense": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 8.8
+ },
+ "/guide/retirement/interim-settlement-7-eligible-cases": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 8.8
+ },
+ "/guide/unemployment/unemployment-60-retirement-benefit": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 9.0
+ },
+ "/guide/sex-crime/forced-groping-evidence-lawsuit": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 9.3
+ },
+ "/guide/retirement/retirement-merger-successor-liability": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 9.8
+ },
+ "/guide/divorce/divorce-affair-evidence-admissibility": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 10.3
+ },
+ "/guide/wage/delayed-salary-labor-office-report": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 10.7
+ },
+ "/guide/jeonse/jeonse-deposit-return-comprehensive-guide": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 11.3
+ },
+ "/guide/unemployment/unemployment-unpaid-salary-quit": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 12.0
+ },
+ "/guide/unemployment/unemployment-early-reemployment-bonus": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 14.5
+ },
+ "/guide/inheritance/limited-inheritance-acceptance": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 15.3
+ },
+ "/guide/traffic-accident/traffic-accident-highway-multi-collision": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 21.3
+ },
+ "/guide/drug-crime/drug-types-punishment-comparison": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 32.8
+ },
+ "/guide/child-support": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 2.4
+ },
+ "/guide/wage/wage-pogual-security-guard": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 2.4
+ },
+ "/guide/dismissal/dismissal-retirement-age-remedy": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 4.2
+ },
+ "/guide/small-claims": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 5.4
+ },
+ "/guide/dismissal/dismissal-military-return-reinstatement-denied": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 5.6
+ },
+ "/guide/divorce/divorce-international-child-custody-abduction": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 5.6
+ },
+ "/guide/dismissal/dismissal-parental-leave-fired": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 5.8
+ },
+ "/guide/divorce/divorce-hidden-income-asset-investigation": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 6.0
+ },
+ "/guide/traffic-accident/traffic-accident-rear-end-fault-ratio": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 6.8
+ },
+ "/guide/wage/wage-unpaid-bonus-performance-lawsuit": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 6.8
+ },
+ "/guide/inheritance/inheritance-grandchild-substitute-right-ratio": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.0
+ },
+ "/guide/child-sex-crime/penalty-for-not-reporting": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.4
+ },
+ "/guide/defamation/defamation-victim-where-to-start": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.4
+ },
+ "/guide/divorce/divorce-respondent-prep-checklist": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.6
+ },
+ "/guide/inheritance/inheritance-tax-deadline-penalty": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.6
+ },
+ "/guide/inheritance/inheritance-registration-procedure-docs": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.8
+ },
+ "/guide/fraud/fraud-recidivist-sentencing-risk": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.0
+ },
+ "/guide/retirement/retirement-comprehensive-calculation-formula": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.2
+ },
+ "/guide/prostitution/prostitution-arrest-criminal-process": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.4
+ },
+ "/guide/fraud/fraud-loan-fee-advance-scam": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.6
+ },
+ "/guide/dismissal/dismissal-fixed-term-non-renewal-remedy": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.8
+ },
+ "/guide/fraud/fraud-complaint-police-key-evidence-5": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.0
+ },
+ "/guide/retirement/retirement-severance-offset-company-loan": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.0
+ },
+ "/guide/traffic-accident/traffic-accident-school-bus-compensation": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.0
+ },
+ "/guide/fraud/fraud-law-change-lighter-penalty": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.2
+ },
+ "/guide/real-estate-auction/auction-rights-analysis-checklist": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.6
+ },
+ "/guide/retirement/retirement-death-survivors-claim": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.6
+ },
+ "/guide/retirement/retirement-overseas-dispatch-claim": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 10.2
+ },
+ "/guide/unemployment/resigned-where-to-start-application": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 14.6
+ },
+ "/guide/traffic-accident/traffic-accident-diminished-value-claim-procedure": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 17.2
+ },
+ "/guide/retirement/retirement-executive-severance-limit": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 17.4
+ },
+ "/guide/divorce/divorce-mediation-vs-trial-strategy": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 19.2
+ },
+ "/guide/industrial-accident2/safety-manager-selection-duty": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 22.4
+ },
+ "/guide/retirement/retirement-disciplinary-fired-pay": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 24.4
+ },
+ "/guide/jeonse/jeonse-implicit-renewal-termination": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 42.8
+ },
+ "/guide/stalking/stalking-victim-restraining-petition": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 54.6
+ },
+ "/guide/dismissal/dismissal-company-merger-position-elimination": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 3.8
+ },
+ "/guide/dismissal/dismissal-cctv-surveillance-excessive-termination": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 4.0
+ },
+ "/guide/traffic-accident/settlement-offer-dont-accept-immediately-reasons": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 4.2
+ },
+ "/guide/stalking/does-filing-lead-to-immediate-arrest": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 5.0
+ },
+ "/guide/wage/no-attendance-record-overtime-proof": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 5.0
+ },
+ "/guide/stalking/stalking-provisional-measure-application-effect": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 5.2
+ },
+ "/guide/assault/injury-settlement-method": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.0
+ },
+ "/guide/rehabilitation/rehabilitation-creditor-collection-stop": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.0
+ },
+ "/guide/sangga/commercial-lease-law-applicable-comparison": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.0
+ },
+ "/guide/school-violence/report-to-committee-procedure": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.0
+ },
+ "/guide/inheritance/inheritance-adopted-child-legal-share": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.2
+ },
+ "/guide/retirement/retirement-parental-leave-service-inclusion": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.2
+ },
+ "/guide/wage/unpaid-wage-collective-complaint": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.2
+ },
+ "/guide/bankruptcy/overwhelming-credit-card-debt-bankruptcy": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.5
+ },
+ "/guide/dui/dui-second-offense-prison-avoidance": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.5
+ },
+ "/guide/fraud/fraud-elderly-voice-phishing-recovery": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.5
+ },
+ "/guide/child-sex-crime/mandatory-reporting-procedure": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.8
+ },
+ "/guide/defamation/truth-still-defamation-reason": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.8
+ },
+ "/guide/fraud/fraud-settlement-sentencing-impact": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.8
+ },
+ "/guide/real-estate-sale/ownership-transfer-registration": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.8
+ },
+ "/guide/fraud/fraud-crypto-investment-scam-report": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 7.2
+ },
+ "/guide/unemployment/unemployment-appeal-rejection": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 7.5
+ },
+ "/guide/unemployment/unemployment-probation-fired": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 7.5
+ },
+ "/guide/fraud/rental-fraud-false-accusation-defense": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.0
+ },
+ "/guide/retirement/retirement-waiver-agreement-invalid": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.0
+ },
+ "/guide/traffic-accident/traffic-accident-rear-end-30-percent-fault-rebuttal": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.0
+ },
+ "/guide/defamation/defamation-complaint-writing-guide": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.2
+ },
+ "/guide/fraud/fraud-charge-rebuttal": {
+  "clicks": 0,
+  "impr": 6,
+  "pos": 32.6
+ },
+ "/guide/retirement/retirement-performance-bonus-business-profit": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.8
+ },
+ "/guide/jeonse-fraud/jeonse-fraud-vs-deposit-default": {
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.5
+ },
+ "/guide/divorce/divorce-inheritance-property-division-scope": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 9.2
+ },
+ "/guide/dui/breathalyzer-refusal-penalty-response": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 9.2
+ },
+ "/guide/real-estate-sale/double-sale-buyer-protection": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 9.5
+ },
+ "/guide/real-estate-sale/real-estate-agent-liability": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 9.5
+ },
+ "/guide/retirement/retirement-partial-payment-agreement-void-5reasons": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 10.8
+ },
+ "/guide/fraud/fraud-partnership-embezzlement-crime": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 11.0
+ },
+ "/guide/small-claims/missing-cause-of-action-leads-to-dismissal": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 11.2
+ },
+ "/guide/retirement/retirement-pay-14day-rule-detail": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 11.5
+ },
+ "/guide/fraud/fraud-installment-finance-scam-response": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 12.0
+ },
+ "/guide/sex-crime/sexual-assault-investigation-to-trial": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 12.0
+ },
+ "/guide/divorce/divorce-property-division-comprehensive": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 14.2
+ },
+ "/guide/neighbor-dispute/neighbor-dispute-renovation-noise-claim": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 18.2
+ },
+ "/guide/drug-crime/drug-self-report-reduction": {
+  "clicks": 0,
+  "impr": 7,
+  "pos": 14.0
+ },
+ "/guide/traffic-accident/traffic-accident-truck-compensation-special": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 23.2
+ },
+ "/guide/wage/no-social-insurance-employer-report": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 24.2
+ },
+ "/guide/wage/unpaid-wage-guarantee-fund-application": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 27.8
+ },
+ "/guide/jeonse/jeonse-sublet-sublease-protection": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 31.0
+ },
+ "/guide/rehabilitation/rehabilitation-payment-default-consequences": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 33.0
+ },
+ "/guide/wage/wage-final-pay-delay-penalty": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 38.0
+ },
+ "/guide/fraud/fraud-complaint-procedure-comprehensive": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 57.2
+ },
+ "/guide/divorce/divorce-alimony-calculation-standard": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 62.2
+ },
+ "/guide/dismissal/unfair-dismissal-first-steps": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 3.0
+ },
+ "/guide/unemployment/unemployment-50plus-extended-period": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 3.3
+ },
+ "/guide/wage/overtime-no-pay-evidence-5-types": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 3.7
+ },
+ "/guide/divorce/divorce-child-custody-teen-preference": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 4.3
+ },
+ "/guide/traffic-accident/traffic-accident-cyclist-severe-injury-liability": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 4.7
+ },
+ "/guide/unemployment/unemployment-childcare-return-demotion": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 4.7
+ },
+ "/guide/wage/wage-pogual-delivery-courier": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 4.7
+ },
+ "/guide/sexual-harassment": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.0
+ },
+ "/guide/dismissal/dismissal-unilateral-role-change-then-fired": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.3
+ },
+ "/guide/neighbor-dispute/new-building-blocking-sunlight-response": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.3
+ },
+ "/guide/divorce/divorce-omitted-asset-additional-claim": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.7
+ },
+ "/guide/traffic-accident/traffic-accident-bicycle-escooter-liability-range": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.7
+ },
+ "/guide/unemployment/unemployment-dismissal-reinstated": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.7
+ },
+ "/guide/wage/unpaid-wage-performance-bonus-claim": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.7
+ },
+ "/guide/school-violence/settlement-prevents-school-record": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.0
+ },
+ "/guide/traffic-accident/fault-ratio-calculation-criteria": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.0
+ },
+ "/guide/digital-sex-crime/screenshot-evidence-common-mistakes": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.3
+ },
+ "/guide/wage/unpaid-wage-settlement-delayed-interest": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.3
+ },
+ "/guide/jeonse-fraud/jeonse-fraud-complaint-writing": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.7
+ },
+ "/guide/neighbor-dispute/pet-noise-smell-legal-action": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.7
+ },
+ "/guide/assault/assault-immediate-evidence-steps": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.3
+ },
+ "/guide/fraud/voice-phishing-payment-freeze-scope": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.3
+ },
+ "/guide/jeonse-fraud/jeonse-fraud-relief-timeline": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.3
+ },
+ "/guide/retirement/retirement-pay-complaint-writing": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.3
+ },
+ "/guide/child-sex-crime/academy-teacher-molestation-response": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.7
+ },
+ "/guide/unemployment/unemployment-company-bankrupt-double-claim": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.7
+ },
+ "/guide/wage/wage-night-shift-premium-claim": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.7
+ },
+ "/guide/sangga/commercial-deposit-return-process": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0
+ },
+ "/guide/jeonse/jeonse-renewal-landlord-refusal": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0
+ },
+ "/guide/traffic-accident/traffic-accident-lost-wage-self-employed": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0
+ },
+ "/guide/traffic-accident/traffic-accident-parking-lot-backing": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0
+ },
+ "/guide/unemployment/voluntary-quit-easy-approval-reasons": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0
+ },
+ "/guide/dismissal/dismissal-workplace-closure-layoff": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.3
+ },
+ "/guide/real-estate-auction/auction-eviction-lawsuit-process": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.3
+ },
+ "/guide/retirement/retirement-part-time-eligibility": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.3
+ },
+ "/guide/fraud/fraud-concert-ticket-scalping-nonexistent": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7
+ },
+ "/guide/industrial-accident1/reapply-after-rejection": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7
+ },
+ "/guide/industrial-accident2/worker-death-employer-criminal": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7
+ },
+ "/guide/sangga/commercial-lease-termination-procedure": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7
+ },
+ "/guide/unemployment/missing-application-deadline-trap": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7
+ },
+ "/guide/wage/wage-unused-annual-leave-claim": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7
+ },
+ "/guide/sangga/commercial-converted-deposit-calculation": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.0
+ },
+ "/guide/drug-crime/first-offense-probation-cases": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.3
+ },
+ "/guide/rehabilitation/rehabilitation-application-required-docs": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.3
+ },
+ "/guide/wage/wage-meal-ticket-card-ordinary-wage": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.3
+ },
+ "/guide/neighbor-dispute/noise-complaint-leads-to-counter-lawsuit": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.7
+ },
+ "/guide/inheritance/inheritance-division-mediation-tribunal": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 10.0
+ },
+ "/guide/jeonse/deposit-return-notice-template": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 10.3
+ },
+ "/guide/sangga/commercial-sublease-conditions": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 10.3
+ },
+ "/guide/stalking/stalking-emergency-measure-rejected": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 10.3
+ },
+ "/guide/assault/accused-of-assault-where-to-start": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.0
+ },
+ "/guide/dismissal/dismissal-sns-criticism-legitimacy": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.0
+ },
+ "/guide/industrial-accident1/workers-comp-rehabilitation": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.0
+ },
+ "/guide/wage/wage-complaint-after-filing-procedure": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.0
+ },
+ "/guide/jeonse/jeonse-monthly-conversion-calculation": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.7
+ },
+ "/guide/unemployment/unemployment-special-extended-benefit": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.7
+ },
+ "/guide/wage/wage-pogual-annual-leave-included-invalid": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 12.0
+ },
+ "/guide/dismissal/dismissal-health-reason-defense": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 12.3
+ },
+ "/guide/wage/wage-pogual-retired-backpay": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 13.3
+ },
+ "/guide/wage/wage-pogual-no-timesheet-report": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 14.3
+ },
+ "/guide/unemployment/unemployment-construction-daily-apply": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 16.3
+ },
+ "/guide/sexual-harassment/physical-contact-at-company-dinner": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 24.0
+ },
+ "/guide/unemployment/benefit-period-extension-cases": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 25.0
+ },
+ "/guide/wage/unpaid-wage-criminal-complaint-procedure": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 26.0
+ },
+ "/guide/retirement/retirement-small-business-5": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 29.3
+ },
+ "/guide/traffic-accident/traffic-accident-pedestrian-cyclist-victim-compensation": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 30.0
+ },
+ "/guide/rehabilitation/rehabilitation-car-keep-conditions": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 34.0
+ },
+ "/guide/rehabilitation/rehabilitation-vs-bankruptcy-choice": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 36.7
+ },
+ "/guide/retirement/retirement-statute-expired-revival": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 42.0
+ },
+ "/guide/wage/wage-night-overtime-exact-calculation": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 50.0
+ },
+ "/guide/sex-crime/sex-crime-first-offense-response": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 1.0
+ },
+ "/guide/dismissal/dismissal-unfair-evidence-collection": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 1.0
+ },
+ "/guide/prostitution/solicitation-investigation-to-trial": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 2.0
+ },
+ "/guide/bankruptcy/will-i-lose-house-and-car": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 2.5
+ },
+ "/guide/dismissal/dismissal-reason-request-template": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 3.0
+ },
+ "/guide/retirement/retirement-average-wage-dispute": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 3.0
+ },
+ "/guide/sex-crime/sex-crime-drunk-consent-issue": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 3.0
+ },
+ "/guide/dismissal/unfair-dismissal-void-cases": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.0
+ },
+ "/guide/neighbor-dispute/neighbor-noise-management-office-legal-action": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.0
+ },
+ "/guide/wage/wage-payslip-nondelivery-report": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.0
+ },
+ "/guide/assault/assault-victim-where-to-start": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.5
+ },
+ "/guide/small-claims/can-i-do-it-without-lawyer": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.5
+ },
+ "/guide/real-estate-sale/new-apartment-defect-claim": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.0
+ },
+ "/guide/bankruptcy/bankruptcy-post-discharge-credit-rebuild-5steps": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.5
+ },
+ "/guide/dismissal/dismissal-recommended-resign-trap": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.5
+ },
+ "/guide/rehabilitation/rehabilitation-workplace-family-notification": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.5
+ },
+ "/guide/traffic-accident/traffic-accident-aftereffect-treatment-claim": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.5
+ },
+ "/guide/bankruptcy/bankruptcy-credit-recovery-timeline": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0
+ },
+ "/guide/bankruptcy/bankruptcy-self-employed-restart-after-discharge": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0
+ },
+ "/guide/drug-crime/drug-charge-lawyer-defense-strategy": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0
+ },
+ "/guide/stalking/stalking-ex-partner-repeated-contact": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0
+ },
+ "/guide/traffic-accident/traffic-accident-self-insured-claim": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0
+ },
+ "/guide/wage/wage-unpaid-intern-trainee": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0
+ },
+ "/guide/dismissal/dismissal-continuous-unfair-labor": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.5
+ },
+ "/guide/small-claims/complaint-to-judgment-full-procedure": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.5
+ },
+ "/guide/unemployment/unemployment-night-shift-change-quit": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.5
+ },
+ "/guide/digital-sex-crime/report-required-evidence-list": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0
+ },
+ "/guide/industrial-accident2/serious-accident-employer-response": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0
+ },
+ "/guide/school-violence/perpetrator-committee-preparation": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0
+ },
+ "/guide/sexual-harassment/repeated-appearance-comments-by-boss": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0
+ },
+ "/guide/traffic-accident/traffic-accident-hitandrun-charge-first-response": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0
+ },
+ "/guide/sex-crime/false-sexual-assault-report-response": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.5
+ },
+ "/guide/digital-sex-crime/deepfake-distribution-block-deletion": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.5
+ },
+ "/guide/inheritance/inheritance-limited-acceptance-vs-renunciation-choice": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.5
+ },
+ "/guide/small-claims/full-process-checklist": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.5
+ },
+ "/guide/divorce/divorce-overseas-asset-division": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0
+ },
+ "/guide/fraud/used-car-fraud-evidence-prep": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0
+ },
+ "/guide/retirement/interim-retirement-pay-requirements": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0
+ },
+ "/guide/traffic-accident/traffic-accident-compensation-calculation-guide": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0
+ },
+ "/guide/unemployment/unemployment-seasonal-short-repeat": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0
+ },
+ "/guide/wage/wage-pogual-hospital-nurse": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0
+ },
+ "/guide/jeonse-fraud/jeonse-fraud-first-check": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5
+ },
+ "/guide/fraud/loan-default-vs-fraud-checklist": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5
+ },
+ "/guide/inheritance/inheritance-limited-acceptance-post-debt": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5
+ },
+ "/guide/real-estate-sale/special-agreement-breach-response": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5
+ },
+ "/guide/wage/wage-holiday-work-calculation-method": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5
+ },
+ "/guide/assault/assault-charged-first-response": {
+  "clicks": 0,
+  "impr": 4,
+  "pos": 12.5
+ },
+ "/guide/fraud/fraud-phishing-transfer-refund-procedure": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0
+ },
+ "/guide/inheritance/inheritance-real-estate-valuation-dispute": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0
+ },
+ "/guide/retirement/retirement-pay-receipt-checklist": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0
+ },
+ "/guide/retirement/retirement-probation-period-calculation": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0
+ },
+ "/guide/sex-crime/assault-vs-quasi-assault-distinction": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0
+ },
+ "/guide/wage/annual-leave-pay-unpaid-response": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0
+ },
+ "/guide/child-support/child-support-calculation-increase": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5
+ },
+ "/guide/dui/dui-bicycle-intoxicated-riding-penalty": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5
+ },
+ "/guide/industrial-accident1/workers-comp-survivor-benefit": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5
+ },
+ "/guide/inheritance/inheritance-joint-property-forced-auction": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5
+ },
+ "/guide/retirement/retirement-delay-interest-20percent": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5
+ },
+ "/guide/traffic-accident/traffic-accident-criminal-civil-procedure": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5
+ },
+ "/guide/traffic-accident/traffic-accident-tunnel-multi-car": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5
+ },
+ "/guide/child-support/child-support-enforcement-methods": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.0
+ },
+ "/guide/industrial-accident1/workers-comp-claim-process": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.0
+ },
+ "/guide/jeonse/landlord-no-contact-after-expiry": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.0
+ },
+ "/guide/sex-crime/sex-crime-penalty-levels": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.0
+ },
+ "/guide/sex-crime/what-exactly-is-sexual-assault-qa": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5
+ },
+ "/guide/rehabilitation/rehabilitation-rejection-5-reasons": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5
+ },
+ "/guide/wage/no-social-insurance-wage-complaint-together": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5
+ },
+ "/guide/wage/overtime-pay-calculation-claim": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5
+ },
+ "/guide/wage/wage-pogual-factory-shift": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5
+ },
+ "/guide/unemployment/benefit-duration-and-daily-amount": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 11.0
+ },
+ "/guide/wage/wage-asset-seizure-recovery": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 11.0
+ },
+ "/guide/inheritance/inheritance-will-validity-dispute": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 11.5
+ },
+ "/guide/retirement/retirement-interim-settlement-guide": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 11.5
+ },
+ "/guide/defamation/defamation-anonymous-post-writer-identification": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 12.0
+ },
+ "/guide/divorce/divorce-consensual-intent-withdrawal-procedure": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 12.5
+ },
+ "/guide/divorce/divorce-pet-custody-dispute-ruling": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 13.0
+ },
+ "/guide/dismissal/dismissal-absence-rule-excessive-punishment": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 13.5
+ },
+ "/guide/divorce/divorce-grandparent-visitation-rights-guide": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 13.5
+ },
+ "/guide/sangga/commercial-lease-premium-landlord-liability": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 15.0
+ },
+ "/guide/unemployment/recommended-resignation-unemployment-benefit": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 20.0
+ },
+ "/guide/traffic-accident/traffic-accident-parking-lot-door-ding": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 20.5
+ },
+ "/guide/industrial-accident1/injured-where-to-start": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 25.0
+ },
+ "/guide/industrial-accident1/workers-comp-leave-benefit": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 28.0
+ },
+ "/guide/traffic-accident/traffic-accident-roundabout-fault-standard": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 33.5
+ },
+ "/guide/retirement/retirement-installment-payment-invalid": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 36.5
+ },
+ "/guide/fraud/fraud-employment-scam-response": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 42.5
+ },
+ "/guide/small-claims/payment-order-application-to-confirmation": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 43.5
+ },
+ "/guide/wage/unpaid-wage-delay-interest-calculation": {
+  "clicks": 0,
+  "impr": 2,
+  "pos": 65.0
+ },
+ "/guide/divorce/consensual-divorce-process": {
+  "clicks": 0,
+  "impr": 3,
+  "pos": 72.8
+ },
+ "/guide/assault/assault-online-threat-prosecution": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 1.0
+ },
+ "/guide/divorce/divorce-domestic-violence-emergency-shelter": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 2.0
+ },
+ "/guide/sexual-harassment/workplace-harassment-evidence-report": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 2.0
+ },
+ "/guide/traffic-accident/traffic-accident-passenger-injury-claim": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 2.0
+ },
+ "/guide/wage/unpaid-wage-practice-as-contract": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 2.0
+ },
+ "/guide/assault/self-defense-case-analysis": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0
+ },
+ "/guide/dismissal/dismissal-customer-complaint-single-incident-fire": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0
+ },
+ "/guide/dui/dui-measurement-refusal-penalty-appeal": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0
+ },
+ "/guide/inheritance/inheritance-division-agreement-defect-invalidation": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0
+ },
+ "/guide/wage/wage-pogual-part-time-application": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0
+ },
+ "/guide/dismissal/dismissal-company-merger-position-loss": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/dismissal/dismissal-retirement-age-forced": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/dismissal/dismissal-union-office-eviction": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/fraud/fraud-investment-complaint-prep-5items": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/fraud/fraud-prosecution-procedure-overview": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/industrial-accident2": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/inheritance/inheritance-special-limited-approval-3months-start": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/sangga/commercial-lease-renewal-rights-protection": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/wage/wage-comprehensive-legal-test": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0
+ },
+ "/guide/bankruptcy/bankruptcy-discharge-requirements-comprehensive": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/fraud/fraud-deposit-vs-settlement-difference": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/industrial-accident1/workers-comp-temporary-disability": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/inheritance/inheritance-nephew-succession-scenario": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/rehabilitation/rehabilitation-post-approval-income-decrease-modify": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/retirement/retirement-pay-standard-and-nonpayment": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/retirement/unpaid-retirement-report-procedure": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/traffic-accident/insurance-lowball-settlement-response": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/traffic-accident/settlement-vs-lawsuit-comparison": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/traffic-accident/traffic-accident-emergency-vehicle-collision": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0
+ },
+ "/guide/assault/assault-repeat-offense-escalation": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/bankruptcy/bankruptcy-omitted-creditor-discharged": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/divorce/divorce-mediation-failure-next-step": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/divorce/divorce-third-party-affair-claim": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/divorce/spouse-affair-divorce-response": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/dui/dui-investigation-common-mistakes": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/inheritance/inheritance-forced-share-10year-limit": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/inheritance/inheritance-special-gift-contribution-claim": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/traffic-accident/traffic-accident-no-blackbox-proof-dispute": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/traffic-accident/traffic-accident-school-zone-child": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0
+ },
+ "/guide/bankruptcy/too-much-debt-where-to-start": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0
+ },
+ "/guide/digital-sex-crime/victim-video-deletion-support-procedure": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0
+ },
+ "/guide/dismissal/dismissal-transfer-demotion-constructive": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0
+ },
+ "/guide/inheritance/inheritance-hidden-asset-additional-division": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0
+ },
+ "/guide/rehabilitation/pre-application-5-prohibited-actions": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0
+ },
+ "/guide/rehabilitation/rehabilitation-vs-workout-comparison": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0
+ },
+ "/guide/school-violence/accused-as-perpetrator-parent-response": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0
+ },
+ "/guide/unemployment/unemployment-illness-suspension": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0
+ },
+ "/guide/wage/wage-pogual-contract-renegotiation": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0
+ },
+ "/guide/sex-crime/sex-crime-false-charge-workplace": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0
+ },
+ "/guide/child-support/child-support-overdue-salary-seizure-procedure": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0
+ },
+ "/guide/dismissal/dismissal-single-violation-disciplinary-fire": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0
+ },
+ "/guide/fraud/fraud-victim-refuses-settlement-alternatives": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0
+ },
+ "/guide/industrial-accident1/workers-comp-medical-claim-process": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0
+ },
+ "/guide/jeonse/jeonse-partial-deposit-return-response": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0
+ },
+ "/guide/neighbor-dispute/neighbor-balcony-smoke-secondhand": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0
+ },
+ "/guide/traffic-accident/traffic-accident-drunk-pedestrian-fault": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0
+ },
+ "/guide/wage/wage-pogual-inspection-prepare": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0
+ },
+ "/guide/bankruptcy/bankruptcy-tax-debt-discharge-possible": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/dismissal/dismissal-freelancer-worker-status": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/dismissal/dismissal-social-media-private-post-fired": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/divorce/divorce-child-custody-father-strategy": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/divorce/divorce-crypto-asset-division": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/fraud/fraud-accused-defense-strategy-guide": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/fraud/loan-fraud-response-guide": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/neighbor-dispute/neighbor-cctv-privacy-dispute": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/real-estate-sale/real-estate-defect-damage-claim": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/retirement/retirement-statute-of-limitations": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/sangga/commercial-lease-repair-obligation": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/sexual-harassment/workplace-harassment-investigation-process": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/small-claims/complaint-writing-required-documents": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/wage/wage-incentive-bonus-unpaid-claim": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/wage/wage-pogual-employer-action-3steps": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0
+ },
+ "/guide/dismissal/voluntary-resignation-vs-dismissal": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/bankruptcy/non-dischargeable-debts-after-bankruptcy": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/child-sex-crime/victim-report-required-documents": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/divorce/divorce-foreign-spouse-visa-issue": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/divorce/divorce-reconciliation-withdraw-standard": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/divorce/divorce-visitation-denied-response": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/dui/dui-criminal-procedure-overview": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/jeonse-fraud/jeonse-deposit-not-returned-response": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/real-estate-auction/occupant-refuses-to-leave": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/sangga/commercial-lease-priority-repayment": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/traffic-accident/traffic-accident-rideshare-proxy-liability": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/unemployment/unemployment-rehire-second-claim": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/wage/wage-uniform-cost-deducted-illegal": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0
+ },
+ "/guide/bankruptcy/bankruptcy-small-business-owner-filing": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0
+ },
+ "/guide/bankruptcy/discharge-denial-reasons-key-cases": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0
+ },
+ "/guide/retirement/before-demand-letter-retirement-pay": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0
+ },
+ "/guide/unemployment/unemployment-short-term-worker": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0
+ },
+ "/guide/wage/post-resignation-overtime-claim": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0
+ },
+ "/guide/wage/wage-pogual-it-developer": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0
+ },
+ "/guide/defamation/public-interest-immunity": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0
+ },
+ "/guide/retirement/retirement-pay-complaint": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0
+ },
+ "/guide/bankruptcy/bankruptcy-non-dischargeable-debt-types": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0
+ },
+ "/guide/divorce/divorce-prenuptial-contract-validity": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0
+ },
+ "/guide/inheritance/inheritance-forced-share-gift-calculation-scope": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0
+ },
+ "/guide/traffic-accident/motorcycle-accident-settlement-differences": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0
+ },
+ "/guide/unemployment/unemployment-company-no-separation": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0
+ },
+ "/guide/sexual-harassment/secondary-victimization-after-report": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 21.0
+ },
+ "/guide/industrial-accident1/occupational-disease-recognition": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 22.0
+ },
+ "/guide/dismissal/dismissal-relief-procedure-comprehensive": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 23.0
+ },
+ "/guide/jeonse/jeonse-implicit-renewal-broker-fee-burden": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 30.0
+ },
+ "/guide/wage/unpaid-wage-minimum-wage-comprehensive": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 36.0
+ },
+ "/guide/inheritance/inheritance-forced-share-lawsuit-guide": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 41.0
+ },
+ "/guide/divorce/divorce-alimony-tax-treatment": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 49.0
+ },
+ "/guide/sangga/commercial-lease-restoration-obligation": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 56.0
+ },
+ "/guide/defamation/defamation-settlement-amount-guide": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 62.0
+ },
+ "/guide/child-support/child-support-direct-payment-order-procedure": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 62.0
+ },
+ "/guide/dismissal/dismissal-unfair-monetary-compensation": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 63.0
+ },
+ "/guide/traffic-accident/traffic-accident-hit-run-culprit-identification": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 64.0
+ },
+ "/guide/real-estate-sale/real-estate-fraud-prevention": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 80.0
+ },
+ "/guide/traffic-accident/traffic-accident-pedestrian-jaywalking-fault": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 86.0
+ },
+ "/guide/fraud/fraud-sns-lottery-scam": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 94.0
+ },
+ "/guide/dui": {
+  "clicks": 0,
+  "impr": 1,
+  "pos": 102.0
+ }
+}

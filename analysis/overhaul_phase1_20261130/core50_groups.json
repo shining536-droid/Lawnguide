@@ -1,0 +1,637 @@
+[
+ [
+  {
+   "file": "web/src/data/spoke/assault.ts",
+   "spokes": [
+    {
+     "key": "assault/assault-evidence-collection",
+     "line": "5",
+     "tier": "A",
+     "clicks": "2",
+     "impr": "99",
+     "pos": "9.7",
+     "type": "상황형"
+    },
+    {
+     "key": "assault/self-defense-criteria",
+     "line": "94",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "56",
+     "pos": "10.7",
+     "type": "Q&A형"
+    },
+    {
+     "key": "assault/assault-evidence-checklist",
+     "line": "586",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "50",
+     "pos": "6.8",
+     "type": "체크리스트형"
+    },
+    {
+     "key": "assault/injury-settlement-calculation",
+     "line": "489",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "42",
+     "pos": "11.9",
+     "type": "수치기한형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch32-unemployment.ts",
+   "spokes": [
+    {
+     "key": "unemployment/unemployment-workplace-bullying-evidence-quit",
+     "line": "48",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "50",
+     "pos": "8.5",
+     "type": "체크리스트형"
+    },
+    {
+     "key": "unemployment/unemployment-military-discharge-eligibility",
+     "line": "522",
+     "tier": "C",
+     "clicks": "1",
+     "impr": "46",
+     "pos": "8.0",
+     "type": "자격확인형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch38-nonlabor.ts",
+   "spokes": [
+    {
+     "key": "traffic-accident/traffic-accident-bicycle-car-damage",
+     "line": "196",
+     "tier": "A",
+     "clicks": "2",
+     "impr": "20",
+     "pos": "6.8",
+     "type": "상황형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/neighbor-dispute.ts",
+   "spokes": [
+    {
+     "key": "neighbor-dispute/floor-noise-report-to-mediation-procedure",
+     "line": "82",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "100",
+     "pos": "8.4",
+     "type": "절차타임라인형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/fraud.ts",
+   "spokes": [
+    {
+     "key": "fraud/fraud-penalty-settlement-reduction",
+     "line": "584",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "71",
+     "pos": "8.0",
+     "type": "수치기한형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch41-nonlabor1.ts",
+   "spokes": [
+    {
+     "key": "jeonse/jeonse-rent-increase-dispute",
+     "line": "1052",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "38",
+     "pos": "8.5",
+     "type": "판단형"
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "file": "web/src/data/spoke/defamation.ts",
+   "spokes": [
+    {
+     "key": "defamation/public-interest-defamation-defense",
+     "line": "490",
+     "tier": "A",
+     "clicks": "2",
+     "impr": "67",
+     "pos": "8.5",
+     "type": "상황형"
+    },
+    {
+     "key": "defamation/online-insult-lawsuit-penalty",
+     "line": "393",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "63",
+     "pos": "9.0",
+     "type": "절차형"
+    },
+    {
+     "key": "defamation/workplace-defamation-by-colleague",
+     "line": "771",
+     "tier": "B",
+     "clicks": "1",
+     "impr": "53",
+     "pos": "9.3",
+     "type": "상황형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/dui.ts",
+   "spokes": [
+    {
+     "key": "dui/dui-leniency-petition-documents",
+     "line": "1203",
+     "tier": "B",
+     "clicks": "1",
+     "impr": "56",
+     "pos": "15.8",
+     "type": "준비서류형"
+    },
+    {
+     "key": "dui/dui-bac-penalty-reference-table",
+     "line": "627",
+     "tier": "C",
+     "clicks": "1",
+     "impr": "44",
+     "pos": "14.1",
+     "type": "수치기한형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/jeonse-fraud.ts",
+   "spokes": [
+    {
+     "key": "jeonse-fraud/jeonse-fraud-auction-bidding-guide",
+     "line": "907",
+     "tier": "A",
+     "clicks": "4",
+     "impr": "107",
+     "pos": "7.3",
+     "type": "절차형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/wage.ts",
+   "spokes": [
+    {
+     "key": "wage/wage-overtime-unpaid-claim",
+     "line": "598",
+     "tier": "A",
+     "clicks": "1",
+     "impr": "101",
+     "pos": "7.4",
+     "type": "상황형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/inheritance.ts",
+   "spokes": [
+    {
+     "key": "inheritance/limited-inheritance-acceptance-process",
+     "line": "199",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "93",
+     "pos": "9.3",
+     "type": "절차형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch13-26to30.ts",
+   "spokes": [
+    {
+     "key": "retirement/retirement-pay-formula-guide",
+     "line": "6",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "57",
+     "pos": "17.1",
+     "type": "수치기한형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/digital-sex-crime.ts",
+   "spokes": [
+    {
+     "key": "digital-sex-crime/ex-threatens-to-share-intimate-video",
+     "line": "404",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "37",
+     "pos": "7.3",
+     "type": "상황형"
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "file": "web/src/data/spoke/spokes-batch30-unemployment.ts",
+   "spokes": [
+    {
+     "key": "unemployment/unemployment-overseas-job-return-benefit",
+     "line": "825",
+     "tier": "A",
+     "clicks": "2",
+     "impr": "29",
+     "pos": "5.3",
+     "type": "자격확인형"
+    },
+    {
+     "key": "unemployment/unemployment-over65-exclusion-exception",
+     "line": "261",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "260",
+     "pos": "7.0",
+     "type": "자격확인형"
+    },
+    {
+     "key": "unemployment/unemployment-sexual-harassment-quit-benefit",
+     "line": "134",
+     "tier": "C",
+     "clicks": "1",
+     "impr": "39",
+     "pos": "6.9",
+     "type": "자격확인형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch10-26to30.ts",
+   "spokes": [
+    {
+     "key": "unemployment/unemployment-voluntary-quit-benefits",
+     "line": "265",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "51",
+     "pos": "9.8",
+     "type": "Q&A형"
+    },
+    {
+     "key": "assault/assault-accused-where-to-start",
+     "line": "176",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "37",
+     "pos": "10.8",
+     "type": "어디부터형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch18-26to30.ts",
+   "spokes": [
+    {
+     "key": "traffic-accident/insurance-claim-required-docs",
+     "line": "171",
+     "tier": "A",
+     "clicks": "3",
+     "impr": "169",
+     "pos": "8.1",
+     "type": "준비서류형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch30-retirement-wage.ts",
+   "spokes": [
+    {
+     "key": "retirement/retirement-irp-transfer-requirement",
+     "line": "31",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "295",
+     "pos": "8.3",
+     "type": "자격확인형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/sex-crime.ts",
+   "spokes": [
+    {
+     "key": "sex-crime/sex-crime-statute-of-limitations",
+     "line": "907",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "93",
+     "pos": "9.9",
+     "type": "수치/기한형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/traffic-accident.ts",
+   "spokes": [
+    {
+     "key": "traffic-accident/traffic-accident-injury-compensation",
+     "line": "208",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "52",
+     "pos": "8.9",
+     "type": "체크리스트형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch17-gsc-divorce.ts",
+   "spokes": [
+    {
+     "key": "divorce/consensual-divorce-required-documents-checklist",
+     "line": "11",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "36",
+     "pos": "8.0",
+     "type": "체크리스트형"
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "file": "web/src/data/spoke/spokes-batch10-11to15.ts",
+   "spokes": [
+    {
+     "key": "stalking/stalking-accused-where-to-start",
+     "line": "333",
+     "tier": "A",
+     "clicks": "4",
+     "impr": "96",
+     "pos": "11.0",
+     "type": "어디부터형"
+    },
+    {
+     "key": "small-claims/small-claims-vs-payment-order",
+     "line": "6",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "55",
+     "pos": "9.8",
+     "type": "비교형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/school-violence.ts",
+   "spokes": [
+    {
+     "key": "school-violence/school-violence-false-report-response",
+     "line": "447",
+     "tier": "A",
+     "clicks": "2",
+     "impr": "10",
+     "pos": "6.8",
+     "type": "상황형"
+    },
+    {
+     "key": "school-violence/perpetrator-sanction-defense",
+     "line": "355",
+     "tier": "A",
+     "clicks": "2",
+     "impr": "5",
+     "pos": "3.6",
+     "type": "어디부터형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch36-gsc-precision.ts",
+   "spokes": [
+    {
+     "key": "stalking/stalking-complaint-withdrawal-effect",
+     "line": "15",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "33",
+     "pos": "6.1",
+     "type": "비교형"
+    },
+    {
+     "key": "traffic-accident/traffic-accident-post-settlement-additional-claim",
+     "line": "107",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "32",
+     "pos": "7.4",
+     "type": "상황형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch29-unemployment-2.ts",
+   "spokes": [
+    {
+     "key": "unemployment/unemployment-pension-simultaneous",
+     "line": "34",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "104",
+     "pos": "6.3",
+     "type": "비교분석형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch37-labor.ts",
+   "spokes": [
+    {
+     "key": "dismissal/dismissal-tardiness-repeated-discipline",
+     "line": "696",
+     "tier": "B",
+     "clicks": "1",
+     "impr": "86",
+     "pos": "7.3",
+     "type": "비교형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch13-part1.ts",
+   "spokes": [
+    {
+     "key": "stalking/cyber-stalking-repeated-dm",
+     "line": "331",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "47",
+     "pos": "6.8",
+     "type": "상황형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch28-unemployment.ts",
+   "spokes": [
+    {
+     "key": "unemployment/unemployment-repeat-claim-limit",
+     "line": "507",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "36",
+     "pos": "11.4",
+     "type": "수치기한형"
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "file": "web/src/data/spoke/spokes-batch25-8to14.ts",
+   "spokes": [
+    {
+     "key": "unemployment/benefit-application-rejection-5-reasons",
+     "line": "17",
+     "tier": "A",
+     "clicks": "2",
+     "impr": "14",
+     "pos": "4.9",
+     "type": "Q&A형"
+    },
+    {
+     "key": "unemployment/voluntary-quit-approved-case-types",
+     "line": "101",
+     "tier": "A",
+     "clicks": "2",
+     "impr": "8",
+     "pos": "5.2",
+     "type": "상황형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/divorce.ts",
+   "spokes": [
+    {
+     "key": "divorce/consensual-divorce-timeline-docs",
+     "line": "1020",
+     "tier": "A",
+     "clicks": "1",
+     "impr": "89",
+     "pos": "22.0",
+     "type": "절차타임라인형"
+    },
+    {
+     "key": "divorce/child-support-calculation-standard",
+     "line": "921",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "170",
+     "pos": "6.8",
+     "type": "수치기한형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch40-labor2.ts",
+   "spokes": [
+    {
+     "key": "dismissal/dismissal-pip-low-performance-defense",
+     "line": "8",
+     "tier": "A",
+     "clicks": "5",
+     "impr": "16",
+     "pos": "14.2",
+     "type": "상황형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch31-unemployment.ts",
+   "spokes": [
+    {
+     "key": "unemployment/unemployment-burnout-mental-health-quit",
+     "line": "126",
+     "tier": "A",
+     "clicks": "2",
+     "impr": "44",
+     "pos": "11.8",
+     "type": "체크리스트형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/stalking.ts",
+   "spokes": [
+    {
+     "key": "stalking/stalking-report-and-restraining-order",
+     "line": "500",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "104",
+     "pos": "9.3",
+     "type": "절차타임라인형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch7-part2.ts",
+   "spokes": [
+    {
+     "key": "defamation/fact-vs-false-defamation",
+     "line": "111",
+     "tier": "B",
+     "clicks": "0",
+     "impr": "77",
+     "pos": "12.4",
+     "type": "비교형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/rehabilitation.ts",
+   "spokes": [
+    {
+     "key": "rehabilitation/personal-rehabilitation-eligibility",
+     "line": "377",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "45",
+     "pos": "15.8",
+     "type": "수치기한형"
+    }
+   ]
+  },
+  {
+   "file": "web/src/data/spoke/spokes-batch15-21to25.ts",
+   "spokes": [
+    {
+     "key": "traffic-accident/traffic-accident-rental-car-accident",
+     "line": "320",
+     "tier": "C",
+     "clicks": "0",
+     "impr": "34",
+     "pos": "8.6",
+     "type": "상황형"
+    }
+   ]
+  }
+ ]
+]

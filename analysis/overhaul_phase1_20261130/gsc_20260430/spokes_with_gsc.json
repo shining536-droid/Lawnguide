@@ -1,0 +1,6592 @@
+[
+ {
+  "key": "dismissal/dismissal-pip-low-performance-defense",
+  "exists": true,
+  "clicks": 5,
+  "impr": 16,
+  "pos": 14.2,
+  "inbound": 6,
+  "type": "상황형",
+  "body": 1350
+ },
+ {
+  "key": "traffic-accident/insurance-claim-required-docs",
+  "exists": true,
+  "clicks": 3,
+  "impr": 169,
+  "pos": 8.1,
+  "inbound": 7,
+  "type": "준비서류형",
+  "body": 1754
+ },
+ {
+  "key": "jeonse-fraud/jeonse-fraud-auction-bidding-guide",
+  "exists": true,
+  "clicks": 4,
+  "impr": 107,
+  "pos": 7.3,
+  "inbound": 5,
+  "type": "절차형",
+  "body": 2077
+ },
+ {
+  "key": "stalking/stalking-accused-where-to-start",
+  "exists": true,
+  "clicks": 4,
+  "impr": 96,
+  "pos": 11.0,
+  "inbound": 5,
+  "type": "어디부터형",
+  "body": 2871
+ },
+ {
+  "key": "assault/assault-evidence-collection",
+  "exists": true,
+  "clicks": 2,
+  "impr": 99,
+  "pos": 9.7,
+  "inbound": 79,
+  "type": "상황형",
+  "body": 2297
+ },
+ {
+  "key": "defamation/public-interest-defamation-defense",
+  "exists": true,
+  "clicks": 2,
+  "impr": 67,
+  "pos": 8.5,
+  "inbound": 15,
+  "type": "상황형",
+  "body": 1849
+ },
+ {
+  "key": "unemployment/unemployment-burnout-mental-health-quit",
+  "exists": true,
+  "clicks": 2,
+  "impr": 44,
+  "pos": 11.8,
+  "inbound": 0,
+  "type": "체크리스트형",
+  "body": 1706
+ },
+ {
+  "key": "unemployment/unemployment-overseas-job-return-benefit",
+  "exists": true,
+  "clicks": 2,
+  "impr": 29,
+  "pos": 5.3,
+  "inbound": 2,
+  "type": "자격확인형",
+  "body": 1791
+ },
+ {
+  "key": "traffic-accident/traffic-accident-bicycle-car-damage",
+  "exists": true,
+  "clicks": 2,
+  "impr": 20,
+  "pos": 6.8,
+  "inbound": 11,
+  "type": "상황형",
+  "body": 1459
+ },
+ {
+  "key": "unemployment/benefit-application-rejection-5-reasons",
+  "exists": true,
+  "clicks": 2,
+  "impr": 14,
+  "pos": 4.9,
+  "inbound": 6,
+  "type": "Q&A형",
+  "body": 1833
+ },
+ {
+  "key": "unemployment/voluntary-quit-approved-case-types",
+  "exists": true,
+  "clicks": 2,
+  "impr": 8,
+  "pos": 5.2,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 1714
+ },
+ {
+  "key": "school-violence/school-violence-false-report-response",
+  "exists": true,
+  "clicks": 2,
+  "impr": 10,
+  "pos": 6.8,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 2005
+ },
+ {
+  "key": "school-violence/perpetrator-sanction-defense",
+  "exists": true,
+  "clicks": 2,
+  "impr": 5,
+  "pos": 3.6,
+  "inbound": 4,
+  "type": "어디부터형",
+  "body": 1892
+ },
+ {
+  "key": "wage/wage-overtime-unpaid-claim",
+  "exists": true,
+  "clicks": 1,
+  "impr": 101,
+  "pos": 7.4,
+  "inbound": 31,
+  "type": "상황형",
+  "body": 1993
+ },
+ {
+  "key": "divorce/consensual-divorce-timeline-docs",
+  "exists": true,
+  "clicks": 1,
+  "impr": 89,
+  "pos": 22.0,
+  "inbound": 2,
+  "type": "절차타임라인형",
+  "body": 1692
+ },
+ {
+  "key": "dismissal/dismissal-tardiness-repeated-discipline",
+  "exists": true,
+  "clicks": 1,
+  "impr": 86,
+  "pos": 7.3,
+  "inbound": 4,
+  "type": "비교형",
+  "body": 1933
+ },
+ {
+  "key": "dui/dui-leniency-petition-documents",
+  "exists": true,
+  "clicks": 1,
+  "impr": 56,
+  "pos": 15.8,
+  "inbound": 11,
+  "type": "준비서류형",
+  "body": 1984
+ },
+ {
+  "key": "defamation/workplace-defamation-by-colleague",
+  "exists": true,
+  "clicks": 1,
+  "impr": 53,
+  "pos": 9.3,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 1831
+ },
+ {
+  "key": "unemployment/unemployment-military-discharge-eligibility",
+  "exists": true,
+  "clicks": 1,
+  "impr": 46,
+  "pos": 8.0,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1588
+ },
+ {
+  "key": "dui/dui-bac-penalty-reference-table",
+  "exists": true,
+  "clicks": 1,
+  "impr": 44,
+  "pos": 14.1,
+  "inbound": 2,
+  "type": "수치기한형",
+  "body": 2001
+ },
+ {
+  "key": "traffic-accident/traffic-accident-bus-sudden-stop-passenger-claim",
+  "exists": true,
+  "clicks": 1,
+  "impr": 43,
+  "pos": 9.9,
+  "inbound": 5,
+  "type": "절차형",
+  "body": 1670
+ },
+ {
+  "key": "unemployment/unemployment-sexual-harassment-quit-benefit",
+  "exists": true,
+  "clicks": 1,
+  "impr": 39,
+  "pos": 6.9,
+  "inbound": 0,
+  "type": "자격확인형",
+  "body": 1818
+ },
+ {
+  "key": "dui/dui-settlement",
+  "exists": true,
+  "clicks": 1,
+  "impr": 35,
+  "pos": 11.3,
+  "inbound": 6,
+  "type": "절차타임라인형",
+  "body": 1850
+ },
+ {
+  "key": "assault/assault-complaint-template",
+  "exists": true,
+  "clicks": 1,
+  "impr": 34,
+  "pos": 8.2,
+  "inbound": 3,
+  "type": "템플릿형",
+  "body": 2442
+ },
+ {
+  "key": "unemployment/contract-expiry-benefit-eligibility",
+  "exists": true,
+  "clicks": 1,
+  "impr": 34,
+  "pos": 8.6,
+  "inbound": 7,
+  "type": "상황형",
+  "body": 1902
+ },
+ {
+  "key": "dismissal/dismissal-performance-improvement-plan",
+  "exists": true,
+  "clicks": 1,
+  "impr": 27,
+  "pos": 6.2,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1637
+ },
+ {
+  "key": "fraud/fraud-report-deadline-amounts",
+  "exists": true,
+  "clicks": 1,
+  "impr": 27,
+  "pos": 8.2,
+  "inbound": 7,
+  "type": "수치기한형",
+  "body": 1779
+ },
+ {
+  "key": "unemployment/unemployment-side-income-during-benefit",
+  "exists": true,
+  "clicks": 1,
+  "impr": 25,
+  "pos": 8.2,
+  "inbound": 11,
+  "type": "수치기한형",
+  "body": 1968
+ },
+ {
+  "key": "retirement/retirement-company-merger-split-succession",
+  "exists": true,
+  "clicks": 1,
+  "impr": 24,
+  "pos": 8.3,
+  "inbound": 1,
+  "type": "비교형",
+  "body": 2000
+ },
+ {
+  "key": "fraud/voice-phishing-immediate-5steps",
+  "exists": true,
+  "clicks": 1,
+  "impr": 24,
+  "pos": 11.1,
+  "inbound": 7,
+  "type": "체크리스트형",
+  "body": 1718
+ },
+ {
+  "key": "traffic-accident/accident-settlement-process",
+  "exists": true,
+  "clicks": 1,
+  "impr": 22,
+  "pos": 6.8,
+  "inbound": 14,
+  "type": "절차타임라인형",
+  "body": 2431
+ },
+ {
+  "key": "unemployment/unemployment-multiple-workplace-combined",
+  "exists": true,
+  "clicks": 1,
+  "impr": 21,
+  "pos": 7.6,
+  "inbound": 3,
+  "type": "수치기한형",
+  "body": 1617
+ },
+ {
+  "key": "retirement/retirement-dispatch-worker-employer",
+  "exists": true,
+  "clicks": 1,
+  "impr": 21,
+  "pos": 9.2,
+  "inbound": 2,
+  "type": "비교형",
+  "body": 1375
+ },
+ {
+  "key": "unemployment/unemployment-remote-cancelled-commute",
+  "exists": true,
+  "clicks": 1,
+  "impr": 20,
+  "pos": 7.9,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1751
+ },
+ {
+  "key": "wage/unpaid-wage-employer-response",
+  "exists": true,
+  "clicks": 1,
+  "impr": 19,
+  "pos": 9.2,
+  "inbound": 12,
+  "type": "실수함정형",
+  "body": 2056
+ },
+ {
+  "key": "retirement/retirement-rehire-continuous-service-calculation",
+  "exists": true,
+  "clicks": 1,
+  "impr": 19,
+  "pos": 10.3,
+  "inbound": 7,
+  "type": "상황형",
+  "body": 2017
+ },
+ {
+  "key": "stalking/stalking-false-report-defense",
+  "exists": true,
+  "clicks": 1,
+  "impr": 18,
+  "pos": 7.2,
+  "inbound": 6,
+  "type": "상황형",
+  "body": 2307
+ },
+ {
+  "key": "defamation/defamation-accused-response",
+  "exists": true,
+  "clicks": 1,
+  "impr": 17,
+  "pos": 10.2,
+  "inbound": 53,
+  "type": "어디부터형",
+  "body": 2438
+ },
+ {
+  "key": "traffic-accident/traffic-accident-door-opening-fault",
+  "exists": true,
+  "clicks": 1,
+  "impr": 17,
+  "pos": 12.8,
+  "inbound": 2,
+  "type": "판단형",
+  "body": 1421
+ },
+ {
+  "key": "defamation/defamation-group-chat-requirements-4items",
+  "exists": true,
+  "clicks": 1,
+  "impr": 16,
+  "pos": 18.2,
+  "inbound": 5,
+  "type": "체크리스트형",
+  "body": 1402
+ },
+ {
+  "key": "unemployment/unemployment-business-transfer-quit",
+  "exists": true,
+  "clicks": 1,
+  "impr": 15,
+  "pos": 7.1,
+  "inbound": 1,
+  "type": "비교형",
+  "body": 1652
+ },
+ {
+  "key": "stalking/normal-contact-stalking-accusation",
+  "exists": true,
+  "clicks": 1,
+  "impr": 15,
+  "pos": 7.6,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 2208
+ },
+ {
+  "key": "unemployment/unemployment-wage-cut-voluntary-quit",
+  "exists": true,
+  "clicks": 1,
+  "impr": 14,
+  "pos": 6.6,
+  "inbound": 2,
+  "type": "쟁점형",
+  "body": 1702
+ },
+ {
+  "key": "drug-crime/positive-urine-test-response",
+  "exists": true,
+  "clicks": 1,
+  "impr": 14,
+  "pos": 7.3,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 2189
+ },
+ {
+  "key": "traffic-accident/traffic-delay-settlement-additional-treatment",
+  "exists": true,
+  "clicks": 1,
+  "impr": 14,
+  "pos": 7.9,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 1951
+ },
+ {
+  "key": "wage/wage-pogual-abolition-salary-impact",
+  "exists": true,
+  "clicks": 1,
+  "impr": 14,
+  "pos": 9.5,
+  "inbound": 0,
+  "type": "Q&A형",
+  "body": 1965
+ },
+ {
+  "key": "dui/dui-caught-where-to-start",
+  "exists": true,
+  "clicks": 1,
+  "impr": 15,
+  "pos": 8.4,
+  "inbound": 26,
+  "type": "어디부터형",
+  "body": 2036
+ },
+ {
+  "key": "dismissal/dismissal-probation-repeated-extension-unfair",
+  "exists": true,
+  "clicks": 1,
+  "impr": 12,
+  "pos": 5.2,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 2230
+ },
+ {
+  "key": "jeonse/jeonse-insurance-claim-checklist",
+  "exists": true,
+  "clicks": 1,
+  "impr": 10,
+  "pos": 10.4,
+  "inbound": 17,
+  "type": "체크리스트형",
+  "body": 2269
+ },
+ {
+  "key": "jeonse/jeonse-landlord-tax-delinquent-risk",
+  "exists": true,
+  "clicks": 1,
+  "impr": 10,
+  "pos": 11.3,
+  "inbound": 4,
+  "type": "체크리스트형",
+  "body": 1670
+ },
+ {
+  "key": "stalking/blocked-then-contacted-stalking-criteria",
+  "exists": true,
+  "clicks": 1,
+  "impr": 9,
+  "pos": 7.8,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1670
+ },
+ {
+  "key": "fraud/fraud-false-accusation-defense",
+  "exists": true,
+  "clicks": 1,
+  "impr": 18,
+  "pos": 4.8,
+  "inbound": 25,
+  "type": "상황형",
+  "body": 1770
+ },
+ {
+  "key": "retirement/retirement-director-promotion-continuous-service",
+  "exists": true,
+  "clicks": 1,
+  "impr": 6,
+  "pos": 9.0,
+  "inbound": 5,
+  "type": "비교형",
+  "body": 1729
+ },
+ {
+  "key": "traffic-accident/traffic-construction-zone-accident-liability",
+  "exists": true,
+  "clicks": 1,
+  "impr": 6,
+  "pos": 12.5,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 2022
+ },
+ {
+  "key": "jeonse-fraud/jeonse-fraud-civil-vs-criminal",
+  "exists": true,
+  "clicks": 1,
+  "impr": 4,
+  "pos": 10.8,
+  "inbound": 16,
+  "type": "비교형",
+  "body": 2006
+ },
+ {
+  "key": "retirement/retirement-wage-peak-severance",
+  "exists": true,
+  "clicks": 1,
+  "impr": 4,
+  "pos": 33.2,
+  "inbound": 2,
+  "type": "수치기한형",
+  "body": 1657
+ },
+ {
+  "key": "wage/wage-pogual-deemed-working-hours",
+  "exists": true,
+  "clicks": 1,
+  "impr": 3,
+  "pos": 6.0,
+  "inbound": 3,
+  "type": "대안형",
+  "body": 2288
+ },
+ {
+  "key": "unemployment/unemployment-training-extended-benefit",
+  "exists": true,
+  "clicks": 1,
+  "impr": 3,
+  "pos": 19.0,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1583
+ },
+ {
+  "key": "prostitution/prostitution-entrapment-response",
+  "exists": true,
+  "clicks": 1,
+  "impr": 3,
+  "pos": 25.0,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 3424
+ },
+ {
+  "key": "small-claims/small-claims-faq-guide",
+  "exists": true,
+  "clicks": 1,
+  "impr": 2,
+  "pos": 3.0,
+  "inbound": 6,
+  "type": "Q&A형",
+  "body": 2188
+ },
+ {
+  "key": "defamation/online-defamation-complaint-evidence",
+  "exists": true,
+  "clicks": 1,
+  "impr": 2,
+  "pos": 18.5,
+  "inbound": 4,
+  "type": "템플릿형",
+  "body": 1769
+ },
+ {
+  "key": "small-claims/used-goods-fraud-small-claims",
+  "exists": true,
+  "clicks": 1,
+  "impr": 1,
+  "pos": 4.0,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1737
+ },
+ {
+  "key": "sex-crime/sex-crime-false-accusation-defense",
+  "exists": true,
+  "clicks": 1,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 20,
+  "type": "상황형",
+  "body": 2360
+ },
+ {
+  "key": "wage/wage-pogual-academy-teacher",
+  "exists": true,
+  "clicks": 1,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 0,
+  "type": "비교분석형",
+  "body": 991
+ },
+ {
+  "key": "wage/wage-pogual-2026-guideline-checklist",
+  "exists": true,
+  "clicks": 1,
+  "impr": 1,
+  "pos": 12.0,
+  "inbound": 14,
+  "type": "체크리스트형",
+  "body": 2193
+ },
+ {
+  "key": "retirement/retirement-irp-transfer-requirement",
+  "exists": true,
+  "clicks": 0,
+  "impr": 295,
+  "pos": 8.3,
+  "inbound": 9,
+  "type": "자격확인형",
+  "body": 1361
+ },
+ {
+  "key": "unemployment/unemployment-over65-exclusion-exception",
+  "exists": true,
+  "clicks": 0,
+  "impr": 260,
+  "pos": 7.0,
+  "inbound": 0,
+  "type": "자격확인형",
+  "body": 1571
+ },
+ {
+  "key": "divorce/child-support-calculation-standard",
+  "exists": true,
+  "clicks": 0,
+  "impr": 170,
+  "pos": 6.8,
+  "inbound": 29,
+  "type": "수치기한형",
+  "body": 1812
+ },
+ {
+  "key": "unemployment/unemployment-pension-simultaneous",
+  "exists": true,
+  "clicks": 0,
+  "impr": 104,
+  "pos": 6.3,
+  "inbound": 1,
+  "type": "비교분석형",
+  "body": 1179
+ },
+ {
+  "key": "neighbor-dispute/floor-noise-report-to-mediation-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 100,
+  "pos": 8.4,
+  "inbound": 5,
+  "type": "절차타임라인형",
+  "body": 2531
+ },
+ {
+  "key": "inheritance/limited-inheritance-acceptance-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 93,
+  "pos": 9.3,
+  "inbound": 14,
+  "type": "절차형",
+  "body": 1761
+ },
+ {
+  "key": "defamation/fact-vs-false-defamation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 77,
+  "pos": 12.4,
+  "inbound": 10,
+  "type": "비교형",
+  "body": 2009
+ },
+ {
+  "key": "fraud/fraud-penalty-settlement-reduction",
+  "exists": true,
+  "clicks": 0,
+  "impr": 71,
+  "pos": 8.0,
+  "inbound": 15,
+  "type": "수치기한형",
+  "body": 1857
+ },
+ {
+  "key": "stalking/stalking-report-and-restraining-order",
+  "exists": true,
+  "clicks": 0,
+  "impr": 104,
+  "pos": 9.3,
+  "inbound": 24,
+  "type": "절차타임라인형",
+  "body": 2298
+ },
+ {
+  "key": "sex-crime/sex-crime-statute-of-limitations",
+  "exists": true,
+  "clicks": 0,
+  "impr": 93,
+  "pos": 9.9,
+  "inbound": 19,
+  "type": "수치/기한형",
+  "body": 1696
+ },
+ {
+  "key": "assault/self-defense-criteria",
+  "exists": true,
+  "clicks": 0,
+  "impr": 56,
+  "pos": 10.7,
+  "inbound": 17,
+  "type": "Q&A형",
+  "body": 1282
+ },
+ {
+  "key": "small-claims/small-claims-vs-payment-order",
+  "exists": true,
+  "clicks": 0,
+  "impr": 55,
+  "pos": 9.8,
+  "inbound": 3,
+  "type": "비교형",
+  "body": 2786
+ },
+ {
+  "key": "traffic-accident/traffic-accident-injury-compensation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 52,
+  "pos": 8.9,
+  "inbound": 28,
+  "type": "체크리스트형",
+  "body": 2028
+ },
+ {
+  "key": "unemployment/unemployment-voluntary-quit-benefits",
+  "exists": true,
+  "clicks": 0,
+  "impr": 51,
+  "pos": 9.8,
+  "inbound": 23,
+  "type": "Q&A형",
+  "body": 3441
+ },
+ {
+  "key": "unemployment/unemployment-workplace-bullying-evidence-quit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 50,
+  "pos": 8.5,
+  "inbound": 3,
+  "type": "체크리스트형",
+  "body": 2121
+ },
+ {
+  "key": "child-support/child-support-lawsuit-procedure",
+  "exists": false,
+  "clicks": 0,
+  "impr": 49,
+  "pos": 4.1,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "child-support/child-support-enforcement-method",
+  "exists": true,
+  "clicks": 0,
+  "impr": 47,
+  "pos": 5.0,
+  "inbound": 22,
+  "type": "절차타임라인형",
+  "body": 2136
+ },
+ {
+  "key": "stalking/cyber-stalking-repeated-dm",
+  "exists": true,
+  "clicks": 0,
+  "impr": 47,
+  "pos": 6.8,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 2217
+ },
+ {
+  "key": "unemployment/unemployment-late-application-rescue",
+  "exists": true,
+  "clicks": 0,
+  "impr": 47,
+  "pos": 8.2,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1609
+ },
+ {
+  "key": "rehabilitation/personal-rehabilitation-eligibility",
+  "exists": true,
+  "clicks": 0,
+  "impr": 45,
+  "pos": 15.8,
+  "inbound": 2,
+  "type": "수치기한형",
+  "body": 1785
+ },
+ {
+  "key": "school-violence/school-violence-false-report-evidence",
+  "exists": true,
+  "clicks": 0,
+  "impr": 43,
+  "pos": 6.4,
+  "inbound": 2,
+  "type": "준비서류형",
+  "body": 2282
+ },
+ {
+  "key": "unemployment/voluntary-resignation-benefit-possible",
+  "exists": false,
+  "clicks": 0,
+  "impr": 42,
+  "pos": 7.4,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "jeonse/lease-expiry-deposit-return-steps",
+  "exists": true,
+  "clicks": 0,
+  "impr": 42,
+  "pos": 9.9,
+  "inbound": 7,
+  "type": "절차형",
+  "body": 1712
+ },
+ {
+  "key": "digital-sex-crime/deepfake-distribution-legal-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 41,
+  "pos": 11.7,
+  "inbound": 3,
+  "type": "절차타임라인형",
+  "body": 2846
+ },
+ {
+  "key": "child-support/child-support-modification-income-change",
+  "exists": true,
+  "clicks": 0,
+  "impr": 39,
+  "pos": 4.1,
+  "inbound": 9,
+  "type": "절차타임라인형",
+  "body": 1487
+ },
+ {
+  "key": "defamation/anonymous-post-identify-method",
+  "exists": true,
+  "clicks": 0,
+  "impr": 39,
+  "pos": 6.3,
+  "inbound": 5,
+  "type": "절차타임라인형",
+  "body": 2559
+ },
+ {
+  "key": "jeonse/jeonse-rent-increase-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 38,
+  "pos": 8.5,
+  "inbound": 2,
+  "type": "판단형",
+  "body": 1289
+ },
+ {
+  "key": "jeonse/no-move-in-report-deposit-protection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 39,
+  "pos": 6.1,
+  "inbound": 3,
+  "type": "실수함정형",
+  "body": 1764
+ },
+ {
+  "key": "traffic-accident/traffic-accident-settlement-mistakes",
+  "exists": true,
+  "clicks": 0,
+  "impr": 37,
+  "pos": 7.3,
+  "inbound": 64,
+  "type": "실수함정형",
+  "body": 2509
+ },
+ {
+  "key": "digital-sex-crime/ex-threatens-to-share-intimate-video",
+  "exists": true,
+  "clicks": 0,
+  "impr": 37,
+  "pos": 7.3,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 2137
+ },
+ {
+  "key": "assault/assault-accused-where-to-start",
+  "exists": true,
+  "clicks": 0,
+  "impr": 37,
+  "pos": 10.8,
+  "inbound": 37,
+  "type": "어디부터형",
+  "body": 3251
+ },
+ {
+  "key": "divorce/consensual-divorce-required-documents-checklist",
+  "exists": true,
+  "clicks": 0,
+  "impr": 36,
+  "pos": 8.0,
+  "inbound": 12,
+  "type": "체크리스트형",
+  "body": 1977
+ },
+ {
+  "key": "unemployment/unemployment-repeat-claim-limit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 36,
+  "pos": 11.4,
+  "inbound": 5,
+  "type": "수치기한형",
+  "body": 1313
+ },
+ {
+  "key": "assault/mutual-assault-self-defense-distinction",
+  "exists": true,
+  "clicks": 0,
+  "impr": 35,
+  "pos": 16.8,
+  "inbound": 17,
+  "type": "비교형",
+  "body": 1634
+ },
+ {
+  "key": "traffic-accident/traffic-accident-rental-car-accident",
+  "exists": true,
+  "clicks": 0,
+  "impr": 34,
+  "pos": 8.6,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2003
+ },
+ {
+  "key": "stalking/stalking-complaint-withdrawal-effect",
+  "exists": true,
+  "clicks": 0,
+  "impr": 33,
+  "pos": 6.1,
+  "inbound": 2,
+  "type": "비교형",
+  "body": 2739
+ },
+ {
+  "key": "traffic-accident/traffic-accident-fault-ratio-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 33,
+  "pos": 8.3,
+  "inbound": 49,
+  "type": "절차타임라인형",
+  "body": 1689
+ },
+ {
+  "key": "retirement/retirement-dc-to-db-conversion-settlement",
+  "exists": true,
+  "clicks": 0,
+  "impr": 33,
+  "pos": 8.4,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 1268
+ },
+ {
+  "key": "retirement/retirement-pay-formula-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 57,
+  "pos": 17.1,
+  "inbound": 31,
+  "type": "수치기한형",
+  "body": 3008
+ },
+ {
+  "key": "child-support/child-support-enforcement-contempt-order",
+  "exists": true,
+  "clicks": 0,
+  "impr": 32,
+  "pos": 6.9,
+  "inbound": 10,
+  "type": "절차형",
+  "body": 1748
+ },
+ {
+  "key": "traffic-accident/traffic-accident-post-settlement-additional-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 32,
+  "pos": 7.4,
+  "inbound": 19,
+  "type": "상황형",
+  "body": 2806
+ },
+ {
+  "key": "jeonse/jeonse-monthly-conversion-tenant-rights",
+  "exists": true,
+  "clicks": 0,
+  "impr": 32,
+  "pos": 8.4,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1532
+ },
+ {
+  "key": "defamation/online-insult-lawsuit-penalty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 63,
+  "pos": 9.0,
+  "inbound": 4,
+  "type": "절차형",
+  "body": 1822
+ },
+ {
+  "key": "wage/wage-training-period-unpaid-legal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 31,
+  "pos": 6.8,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1297
+ },
+ {
+  "key": "unemployment/unemployment-separation-confirmation-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 31,
+  "pos": 6.8,
+  "inbound": 21,
+  "type": "절차형",
+  "body": 1608
+ },
+ {
+  "key": "neighbor-dispute/neighbor-noise-evidence-app-recording",
+  "exists": true,
+  "clicks": 0,
+  "impr": 30,
+  "pos": 13.0,
+  "inbound": 4,
+  "type": "절차형",
+  "body": 963
+ },
+ {
+  "key": "assault/assault-evidence-checklist",
+  "exists": true,
+  "clicks": 0,
+  "impr": 50,
+  "pos": 6.8,
+  "inbound": 35,
+  "type": "체크리스트형",
+  "body": 1730
+ },
+ {
+  "key": "assault/injury-settlement-calculation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 42,
+  "pos": 11.9,
+  "inbound": 2,
+  "type": "수치기한형",
+  "body": 1720
+ },
+ {
+  "key": "assault/assault-medical-cost-timeline",
+  "exists": true,
+  "clicks": 0,
+  "impr": 36,
+  "pos": 7.8,
+  "inbound": 24,
+  "type": "수치기한형",
+  "body": 1821
+ },
+ {
+  "key": "retirement/retirement-temp-agency-worker-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 27,
+  "pos": 8.8,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 1468
+ },
+ {
+  "key": "traffic-accident/traffic-accident-dashcam-evidence-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 27,
+  "pos": 12.2,
+  "inbound": 23,
+  "type": "체크리스트형",
+  "body": 1547
+ },
+ {
+  "key": "wage/wage-holiday-work-150-percent-calculation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 26,
+  "pos": 5.0,
+  "inbound": 6,
+  "type": "수치기한형",
+  "body": 1222
+ },
+ {
+  "key": "unemployment/unemployment-internship-training-end",
+  "exists": true,
+  "clicks": 0,
+  "impr": 26,
+  "pos": 7.9,
+  "inbound": 0,
+  "type": "체크리스트형",
+  "body": 1701
+ },
+ {
+  "key": "rehabilitation/rehabilitation-repayment-plan-comprehensive",
+  "exists": true,
+  "clicks": 0,
+  "impr": 26,
+  "pos": 8.0,
+  "inbound": 8,
+  "type": "절차형",
+  "body": 1894
+ },
+ {
+  "key": "unemployment/unemployment-commute-hardship-quit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 26,
+  "pos": 8.7,
+  "inbound": 5,
+  "type": "체크리스트형",
+  "body": 1619
+ },
+ {
+  "key": "bankruptcy/application-to-discharge-full-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 26,
+  "pos": 12.5,
+  "inbound": 8,
+  "type": "절차타임라인형",
+  "body": 2352
+ },
+ {
+  "key": "dismissal/dismissal-nonface-notification-validity",
+  "exists": true,
+  "clicks": 0,
+  "impr": 25,
+  "pos": 7.3,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 2109
+ },
+ {
+  "key": "stalking/stalking-workplace-supervisor-report",
+  "exists": true,
+  "clicks": 0,
+  "impr": 25,
+  "pos": 11.8,
+  "inbound": 5,
+  "type": "절차형",
+  "body": 1845
+ },
+ {
+  "key": "industrial-accident2/subcontractor-accident-main-employer-duty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 24,
+  "pos": 6.0,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 2664
+ },
+ {
+  "key": "retirement/retirement-incentive-bonus-average-wage-inclusion",
+  "exists": true,
+  "clicks": 0,
+  "impr": 24,
+  "pos": 8.5,
+  "inbound": 6,
+  "type": "비교형",
+  "body": 2180
+ },
+ {
+  "key": "unemployment/unemployment-family-care-quit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 24,
+  "pos": 9.7,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1214
+ },
+ {
+  "key": "unemployment/voluntary-quit-unemployment-eligibility",
+  "exists": true,
+  "clicks": 0,
+  "impr": 23,
+  "pos": 7.2,
+  "inbound": 35,
+  "type": "수치기한형",
+  "body": 1652
+ },
+ {
+  "key": "unemployment/unemployment-benefit-reduction-penalty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 23,
+  "pos": 9.8,
+  "inbound": 4,
+  "type": "대응형",
+  "body": 1737
+ },
+ {
+  "key": "jeonse-fraud/jeonse-fraud-victim-recognition-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 23,
+  "pos": 15.7,
+  "inbound": 32,
+  "type": "절차형",
+  "body": 1508
+ },
+ {
+  "key": "industrial-accident1/employer-criminal-liability-accident",
+  "exists": true,
+  "clicks": 0,
+  "impr": 22,
+  "pos": 6.4,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 1737
+ },
+ {
+  "key": "wage/unpaid-salary-after-quit-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 22,
+  "pos": 7.4,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1623
+ },
+ {
+  "key": "unemployment/unemployment-dispatch-contract-end",
+  "exists": true,
+  "clicks": 0,
+  "impr": 22,
+  "pos": 8.6,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 1619
+ },
+ {
+  "key": "unemployment/unemployment-job-search-recognized-types",
+  "exists": true,
+  "clicks": 0,
+  "impr": 22,
+  "pos": 8.6,
+  "inbound": 7,
+  "type": "정보형",
+  "body": 1653
+ },
+ {
+  "key": "dui/dui-ignition-interlock-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 21,
+  "pos": 3.3,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1802
+ },
+ {
+  "key": "wage/wage-complaint-kakao-bank-evidence-enough",
+  "exists": true,
+  "clicks": 0,
+  "impr": 21,
+  "pos": 5.0,
+  "inbound": 2,
+  "type": "Q&A형",
+  "body": 1557
+ },
+ {
+  "key": "wage/minimum-wage-violation-complaint",
+  "exists": true,
+  "clicks": 0,
+  "impr": 21,
+  "pos": 6.5,
+  "inbound": 21,
+  "type": "절차형",
+  "body": 1718
+ },
+ {
+  "key": "unemployment/voluntary-resignation-benefit-eligible-cases",
+  "exists": true,
+  "clicks": 0,
+  "impr": 21,
+  "pos": 8.2,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 1841
+ },
+ {
+  "key": "industrial-accident2/workplace-safety-violation-penalty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 21,
+  "pos": 15.3,
+  "inbound": 4,
+  "type": "수치기한형",
+  "body": 2319
+ },
+ {
+  "key": "dui/dui-administrative-license-hearing",
+  "exists": true,
+  "clicks": 0,
+  "impr": 21,
+  "pos": 17.3,
+  "inbound": 7,
+  "type": "절차형",
+  "body": 1683
+ },
+ {
+  "key": "unemployment/unemployment-waiting-7days",
+  "exists": true,
+  "clicks": 0,
+  "impr": 20,
+  "pos": 5.0,
+  "inbound": 0,
+  "type": "절차타임라인형",
+  "body": 1236
+ },
+ {
+  "key": "sex-crime/sex-crime-settlement-vs-no-settlement",
+  "exists": true,
+  "clicks": 0,
+  "impr": 20,
+  "pos": 6.1,
+  "inbound": 14,
+  "type": "비교형",
+  "body": 1707
+ },
+ {
+  "key": "dui/dui-accident-victim-fault-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 20,
+  "pos": 7.8,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 1859
+ },
+ {
+  "key": "unemployment/reemployment-during-benefits-remaining",
+  "exists": true,
+  "clicks": 0,
+  "impr": 19,
+  "pos": 9.7,
+  "inbound": 3,
+  "type": "Q&A형",
+  "body": 1774
+ },
+ {
+  "key": "unemployment/unemployment-health-quit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 19,
+  "pos": 13.0,
+  "inbound": 0,
+  "type": "자격확인형",
+  "body": 1252
+ },
+ {
+  "key": "traffic-accident/traffic-accident-insurance-claim-comprehensive",
+  "exists": true,
+  "clicks": 0,
+  "impr": 18,
+  "pos": 6.8,
+  "inbound": 51,
+  "type": "절차형",
+  "body": 2068
+ },
+ {
+  "key": "traffic-accident/how-much-settlement-appropriate-qa",
+  "exists": true,
+  "clicks": 0,
+  "impr": 21,
+  "pos": 7.6,
+  "inbound": 1,
+  "type": "Q&A형",
+  "body": 1827
+ },
+ {
+  "key": "digital-sex-crime/hidden-camera-evidence-report",
+  "exists": true,
+  "clicks": 0,
+  "impr": 18,
+  "pos": 8.4,
+  "inbound": 8,
+  "type": "상황형",
+  "body": 1638
+ },
+ {
+  "key": "retirement/retirement-stock-option-included",
+  "exists": true,
+  "clicks": 0,
+  "impr": 18,
+  "pos": 8.5,
+  "inbound": 1,
+  "type": "비교형",
+  "body": 1490
+ },
+ {
+  "key": "retirement/retirement-teachers-honorary-retirement",
+  "exists": true,
+  "clicks": 0,
+  "impr": 18,
+  "pos": 8.7,
+  "inbound": 2,
+  "type": "수치기한형",
+  "body": 1396
+ },
+ {
+  "key": "inheritance/inheritance-order-legal-share",
+  "exists": true,
+  "clicks": 0,
+  "impr": 30,
+  "pos": 9.5,
+  "inbound": 23,
+  "type": "수치기한형",
+  "body": 1916
+ },
+ {
+  "key": "divorce/divorce-property-concealment-defense",
+  "exists": true,
+  "clicks": 0,
+  "impr": 18,
+  "pos": 10.9,
+  "inbound": 5,
+  "type": "체크리스트형",
+  "body": 1861
+ },
+ {
+  "key": "defamation/defamation-reverse-false-accusation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 18,
+  "pos": 11.5,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 1896
+ },
+ {
+  "key": "stalking/ex-contact-after-breakup-stalking",
+  "exists": true,
+  "clicks": 0,
+  "impr": 18,
+  "pos": 12.3,
+  "inbound": 2,
+  "type": "Q&A형",
+  "body": 1567
+ },
+ {
+  "key": "digital-sex-crime/hidden-camera-found-immediate-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 17,
+  "pos": 4.9,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1897
+ },
+ {
+  "key": "retirement/retirement-resignation-timing-impact",
+  "exists": true,
+  "clicks": 0,
+  "impr": 17,
+  "pos": 7.0,
+  "inbound": 0,
+  "type": "수치기한형",
+  "body": 1385
+ },
+ {
+  "key": "wage/wage-holiday-work-unpaid-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 17,
+  "pos": 7.1,
+  "inbound": 7,
+  "type": "절차형",
+  "body": 806
+ },
+ {
+  "key": "wage/wage-complaint-retaliation-protection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 17,
+  "pos": 7.5,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 2176
+ },
+ {
+  "key": "stalking/stalking-emergency-protective-measures",
+  "exists": true,
+  "clicks": 0,
+  "impr": 17,
+  "pos": 7.5,
+  "inbound": 11,
+  "type": "상황형",
+  "body": 2277
+ },
+ {
+  "key": "defamation/defamation-online-post-deletion-request-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 17,
+  "pos": 8.0,
+  "inbound": 44,
+  "type": "절차형",
+  "body": 1318
+ },
+ {
+  "key": "divorce/decided-divorce-where-to-begin",
+  "exists": true,
+  "clicks": 0,
+  "impr": 17,
+  "pos": 9.2,
+  "inbound": 23,
+  "type": "어디부터형",
+  "body": 2512
+ },
+ {
+  "key": "real-estate-sale/seller-lien-mortgage-clearing",
+  "exists": true,
+  "clicks": 0,
+  "impr": 17,
+  "pos": 9.2,
+  "inbound": 0,
+  "type": "절차타임라인형",
+  "body": 2363
+ },
+ {
+  "key": "traffic-accident/traffic-accident-pet-hit-civil-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 16,
+  "pos": 6.7,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1257
+ },
+ {
+  "key": "divorce/property-division-vs-alimony-comparison",
+  "exists": true,
+  "clicks": 0,
+  "impr": 16,
+  "pos": 6.9,
+  "inbound": 13,
+  "type": "비교형",
+  "body": 1814
+ },
+ {
+  "key": "retirement/retirement-monthly-split-invalid",
+  "exists": true,
+  "clicks": 0,
+  "impr": 16,
+  "pos": 7.5,
+  "inbound": 2,
+  "type": "무효쟁점형",
+  "body": 525
+ },
+ {
+  "key": "traffic-accident/traffic-accident-delivery-rider-workers-comp",
+  "exists": true,
+  "clicks": 0,
+  "impr": 16,
+  "pos": 7.6,
+  "inbound": 6,
+  "type": "자격확인형",
+  "body": 1575
+ },
+ {
+  "key": "sangga/commercial-rent-increase-notification",
+  "exists": true,
+  "clicks": 0,
+  "impr": 16,
+  "pos": 8.1,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 1568
+ },
+ {
+  "key": "retirement/retirement-bonus-included-calculation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 16,
+  "pos": 14.9,
+  "inbound": 8,
+  "type": "계산쟁점형",
+  "body": 585
+ },
+ {
+  "key": "divorce/divorce-property-division-scope-faq",
+  "exists": true,
+  "clicks": 0,
+  "impr": 16,
+  "pos": 46.3,
+  "inbound": 43,
+  "type": "Q&A형",
+  "body": 3199
+ },
+ {
+  "key": "sangga/commercial-lease-management-fee-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 15,
+  "pos": 6.2,
+  "inbound": 2,
+  "type": "어디부터형",
+  "body": 2411
+ },
+ {
+  "key": "wage/wage-night-work-50-percent-extra",
+  "exists": true,
+  "clicks": 0,
+  "impr": 15,
+  "pos": 6.3,
+  "inbound": 8,
+  "type": "수치기한형",
+  "body": 1183
+ },
+ {
+  "key": "school-violence/child-beaten-at-school-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 15,
+  "pos": 6.7,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 2515
+ },
+ {
+  "key": "dismissal/dismissal-probation-extension-legality",
+  "exists": true,
+  "clicks": 0,
+  "impr": 15,
+  "pos": 6.7,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1388
+ },
+ {
+  "key": "wage/wage-meal-expense-ordinary-wage",
+  "exists": true,
+  "clicks": 0,
+  "impr": 15,
+  "pos": 7.3,
+  "inbound": 11,
+  "type": "비교형",
+  "body": 1488
+ },
+ {
+  "key": "unemployment/employer-wont-send-employment-verification",
+  "exists": true,
+  "clicks": 0,
+  "impr": 15,
+  "pos": 8.7,
+  "inbound": 5,
+  "type": "절차형",
+  "body": 1795
+ },
+ {
+  "key": "retirement/retirement-night-overtime-included-calculation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 15,
+  "pos": 10.7,
+  "inbound": 2,
+  "type": "비교형",
+  "body": 2460
+ },
+ {
+  "key": "retirement/retirement-bonus-performance-included",
+  "exists": true,
+  "clicks": 0,
+  "impr": 14,
+  "pos": 5.9,
+  "inbound": 2,
+  "type": "쟁점분석형",
+  "body": 1465
+ },
+ {
+  "key": "divorce/divorce-visitation-denied-enforcement-apply",
+  "exists": true,
+  "clicks": 0,
+  "impr": 14,
+  "pos": 6.6,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1339
+ },
+ {
+  "key": "child-support/child-support-lawsuit-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 14,
+  "pos": 6.9,
+  "inbound": 20,
+  "type": "절차타임라인형",
+  "body": 1620
+ },
+ {
+  "key": "unemployment/unemployment-disciplinary-fired-benefit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 14,
+  "pos": 7.4,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 1613
+ },
+ {
+  "key": "unemployment/unemployment-contract-breach-quit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 14,
+  "pos": 8.1,
+  "inbound": 2,
+  "type": "체크리스트형",
+  "body": 1860
+ },
+ {
+  "key": "school-violence/can-school-record-be-deleted",
+  "exists": true,
+  "clicks": 0,
+  "impr": 14,
+  "pos": 11.2,
+  "inbound": 2,
+  "type": "Q&A형",
+  "body": 2590
+ },
+ {
+  "key": "drug-crime/use-vs-possession-vs-dealing-penalty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 14,
+  "pos": 11.9,
+  "inbound": 3,
+  "type": "비교형",
+  "body": 2019
+ },
+ {
+  "key": "dismissal/dismissal-severance-calculation-fired",
+  "exists": true,
+  "clicks": 0,
+  "impr": 14,
+  "pos": 21.9,
+  "inbound": 1,
+  "type": "수치기한형",
+  "body": 2055
+ },
+ {
+  "key": "divorce/trial-divorce-lawsuit-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 15,
+  "pos": 44.1,
+  "inbound": 40,
+  "type": "절차타임라인형",
+  "body": 2836
+ },
+ {
+  "key": "bankruptcy/bankruptcy-fresh-start-requirements",
+  "exists": true,
+  "clicks": 0,
+  "impr": 18,
+  "pos": 5.5,
+  "inbound": 12,
+  "type": "Q&A형",
+  "body": 2033
+ },
+ {
+  "key": "school-violence/group-chat-bullying-qualification",
+  "exists": true,
+  "clicks": 0,
+  "impr": 13,
+  "pos": 8.2,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 2093
+ },
+ {
+  "key": "school-violence/victim-response-complete-checklist",
+  "exists": false,
+  "clicks": 0,
+  "impr": 13,
+  "pos": 8.2,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "inheritance/inheritance-limited-vs-renounce",
+  "exists": true,
+  "clicks": 0,
+  "impr": 13,
+  "pos": 11.2,
+  "inbound": 18,
+  "type": "비교형",
+  "body": 2105
+ },
+ {
+  "key": "wage/wage-pogual-overtime-calculation-method",
+  "exists": true,
+  "clicks": 0,
+  "impr": 13,
+  "pos": 12.9,
+  "inbound": 10,
+  "type": "수치기한형",
+  "body": 2121
+ },
+ {
+  "key": "traffic-accident/traffic-settlement-dont-agree-immediately",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 4.8,
+  "inbound": 4,
+  "type": "실수함정형",
+  "body": 1918
+ },
+ {
+  "key": "traffic-accident/traffic-accident-taxi-passenger-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 7.8,
+  "inbound": 5,
+  "type": "절차타임라인형",
+  "body": 1471
+ },
+ {
+  "key": "wage/wage-pogual-anon-report-how",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 7.9,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1837
+ },
+ {
+  "key": "sex-crime/forced-molestation-standard",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 9.1,
+  "inbound": 12,
+  "type": "Q&A형",
+  "body": 3766
+ },
+ {
+  "key": "jeonse/jeonse-tenant-registration-requirement",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 10.5,
+  "inbound": 7,
+  "type": "체크리스트형",
+  "body": 1625
+ },
+ {
+  "key": "unemployment/job-search-activity-recognition-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 10.5,
+  "inbound": 15,
+  "type": "절차타임라인형",
+  "body": 1874
+ },
+ {
+  "key": "unemployment/unemployment-workplace-relocation-forced-quit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 12.5,
+  "inbound": 4,
+  "type": "자격확인형",
+  "body": 1935
+ },
+ {
+  "key": "real-estate-auction/eviction-after-winning-bid",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 12.8,
+  "inbound": 6,
+  "type": "절차타임라인형",
+  "body": 2278
+ },
+ {
+  "key": "assault/assault-first-offense-penalty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 13.6,
+  "inbound": 9,
+  "type": "Q&A형",
+  "body": 1609
+ },
+ {
+  "key": "sangga/commercial-lease-renewal-rejection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 14.9,
+  "inbound": 5,
+  "type": "상황형",
+  "body": 1236
+ },
+ {
+  "key": "wage/comprehensive-wage-overtime-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 20.4,
+  "inbound": 12,
+  "type": "절차타임라인형",
+  "body": 1596
+ },
+ {
+  "key": "traffic-accident/outpatient-treatment-count-settlement-impact",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 4.1,
+  "inbound": 1,
+  "type": "기준형",
+  "body": 1807
+ },
+ {
+  "key": "real-estate-auction/auction-cancellation-deposit-recovery",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 5.1,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 2074
+ },
+ {
+  "key": "divorce/divorce-overseas-spouse-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 6.9,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1533
+ },
+ {
+  "key": "small-claims/payment-order-application-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 8.3,
+  "inbound": 3,
+  "type": "절차타임라인형",
+  "body": 1483
+ },
+ {
+  "key": "jeonse-fraud/jeonse-fraud-report-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 8.6,
+  "inbound": 20,
+  "type": "절차타임라인형",
+  "body": 1996
+ },
+ {
+  "key": "wage/unpaid-wage-labor-inspector-timeline",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 8.9,
+  "inbound": 1,
+  "type": "절차타임라인형",
+  "body": 1394
+ },
+ {
+  "key": "defamation/defamation-employer-review-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 9.0,
+  "inbound": 6,
+  "type": "상황형",
+  "body": 2082
+ },
+ {
+  "key": "unemployment/unemployment-freelancer-artist-benefit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 9.8,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1799
+ },
+ {
+  "key": "divorce/domestic-violence-divorce-protection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 10.1,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1954
+ },
+ {
+  "key": "dismissal/dismissal-during-sick-leave",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 12.2,
+  "inbound": 6,
+  "type": "상황형",
+  "body": 1272
+ },
+ {
+  "key": "inheritance/inheritance-renunciation-deadline",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 19.7,
+  "inbound": 10,
+  "type": "절차타임라인형",
+  "body": 2359
+ },
+ {
+  "key": "prostitution/prostitution-arrest-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 32.8,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 2025
+ },
+ {
+  "key": "jeonse/jeonse-monthly-rent-conversion-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 10,
+  "pos": 6.9,
+  "inbound": 3,
+  "type": "수치기한형",
+  "body": 2018
+ },
+ {
+  "key": "unemployment/unemployment-training-allowance",
+  "exists": true,
+  "clicks": 0,
+  "impr": 10,
+  "pos": 7.3,
+  "inbound": 10,
+  "type": "절차형",
+  "body": 1196
+ },
+ {
+  "key": "jeonse/jeonse-deposit-guarantee-insurance-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 10,
+  "pos": 8.0,
+  "inbound": 13,
+  "type": "절차형",
+  "body": 2014
+ },
+ {
+  "key": "divorce/divorce-mental-abuse-evidence-collection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 10,
+  "pos": 8.3,
+  "inbound": 4,
+  "type": "템플릿형",
+  "body": 1470
+ },
+ {
+  "key": "traffic-accident/traffic-accident-electric-scooter-collision-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 10,
+  "pos": 9.3,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 1183
+ },
+ {
+  "key": "small-claims/small-claims-online-filing-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 10,
+  "pos": 14.0,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 2068
+ },
+ {
+  "key": "dui/dui-victim-compensation-checklist",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 5.6,
+  "inbound": 3,
+  "type": "체크리스트형",
+  "body": 1796
+ },
+ {
+  "key": "bankruptcy/bankruptcy-discharged-debt-registry",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 7.0,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1604
+ },
+ {
+  "key": "wage/wage-short-term-daily-unpaid-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 7.0,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 2045
+ },
+ {
+  "key": "traffic-accident/traffic-accident-fault-dispute-evidence",
+  "exists": true,
+  "clicks": 0,
+  "impr": 10,
+  "pos": 6.9,
+  "inbound": 32,
+  "type": "상황형",
+  "body": 1771
+ },
+ {
+  "key": "fraud/fraud-gift-card-resale-scam-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 8.1,
+  "inbound": 7,
+  "type": "절차형",
+  "body": 1627
+ },
+ {
+  "key": "school-violence/school-violence-social-media-bullying",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 8.6,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2113
+ },
+ {
+  "key": "unemployment/unemployment-gig-platform-worker",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 8.7,
+  "inbound": 3,
+  "type": "자격확인형",
+  "body": 1276
+ },
+ {
+  "key": "rehabilitation/rehabilitation-application-procedure-atoz",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 9.9,
+  "inbound": 26,
+  "type": "절차타임라인형",
+  "body": 2379
+ },
+ {
+  "key": "fraud/crypto-investment-fraud-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 10,
+  "pos": 13.8,
+  "inbound": 13,
+  "type": "상황형",
+  "body": 1847
+ },
+ {
+  "key": "unemployment/unemployment-small-biz-closure-daily",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 13.1,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 2004
+ },
+ {
+  "key": "retirement/retirement-executive-cap-excess-tax-treatment",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 16.7,
+  "inbound": 2,
+  "type": "수치기한형",
+  "body": 1287
+ },
+ {
+  "key": "stalking/stalking-emergency-measure-violation-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 30.3,
+  "inbound": 4,
+  "type": "문제해결형",
+  "body": 1432
+ },
+ {
+  "key": "bankruptcy/bankruptcy-cryptocurrency-holdings-disclosure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 3.5,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1530
+ },
+ {
+  "key": "retirement/retirement-pay-claim-where-to-start",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 4.9,
+  "inbound": 53,
+  "type": "어디부터형",
+  "body": 3323
+ },
+ {
+  "key": "unemployment/unemployment-online-class-job-search",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 5.2,
+  "inbound": 1,
+  "type": "체크리스트형",
+  "body": 1639
+ },
+ {
+  "key": "traffic-accident/traffic-settlement-agreement-checklist",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 5.4,
+  "inbound": 13,
+  "type": "체크리스트형",
+  "body": 1942
+ },
+ {
+  "key": "bankruptcy/bankruptcy-seizure-release-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 6.9,
+  "inbound": 4,
+  "type": "절차타임라인형",
+  "body": 1645
+ },
+ {
+  "key": "small-claims/small-claims-vs-payment-order-comparison",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 6.9,
+  "inbound": 5,
+  "type": "비교형",
+  "body": 1444
+ },
+ {
+  "key": "unemployment/unemployment-extended-illness-caring",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 7.1,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 983
+ },
+ {
+  "key": "jeonse/jeonse-monthly-rent-conversion-deposit-return",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 8.2,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1625
+ },
+ {
+  "key": "unemployment/unemployment-self-employed-closure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 9.4,
+  "inbound": 2,
+  "type": "자격확인형",
+  "body": 1073
+ },
+ {
+  "key": "dismissal/forced-resignation-defense",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 9.6,
+  "inbound": 6,
+  "type": "상황형",
+  "body": 1546
+ },
+ {
+  "key": "retirement/retirement-no-contract-proof-method",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 10.0,
+  "inbound": 2,
+  "type": "체크리스트형",
+  "body": 1476
+ },
+ {
+  "key": "dismissal/dismissal-small-business-under5-options",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 11.0,
+  "inbound": 3,
+  "type": "체크리스트형",
+  "body": 1652
+ },
+ {
+  "key": "assault/assault-criminal-vs-civil-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 10,
+  "pos": 9.6,
+  "inbound": 31,
+  "type": "비교형",
+  "body": 1578
+ },
+ {
+  "key": "industrial-accident1/disability-benefit-grade-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 12.8,
+  "inbound": 5,
+  "type": "절차타임라인형",
+  "body": 1793
+ },
+ {
+  "key": "wage/wage-weekly-holiday-public-holiday-overlap",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 16.5,
+  "inbound": 1,
+  "type": "수치기한형",
+  "body": 1197
+ },
+ {
+  "key": "dismissal/dismissal-notice-pay-calculation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 18.1,
+  "inbound": 15,
+  "type": "수치기한형",
+  "body": 1825
+ },
+ {
+  "key": "dismissal/dismissal-bullying-report-retaliation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 24.1,
+  "inbound": 9,
+  "type": "상황형",
+  "body": 1437
+ },
+ {
+  "key": "fraud/fraud-crime-establishment-requirements",
+  "exists": true,
+  "clicks": 0,
+  "impr": 8,
+  "pos": 24.8,
+  "inbound": 9,
+  "type": "Q&A형",
+  "body": 1805
+ },
+ {
+  "key": "wage/wage-pogual-remote-work-overtime",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 3.4,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 1800
+ },
+ {
+  "key": "child-sex-crime/mandatory-reporting-and-procedure",
+  "exists": false,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 4.1,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "small-claims/small-claims-complaint-template",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 4.7,
+  "inbound": 10,
+  "type": "템플릿형",
+  "body": 3268
+ },
+ {
+  "key": "divorce/divorce-child-passport-single-parent",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 5.1,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 1489
+ },
+ {
+  "key": "sex-crime/common-mistakes-when-accused",
+  "exists": false,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 5.7,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "divorce/divorce-business-asset-division",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 6.3,
+  "inbound": 8,
+  "type": "절차형",
+  "body": 1520
+ },
+ {
+  "key": "divorce/divorce-sns-kakao-evidence-validity",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 6.3,
+  "inbound": 4,
+  "type": "비교형",
+  "body": 1903
+ },
+ {
+  "key": "jeonse-fraud/empty-jeonse-verification-method",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 6.3,
+  "inbound": 5,
+  "type": "상황형",
+  "body": 2541
+ },
+ {
+  "key": "neighbor-dispute/illegal-parking-dispute-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 6.3,
+  "inbound": 0,
+  "type": "어디부터형",
+  "body": 2171
+ },
+ {
+  "key": "dismissal/dismissal-smoking-break-performance",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 7.1,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1453
+ },
+ {
+  "key": "dismissal/dismissal-sick-leave-return-fired",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 7.9,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 1586
+ },
+ {
+  "key": "wage/wage-pogual-overtime-difference-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.3,
+  "inbound": 16,
+  "type": "절차형",
+  "body": 1914
+ },
+ {
+  "key": "traffic-accident/traffic-accident-elderly-driver-fault",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.4,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 1323
+ },
+ {
+  "key": "unemployment/unemployment-foreign-worker-eligibility",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.6,
+  "inbound": 2,
+  "type": "자격확인형",
+  "body": 1684
+ },
+ {
+  "key": "sex-crime/sexual-assault-report-to-trial",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.7,
+  "inbound": 28,
+  "type": "절차형",
+  "body": 1760
+ },
+ {
+  "key": "fraud/fraud-secondhand-settlement-accept-criteria",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.7,
+  "inbound": 6,
+  "type": "비교형",
+  "body": 1442
+ },
+ {
+  "key": "assault/assault-accusation-defense",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.9,
+  "inbound": 19,
+  "type": "어디부터형",
+  "body": 2210
+ },
+ {
+  "key": "defamation/defamation-review-platform-malicious-removal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.9,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1678
+ },
+ {
+  "key": "dismissal/dismissal-whistleblower-retaliation-protection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.9,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1432
+ },
+ {
+  "key": "fraud/fraud-subscription-autorenewal-deceptive",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 8.9,
+  "inbound": 4,
+  "type": "절차형",
+  "body": 1450
+ },
+ {
+  "key": "jeonse/jeonse-house-sold-new-landlord-deposit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 9.0,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 1589
+ },
+ {
+  "key": "unemployment/contract-expiry-benefit-application-order",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 10.1,
+  "inbound": 11,
+  "type": "절차형",
+  "body": 1789
+ },
+ {
+  "key": "retirement/retirement-labor-commission-mediation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 17.9,
+  "inbound": 1,
+  "type": "비교형",
+  "body": 1517
+ },
+ {
+  "key": "dismissal/dismissed-where-to-start",
+  "exists": true,
+  "clicks": 0,
+  "impr": 9,
+  "pos": 23.6,
+  "inbound": 7,
+  "type": "어디부터형",
+  "body": 3278
+ },
+ {
+  "key": "unemployment/contract-expiry-unemployment-benefit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 21.0,
+  "inbound": 13,
+  "type": "Q&A형",
+  "body": 1872
+ },
+ {
+  "key": "retirement/retirement-contract-worker-under-1year",
+  "exists": false,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 24.6,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "jeonse/jeonse-contract-termination-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 26.0,
+  "inbound": 6,
+  "type": "절차형",
+  "body": 972
+ },
+ {
+  "key": "defamation/defamation-workplace-group-chat-screenshot-leak",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 29.9,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 1721
+ },
+ {
+  "key": "neighbor-dispute/neighbor-shared-facility-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 4.7,
+  "inbound": 0,
+  "type": "쟁점형",
+  "body": 1084
+ },
+ {
+  "key": "traffic-accident/no-dashcam-fault-proof",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 5.7,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 2204
+ },
+ {
+  "key": "jeonse-fraud/jeonse-fraud-landlord-accused-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 11,
+  "pos": 7.3,
+  "inbound": 6,
+  "type": "수치기한형",
+  "body": 2095
+ },
+ {
+  "key": "unemployment/unemployment-employer-forced-resignation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.0,
+  "inbound": 3,
+  "type": "자격확인형",
+  "body": 2040
+ },
+ {
+  "key": "small-claims/lending-money-not-returned-lawsuit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.2,
+  "inbound": 5,
+  "type": "상황형",
+  "body": 1703
+ },
+ {
+  "key": "retirement/retirement-pay-included-excluded-items",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.2,
+  "inbound": 17,
+  "type": "체크리스트형",
+  "body": 1880
+ },
+ {
+  "key": "digital-sex-crime/digital-sex-crime-sextortion-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.7,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 2200
+ },
+ {
+  "key": "fraud/fraud-accused-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 12,
+  "pos": 7.9,
+  "inbound": 26,
+  "type": "어디부터형",
+  "body": 1755
+ },
+ {
+  "key": "neighbor-dispute/floor-noise-decibel-standard",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 6.8,
+  "inbound": 5,
+  "type": "Q&A형",
+  "body": 1952
+ },
+ {
+  "key": "stalking/ex-persistent-contact-legal-action",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 7.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2092
+ },
+ {
+  "key": "retirement/retirement-freelancer-eligibility",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 7.3,
+  "inbound": 7,
+  "type": "판단기준형",
+  "body": 600
+ },
+ {
+  "key": "dui/dui-administrative-appeal-required-docs",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 7.5,
+  "inbound": 26,
+  "type": "절차형",
+  "body": 2971
+ },
+ {
+  "key": "dui/dui-repeat-offense-aggravation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 7.5,
+  "inbound": 11,
+  "type": "판단형",
+  "body": 1354
+ },
+ {
+  "key": "jeonse/no-move-in-report-protection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 8.3,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2433
+ },
+ {
+  "key": "stalking/stalking-first-offense-investigation-prep",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 8.5,
+  "inbound": 1,
+  "type": "준비서류형",
+  "body": 1576
+ },
+ {
+  "key": "divorce/false-domestic-violence-report-defense",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 8.8,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1894
+ },
+ {
+  "key": "retirement/interim-settlement-7-eligible-cases",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 8.8,
+  "inbound": 6,
+  "type": "체크리스트형",
+  "body": 1840
+ },
+ {
+  "key": "unemployment/unemployment-60-retirement-benefit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 9.0,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1798
+ },
+ {
+  "key": "sex-crime/forced-groping-evidence-lawsuit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 9.3,
+  "inbound": 10,
+  "type": "절차형",
+  "body": 1651
+ },
+ {
+  "key": "retirement/retirement-merger-successor-liability",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 9.8,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1471
+ },
+ {
+  "key": "divorce/divorce-affair-evidence-admissibility",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 10.3,
+  "inbound": 5,
+  "type": "체크리스트형",
+  "body": 1611
+ },
+ {
+  "key": "wage/delayed-salary-labor-office-report",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 10.7,
+  "inbound": 11,
+  "type": "Q&A형",
+  "body": 1842
+ },
+ {
+  "key": "jeonse/jeonse-deposit-return-comprehensive-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 11.3,
+  "inbound": 25,
+  "type": "절차형",
+  "body": 2093
+ },
+ {
+  "key": "unemployment/unemployment-unpaid-salary-quit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 12.0,
+  "inbound": 0,
+  "type": "자격확인형",
+  "body": 1690
+ },
+ {
+  "key": "unemployment/unemployment-early-reemployment-bonus",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 14.5,
+  "inbound": 15,
+  "type": "금액형",
+  "body": 1663
+ },
+ {
+  "key": "inheritance/limited-inheritance-acceptance",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 15.3,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1264
+ },
+ {
+  "key": "traffic-accident/traffic-accident-highway-multi-collision",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 21.3,
+  "inbound": 3,
+  "type": "비교형",
+  "body": 1619
+ },
+ {
+  "key": "drug-crime/drug-types-punishment-comparison",
+  "exists": true,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 32.8,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 2579
+ },
+ {
+  "key": "wage/wage-pogual-security-guard",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 2.4,
+  "inbound": 0,
+  "type": "비교분석형",
+  "body": 1115
+ },
+ {
+  "key": "dismissal/dismissal-retirement-age-remedy",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 4.2,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1307
+ },
+ {
+  "key": "dismissal/dismissal-military-return-reinstatement-denied",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 5.6,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 2207
+ },
+ {
+  "key": "divorce/divorce-international-child-custody-abduction",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 5.6,
+  "inbound": 5,
+  "type": "절차형",
+  "body": 1757
+ },
+ {
+  "key": "dismissal/dismissal-parental-leave-fired",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 5.8,
+  "inbound": 2,
+  "type": "자격확인형",
+  "body": 1114
+ },
+ {
+  "key": "divorce/divorce-hidden-income-asset-investigation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 6.0,
+  "inbound": 5,
+  "type": "절차형",
+  "body": 2177
+ },
+ {
+  "key": "traffic-accident/traffic-accident-rear-end-fault-ratio",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 6.8,
+  "inbound": 19,
+  "type": "비교분석형",
+  "body": 1158
+ },
+ {
+  "key": "wage/wage-unpaid-bonus-performance-lawsuit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 6.8,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1136
+ },
+ {
+  "key": "inheritance/inheritance-grandchild-substitute-right-ratio",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.0,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1688
+ },
+ {
+  "key": "child-sex-crime/penalty-for-not-reporting",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.4,
+  "inbound": 0,
+  "type": "Q&A형",
+  "body": 2036
+ },
+ {
+  "key": "defamation/defamation-victim-where-to-start",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.4,
+  "inbound": 26,
+  "type": "어디부터형",
+  "body": 3293
+ },
+ {
+  "key": "divorce/divorce-respondent-prep-checklist",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.6,
+  "inbound": 8,
+  "type": "체크리스트형",
+  "body": 2042
+ },
+ {
+  "key": "inheritance/inheritance-tax-deadline-penalty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.6,
+  "inbound": 13,
+  "type": "수치기한형",
+  "body": 1398
+ },
+ {
+  "key": "inheritance/inheritance-registration-procedure-docs",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.8,
+  "inbound": 9,
+  "type": "준비서류형",
+  "body": 1792
+ },
+ {
+  "key": "fraud/fraud-recidivist-sentencing-risk",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.0,
+  "inbound": 3,
+  "type": "수치기한형",
+  "body": 1462
+ },
+ {
+  "key": "retirement/retirement-comprehensive-calculation-formula",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.2,
+  "inbound": 11,
+  "type": "수치기한형",
+  "body": 2174
+ },
+ {
+  "key": "prostitution/prostitution-arrest-criminal-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.4,
+  "inbound": 3,
+  "type": "절차타임라인형",
+  "body": 2440
+ },
+ {
+  "key": "fraud/fraud-loan-fee-advance-scam",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.6,
+  "inbound": 4,
+  "type": "절차형",
+  "body": 1461
+ },
+ {
+  "key": "dismissal/dismissal-fixed-term-non-renewal-remedy",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 8.8,
+  "inbound": 7,
+  "type": "비교형",
+  "body": 1105
+ },
+ {
+  "key": "fraud/fraud-complaint-police-key-evidence-5",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.0,
+  "inbound": 16,
+  "type": "체크리스트형",
+  "body": 2000
+ },
+ {
+  "key": "retirement/retirement-severance-offset-company-loan",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.0,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 1654
+ },
+ {
+  "key": "traffic-accident/traffic-accident-school-bus-compensation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.0,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1597
+ },
+ {
+  "key": "fraud/fraud-law-change-lighter-penalty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.2,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 1237
+ },
+ {
+  "key": "real-estate-auction/auction-rights-analysis-checklist",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.6,
+  "inbound": 9,
+  "type": "체크리스트형",
+  "body": 2103
+ },
+ {
+  "key": "retirement/retirement-death-survivors-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 9.6,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1336
+ },
+ {
+  "key": "retirement/retirement-overseas-dispatch-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 10.2,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1479
+ },
+ {
+  "key": "unemployment/resigned-where-to-start-application",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 14.6,
+  "inbound": 12,
+  "type": "어디부터형",
+  "body": 1784
+ },
+ {
+  "key": "traffic-accident/traffic-accident-diminished-value-claim-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 17.2,
+  "inbound": 9,
+  "type": "절차형",
+  "body": 1343
+ },
+ {
+  "key": "retirement/retirement-executive-severance-limit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 17.4,
+  "inbound": 5,
+  "type": "비교형",
+  "body": 1348
+ },
+ {
+  "key": "divorce/divorce-mediation-vs-trial-strategy",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 19.2,
+  "inbound": 8,
+  "type": "비교형",
+  "body": 1686
+ },
+ {
+  "key": "industrial-accident2/safety-manager-selection-duty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 22.4,
+  "inbound": 0,
+  "type": "체크리스트형",
+  "body": 2324
+ },
+ {
+  "key": "retirement/retirement-disciplinary-fired-pay",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 24.4,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1449
+ },
+ {
+  "key": "jeonse/jeonse-implicit-renewal-termination",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 42.8,
+  "inbound": 4,
+  "type": "절차형",
+  "body": 1339
+ },
+ {
+  "key": "stalking/stalking-victim-restraining-petition",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 54.6,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 907
+ },
+ {
+  "key": "dismissal/dismissal-company-merger-position-elimination",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 3.8,
+  "inbound": 9,
+  "type": "절차형",
+  "body": 1474
+ },
+ {
+  "key": "dismissal/dismissal-cctv-surveillance-excessive-termination",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 4.0,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1577
+ },
+ {
+  "key": "traffic-accident/settlement-offer-dont-accept-immediately-reasons",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 4.2,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2142
+ },
+ {
+  "key": "stalking/does-filing-lead-to-immediate-arrest",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 5.0,
+  "inbound": 1,
+  "type": "Q&A형",
+  "body": 2094
+ },
+ {
+  "key": "wage/no-attendance-record-overtime-proof",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 5.0,
+  "inbound": 2,
+  "type": "실수함정형",
+  "body": 1578
+ },
+ {
+  "key": "stalking/stalking-provisional-measure-application-effect",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 5.2,
+  "inbound": 21,
+  "type": "절차형",
+  "body": 1444
+ },
+ {
+  "key": "assault/injury-settlement-method",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.0,
+  "inbound": 1,
+  "type": "절차타임라인형",
+  "body": 1850
+ },
+ {
+  "key": "rehabilitation/rehabilitation-creditor-collection-stop",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.0,
+  "inbound": 6,
+  "type": "상황형",
+  "body": 1706
+ },
+ {
+  "key": "sangga/commercial-lease-law-applicable-comparison",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.0,
+  "inbound": 1,
+  "type": "비교형",
+  "body": 1861
+ },
+ {
+  "key": "school-violence/report-to-committee-procedure",
+  "exists": false,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.0,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "inheritance/inheritance-adopted-child-legal-share",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.2,
+  "inbound": 4,
+  "type": "비교형",
+  "body": 1661
+ },
+ {
+  "key": "retirement/retirement-parental-leave-service-inclusion",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.2,
+  "inbound": 1,
+  "type": "판단형",
+  "body": 1197
+ },
+ {
+  "key": "wage/unpaid-wage-collective-complaint",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.2,
+  "inbound": 1,
+  "type": "절차타임라인형",
+  "body": 1214
+ },
+ {
+  "key": "bankruptcy/overwhelming-credit-card-debt-bankruptcy",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.5,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 1850
+ },
+ {
+  "key": "dui/dui-second-offense-prison-avoidance",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.5,
+  "inbound": 5,
+  "type": "상황형",
+  "body": 1916
+ },
+ {
+  "key": "fraud/fraud-elderly-voice-phishing-recovery",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.5,
+  "inbound": 6,
+  "type": "절차형",
+  "body": 1713
+ },
+ {
+  "key": "child-sex-crime/mandatory-reporting-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.8,
+  "inbound": 8,
+  "type": "절차타임라인형",
+  "body": 1791
+ },
+ {
+  "key": "defamation/truth-still-defamation-reason",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.8,
+  "inbound": 2,
+  "type": "실수함정형",
+  "body": 2254
+ },
+ {
+  "key": "fraud/fraud-settlement-sentencing-impact",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.8,
+  "inbound": 15,
+  "type": "수치기한형",
+  "body": 1900
+ },
+ {
+  "key": "real-estate-sale/ownership-transfer-registration",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 6.8,
+  "inbound": 2,
+  "type": "절차타임라인형",
+  "body": 1799
+ },
+ {
+  "key": "fraud/fraud-crypto-investment-scam-report",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 7.2,
+  "inbound": 9,
+  "type": "절차타임라인형",
+  "body": 1569
+ },
+ {
+  "key": "unemployment/unemployment-appeal-rejection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 7.5,
+  "inbound": 35,
+  "type": "절차형",
+  "body": 1187
+ },
+ {
+  "key": "unemployment/unemployment-probation-fired",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 7.5,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1369
+ },
+ {
+  "key": "fraud/rental-fraud-false-accusation-defense",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.0,
+  "inbound": 5,
+  "type": "Q&A형",
+  "body": 1606
+ },
+ {
+  "key": "retirement/retirement-waiver-agreement-invalid",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.0,
+  "inbound": 3,
+  "type": "쟁점대응형",
+  "body": 535
+ },
+ {
+  "key": "traffic-accident/traffic-accident-rear-end-30-percent-fault-rebuttal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1407
+ },
+ {
+  "key": "defamation/defamation-complaint-writing-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.2,
+  "inbound": 17,
+  "type": "템플릿형",
+  "body": 3846
+ },
+ {
+  "key": "fraud/fraud-charge-rebuttal",
+  "exists": false,
+  "clicks": 0,
+  "impr": 6,
+  "pos": 32.6,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "retirement/retirement-performance-bonus-business-profit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 8.8,
+  "inbound": 2,
+  "type": "판단형",
+  "body": 1230
+ },
+ {
+  "key": "jeonse-fraud/jeonse-fraud-vs-deposit-default",
+  "exists": true,
+  "clicks": 0,
+  "impr": 5,
+  "pos": 7.5,
+  "inbound": 6,
+  "type": "비교형",
+  "body": 1812
+ },
+ {
+  "key": "divorce/divorce-inheritance-property-division-scope",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 9.2,
+  "inbound": 14,
+  "type": "비교형",
+  "body": 1496
+ },
+ {
+  "key": "dui/breathalyzer-refusal-penalty-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 9.2,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 1981
+ },
+ {
+  "key": "real-estate-sale/double-sale-buyer-protection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 9.5,
+  "inbound": 5,
+  "type": "상황형",
+  "body": 1666
+ },
+ {
+  "key": "real-estate-sale/real-estate-agent-liability",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 9.5,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2488
+ },
+ {
+  "key": "retirement/retirement-partial-payment-agreement-void-5reasons",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 10.8,
+  "inbound": 3,
+  "type": "체크리스트형",
+  "body": 1340
+ },
+ {
+  "key": "fraud/fraud-partnership-embezzlement-crime",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 11.0,
+  "inbound": 2,
+  "type": "비교형",
+  "body": 1935
+ },
+ {
+  "key": "small-claims/missing-cause-of-action-leads-to-dismissal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 11.2,
+  "inbound": 0,
+  "type": "실수함정형",
+  "body": 1761
+ },
+ {
+  "key": "retirement/retirement-pay-14day-rule-detail",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 11.5,
+  "inbound": 21,
+  "type": "수치기한형",
+  "body": 1843
+ },
+ {
+  "key": "fraud/fraud-installment-finance-scam-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 12.0,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1703
+ },
+ {
+  "key": "sex-crime/sexual-assault-investigation-to-trial",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 12.0,
+  "inbound": 27,
+  "type": "절차타임라인형",
+  "body": 2261
+ },
+ {
+  "key": "divorce/divorce-property-division-comprehensive",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 14.2,
+  "inbound": 50,
+  "type": "체크리스트형",
+  "body": 2163
+ },
+ {
+  "key": "neighbor-dispute/neighbor-dispute-renovation-noise-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 18.2,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1784
+ },
+ {
+  "key": "drug-crime/drug-self-report-reduction",
+  "exists": true,
+  "clicks": 0,
+  "impr": 7,
+  "pos": 14.0,
+  "inbound": 1,
+  "type": "수치기한형",
+  "body": 2264
+ },
+ {
+  "key": "traffic-accident/traffic-accident-truck-compensation-special",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 23.2,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1157
+ },
+ {
+  "key": "wage/no-social-insurance-employer-report",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 24.2,
+  "inbound": 0,
+  "type": "Q&A형",
+  "body": 2017
+ },
+ {
+  "key": "wage/unpaid-wage-guarantee-fund-application",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 27.8,
+  "inbound": 3,
+  "type": "자격확인형",
+  "body": 1643
+ },
+ {
+  "key": "jeonse/jeonse-sublet-sublease-protection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 31.0,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1672
+ },
+ {
+  "key": "rehabilitation/rehabilitation-payment-default-consequences",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 33.0,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 1439
+ },
+ {
+  "key": "wage/wage-final-pay-delay-penalty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 38.0,
+  "inbound": 0,
+  "type": "수치기한형",
+  "body": 1509
+ },
+ {
+  "key": "fraud/fraud-complaint-procedure-comprehensive",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 57.2,
+  "inbound": 107,
+  "type": "절차형",
+  "body": 2191
+ },
+ {
+  "key": "divorce/divorce-alimony-calculation-standard",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 62.2,
+  "inbound": 54,
+  "type": "수치기한형",
+  "body": 2136
+ },
+ {
+  "key": "dismissal/unfair-dismissal-first-steps",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 3.0,
+  "inbound": 66,
+  "type": "체크리스트형",
+  "body": 1267
+ },
+ {
+  "key": "unemployment/unemployment-50plus-extended-period",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 3.3,
+  "inbound": 9,
+  "type": "수치기한형",
+  "body": 1602
+ },
+ {
+  "key": "wage/overtime-no-pay-evidence-5-types",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 3.7,
+  "inbound": 5,
+  "type": "준비서류형",
+  "body": 1761
+ },
+ {
+  "key": "divorce/divorce-child-custody-teen-preference",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 4.3,
+  "inbound": 5,
+  "type": "상황형",
+  "body": 1634
+ },
+ {
+  "key": "traffic-accident/traffic-accident-cyclist-severe-injury-liability",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 4.7,
+  "inbound": 1,
+  "type": "비교형",
+  "body": 1444
+ },
+ {
+  "key": "unemployment/unemployment-childcare-return-demotion",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 4.7,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1650
+ },
+ {
+  "key": "wage/wage-pogual-delivery-courier",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 4.7,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1449
+ },
+ {
+  "key": "dismissal/dismissal-unilateral-role-change-then-fired",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.3,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1443
+ },
+ {
+  "key": "neighbor-dispute/new-building-blocking-sunlight-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.3,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1861
+ },
+ {
+  "key": "divorce/divorce-omitted-asset-additional-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.7,
+  "inbound": 4,
+  "type": "절차형",
+  "body": 1346
+ },
+ {
+  "key": "traffic-accident/traffic-accident-bicycle-escooter-liability-range",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.7,
+  "inbound": 5,
+  "type": "비교형",
+  "body": 1457
+ },
+ {
+  "key": "unemployment/unemployment-dismissal-reinstated",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.7,
+  "inbound": 0,
+  "type": "쟁점형",
+  "body": 1618
+ },
+ {
+  "key": "wage/unpaid-wage-performance-bonus-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 5.7,
+  "inbound": 4,
+  "type": "비교형",
+  "body": 1334
+ },
+ {
+  "key": "school-violence/settlement-prevents-school-record",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.0,
+  "inbound": 1,
+  "type": "Q&A형",
+  "body": 1693
+ },
+ {
+  "key": "traffic-accident/fault-ratio-calculation-criteria",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.0,
+  "inbound": 17,
+  "type": "수치기한형",
+  "body": 1953
+ },
+ {
+  "key": "digital-sex-crime/screenshot-evidence-common-mistakes",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.3,
+  "inbound": 2,
+  "type": "실수함정형",
+  "body": 1917
+ },
+ {
+  "key": "wage/unpaid-wage-settlement-delayed-interest",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.3,
+  "inbound": 12,
+  "type": "수치기한형",
+  "body": 2064
+ },
+ {
+  "key": "jeonse-fraud/jeonse-fraud-complaint-writing",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.7,
+  "inbound": 8,
+  "type": "Q&A형",
+  "body": 1927
+ },
+ {
+  "key": "neighbor-dispute/pet-noise-smell-legal-action",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 6.7,
+  "inbound": 1,
+  "type": "어디부터형",
+  "body": 2407
+ },
+ {
+  "key": "assault/assault-immediate-evidence-steps",
+  "exists": false,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.3,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "fraud/voice-phishing-payment-freeze-scope",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.3,
+  "inbound": 4,
+  "type": "절차형",
+  "body": 1927
+ },
+ {
+  "key": "jeonse-fraud/jeonse-fraud-relief-timeline",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.3,
+  "inbound": 12,
+  "type": "절차타임라인형",
+  "body": 3313
+ },
+ {
+  "key": "retirement/retirement-pay-complaint-writing",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.3,
+  "inbound": 4,
+  "type": "템플릿형",
+  "body": 1696
+ },
+ {
+  "key": "child-sex-crime/academy-teacher-molestation-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.7,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 3462
+ },
+ {
+  "key": "unemployment/unemployment-company-bankrupt-double-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.7,
+  "inbound": 3,
+  "type": "비교분석형",
+  "body": 1308
+ },
+ {
+  "key": "wage/wage-night-shift-premium-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 7.7,
+  "inbound": 11,
+  "type": "절차형",
+  "body": 905
+ },
+ {
+  "key": "sangga/commercial-deposit-return-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0,
+  "inbound": 14,
+  "type": "절차형",
+  "body": 1202
+ },
+ {
+  "key": "jeonse/jeonse-renewal-landlord-refusal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0,
+  "inbound": 14,
+  "type": "절차타임라인형",
+  "body": 1082
+ },
+ {
+  "key": "traffic-accident/traffic-accident-lost-wage-self-employed",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0,
+  "inbound": 4,
+  "type": "준비서류형",
+  "body": 1006
+ },
+ {
+  "key": "traffic-accident/traffic-accident-parking-lot-backing",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0,
+  "inbound": 4,
+  "type": "판단형",
+  "body": 1322
+ },
+ {
+  "key": "unemployment/voluntary-quit-easy-approval-reasons",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.0,
+  "inbound": 3,
+  "type": "체크리스트형",
+  "body": 1811
+ },
+ {
+  "key": "dismissal/dismissal-workplace-closure-layoff",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.3,
+  "inbound": 6,
+  "type": "체크리스트형",
+  "body": 1438
+ },
+ {
+  "key": "real-estate-auction/auction-eviction-lawsuit-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.3,
+  "inbound": 2,
+  "type": "절차타임라인형",
+  "body": 1841
+ },
+ {
+  "key": "retirement/retirement-part-time-eligibility",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.3,
+  "inbound": 5,
+  "type": "자격확인형",
+  "body": 1599
+ },
+ {
+  "key": "fraud/fraud-concert-ticket-scalping-nonexistent",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1342
+ },
+ {
+  "key": "industrial-accident1/reapply-after-rejection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7,
+  "inbound": 6,
+  "type": "상황형",
+  "body": 1760
+ },
+ {
+  "key": "industrial-accident2/worker-death-employer-criminal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 2223
+ },
+ {
+  "key": "sangga/commercial-lease-termination-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7,
+  "inbound": 8,
+  "type": "절차타임라인형",
+  "body": 2699
+ },
+ {
+  "key": "unemployment/missing-application-deadline-trap",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7,
+  "inbound": 2,
+  "type": "실수함정형",
+  "body": 1760
+ },
+ {
+  "key": "wage/wage-unused-annual-leave-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 8.7,
+  "inbound": 7,
+  "type": "절차형",
+  "body": 1468
+ },
+ {
+  "key": "sangga/commercial-converted-deposit-calculation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.0,
+  "inbound": 0,
+  "type": "수치기한형",
+  "body": 1648
+ },
+ {
+  "key": "drug-crime/first-offense-probation-cases",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.3,
+  "inbound": 0,
+  "type": "판례형",
+  "body": 1974
+ },
+ {
+  "key": "rehabilitation/rehabilitation-application-required-docs",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.3,
+  "inbound": 3,
+  "type": "준비서류형",
+  "body": 1605
+ },
+ {
+  "key": "wage/wage-meal-ticket-card-ordinary-wage",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.3,
+  "inbound": 5,
+  "type": "판단형",
+  "body": 1194
+ },
+ {
+  "key": "neighbor-dispute/noise-complaint-leads-to-counter-lawsuit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 9.7,
+  "inbound": 0,
+  "type": "실수함정형",
+  "body": 2030
+ },
+ {
+  "key": "inheritance/inheritance-division-mediation-tribunal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 10.0,
+  "inbound": 24,
+  "type": "절차타임라인형",
+  "body": 2429
+ },
+ {
+  "key": "jeonse/deposit-return-notice-template",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 10.3,
+  "inbound": 5,
+  "type": "템플릿형",
+  "body": 2163
+ },
+ {
+  "key": "sangga/commercial-sublease-conditions",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 10.3,
+  "inbound": 0,
+  "type": "체크리스트형",
+  "body": 2524
+ },
+ {
+  "key": "stalking/stalking-emergency-measure-rejected",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 10.3,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1438
+ },
+ {
+  "key": "assault/accused-of-assault-where-to-start",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.0,
+  "inbound": 5,
+  "type": "어디부터형",
+  "body": 1853
+ },
+ {
+  "key": "dismissal/dismissal-sns-criticism-legitimacy",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.0,
+  "inbound": 3,
+  "type": "비교형",
+  "body": 1914
+ },
+ {
+  "key": "industrial-accident1/workers-comp-rehabilitation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.0,
+  "inbound": 1,
+  "type": "어디부터형",
+  "body": 2000
+ },
+ {
+  "key": "wage/wage-complaint-after-filing-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.0,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1742
+ },
+ {
+  "key": "jeonse/jeonse-monthly-conversion-calculation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.7,
+  "inbound": 1,
+  "type": "수치기한형",
+  "body": 911
+ },
+ {
+  "key": "unemployment/unemployment-special-extended-benefit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 11.7,
+  "inbound": 2,
+  "type": "자격확인형",
+  "body": 1643
+ },
+ {
+  "key": "wage/wage-pogual-annual-leave-included-invalid",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 12.0,
+  "inbound": 1,
+  "type": "쟁점형",
+  "body": 2103
+ },
+ {
+  "key": "dismissal/dismissal-health-reason-defense",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 12.3,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1181
+ },
+ {
+  "key": "wage/wage-pogual-retired-backpay",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 13.3,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 1848
+ },
+ {
+  "key": "wage/wage-pogual-no-timesheet-report",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 14.3,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 2183
+ },
+ {
+  "key": "unemployment/unemployment-construction-daily-apply",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 16.3,
+  "inbound": 4,
+  "type": "절차타임라인형",
+  "body": 1775
+ },
+ {
+  "key": "sexual-harassment/physical-contact-at-company-dinner",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 24.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2681
+ },
+ {
+  "key": "unemployment/benefit-period-extension-cases",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 25.0,
+  "inbound": 11,
+  "type": "상황형",
+  "body": 1743
+ },
+ {
+  "key": "wage/unpaid-wage-criminal-complaint-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 26.0,
+  "inbound": 27,
+  "type": "절차타임라인형",
+  "body": 1454
+ },
+ {
+  "key": "retirement/retirement-small-business-5",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 29.3,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1479
+ },
+ {
+  "key": "traffic-accident/traffic-accident-pedestrian-cyclist-victim-compensation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 30.0,
+  "inbound": 3,
+  "type": "수치기한형",
+  "body": 2166
+ },
+ {
+  "key": "rehabilitation/rehabilitation-car-keep-conditions",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 34.0,
+  "inbound": 0,
+  "type": "체크리스트형",
+  "body": 1650
+ },
+ {
+  "key": "rehabilitation/rehabilitation-vs-bankruptcy-choice",
+  "exists": false,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 36.7,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "retirement/retirement-statute-expired-revival",
+  "exists": false,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 42.0,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "wage/wage-night-overtime-exact-calculation",
+  "exists": false,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 50.0,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "sex-crime/sex-crime-first-offense-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 1.0,
+  "inbound": 24,
+  "type": "수치기한형",
+  "body": 1719
+ },
+ {
+  "key": "dismissal/dismissal-unfair-evidence-collection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 1.0,
+  "inbound": 81,
+  "type": "절차타임라인형",
+  "body": 1203
+ },
+ {
+  "key": "prostitution/solicitation-investigation-to-trial",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 2.0,
+  "inbound": 2,
+  "type": "절차타임라인형",
+  "body": 1750
+ },
+ {
+  "key": "bankruptcy/will-i-lose-house-and-car",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 2.5,
+  "inbound": 3,
+  "type": "Q&A형",
+  "body": 2348
+ },
+ {
+  "key": "dismissal/dismissal-reason-request-template",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 3.0,
+  "inbound": 24,
+  "type": "템플릿형",
+  "body": 1808
+ },
+ {
+  "key": "retirement/retirement-average-wage-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 3.0,
+  "inbound": 25,
+  "type": "수치기한형",
+  "body": 1500
+ },
+ {
+  "key": "sex-crime/sex-crime-drunk-consent-issue",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 3.0,
+  "inbound": 3,
+  "type": "Q&A형",
+  "body": 2125
+ },
+ {
+  "key": "dismissal/unfair-dismissal-void-cases",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.0,
+  "inbound": 5,
+  "type": "판례형",
+  "body": 1785
+ },
+ {
+  "key": "neighbor-dispute/neighbor-noise-management-office-legal-action",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.0,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1793
+ },
+ {
+  "key": "wage/wage-payslip-nondelivery-report",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.0,
+  "inbound": 10,
+  "type": "절차형",
+  "body": 1322
+ },
+ {
+  "key": "assault/assault-victim-where-to-start",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.5,
+  "inbound": 27,
+  "type": "어디부터형",
+  "body": 2304
+ },
+ {
+  "key": "small-claims/can-i-do-it-without-lawyer",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 4.5,
+  "inbound": 1,
+  "type": "Q&A형",
+  "body": 1785
+ },
+ {
+  "key": "real-estate-sale/new-apartment-defect-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.0,
+  "inbound": 0,
+  "type": "절차타임라인형",
+  "body": 2352
+ },
+ {
+  "key": "bankruptcy/bankruptcy-post-discharge-credit-rebuild-5steps",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.5,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1561
+ },
+ {
+  "key": "dismissal/dismissal-recommended-resign-trap",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.5,
+  "inbound": 16,
+  "type": "비교분석형",
+  "body": 1188
+ },
+ {
+  "key": "rehabilitation/rehabilitation-workplace-family-notification",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.5,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1744
+ },
+ {
+  "key": "traffic-accident/traffic-accident-aftereffect-treatment-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 5.5,
+  "inbound": 15,
+  "type": "상황형",
+  "body": 1752
+ },
+ {
+  "key": "bankruptcy/bankruptcy-credit-recovery-timeline",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0,
+  "inbound": 13,
+  "type": "수치기한형",
+  "body": 1444
+ },
+ {
+  "key": "bankruptcy/bankruptcy-self-employed-restart-after-discharge",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1454
+ },
+ {
+  "key": "drug-crime/drug-charge-lawyer-defense-strategy",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0,
+  "inbound": 2,
+  "type": "어디부터형",
+  "body": 2189
+ },
+ {
+  "key": "stalking/stalking-ex-partner-repeated-contact",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0,
+  "inbound": 1,
+  "type": "판단형",
+  "body": 1500
+ },
+ {
+  "key": "traffic-accident/traffic-accident-self-insured-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0,
+  "inbound": 3,
+  "type": "수치기한형",
+  "body": 1470
+ },
+ {
+  "key": "wage/wage-unpaid-intern-trainee",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.0,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1497
+ },
+ {
+  "key": "dismissal/dismissal-continuous-unfair-labor",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.5,
+  "inbound": 5,
+  "type": "수치기한형",
+  "body": 1551
+ },
+ {
+  "key": "small-claims/complaint-to-judgment-full-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.5,
+  "inbound": 1,
+  "type": "절차타임라인형",
+  "body": 2570
+ },
+ {
+  "key": "unemployment/unemployment-night-shift-change-quit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 6.5,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 1230
+ },
+ {
+  "key": "digital-sex-crime/report-required-evidence-list",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0,
+  "inbound": 2,
+  "type": "준비서류형",
+  "body": 1902
+ },
+ {
+  "key": "industrial-accident2/serious-accident-employer-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0,
+  "inbound": 8,
+  "type": "상황형",
+  "body": 2603
+ },
+ {
+  "key": "school-violence/perpetrator-committee-preparation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0,
+  "inbound": 2,
+  "type": "절차타임라인형",
+  "body": 1691
+ },
+ {
+  "key": "sexual-harassment/repeated-appearance-comments-by-boss",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1814
+ },
+ {
+  "key": "traffic-accident/traffic-accident-hitandrun-charge-first-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.0,
+  "inbound": 5,
+  "type": "상황형",
+  "body": 1943
+ },
+ {
+  "key": "sex-crime/false-sexual-assault-report-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.5,
+  "inbound": 8,
+  "type": "상황형",
+  "body": 1582
+ },
+ {
+  "key": "digital-sex-crime/deepfake-distribution-block-deletion",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.5,
+  "inbound": 2,
+  "type": "절차타임라인형",
+  "body": 1798
+ },
+ {
+  "key": "inheritance/inheritance-limited-acceptance-vs-renunciation-choice",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.5,
+  "inbound": 11,
+  "type": "비교형",
+  "body": 1430
+ },
+ {
+  "key": "small-claims/full-process-checklist",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 7.5,
+  "inbound": 0,
+  "type": "체크리스트형",
+  "body": 1880
+ },
+ {
+  "key": "divorce/divorce-overseas-asset-division",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0,
+  "inbound": 5,
+  "type": "비교분석형",
+  "body": 1130
+ },
+ {
+  "key": "fraud/used-car-fraud-evidence-prep",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0,
+  "inbound": 2,
+  "type": "체크리스트형",
+  "body": 2088
+ },
+ {
+  "key": "retirement/interim-retirement-pay-requirements",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0,
+  "inbound": 22,
+  "type": "절차타임라인형",
+  "body": 1800
+ },
+ {
+  "key": "traffic-accident/traffic-accident-compensation-calculation-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0,
+  "inbound": 39,
+  "type": "수치기한형",
+  "body": 2130
+ },
+ {
+  "key": "unemployment/unemployment-seasonal-short-repeat",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0,
+  "inbound": 0,
+  "type": "자격확인형",
+  "body": 1693
+ },
+ {
+  "key": "wage/wage-pogual-hospital-nurse",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.0,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1647
+ },
+ {
+  "key": "jeonse-fraud/jeonse-fraud-first-check",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5,
+  "inbound": 36,
+  "type": "상황형",
+  "body": 1627
+ },
+ {
+  "key": "fraud/loan-default-vs-fraud-checklist",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5,
+  "inbound": 6,
+  "type": "체크리스트형",
+  "body": 1604
+ },
+ {
+  "key": "inheritance/inheritance-limited-acceptance-post-debt",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5,
+  "inbound": 9,
+  "type": "문제해결형",
+  "body": 1362
+ },
+ {
+  "key": "real-estate-sale/special-agreement-breach-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 2413
+ },
+ {
+  "key": "wage/wage-holiday-work-calculation-method",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 8.5,
+  "inbound": 0,
+  "type": "수치기한형",
+  "body": 1219
+ },
+ {
+  "key": "assault/assault-charged-first-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 4,
+  "pos": 12.5,
+  "inbound": 40,
+  "type": "상황형",
+  "body": 1635
+ },
+ {
+  "key": "fraud/fraud-phishing-transfer-refund-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0,
+  "inbound": 111,
+  "type": "체크리스트형",
+  "body": 1294
+ },
+ {
+  "key": "inheritance/inheritance-real-estate-valuation-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0,
+  "inbound": 8,
+  "type": "비교형",
+  "body": 2000
+ },
+ {
+  "key": "retirement/retirement-pay-receipt-checklist",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0,
+  "inbound": 1,
+  "type": "체크리스트형",
+  "body": 1997
+ },
+ {
+  "key": "retirement/retirement-probation-period-calculation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0,
+  "inbound": 3,
+  "type": "계산쟁점형",
+  "body": 585
+ },
+ {
+  "key": "sex-crime/assault-vs-quasi-assault-distinction",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 2250
+ },
+ {
+  "key": "wage/annual-leave-pay-unpaid-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.0,
+  "inbound": 13,
+  "type": "상황형",
+  "body": 1782
+ },
+ {
+  "key": "child-support/child-support-calculation-increase",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5,
+  "inbound": 9,
+  "type": "수치기한형",
+  "body": 2007
+ },
+ {
+  "key": "dui/dui-bicycle-intoxicated-riding-penalty",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 1646
+ },
+ {
+  "key": "industrial-accident1/workers-comp-survivor-benefit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5,
+  "inbound": 1,
+  "type": "절차타임라인형",
+  "body": 2013
+ },
+ {
+  "key": "inheritance/inheritance-joint-property-forced-auction",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1483
+ },
+ {
+  "key": "retirement/retirement-delay-interest-20percent",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5,
+  "inbound": 25,
+  "type": "수치기한형",
+  "body": 889
+ },
+ {
+  "key": "traffic-accident/traffic-accident-criminal-civil-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5,
+  "inbound": 41,
+  "type": "비교형",
+  "body": 2084
+ },
+ {
+  "key": "traffic-accident/traffic-accident-tunnel-multi-car",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 9.5,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1064
+ },
+ {
+  "key": "child-support/child-support-enforcement-methods",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.0,
+  "inbound": 7,
+  "type": "절차타임라인형",
+  "body": 1969
+ },
+ {
+  "key": "industrial-accident1/workers-comp-claim-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.0,
+  "inbound": 12,
+  "type": "절차타임라인형",
+  "body": 1474
+ },
+ {
+  "key": "jeonse/landlord-no-contact-after-expiry",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.0,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 2702
+ },
+ {
+  "key": "sex-crime/sex-crime-penalty-levels",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.0,
+  "inbound": 10,
+  "type": "수치기한형",
+  "body": 2275
+ },
+ {
+  "key": "sex-crime/what-exactly-is-sexual-assault-qa",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5,
+  "inbound": 3,
+  "type": "Q&A형",
+  "body": 1903
+ },
+ {
+  "key": "rehabilitation/rehabilitation-rejection-5-reasons",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5,
+  "inbound": 5,
+  "type": "체크리스트형",
+  "body": 1891
+ },
+ {
+  "key": "wage/no-social-insurance-wage-complaint-together",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 2091
+ },
+ {
+  "key": "wage/overtime-pay-calculation-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5,
+  "inbound": 15,
+  "type": "수치기한형",
+  "body": 2150
+ },
+ {
+  "key": "wage/wage-pogual-factory-shift",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 10.5,
+  "inbound": 1,
+  "type": "수치기한형",
+  "body": 1597
+ },
+ {
+  "key": "unemployment/benefit-duration-and-daily-amount",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 11.0,
+  "inbound": 9,
+  "type": "수치기한형",
+  "body": 2104
+ },
+ {
+  "key": "wage/wage-asset-seizure-recovery",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 11.0,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 1767
+ },
+ {
+  "key": "inheritance/inheritance-will-validity-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 11.5,
+  "inbound": 19,
+  "type": "Q&A형",
+  "body": 2248
+ },
+ {
+  "key": "retirement/retirement-interim-settlement-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 11.5,
+  "inbound": 15,
+  "type": "수치기한형",
+  "body": 1617
+ },
+ {
+  "key": "defamation/defamation-anonymous-post-writer-identification",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 12.0,
+  "inbound": 9,
+  "type": "절차형",
+  "body": 1683
+ },
+ {
+  "key": "divorce/divorce-consensual-intent-withdrawal-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 12.5,
+  "inbound": 6,
+  "type": "수치기한형",
+  "body": 1220
+ },
+ {
+  "key": "divorce/divorce-pet-custody-dispute-ruling",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 13.0,
+  "inbound": 2,
+  "type": "비교형",
+  "body": 1455
+ },
+ {
+  "key": "dismissal/dismissal-absence-rule-excessive-punishment",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 13.5,
+  "inbound": 18,
+  "type": "판단형",
+  "body": 1161
+ },
+ {
+  "key": "divorce/divorce-grandparent-visitation-rights-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 13.5,
+  "inbound": 7,
+  "type": "절차형",
+  "body": 1776
+ },
+ {
+  "key": "sangga/commercial-lease-premium-landlord-liability",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 15.0,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 1605
+ },
+ {
+  "key": "unemployment/recommended-resignation-unemployment-benefit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 20.0,
+  "inbound": 21,
+  "type": "상황형",
+  "body": 2461
+ },
+ {
+  "key": "traffic-accident/traffic-accident-parking-lot-door-ding",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 20.5,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1397
+ },
+ {
+  "key": "industrial-accident1/injured-where-to-start",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 25.0,
+  "inbound": 5,
+  "type": "어디부터형",
+  "body": 2113
+ },
+ {
+  "key": "industrial-accident1/workers-comp-leave-benefit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 28.0,
+  "inbound": 4,
+  "type": "수치기한형",
+  "body": 2156
+ },
+ {
+  "key": "traffic-accident/traffic-accident-roundabout-fault-standard",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 33.5,
+  "inbound": 4,
+  "type": "수치기한형",
+  "body": 1695
+ },
+ {
+  "key": "retirement/retirement-installment-payment-invalid",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 36.5,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1533
+ },
+ {
+  "key": "fraud/fraud-employment-scam-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 42.5,
+  "inbound": 4,
+  "type": "절차형",
+  "body": 1652
+ },
+ {
+  "key": "small-claims/payment-order-application-to-confirmation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 43.5,
+  "inbound": 1,
+  "type": "절차타임라인형",
+  "body": 1820
+ },
+ {
+  "key": "wage/unpaid-wage-delay-interest-calculation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 2,
+  "pos": 65.0,
+  "inbound": 8,
+  "type": "수치기한형",
+  "body": 1399
+ },
+ {
+  "key": "divorce/consensual-divorce-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 3,
+  "pos": 72.8,
+  "inbound": 36,
+  "type": "절차/타임라인형",
+  "body": 1407
+ },
+ {
+  "key": "assault/assault-online-threat-prosecution",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 1.0,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 2289
+ },
+ {
+  "key": "divorce/divorce-domestic-violence-emergency-shelter",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 2.0,
+  "inbound": 5,
+  "type": "절차타임라인형",
+  "body": 1518
+ },
+ {
+  "key": "sexual-harassment/workplace-harassment-evidence-report",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 2.0,
+  "inbound": 3,
+  "type": "절차타임라인형",
+  "body": 1924
+ },
+ {
+  "key": "traffic-accident/traffic-accident-passenger-injury-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 2.0,
+  "inbound": 15,
+  "type": "절차형",
+  "body": 845
+ },
+ {
+  "key": "wage/unpaid-wage-practice-as-contract",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 2.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1305
+ },
+ {
+  "key": "assault/self-defense-case-analysis",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0,
+  "inbound": 2,
+  "type": "판례형",
+  "body": 2147
+ },
+ {
+  "key": "dismissal/dismissal-customer-complaint-single-incident-fire",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1476
+ },
+ {
+  "key": "dui/dui-measurement-refusal-penalty-appeal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0,
+  "inbound": 11,
+  "type": "상황형",
+  "body": 1631
+ },
+ {
+  "key": "inheritance/inheritance-division-agreement-defect-invalidation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0,
+  "inbound": 14,
+  "type": "체크리스트형",
+  "body": 1402
+ },
+ {
+  "key": "wage/wage-pogual-part-time-application",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 3.0,
+  "inbound": 0,
+  "type": "자격확인형",
+  "body": 1606
+ },
+ {
+  "key": "dismissal/dismissal-company-merger-position-loss",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0,
+  "inbound": 1,
+  "type": "비교형",
+  "body": 2053
+ },
+ {
+  "key": "dismissal/dismissal-retirement-age-forced",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0,
+  "inbound": 3,
+  "type": "비교분석형",
+  "body": 1196
+ },
+ {
+  "key": "dismissal/dismissal-union-office-eviction",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1346
+ },
+ {
+  "key": "fraud/fraud-investment-complaint-prep-5items",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0,
+  "inbound": 8,
+  "type": "체크리스트형",
+  "body": 1310
+ },
+ {
+  "key": "fraud/fraud-prosecution-procedure-overview",
+  "exists": false,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "inheritance/inheritance-special-limited-approval-3months-start",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0,
+  "inbound": 12,
+  "type": "수치기한형",
+  "body": 1635
+ },
+ {
+  "key": "sangga/commercial-lease-renewal-rights-protection",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0,
+  "inbound": 2,
+  "type": "상황형",
+  "body": 1664
+ },
+ {
+  "key": "wage/wage-comprehensive-legal-test",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 4.0,
+  "inbound": 3,
+  "type": "진단형",
+  "body": 1146
+ },
+ {
+  "key": "bankruptcy/bankruptcy-discharge-requirements-comprehensive",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 9,
+  "type": "절차형",
+  "body": 1948
+ },
+ {
+  "key": "fraud/fraud-deposit-vs-settlement-difference",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 2,
+  "type": "비교형",
+  "body": 1756
+ },
+ {
+  "key": "industrial-accident1/workers-comp-temporary-disability",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 2,
+  "type": "수치기한형",
+  "body": 2021
+ },
+ {
+  "key": "inheritance/inheritance-nephew-succession-scenario",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 973
+ },
+ {
+  "key": "rehabilitation/rehabilitation-post-approval-income-decrease-modify",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1578
+ },
+ {
+  "key": "retirement/retirement-pay-standard-and-nonpayment",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 2,
+  "type": "수치기한형",
+  "body": 1871
+ },
+ {
+  "key": "retirement/unpaid-retirement-report-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 19,
+  "type": "절차타임라인형",
+  "body": 2353
+ },
+ {
+  "key": "traffic-accident/insurance-lowball-settlement-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 5,
+  "type": "절차타임라인형",
+  "body": 1928
+ },
+ {
+  "key": "traffic-accident/settlement-vs-lawsuit-comparison",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 2,
+  "type": "비교형",
+  "body": 1953
+ },
+ {
+  "key": "traffic-accident/traffic-accident-emergency-vehicle-collision",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 5.0,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 1061
+ },
+ {
+  "key": "assault/assault-repeat-offense-escalation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 4,
+  "type": "수치기한형",
+  "body": 2135
+ },
+ {
+  "key": "bankruptcy/bankruptcy-omitted-creditor-discharged",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 1,
+  "type": "Q&A형",
+  "body": 1938
+ },
+ {
+  "key": "divorce/divorce-mediation-failure-next-step",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1099
+ },
+ {
+  "key": "divorce/divorce-third-party-affair-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 11,
+  "type": "절차형",
+  "body": 1705
+ },
+ {
+  "key": "divorce/spouse-affair-divorce-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 5,
+  "type": "상황형",
+  "body": 2737
+ },
+ {
+  "key": "dui/dui-investigation-common-mistakes",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 3,
+  "type": "실수함정형",
+  "body": 1808
+ },
+ {
+  "key": "inheritance/inheritance-forced-share-10year-limit",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 13,
+  "type": "상황형",
+  "body": 1349
+ },
+ {
+  "key": "inheritance/inheritance-special-gift-contribution-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 9,
+  "type": "절차형",
+  "body": 1657
+ },
+ {
+  "key": "traffic-accident/traffic-accident-no-blackbox-proof-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 7,
+  "type": "절차형",
+  "body": 1363
+ },
+ {
+  "key": "traffic-accident/traffic-accident-school-zone-child",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 6.0,
+  "inbound": 8,
+  "type": "쟁점형",
+  "body": 1108
+ },
+ {
+  "key": "bankruptcy/too-much-debt-where-to-start",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0,
+  "inbound": 1,
+  "type": "어디부터형",
+  "body": 1847
+ },
+ {
+  "key": "digital-sex-crime/victim-video-deletion-support-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0,
+  "inbound": 4,
+  "type": "절차타임라인형",
+  "body": 3297
+ },
+ {
+  "key": "dismissal/dismissal-transfer-demotion-constructive",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0,
+  "inbound": 4,
+  "type": "상황형",
+  "body": 1482
+ },
+ {
+  "key": "inheritance/inheritance-hidden-asset-additional-division",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0,
+  "inbound": 5,
+  "type": "절차형",
+  "body": 1977
+ },
+ {
+  "key": "rehabilitation/pre-application-5-prohibited-actions",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0,
+  "inbound": 0,
+  "type": "체크리스트형",
+  "body": 2004
+ },
+ {
+  "key": "rehabilitation/rehabilitation-vs-workout-comparison",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 2151
+ },
+ {
+  "key": "school-violence/accused-as-perpetrator-parent-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2006
+ },
+ {
+  "key": "unemployment/unemployment-illness-suspension",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 1693
+ },
+ {
+  "key": "wage/wage-pogual-contract-renegotiation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 7.0,
+  "inbound": 1,
+  "type": "절차형",
+  "body": 1847
+ },
+ {
+  "key": "sex-crime/sex-crime-false-charge-workplace",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 1764
+ },
+ {
+  "key": "child-support/child-support-overdue-salary-seizure-procedure",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0,
+  "inbound": 6,
+  "type": "절차형",
+  "body": 1192
+ },
+ {
+  "key": "dismissal/dismissal-single-violation-disciplinary-fire",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0,
+  "inbound": 13,
+  "type": "비교형",
+  "body": 1334
+ },
+ {
+  "key": "fraud/fraud-victim-refuses-settlement-alternatives",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0,
+  "inbound": 4,
+  "type": "준비서류형",
+  "body": 1752
+ },
+ {
+  "key": "industrial-accident1/workers-comp-medical-claim-process",
+  "exists": false,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "jeonse/jeonse-partial-deposit-return-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 1351
+ },
+ {
+  "key": "neighbor-dispute/neighbor-balcony-smoke-secondhand",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 853
+ },
+ {
+  "key": "traffic-accident/traffic-accident-drunk-pedestrian-fault",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0,
+  "inbound": 1,
+  "type": "판단형",
+  "body": 1466
+ },
+ {
+  "key": "wage/wage-pogual-inspection-prepare",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 8.0,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 1768
+ },
+ {
+  "key": "bankruptcy/bankruptcy-tax-debt-discharge-possible",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 1,
+  "type": "자격확인형",
+  "body": 858
+ },
+ {
+  "key": "dismissal/dismissal-freelancer-worker-status",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 8,
+  "type": "비교형",
+  "body": 1491
+ },
+ {
+  "key": "dismissal/dismissal-social-media-private-post-fired",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 3,
+  "type": "절차형",
+  "body": 1380
+ },
+ {
+  "key": "divorce/divorce-child-custody-father-strategy",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 18,
+  "type": "절차형",
+  "body": 2185
+ },
+ {
+  "key": "divorce/divorce-crypto-asset-division",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 0,
+  "type": "판단형",
+  "body": 1529
+ },
+ {
+  "key": "fraud/fraud-accused-defense-strategy-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 9,
+  "type": "체크리스트형",
+  "body": 2045
+ },
+ {
+  "key": "fraud/loan-fraud-response-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 3,
+  "type": "상황형",
+  "body": 2319
+ },
+ {
+  "key": "neighbor-dispute/neighbor-cctv-privacy-dispute",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 1,
+  "type": "쟁점형",
+  "body": 1087
+ },
+ {
+  "key": "real-estate-sale/real-estate-defect-damage-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 2,
+  "type": "절차타임라인형",
+  "body": 1807
+ },
+ {
+  "key": "retirement/retirement-statute-of-limitations",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 41,
+  "type": "시효대응형",
+  "body": 601
+ },
+ {
+  "key": "sangga/commercial-lease-repair-obligation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 0,
+  "type": "상황형",
+  "body": 2502
+ },
+ {
+  "key": "sexual-harassment/workplace-harassment-investigation-process",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 0,
+  "type": "절차타임라인형",
+  "body": 2458
+ },
+ {
+  "key": "small-claims/complaint-writing-required-documents",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 3,
+  "type": "준비서류형",
+  "body": 1595
+ },
+ {
+  "key": "wage/wage-incentive-bonus-unpaid-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 3,
+  "type": "체크리스트형",
+  "body": 1305
+ },
+ {
+  "key": "wage/wage-pogual-employer-action-3steps",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 9.0,
+  "inbound": 1,
+  "type": "단계형",
+  "body": 2360
+ },
+ {
+  "key": "dismissal/voluntary-resignation-vs-dismissal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 3,
+  "type": "비교형",
+  "body": 1758
+ },
+ {
+  "key": "bankruptcy/non-dischargeable-debts-after-bankruptcy",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 3,
+  "type": "체크리스트형",
+  "body": 1908
+ },
+ {
+  "key": "child-sex-crime/victim-report-required-documents",
+  "exists": false,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "divorce/divorce-foreign-spouse-visa-issue",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 3,
+  "type": "비교형",
+  "body": 1139
+ },
+ {
+  "key": "divorce/divorce-reconciliation-withdraw-standard",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 2,
+  "type": "비교형",
+  "body": 1475
+ },
+ {
+  "key": "divorce/divorce-visitation-denied-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 8,
+  "type": "절차타임라인형",
+  "body": 1097
+ },
+ {
+  "key": "dui/dui-criminal-procedure-overview",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 32,
+  "type": "절차타임라인형",
+  "body": 3241
+ },
+ {
+  "key": "jeonse-fraud/jeonse-deposit-not-returned-response",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 37,
+  "type": "상황형",
+  "body": 2388
+ },
+ {
+  "key": "real-estate-auction/occupant-refuses-to-leave",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2242
+ },
+ {
+  "key": "sangga/commercial-lease-priority-repayment",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 3,
+  "type": "수치기한형",
+  "body": 2279
+ },
+ {
+  "key": "traffic-accident/traffic-accident-rideshare-proxy-liability",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1691
+ },
+ {
+  "key": "unemployment/unemployment-rehire-second-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 3,
+  "type": "자격확인형",
+  "body": 1049
+ },
+ {
+  "key": "wage/wage-uniform-cost-deducted-illegal",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 10.0,
+  "inbound": 2,
+  "type": "절차형",
+  "body": 1325
+ },
+ {
+  "key": "bankruptcy/bankruptcy-small-business-owner-filing",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0,
+  "inbound": 0,
+  "type": "절차형",
+  "body": 2034
+ },
+ {
+  "key": "bankruptcy/discharge-denial-reasons-key-cases",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0,
+  "inbound": 5,
+  "type": "판례형",
+  "body": 2369
+ },
+ {
+  "key": "retirement/before-demand-letter-retirement-pay",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0,
+  "inbound": 11,
+  "type": "절차형",
+  "body": 1819
+ },
+ {
+  "key": "unemployment/unemployment-short-term-worker",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0,
+  "inbound": 0,
+  "type": "자격확인형",
+  "body": 1161
+ },
+ {
+  "key": "wage/post-resignation-overtime-claim",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0,
+  "inbound": 1,
+  "type": "절차타임라인형",
+  "body": 1584
+ },
+ {
+  "key": "wage/wage-pogual-it-developer",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 11.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1710
+ },
+ {
+  "key": "defamation/public-interest-immunity",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0,
+  "inbound": 2,
+  "type": "Q&A형",
+  "body": 2649
+ },
+ {
+  "key": "retirement/retirement-pay-complaint",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0,
+  "inbound": 50,
+  "type": "절차형",
+  "body": 1921
+ },
+ {
+  "key": "bankruptcy/bankruptcy-non-dischargeable-debt-types",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0,
+  "inbound": 7,
+  "type": "비교형",
+  "body": 1678
+ },
+ {
+  "key": "divorce/divorce-prenuptial-contract-validity",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0,
+  "inbound": 0,
+  "type": "비교형",
+  "body": 2213
+ },
+ {
+  "key": "inheritance/inheritance-forced-share-gift-calculation-scope",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0,
+  "inbound": 16,
+  "type": "수치기한형",
+  "body": 1338
+ },
+ {
+  "key": "traffic-accident/motorcycle-accident-settlement-differences",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0,
+  "inbound": 1,
+  "type": "비교형",
+  "body": 1688
+ },
+ {
+  "key": "unemployment/unemployment-company-no-separation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 12.0,
+  "inbound": 2,
+  "type": "절차타임라인형",
+  "body": 1192
+ },
+ {
+  "key": "sexual-harassment/secondary-victimization-after-report",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 21.0,
+  "inbound": 6,
+  "type": "실수함정형",
+  "body": 1930
+ },
+ {
+  "key": "industrial-accident1/occupational-disease-recognition",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 22.0,
+  "inbound": 2,
+  "type": "체크리스트형",
+  "body": 2389
+ },
+ {
+  "key": "dismissal/dismissal-relief-procedure-comprehensive",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 23.0,
+  "inbound": 47,
+  "type": "절차형",
+  "body": 2144
+ },
+ {
+  "key": "jeonse/jeonse-implicit-renewal-broker-fee-burden",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 30.0,
+  "inbound": 4,
+  "type": "판단형",
+  "body": 1444
+ },
+ {
+  "key": "wage/unpaid-wage-minimum-wage-comprehensive",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 36.0,
+  "inbound": 3,
+  "type": "수치기한형",
+  "body": 1364
+ },
+ {
+  "key": "inheritance/inheritance-forced-share-lawsuit-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 41.0,
+  "inbound": 15,
+  "type": "절차타임라인형",
+  "body": 2210
+ },
+ {
+  "key": "divorce/divorce-alimony-tax-treatment",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 49.0,
+  "inbound": 0,
+  "type": "수치기한형",
+  "body": 1099
+ },
+ {
+  "key": "sangga/commercial-lease-restoration-obligation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 56.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 2549
+ },
+ {
+  "key": "defamation/defamation-settlement-amount-guide",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 62.0,
+  "inbound": 39,
+  "type": "수치기한형",
+  "body": 3355
+ },
+ {
+  "key": "child-support/child-support-direct-payment-order-procedure",
+  "exists": false,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 62.0,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "dismissal/dismissal-unfair-monetary-compensation",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 63.0,
+  "inbound": 26,
+  "type": "절차형",
+  "body": 1387
+ },
+ {
+  "key": "traffic-accident/traffic-accident-hit-run-culprit-identification",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 64.0,
+  "inbound": 4,
+  "type": "절차형",
+  "body": 1176
+ },
+ {
+  "key": "real-estate-sale/real-estate-fraud-prevention",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 80.0,
+  "inbound": 0,
+  "type": "체크리스트형",
+  "body": 2546
+ },
+ {
+  "key": "traffic-accident/traffic-accident-pedestrian-jaywalking-fault",
+  "exists": false,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 86.0,
+  "inbound": null,
+  "type": null,
+  "body": null
+ },
+ {
+  "key": "fraud/fraud-sns-lottery-scam",
+  "exists": true,
+  "clicks": 0,
+  "impr": 1,
+  "pos": 94.0,
+  "inbound": 1,
+  "type": "상황형",
+  "body": 1501
+ }
+]
