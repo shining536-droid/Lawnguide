@@ -300,6 +300,34 @@ export default function GuideSpokePage({ params }: PageProps) {
           </section>
         )}
 
+        {/* 공식 출처·최종 검토일 — sources/reviewedAt 가 있는 페이지만 (2026-11-30 체질개선) */}
+        {((page.sources && page.sources.length > 0) || page.reviewedAt) && (
+          <section className="bg-gray-50 rounded-xl p-5 border border-gray-100">
+            <h2 className="text-sm font-semibold text-gray-700 mb-2">공식 출처 및 검토 정보</h2>
+            {page.sources && page.sources.length > 0 && (
+              <ul className="space-y-1">
+                {page.sources.map((s, i) => (
+                  <li key={i} className="text-sm">
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-700 hover:underline break-all"
+                    >
+                      {s.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {page.reviewedAt && (
+              <p className="text-xs text-gray-500 mt-2">
+                최종 검토일 {page.reviewedAt} · 법령·기관 안내는 개정될 수 있으니 출처 원문도 함께 확인하세요.
+              </p>
+            )}
+          </section>
+        )}
+
         {/* Procedure block — auto-injected when kb/{domain}/*_procedure.json exists.
             톤 안전장치: 단정형 금지, "검토해볼 수 있습니다" 톤 유지.
             (CLAUDE.md "기관 절차 데이터 연동 규칙" + "결과화면 톤" 참조) */}

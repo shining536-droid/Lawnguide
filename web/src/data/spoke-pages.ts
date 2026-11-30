@@ -43,6 +43,10 @@ export interface SpokePage {
   faq: FAQ[];
   cta: { text: string; link: string };
   internalLinks: InternalLink[];
+  /** 공식 출처(법령·기관 안내). 2026-11-30 체질개선부터 핵심 스포크에 기록. 없으면 렌더 생략. */
+  sources?: { label: string; url: string }[];
+  /** 최종 검토일 'YYYY-MM-DD' — 내용을 실제로 검토·정정한 날만 기록(허위 신선도 금지). */
+  reviewedAt?: string;
 }
 
 // Content will be added by domain-specific imports
