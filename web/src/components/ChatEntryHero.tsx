@@ -18,7 +18,7 @@ import ResultPreviewCard from './ResultPreviewCard';
 const TRUST_BADGES: { label: string; className: string }[] = [
   { label: '무료', className: 'bg-amber-50 text-amber-700' },
   { label: '회원가입 없음', className: 'bg-amber-50 text-amber-700' },
-  { label: '평균 1~3분', className: 'bg-emerald-50 text-emerald-700' },
+  { label: '짧은 선택형 질문', className: 'bg-emerald-50 text-emerald-700' },
   { label: '개인정보 저장 안 함', className: 'bg-gray-100 text-gray-700' },
   // 정확한 도메인 개수는 하드코딩하지 않는다 (허브 통합·추가 시 유지보수 리스크).
   { label: '30여 개 법률 분야', className: 'bg-primary-50 text-primary-700' },

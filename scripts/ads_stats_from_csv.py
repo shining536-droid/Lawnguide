@@ -5,7 +5,7 @@
   users_country_channel.csv   국가, 세션 기본 채널 그룹 | 활성 사용자, 세션, 참여 세션수, 참여율, 세션당 이벤트, 세션당 평균 참여 시간, 이벤트 수
   home_page.csv               국가 | 조회수, 세션, 활성 사용자            (페이지 경로 '/' 필터)
   events_by_name_country.csv  이벤트 이름, 국가 | 이벤트 수, 총 사용자
-  unique_start_users.csv      국가 | 총 사용자  (이벤트 이름 ∈ chat_start|situation_start 필터 → GA4 가 중복 제거)
+  unique_start_users.csv      국가 | 총 사용자  (이벤트 이름 = situation_start 정확히 일치. chat_start 는 페이지 진입이라 시작자에 넣지 않음)
   unique_complete_users.csv   국가 | 총 사용자  (chat_complete|situation_complete)
   events_by_domain.csv        (선택) 이벤트 이름, guide_domain | 이벤트 수, 총 사용자
 출력: analysis/lawyer_ads_prep_20261201/traffic_<folder>.md — 실측값만, 없는 파일은 '[실측 후 기입]'.
@@ -13,7 +13,7 @@
       Unassigned 를 채널 이름만으로 빼지 않는다. 의심 세그먼트는 3조건(참여율<10%, 세션당 이벤트≤2, 평균 참여시간<3초) 모두 충족 시.
 사용: python -I -X utf8 scripts/ads_stats_from_csv.py data/ads/ga4/20261201
 """
-import os, sys, csv, collections
+import os, sys, csv, collections, io
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KR = {'South Korea', '한국', 'Korea', '대한민국', 'Republic of Korea'}
@@ -90,7 +90,8 @@ def main():
     folder = sys.argv[1]
     label = os.path.basename(folder.rstrip('/\\'))
     out = ['# 트래픽 실측 (GA4 export %s)' % label, '',
-           '정의: docs/ads/01_TRAFFIC_STATS_PROCEDURE.md §1·§3. 값은 export 그대로이며 환산·추정하지 않았다. 단위를 반드시 함께 읽는다.', '']
+           '정의: docs/ads/01_TRAFFIC_STATS_PROCEDURE.md §1·§3. 값은 export 그대로이며 환산·추정하지 않았다. 단위를 반드시 함께 읽는다.', '',
+           '제안서 기간: 2026-11-01 ~ 2026-11-30 만 사용. export 품질 확인(01 §3-2 기준점·샘플링·(other)·행 수): ' + (io.open(os.path.join(folder, 'export_notes.txt'), encoding='utf-8').read().strip().replace('\n', ' / ') if os.path.exists(os.path.join(folder, 'export_notes.txt')) else '**export_notes.txt 없음 — 기준점·샘플링 여부 미확인, 제안서에 쓰기 전 확인 필요**'), '']
 
     # ── 1·2. 국내 사용자 + 자동화 의심 세그먼트 ──
     r = rows(folder, 'users_country_channel.csv')
@@ -169,9 +170,9 @@ def main():
                 '| /diagnosis: situation_complete ÷ situation_start | %s |' % ('%.1f%%' % (100 * sc / ss) if ss else NA), '']
 
     # ── 5·7. 고유 시작자·완료자 (GA4 중복 제거) ──
-    out += ['## 5·7. 고유 진입·시작자(참고)·고유 완료자 (이벤트 필터 보고서의 총 사용자 = GA4 중복 제거값, 사용자 단위)', '',
+    out += ['## 5·7. 고유 진단 시작자·완료자 (이벤트 필터 보고서의 총 사용자 = GA4 중복 제거값, 사용자 단위). /chat 페이지 진입자는 §4 의 chat_start 총 사용자(참고)', '',
             '| 지표 | 값 | 단위 |', '|---|---|---|']
-    for name, lab in (('unique_start_users.csv', '고유 진입·시작자 (chat 페이지 진입 ∪ diagnosis 첫 답변, 참고)'), ('unique_complete_users.csv', '고유 진단 완료자 (chat_complete ∪ situation_complete)')):
+    for name, lab in (('unique_start_users.csv', '고유 진단 시작자 (situation_start 만 — chat_start 는 페이지 진입이라 제외)'), ('unique_complete_users.csv', '고유 진단 완료자 (chat_complete ∪ situation_complete)')):
         r = rows(folder, name)
         if r is None:
             out.append('| %s | %s | 사용자 |' % (lab, NA)); continue

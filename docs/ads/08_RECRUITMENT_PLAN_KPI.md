@@ -7,7 +7,7 @@
 ## 1. 선행 조건 (모집 시작 게이트)
 | # | 조건 | 산출물 | 상태 |
 |---|---|---|---|
-| 1 | GA4 30일 실측 → 제안서 §2 채움 | `analysis/lawyer_ads_prep_20261201/traffic_<date>.md` | 미완(오너 CSV export 필요) |
+| 1 | GA4 **2026-11-01~11-30** 실측 → 제안서 §2 채움 (unique_start = situation_start 만, export_notes 로 기준점·샘플링 확인) | `analysis/lawyer_ads_prep_20261201/traffic_<date>.md` | 미완(오너 CSV export 필요, 12-03 이후 권장 — 11-30 처리 완료 뒤) |
 | 2 | 변호사 자문 1회(09 문서) → 결과 화면 지면·명칭·리포트 항목 결정 | 자문 메모 | 미완 |
 | 3 | 문의 메일·전화 결정(제안서 §6 에 기입) | 연락 채널 | 미완(오너) |
 | 4 | 제안서 발송판(`docs/ads/proposal/proposal_v2.html` → 브라우저 인쇄 PDF) + 홈 시안 PNG(시안 B 확정) + 금지표현 안내 1장(07 §4) | 발송 패키지 | 발송판 HTML 완료(2026-12-01), §2 수치만 실측 대기 |

@@ -35,6 +35,14 @@
 - 2차(선택, 정확도 보강): Vercel 함수로 `ad_impression/ad_*_click` 을 서버 집계(IP 저장 없이 일 단위 카운트만). 베타에서는 GA4 만으로 시작.
 - 광고주에게는 **집계값만** 제공. 원시 로그·세션 데이터 제공 금지.
 
+## 3-1. 계측 보완 백로그 (광고 구현과 별개, 다음 계측 변경 때 함께 — 2026-12-01 기록)
+| # | 항목 | 왜 | 설계 |
+|---|---|---|---|
+| B1 | **/chat 첫 답변 이벤트** `chat_first_answer` | `chat_start` 는 페이지 진입이라 /chat 경로의 "실제 진단 시작" 이 지금은 측정 불가. 광고주 제안서의 "시작자" 가 /diagnosis 만 반영됨 | /chat 에서 사용자가 첫 선택지를 고른 시점 1회, 매개변수 `page_domain`(기존 chat_start 와 동일 명) + `entry_surface='chat_route'`. 이후 01 의 #4b 를 `situation_start ∪ chat_first_answer` 로 확장하고 `unique_start_users.csv` 정규식을 `^(situation_start\|chat_first_answer)$` 로 바꾼다. **chat_start 는 계속 "진입" 으로만 쓴다** |
+| B2 | 진단 소요 시간 | 홈·/chat 의 "평균 3분" 표기를 실측 근거가 없어 2026-12-01 에 제거함. 복원하려면 측정이 필요 | `*_complete` 에 `elapsed_sec`(첫 답변~결과 도달, 클라이언트 측정, 정수 초) 매개변수 추가 → GA4 맞춤 측정항목. 중앙값으로만 표기("절반 이상이 N분 안에 완료" 형식), 평균 금지 |
+| B3 | `chat_start` 의 `page_domain` → `guide_domain` 통일 | 분야별 시작 분해가 두 매개변수로 갈라짐(01 #8) | 매개변수 둘 다 보내는 과도기 1개월 후 통일 |
+| B4 | GA4 맞춤 측정기준 등록 확인 | `guide_domain`, `entry_surface`, `result_type_id` 가 등록돼 있지 않으면 탐색에서 분해 불가 | 관리 → 맞춤 정의에서 확인, 미등록이면 등록(등록 이후 데이터부터 분해 가능 — 소급 안 됨) |
+
 ## 4. 검증 체크(구현 시)
 - 계측 테스트: GA4 DebugView 로 8개 이벤트 1회씩 확인, `/lawyers` 와 결과 카드 양쪽에서.
 - SEO 가드: `/lawyers` 신규 URL 1건 + 홈·결과 카드 핵심 HTML 변경은 approvals 등록 후 gate 통과.

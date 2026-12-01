@@ -43,7 +43,7 @@
 <div class="bar">
   <span>발송용 레이아웃 · 브라우저 인쇄(Ctrl+P) → PDF 저장</span>
   <label><input type="checkbox" id="pre" onchange="document.body.classList.toggle('pre',this.checked)"> 실측 전 발송판 (§2 표 제거, 수치 없음)</label>
-  <span>노란 칸 = 실측 export 값으로 채운 뒤 발송. 하나라도 남아 있으면 실측판 발송 금지.</span>
+  <span>노란 칸 = 2026-11-01~11-30 GA4 실측 export 값으로만 채운 뒤 발송(다른 기간·추정 금지). 하나라도 남아 있으면 실측판 발송 금지.</span>
 </div>
 
 <div class="page">
@@ -60,14 +60,14 @@
   </ul>
 
   <div class="measured-only">
-  <h2>2. 최근 30일 실측 (GA4, 기간 <span class="fill">[YYYY-MM-DD ~ YYYY-MM-DD]</span>, 국가 = 대한민국)</h2>
+  <h2>2. 2026년 11월 실측 (GA4, 기간 2026-11-01 ~ 2026-11-30, 국가 = 대한민국)</h2>
   <table>
     <tr><th>지표</th><th>값</th><th>단위</th><th>정의</th></tr>
     <tr><td>국내 사용자(공식)</td><td class="fill">[실측 후 기입]</td><td>사용자</td><td>GA4 활성 사용자, 채널 필터 없음</td></tr>
     <tr><td>(참고) 자동화 의심 트래픽 제외 시</td><td class="fill">[실측 후 기입]</td><td>사용자</td><td>참여율·세션당 이벤트·참여시간 3조건 모두 해당하는 유입 세그먼트를 뺀 참고값 (제외 세그먼트: <span class="fill">[기입]</span>). 봇 확정이 아니며 공식 수치는 위 행</td></tr>
     <tr><td>홈페이지 조회</td><td class="fill">[실측 후 기입]</td><td>페이지뷰</td><td><code>/</code> 조회수 (세션 <span class="fill">[기입]</span>, 사용자 <span class="fill">[기입]</span>)</td></tr>
     <tr><td>상황 정리 페이지 진입자</td><td class="fill">[실측 후 기입]</td><td>사용자</td><td>/chat 페이지 진입(답변 전), 중복 제거</td></tr>
-    <tr><td>상황 정리 시작자</td><td class="fill">[실측 후 기입]</td><td>사용자</td><td>/diagnosis 첫 질문 답변, 중복 제거 (/chat 경로의 첫 답변은 현재 측정하지 않음)</td></tr>
+    <tr><td>상황 정리 시작자</td><td class="fill">[실측 후 기입]</td><td>사용자</td><td>/diagnosis 첫 질문 답변, 중복 제거. 페이지 진입은 포함하지 않음 (/chat 경로의 첫 답변은 현재 측정하지 않음)</td></tr>
     <tr><td>상황 정리 완료자</td><td class="fill">[실측 후 기입]</td><td>사용자</td><td>결과 화면 도달, GA4 중복 제거</td></tr>
     <tr><td><span class="fill">{분야}</span> 완료</td><td class="fill">[실측 후 기입]</td><td>사용자</td><td>분야별 분해 (측정 가능 시)</td></tr>
     <tr><td>검색 노출·클릭 (참고)</td><td class="fill">[실측 후 기입]</td><td>노출·클릭</td><td>Search Console 30일</td></tr>
@@ -76,7 +76,7 @@
   </div>
   <div class="pre-only">
   <h2>2. 트래픽 수치</h2>
-  <p>트래픽 수치(국내 사용자·홈페이지 조회·상황 정리 완료자)는 GA4 실측이 끝나는 대로 <b>별도 제공</b>합니다. 추정치나 범위는 제시하지 않습니다.</p>
+  <p>트래픽 수치(국내 사용자·홈페이지 조회·상황 정리 완료자)는 2026년 11월 GA4 실측이 끝나는 대로 <b>별도 제공</b>합니다. 추정치나 범위는 제시하지 않습니다.</p>
   </div>
 
   <h2>3. 상품 — 베타 <span class="price">월 100,000원 (VAT 별도) 단일 가격</span></h2>

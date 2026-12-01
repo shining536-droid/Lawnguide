@@ -215,7 +215,7 @@ export default function HomeContent() {
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="font-bold tracking-tight text-white" style={{ lineHeight: '1.6' }}>
               <span className="block text-[1.5rem] sm:text-[1.8rem] md:text-4xl lg:text-5xl">변호사 만나기 전,</span>
-              <span className="block mt-2 text-[1.5rem] sm:text-[1.8rem] md:text-4xl lg:text-5xl">3분이면 상담 준비가 정리됩니다</span>
+              <span className="block mt-2 text-[1.5rem] sm:text-[1.8rem] md:text-4xl lg:text-5xl">짧은 질문 몇 개로 상담 준비가 정리됩니다</span>
             </h1>
           </div>
 
@@ -233,7 +233,7 @@ export default function HomeContent() {
               쟁점·준비서류·절차를{' '}<br className="sm:hidden" />AI로 미리 정리해 보세요.
             </p>
             <p className="mt-2 text-sm text-white/50">
-              평균 3분 · 무료 · 회원가입 없음
+              짧은 선택형 질문 · 무료 · 회원가입 없음
             </p>
           </div>
         </div>
@@ -254,8 +254,8 @@ export default function HomeContent() {
               <span className="mt-2 text-xs font-medium text-gray-600 md:text-sm">법률 분야</span>
             </div>
             <div className="flex flex-col items-center text-center">
-              <span className="text-2xl font-bold text-navy-700 md:text-3xl lg:text-4xl">3분</span>
-              <span className="mt-2 text-xs font-medium text-gray-600 md:text-sm">진단 소요</span>
+              <span className="text-2xl font-bold text-navy-700 md:text-3xl lg:text-4xl">선택형</span>
+              <span className="mt-2 text-xs font-medium text-gray-600 md:text-sm">짧은 질문, 타이핑 없음</span>
             </div>
             <div className="flex flex-col items-center text-center">
               <span className="text-2xl font-bold text-amber-600 md:text-3xl lg:text-4xl">무료</span>
@@ -571,7 +571,7 @@ export default function HomeContent() {
           </h2>
           <div className="mx-auto max-w-2xl space-y-4">
             {[
-              { q: '로앤가이드는 어떤 서비스인가요?', a: '법률 문제가 생겼을 때, 변호사를 만나기 전에 지금 해야 할 일, 준비서류, 주의사항을 3분 안에 정리해주는 무료 법률 준비 도우미입니다. 생성형 AI가 아니라 미리 설계된 질문 분기와 정리된 법률정보를 바탕으로 자동 안내합니다.' },
+              { q: '로앤가이드는 어떤 서비스인가요?', a: '법률 문제가 생겼을 때, 변호사를 만나기 전에 지금 해야 할 일, 준비서류, 주의사항을 짧은 선택형 질문으로 정리해주는 무료 법률 준비 도우미입니다. 생성형 AI가 아니라 미리 설계된 질문 분기와 정리된 법률정보를 바탕으로 자동 안내합니다.' },
               { q: '정말 무료인가요?', a: '네, 완전 무료입니다. 회원가입도 필요 없고, 모든 진단과 결과 확인에 비용이 없습니다.' },
               { q: '어떤 분야를 지원하나요?', a: '사기, 폭행, 성범죄, 이혼, 전세, 해고, 음주운전, 교통사고, 명예훼손, 마약, 상속, 학교폭력 등 30여 개 법률 분야를 지원합니다.' },
               { q: '진단 결과는 법적 효력이 있나요?', a: '아닙니다. 로앤가이드의 결과는 법적 효력을 갖는 유권해석이 아닙니다. 정확한 판단은 전문가 상담을 받으시기 바랍니다. 상담 전 준비를 돕는 참고 자료로 활용해주세요.' },
