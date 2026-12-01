@@ -215,7 +215,7 @@ export default function HomeContent() {
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="font-bold tracking-tight text-white" style={{ lineHeight: '1.6' }}>
               <span className="block text-[1.5rem] sm:text-[1.8rem] md:text-4xl lg:text-5xl">변호사 만나기 전,</span>
-              <span className="block mt-2 text-[1.5rem] sm:text-[1.8rem] md:text-4xl lg:text-5xl">3분 정리가 결과를 바꿉니다</span>
+              <span className="block mt-2 text-[1.5rem] sm:text-[1.8rem] md:text-4xl lg:text-5xl">3분이면 상담 준비가 정리됩니다</span>
             </h1>
           </div>
 
@@ -230,7 +230,7 @@ export default function HomeContent() {
               AI 무료 법률진단
             </Link>
             <p className="mx-auto mt-4 max-w-sm text-base leading-relaxed text-white/80 md:text-lg">
-              변호사 만나기 전,{' '}<br className="sm:hidden" />AI가 빠르게 대응 전략을 세워드립니다.
+              쟁점·준비서류·절차를{' '}<br className="sm:hidden" />AI로 미리 정리해 보세요.
             </p>
             <p className="mt-2 text-sm text-white/50">
               평균 3분 · 무료 · 회원가입 없음
@@ -596,7 +596,7 @@ export default function HomeContent() {
         <div className="container-wide">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-xl font-bold leading-snug text-navy-700 md:text-2xl">
-              변호사 만나기 전,<br />준비가 결과를 바꿉니다
+              변호사 만나기 전,<br />상담 준비를 먼저 정리해 보세요
             </h2>
             <div className="mt-8">
               <Link

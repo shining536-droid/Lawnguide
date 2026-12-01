@@ -11,6 +11,8 @@
 | `ad_kakao_click` | 카카오 채널 클릭 | `ad_id, field, placement` | 1회 |
 | `ad_site_click` | 홈페이지 이동 | `ad_id, field, placement` | 1회 |
 | `home_lawyers_more_click` | 홈 광고 블록 "변호사 더 보기" 클릭 | `n_ads_shown` | 1회 |
+
+노출 균형 검증용 export(02 §2-1 B): `ad_impression` 을 `ad_id × 날짜 × placement × position` 으로 뽑은 `ad_impressions_by_ad_day.csv`. 균형 지수 = min/max 광고주별 월 노출 ≥ 0.80, 위치 1·2 점유율 ±15 %p. 월 리포트에 모든 광고주 노출 수(익명 표기)와 균형 지수를 함께 싣는다.
 | `result_lawyers_click` | 진단 결과 카드의 "{분야} 변호사 보기" 클릭 | `domain, result_type_id?` → **답변·risk 는 보내지 않음** | 1회 |
 
 기존 유지: `chat_start/complete`, `situation_start/complete`, `cta_click`. `expert_modal_view`·`expert_waitlist_click` 은 버튼 대체 시점에 종료(리포트 연속성 위해 2주 병행 후 제거).

@@ -96,7 +96,7 @@ def main():
     r = rows(folder, 'users_country_channel.csv')
     kr_total_users = kr_total_sessions = None
     if r is None:
-        out += ['## 1·2. 국내 사용자', '', '| 국내 사용자(전체) | %s |' % NA, '| 국내 사용자(의심 세그먼트 제외) | %s |' % NA, '']
+        out += ['## 1·2. 국내 사용자', '', '| 국내 사용자(전체)=공식 UV | %s |' % NA, '| (참고) 의심 세그먼트 제외 시 | %s |' % NA, '']
     else:
         segs, foreign = [], collections.Counter()
         for x in r:
@@ -107,17 +107,17 @@ def main():
                 continue
             er, eps, aet = rate(col(x, 'eng_rate')), num(col(x, 'ev_per_sess')), num(col(x, 'avg_eng'))
             conds = [er is not None and er < 0.10, eps is not None and eps <= 2, aet is not None and aet < 3]
-            verdict = '의심(제외)' if all(conds) else ('검토(포함)' if sum(conds) == 2 else '정상')
+            verdict = '의심(참고치에서만 제외, 봇 확정 아님)' if all(conds) else ('검토(포함)' if sum(conds) == 2 else '정상')
             segs.append((ch or '(not set)', u, s, er, eps, aet, verdict))
         kr_total_users = sum(x[1] for x in segs)      # 국가×채널 행 합 — 사용자 중복 가능성 주석
         kr_total_sessions = sum(x[2] for x in segs)
         excluded_u = sum(x[1] for x in segs if x[6].startswith('의심'))
         out += ['## 1·2. 국내 사용자 (국가 = 대한민국)', '',
                 '| 지표 | 값 | 단위 | 비고 |', '|---|---|---|---|',
-                '| 국내 사용자(전체) | %s | 사용자 | 채널 행 합산값. 같은 사용자가 두 채널에 걸치면 중복될 수 있음 → GA4 보고서에서 국가=KR 단일 행의 활성 사용자를 확인해 그 값으로 덮어쓴다 |' % fmt(kr_total_users),
+                '| **국내 사용자(전체) = 공식 UV** | %s | 사용자 | 채널 행 합산값. 같은 사용자가 두 채널에 걸치면 중복될 수 있음 → GA4 보고서에서 국가=KR 단일 행의 활성 사용자를 확인해 그 값으로 덮어쓴다 |' % fmt(kr_total_users),
                 '| 국내 세션 | %s | 세션 | 사용자와 다른 단위 |' % fmt(kr_total_sessions),
-                '| 국내 사용자(자동화 의심 세그먼트 제외) | %s | 사용자 | 아래 표에서 "의심(제외)" 행의 사용자만 뺌. Unassigned 는 채널 이름만으로 빼지 않음 |' % fmt(kr_total_users - excluded_u),
-                '| 제외한 사용자 | %s | 사용자 | |' % fmt(excluded_u), '',
+                '| (참고) 국내 사용자 — 자동화 의심 세그먼트 제외 시 | %s | 사용자 | 공식 UV 아님. 아래 표에서 "의심" 행의 사용자만 뺀 참고값. 의심 = 확정 아님, Unassigned 는 채널 이름만으로 빼지 않음 |' % fmt(kr_total_users - excluded_u),
+                '| (참고) 의심 세그먼트 사용자 | %s | 사용자 | 공식 UV 에서 빼지 않음 |' % fmt(excluded_u), '',
                 '### 채널별 세그먼트 (의심 판정: 참여율<10% AND 세션당 이벤트≤2 AND 평균 참여시간<3초)', '',
                 '| 채널 | 사용자 | 세션 | 참여율 | 세션당 이벤트 | 평균 참여시간(초) | 판정 |', '|---|---|---|---|---|---|---|']
         for ch, u, s, er, eps, aet, v in sorted(segs, key=lambda t: -t[1]):
@@ -143,7 +143,7 @@ def main():
 
     # ── 4·6·9. 이벤트별 (각각, 합산 안 함) ──
     r = rows(folder, 'events_by_name_country.csv')
-    out += ['## 4·6·9. 진단 이벤트 — 각각 집계 (chat_start = /chat 페이지 진입 시, situation_start = 첫 답변 시 → 발사 조건이 달라 더하지 않음)', '']
+    out += ['## 4·6·9. 진단 이벤트 — 각각 집계 (chat_start = /chat **페이지 진입**(진단 시작 아님), situation_start = /diagnosis **첫 답변**(실제 시작), *_complete = 결과 화면 도달(완료) → 더하지 않음. /chat 첫 답변은 이벤트 없음 → 측정 불가)', '']
     if r is None:
         out += ['| chat_start / situation_start / chat_complete / situation_complete | %s |' % NA, '']
     else:
@@ -157,7 +157,7 @@ def main():
             a[0] += num(col(x, 'events')) or 0; a[1] += num(col(x, 'total_users')) or 0
         scope = 'KR' if has_kr else '전체(국가 열 없음)'
         out += ['| 이벤트 (%s) | 이벤트 수 | 총 사용자 | 발사 시점 |' % scope, '|---|---|---|---|']
-        when = {'chat_start': '/chat 진입(답변 전)', 'situation_start': '/diagnosis 첫 답변', 'chat_complete': '/chat 결과 카드', 'situation_complete': '/diagnosis 결과',
+        when = {'chat_start': '/chat 페이지 진입(답변 전, 진단 시작 아님)', 'situation_start': '/diagnosis 첫 답변', 'chat_complete': '/chat 결과 카드', 'situation_complete': '/diagnosis 결과',
                 'cta_click': '스포크·결과 CTA 클릭', 'expert_modal_view': '결과 카드 "전문가 상담 안내 보기"', 'expert_waitlist_click': '대기 신청 클릭'}
         for e in START + COMPLETE + SIGNALS:
             ev, us = agg.get(e, [None, None])
@@ -165,13 +165,13 @@ def main():
         cc, sc = agg.get('chat_complete', [0, 0])[0], agg.get('situation_complete', [0, 0])[0]
         cs, ss = agg.get('chat_start', [0, 0])[0], agg.get('situation_start', [0, 0])[0]
         out += ['', '| 경로별 완료율 (이벤트 수 기준) | 값 |', '|---|---|',
-                '| /chat: chat_complete ÷ chat_start | %s |' % ('%.1f%%' % (100 * cc / cs) if cs else NA),
+                '| /chat: chat_complete ÷ chat_start (진입→완료, 시작→완료 아님) | %s |' % ('%.1f%%' % (100 * cc / cs) if cs else NA),
                 '| /diagnosis: situation_complete ÷ situation_start | %s |' % ('%.1f%%' % (100 * sc / ss) if ss else NA), '']
 
     # ── 5·7. 고유 시작자·완료자 (GA4 중복 제거) ──
-    out += ['## 5·7. 고유 진단 시작자·완료자 (이벤트 필터 보고서의 총 사용자 = GA4 중복 제거값, 사용자 단위)', '',
+    out += ['## 5·7. 고유 진입·시작자(참고)·고유 완료자 (이벤트 필터 보고서의 총 사용자 = GA4 중복 제거값, 사용자 단위)', '',
             '| 지표 | 값 | 단위 |', '|---|---|---|']
-    for name, lab in (('unique_start_users.csv', '고유 진단 시작자 (chat_start ∪ situation_start)'), ('unique_complete_users.csv', '고유 진단 완료자 (chat_complete ∪ situation_complete)')):
+    for name, lab in (('unique_start_users.csv', '고유 진입·시작자 (chat 페이지 진입 ∪ diagnosis 첫 답변, 참고)'), ('unique_complete_users.csv', '고유 진단 완료자 (chat_complete ∪ situation_complete)')):
         r = rows(folder, name)
         if r is None:
             out.append('| %s | %s | 사용자 |' % (lab, NA)); continue

@@ -43,16 +43,12 @@
   .stats b{display:block;font-size:30px;color:var(--navy)}
   .stats b.am{color:var(--amber600)}
   .stats span{display:block;margin-top:6px;font-size:13px;color:var(--gray600)}
-  /* dark variant */
-  .dark .adband{background:transparent;border:0;padding:36px 0 0}
-  .dark .adhead h2{color:#fff}.dark .adhead .disc{color:rgba(255,255,255,.6)}
-  .dark .badge{background:rgba(255,255,255,.1);color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.2)}
-  .dark .card{background:rgba(255,255,255,.96)}
-  .dark .more{color:#fff;border-color:rgba(255,255,255,.3)}.dark .foot .free{color:rgba(255,255,255,.55)}
   .sep{background:#111827;color:#fff;font-size:13px;padding:8px 16px;letter-spacing:.02em}
   @media (max-width:760px){
     .hero h1{font-size:25px}.cta{font-size:17px;padding:16px 28px}
-    .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;margin:0 -20px;padding-left:20px;padding-right:20px}
+    /* 가로 스크롤은 광고 영역 내부 .cards 트랙에서만 — 페이지(body)·히어로·4-배지는 가로 스크롤 없음 */
+    .adband{overflow-x:clip}
+    .cards{display:flex;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;margin:0 -20px;padding-left:20px;padding-right:20px}
     .card{flex:0 0 78%;scroll-snap-align:start}
     .card.m-hide{display:none}
     .stats .g{grid-template-columns:repeat(2,1fr)}
@@ -60,15 +56,15 @@
 </style>
 </head>
 <body>
-<div class="note">정적 시안 · 예시 데이터(실존 인물 아님) · 구현 전 · 2026-12-01 — 시안 B(흰 띠)가 기본안, 시안 A(히어로 내부)는 비교용</div>
+<div class="note">정적 시안 · 예시 데이터(실존 인물 아님) · 구현 전 · 2026-12-01 — 시안 B 확정(오너 2026-12-01): 히어로 CTA 바로 아래 흰색 독립 영역, 모바일 가로 스크롤은 광고 영역 내부만</div>
 
 <!-- ───────────── 시안 B: 히어로 바로 아래 흰 띠 (기본안) ───────────── -->
-<div class="sep">시안 B — 히어로(진단 CTA) 바로 아래 흰 띠, 4-배지 위 · 기본안</div>
+<div class="sep">시안 B(확정) — 히어로(진단 CTA) 바로 아래 흰색 독립 영역, 4-배지 위</div>
 <section class="hero">
   <div class="wrap">
-    <h1>변호사 만나기 전,<br>3분 정리가 결과를 바꿉니다</h1>
+    <h1>변호사 만나기 전,<br>3분이면 상담 준비가 정리됩니다</h1>
     <a class="cta" href="#">💬 AI 무료 법률진단</a>
-    <p>변호사 만나기 전, AI가 빠르게 대응 전략을 세워드립니다.</p>
+    <p>쟁점·준비서류·절차를 AI로 미리 정리해 보세요.</p>
     <small>평균 3분 · 무료 · 회원가입 없음</small>
   </div>
 </section>
@@ -115,44 +111,5 @@
   <div><b class="am">무료</b><span>회원가입 없음</span></div>
 </div></div></section>
 
-<!-- ───────────── 시안 A: 히어로 내부 (비교용) ───────────── -->
-<div class="sep" style="margin-top:40px">시안 A — 히어로 내부, 진단 CTA 아래 (비교용)</div>
-<section class="hero dark" style="padding-bottom:40px">
-  <div class="wrap">
-    <h1>변호사 만나기 전,<br>3분 정리가 결과를 바꿉니다</h1>
-    <a class="cta" href="#">💬 AI 무료 법률진단</a>
-    <p>변호사 만나기 전, AI가 빠르게 대응 전략을 세워드립니다.</p>
-    <small>평균 3분 · 무료 · 회원가입 없음</small>
-    <div class="adband" style="text-align:left">
-      <div class="adhead">
-        <h2><span class="badge">광고</span> 분야별 변호사</h2>
-        <div class="disc">유료 광고 · 광고주 간 순환 노출(광고비 차등 없음) · 사건 소개·알선 없음</div>
-      </div>
-      <div class="cards">
-        <article class="card"><span class="tag">AD</span>
-          <div class="who"><div class="photo">사진</div><div><div class="name">김○○<span>변호사</span></div><div class="firm">법무법인 ○○ · 서울지방변호사회</div></div></div>
-          <div class="fields"><span class="chip">부당해고</span><span class="chip">임금체불</span></div>
-          <div class="region">서울 서초</div>
-        </article>
-        <article class="card"><span class="tag">AD</span>
-          <div class="who"><div class="photo">사진</div><div><div class="name">이○○<span>변호사</span></div><div class="firm">○○법률사무소 · 서울지방변호사회</div></div></div>
-          <div class="fields"><span class="chip">이혼</span><span class="chip">양육비</span></div>
-          <div class="region">서울 강남</div>
-        </article>
-        <article class="card m-hide"><span class="tag">AD</span>
-          <div class="who"><div class="photo">사진</div><div><div class="name">박○○<span>변호사</span></div><div class="firm">법무법인 ○○ · 경기중앙지방변호사회</div></div></div>
-          <div class="fields"><span class="chip">사기</span><span class="chip">명예훼손</span></div>
-          <div class="region">수원</div>
-        </article>
-        <article class="card m-hide"><span class="tag">AD</span>
-          <div class="who"><div class="photo">사진</div><div><div class="name">최○○<span>변호사</span></div><div class="firm">○○법률사무소 · 부산지방변호사회</div></div></div>
-          <div class="fields"><span class="chip">교통사고</span><span class="chip">음주운전</span></div>
-          <div class="region">부산</div>
-        </article>
-      </div>
-      <div class="foot"><a class="more" href="#">변호사 더 보기 →</a><div class="free">무료 상담: 법률구조공단 132</div></div>
-    </div>
-  </div>
-</section>
 </body>
 </html>
