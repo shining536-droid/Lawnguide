@@ -259,7 +259,7 @@ def compare(base, cur, policy=None):
                 continue
             add('FAIL', 'STATUS_REGRESSION', p, '%s → %s' % (b.get('status'), c.get('status')))
             continue
-        if not (b and c) or c.get('status') != 200 or b.get('status') != 200 or c.get('dynamic'):
+        if not (b and c) or c.get('status') != 200 or b.get('status') != 200 or c.get('dynamic') or b.get('dynamic'):   # /chat 같은 동적 라우트는 정적 스냅샷에 HTML 이 없어 비교 불가(존재만 확인)
             continue
         if b.get('canonical') != c.get('canonical'):
             add('FAIL', 'CANONICAL_CHANGED', p, '%s → %s' % (b.get('canonical'), c.get('canonical')))

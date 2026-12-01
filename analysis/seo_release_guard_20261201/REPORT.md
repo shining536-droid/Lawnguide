@@ -67,4 +67,17 @@
 계획서(영향 URL 목록·되돌리기·판정 규칙) → approvals 등록(한도 숫자 올리지 않기) → 1도메인/50페이지 선검증 → 1~2주 관찰 → 확대 → gate/postdeploy/accept. 날짜는 실질 변경에만, URL·canonical·sitemap 구조는 바꾸지 않는다. 이 작업 뒤의 우선순위는 변호사 광고주 모집이며, SEO 구조 변경은 이 규칙 아래에서만 진행한다.
 
 ## 9. 검증·배포
-__DEPLOY_RESULT__
+| 항목 | 결과 |
+|---|---|
+| tsc / next build(법률 게이트 자동) | 0 errors / exit 0 (7·8·9회차 모두) |
+| verify_routes | 에러 0 (변경 없음) |
+| check_legal_citations | 886파일 findings 0 |
+| seo_release_guard selftest | 14/14 |
+| seo_release_guard gate (빌드 vs 기준선) | FAIL 0 · WARN 0 |
+| 빌드 재현성 | 8회차 vs 9회차 핵심 HTML 5,255페이지 일치 |
+| 커밋·배포 | 49ea6db push → Vercel 배포 약 3분 후 프로덕션 핵심 HTML 해시가 로컬 기준선과 일치 |
+| postdeploy (프로덕션 HTTP, 키 385페이지 + sitemap 5,221) | FAIL 0 · WARN 0 — 첫 실행에서 /chat(동적·의도된 noindex) 비교 오탐 1건을 규칙에서 제외 후 재실행 |
+| URL·canonical·sitemap | 5,221 URL 동일, 삭제 0, canonical 변경 0, lastmod 변경 0 |
+| 기준선 | `seo/baseline.json` = 9회차 빌드(커밋 49ea6db 입력), 이력 `seo/BASELINE_HISTORY.md` |
+
+프로덕션에서 바뀐 것은 관련글 추천 조합의 '고정' 뿐이다(이전에는 배포마다 무작위로 바뀌던 것). URL·canonical·sitemap·lastmod·메타·H1 은 변경 없음.
