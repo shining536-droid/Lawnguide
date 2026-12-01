@@ -21,7 +21,8 @@
   4. `cd web && npx next build` 성공 확인
   5. **법률정보 게이트**: `python -I -X utf8 scripts/check_legal_citations.py --files web/src/data/spoke/spokes-batch{N}-*.ts` 잔존 0 (구법 법정형·시행 예정 제도 현행 표기 검사, 2026-11-30 신설). 정답인 줄은 `scripts/legal_scan_allow.txt` 에 사유와 함께 등록. 매주 1회 `--verify-registry` 로 조문 변동 확인.
      - 2026-12-01 확장: 인자 없이 실행하면 스포크+허브+`procedure-data-generated.ts`+`domains/**/*.json`(/chat·/diagnosis 결과)+컴포넌트+`kb/*/*_current.json` 전체를 검사하고, 시작 시 회귀 테스트(`scripts/legal_regression_cases.json`)와 Override 정합성(`scripts/legal_overrides.py check`)을 먼저 돌린다. **`cd web && npx next build` 가 이 전체 검사를 자동 실행해 실패 시 빌드를 중단**한다(`web/next.config.js`; Vercel 에서는 건너뜀, 임시 우회 `LEGAL_GATE=skip`). 새 구법 패턴을 발견하면 RULES 에 규칙 + 회귀 케이스를 함께 추가
-  6. 5단계 전부 통과 후에만 push
+  6. **SEO Release Guard** (2026-12-01 신설): `python scripts/seo_release_guard.py gate` FAIL 0. 빌드 산출물을 기준선(`seo/baseline.json`)과 비교 — URL 삭제·404·canonical·noindex·메타 대량 변경·lastmod 대량/역행/미래/날짜만 갱신·JSON-LD 불일치·키 페이지 핵심 HTML·내부링크·GA4·진단 버튼. 대규모 변경은 `scripts/seo_guard_policy.json` approvals 에 사유·범위·기한을 적어 통과(숫자 한도 올리지 않기). 운영 절차: `docs/SEO_RELEASE_RUNBOOK.md`
+  7. 6단계 전부 통과 후에만 push. **push·배포 후**: `python scripts/seo_release_guard.py postdeploy` PASS → `python scripts/seo_release_guard.py accept --current seo/snapshots/gate_latest.json --reason "배치 bNNN"` 으로 기준선 전진(안 하면 다음 날 '추가 URL' 누적)
 - **push 후 필수: IndexNow ping (Vercel 배포 완료 후):**
   - 전체 흐름: 스포크 batch 생성 → `cd web && npx next build` → `git status` 확인 → main push → (Vercel 배포 완료 후) `python scripts/indexnow_ping.py`
   - 그날 최신 batch의 `/guide` URL을 Bing·네이버 IndexNow에 제출 (Google 미지원 — Search Console 색인요청과 별개)

@@ -383,12 +383,20 @@ export default function GuideSpokePage({ params }: PageProps) {
             ─ 사용자가 자기 도메인 깊이 + 옆 도메인 탐색 동시에 가능
             ─ score: same type +1, same perspective +1, has procedure +0.5, randomize +0.5 */}
         {siblings.length > 0 && (() => {
+          // 2026-12-01: Math.random() 제거 → 빌드마다 추천 링크·순서가 바뀌어(비결정 빌드) 배포 때마다 전 스포크의
+          // 내부링크 그래프가 흔들리고 SEO Release Guard 의 산출물 비교도 불가능했다. 같은 입력이면 같은 HTML 이 나오도록
+          // (현재 slug, 후보 slug) 해시로 0~0.5 의 고정 가중치를 만든다 — 다양성은 유지, 결과는 재현 가능.
+          const tieBreak = (a: string, b: string) => {
+            let h = 2166136261;
+            for (const ch of `${a}|${b}`) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+            return (h % 1000) / 2000; // 0 ~ 0.4995
+          };
           const scoreItem = (s: typeof page) => {
             let score = 0;
             if (s.type === page.type) score += 1;
             if (s.perspective && page.perspective && s.perspective === page.perspective) score += 1;
             if (hasProcedure(s.domain)) score += 0.5;
-            score += Math.random() * 0.5;
+            score += tieBreak(page.slug, s.slug);
             return score;
           };
           // 같은 도메인 풀에서 top 3

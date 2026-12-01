@@ -218,16 +218,29 @@ function trackBlockChanges(result) {
   const today = process.env.PROCEDURE_CHANGE_DATE || localToday;
   const state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf-8')) : { _doc: '', domains: {} };
   state._doc = '스포크 공용 절차블록(SpokeProcedureBlock) 렌더 데이터의 해시와 마지막 실질 변경일. scripts/generate-procedure-data.mjs 가 관리한다 — 직접 고치지 말 것(처음 보는 도메인은 baseline 으로 hash 만 기록되고, 이후 해시가 바뀐 날이 changed_on 이 된다). changed_on 은 web/src/data/procedure-lastmod-generated.ts 로 나가 해당 도메인 전체 스포크의 sitemap lastmod·JSON-LD dateModified 에 반영된다.';
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(today) || today > localToday) {
+    throw new Error(`PROCEDURE_CHANGE_DATE=${today} 가 형식에 안 맞거나 미래 날짜입니다(오늘 ${localToday})`);
+  }
   const changed = [];
+  const note = process.env.PROCEDURE_CHANGE_NOTE;   // 변경 사유 — 해시가 바뀐 도메인이 있으면 필수 (대량 날짜 갱신 방지)
   for (const [domain, d] of Object.entries(result)) {
     const hash = blockFingerprint(d);
     const prev = state.domains[domain];
     if (!prev) {
       state.domains[domain] = { hash, baseline_on: today };
     } else if (prev.hash !== hash) {
-      state.domains[domain] = { ...prev, hash, changed_on: today, prev_hash: prev.hash };
       changed.push(domain);
+      if (!note) continue;   // 사유 없으면 상태를 바꾸지 않고 아래에서 중단
+      if (prev.changed_on && today < prev.changed_on) throw new Error(`${domain}: changed_on 이 과거로 이동(${prev.changed_on} → ${today})`);
+      state.domains[domain] = { ...prev, hash, changed_on: today, prev_hash: prev.hash, note };
     }
+  }
+  if (changed.length && !note) {
+    console.error(`\n⛔ 절차블록 렌더 데이터가 바뀐 도메인: ${changed.join(', ')}`);
+    console.error(`   이 도메인들의 모든 스포크(sitemap lastmod·dateModified)가 ${today} 로 갱신됩니다.`);
+    console.error(`   의도한 실질 변경이면 사유를 주고 다시 실행:  PROCEDURE_CHANGE_NOTE="근기법 107조 반영" node scripts/generate-procedure-data.mjs`);
+    console.error(`   (사소한 표기·공백 수정이라 날짜를 올리면 안 되면 원본을 되돌리세요. 상태 파일은 바꾸지 않았습니다.)`);
+    process.exit(3);
   }
   fs.writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n', 'utf-8');
   const entries = Object.entries(state.domains).filter(([, v]) => v.changed_on).sort();

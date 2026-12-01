@@ -6,3 +6,6 @@ web/.next
 # IndexNow (manual ping) — local key + submission history, never commit
 scripts/.indexnow_key
 scripts/indexnow_submitted.log
+
+# SEO Release Guard: 스냅샷은 로컬 작업물(기준선 seo/baseline.json 만 커밋)
+seo/snapshots/

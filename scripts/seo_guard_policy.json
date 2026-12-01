@@ -1,0 +1,9 @@
+{
+  "_doc": "seo_release_guard.py 정책. 숫자는 '예상 가능한 일일 배치' 규모 기준. 대규모 변경은 숫자를 올리지 말고 approvals 에 사유·범위·기한을 적어 통과시킨 뒤 accept 로 기준선을 갱신한다.",
+  "max_added": 200,
+  "max_meta_changes": 20,
+  "max_lastmod_changes": 50,
+  "max_key_core_changes": 30,
+  "max_sitemap_shrink_pct": 1.0,
+  "approvals": []
+}
