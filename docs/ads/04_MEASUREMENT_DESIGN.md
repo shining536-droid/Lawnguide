@@ -3,13 +3,14 @@
 ## 1. 이벤트 (GA4, 기존 `gtag('event', …)` 패턴 그대로)
 | 이벤트 | 발생 시점 | 매개변수 | 중복 규칙 |
 |---|---|---|---|
-| `ad_impression` | 카드가 뷰포트 50% 이상 **1초** 연속 노출(IntersectionObserver) — 뷰어블 기준 | `ad_id, field, region, placement('home'|'lawyers'|'result_cta'), position(1..n), page_path` | 같은 페이지뷰에서 ad_id 당 1회 |
+| `ad_impression` | 카드가 뷰포트 50% 이상 **1초** 연속 노출(IntersectionObserver) — 뷰어블 기준 | `ad_id, field, region, placement('home'|'lawyers'|'result_cta') — 홈 카드 직접 노출(v2)이라 'home' 노출이 실제 광고 노출로 집계됨, position(1..n), page_path` | 같은 페이지뷰에서 ad_id 당 1회 |
 | `ad_list_view` | `/lawyers` 목록 렌더 완료 | `field, region, n_ads, n_free, source('home'|'result'|'direct')` | 페이지뷰당 1회 |
 | `ad_profile_view` | 카드 펼침/상세 열기 | `ad_id, field, placement` | 페이지뷰당 ad_id 1회 |
 | `ad_phone_reveal` | 전화번호 보기 클릭 | `ad_id, field, placement` | 1회 |
 | `ad_phone_click` | `tel:` 클릭 | `ad_id, field, placement` | 1회 |
 | `ad_kakao_click` | 카카오 채널 클릭 | `ad_id, field, placement` | 1회 |
 | `ad_site_click` | 홈페이지 이동 | `ad_id, field, placement` | 1회 |
+| `home_lawyers_more_click` | 홈 광고 블록 "변호사 더 보기" 클릭 | `n_ads_shown` | 1회 |
 | `result_lawyers_click` | 진단 결과 카드의 "{분야} 변호사 보기" 클릭 | `domain, result_type_id?` → **답변·risk 는 보내지 않음** | 1회 |
 
 기존 유지: `chat_start/complete`, `situation_start/complete`, `cta_click`. `expert_modal_view`·`expert_waitlist_click` 은 버튼 대체 시점에 종료(리포트 연속성 위해 2주 병행 후 제거).

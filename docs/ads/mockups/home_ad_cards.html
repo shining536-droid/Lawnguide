@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>홈페이지 변호사 광고 카드 — 정적 시안 (2026-12-01, 미구현)</title>
+<style>
+  :root{--navy:#1B3155;--navy900:#0f1a2e;--amber:#f59e0b;--amber600:#d97706;--gray50:#f9fafb;--gray100:#f3f4f6;--gray200:#e5e7eb;--gray500:#6b7280;--gray600:#4b5563;--gray700:#374151}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;color:#111827;background:#fff;-webkit-font-smoothing:antialiased}
+  .note{background:#fff7ed;border-bottom:1px solid #fed7aa;color:#9a3412;font-size:13px;padding:10px 16px;text-align:center}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  /* hero (현행 HomeContent.tsx 와 동일 톤) */
+  .hero{background:linear-gradient(135deg,#0f1a2e,#162240 50%,#1e3050);color:#fff;padding:72px 0 56px;text-align:center}
+  .hero h1{font-size:40px;line-height:1.5;margin:0;font-weight:700;letter-spacing:-.02em}
+  .cta{display:inline-flex;align-items:center;gap:8px;margin-top:36px;background:var(--amber);color:var(--navy900);font-weight:700;font-size:20px;padding:20px 40px;border-radius:16px;text-decoration:none}
+  .hero p{margin:14px 0 0;color:rgba(255,255,255,.8);font-size:17px}
+  .hero small{display:block;margin-top:8px;color:rgba(255,255,255,.5);font-size:13px}
+  /* ── 광고 블록 ── */
+  .adband{background:#fff;border-bottom:1px solid var(--gray100);padding:28px 0 32px}
+  .adhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .adhead h2{font-size:17px;margin:0;color:var(--navy);font-weight:700;display:flex;align-items:center;gap:8px}
+  .badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;padding:3px 7px;border-radius:5px;background:var(--gray100);color:var(--gray600);border:1px solid var(--gray200)}
+  .adhead .disc{font-size:12px;color:var(--gray500);line-height:1.5}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .card{border:1px solid var(--gray200);border-radius:14px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:10px;position:relative}
+  .card .tag{position:absolute;top:12px;right:12px;font-size:10px;font-weight:700;color:var(--gray500);border:1px solid var(--gray200);border-radius:4px;padding:2px 5px;background:var(--gray50)}
+  .who{display:flex;gap:12px;align-items:center}
+  .photo{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#dbe3ef,#b8c5d9);flex:none;display:flex;align-items:center;justify-content:center;color:#4b5f7f;font-size:11px}
+  .name{font-weight:700;font-size:16px;color:#111827}
+  .name span{font-weight:500;font-size:13px;color:var(--gray500);margin-left:4px}
+  .firm{font-size:13px;color:var(--gray600);margin-top:2px}
+  .fields{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{font-size:12px;background:#eef3fa;color:var(--navy);border-radius:999px;padding:3px 9px}
+  .region{font-size:12px;color:var(--gray500)}
+  .more{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none;border:1px solid var(--gray200);padding:10px 16px;border-radius:10px}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+  .foot .free{font-size:12px;color:var(--gray500)}
+  /* 4-배지 */
+  .stats{border-bottom:1px solid var(--gray100);background:#fff;padding:36px 0}
+  .stats .g{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;max-width:880px;margin:0 auto;text-align:center}
+  .stats b{display:block;font-size:30px;color:var(--navy)}
+  .stats b.am{color:var(--amber600)}
+  .stats span{display:block;margin-top:6px;font-size:13px;color:var(--gray600)}
+  /* dark variant */
+  .dark .adband{background:transparent;border:0;padding:36px 0 0}
+  .dark .adhead h2{color:#fff}.dark .adhead .disc{color:rgba(255,255,255,.6)}
+  .dark .badge{background:rgba(255,255,255,.1);color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.2)}
+  .dark .card{background:rgba(255,255,255,.96)}
+  .dark .more{color:#fff;border-color:rgba(255,255,255,.3)}.dark .foot .free{color:rgba(255,255,255,.55)}
+  .sep{background:#111827;color:#fff;font-size:13px;padding:8px 16px;letter-spacing:.02em}
+  @media (max-width:760px){
+    .hero h1{font-size:25px}.cta{font-size:17px;padding:16px 28px}
+    .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;margin:0 -20px;padding-left:20px;padding-right:20px}
+    .card{flex:0 0 78%;scroll-snap-align:start}
+    .card.m-hide{display:none}
+    .stats .g{grid-template-columns:repeat(2,1fr)}
+  }
+</style>
+</head>
+<body>
+<div class="note">정적 시안 · 예시 데이터(실존 인물 아님) · 구현 전 · 2026-12-01 — 시안 B(흰 띠)가 기본안, 시안 A(히어로 내부)는 비교용</div>
+
+<!-- ───────────── 시안 B: 히어로 바로 아래 흰 띠 (기본안) ───────────── -->
+<div class="sep">시안 B — 히어로(진단 CTA) 바로 아래 흰 띠, 4-배지 위 · 기본안</div>
+<section class="hero">
+  <div class="wrap">
+    <h1>변호사 만나기 전,<br>3분 정리가 결과를 바꿉니다</h1>
+    <a class="cta" href="#">💬 AI 무료 법률진단</a>
+    <p>변호사 만나기 전, AI가 빠르게 대응 전략을 세워드립니다.</p>
+    <small>평균 3분 · 무료 · 회원가입 없음</small>
+  </div>
+</section>
+
+<section class="adband" aria-label="변호사 광고">
+  <div class="wrap">
+    <div class="adhead">
+      <h2><span class="badge">광고</span> 분야별 변호사</h2>
+      <div class="disc">유료 광고입니다. 광고비를 지불한 변호사가 표시되며, 순서는 광고주 간 순환(무작위)으로 광고비 차등이 없습니다. 로앤가이드는 사건을 소개·알선하지 않고 상담 내용을 전달하지 않습니다.</div>
+    </div>
+    <div class="cards">
+      <article class="card"><span class="tag">AD</span>
+        <div class="who"><div class="photo">사진</div><div><div class="name">김○○<span>변호사</span></div><div class="firm">법무법인 ○○ · 서울지방변호사회</div></div></div>
+        <div class="fields"><span class="chip">부당해고</span><span class="chip">임금체불</span><span class="chip">산재</span></div>
+        <div class="region">서울 서초 · 경기 남부</div>
+      </article>
+      <article class="card"><span class="tag">AD</span>
+        <div class="who"><div class="photo">사진</div><div><div class="name">이○○<span>변호사</span></div><div class="firm">○○법률사무소 · 서울지방변호사회</div></div></div>
+        <div class="fields"><span class="chip">이혼</span><span class="chip">양육비</span><span class="chip">상속</span></div>
+        <div class="region">서울 강남 · 송파</div>
+      </article>
+      <article class="card m-hide"><span class="tag">AD</span>
+        <div class="who"><div class="photo">사진</div><div><div class="name">박○○<span>변호사</span></div><div class="firm">법무법인 ○○ · 경기중앙지방변호사회</div></div></div>
+        <div class="fields"><span class="chip">사기</span><span class="chip">명예훼손</span><span class="chip">폭행</span></div>
+        <div class="region">수원 · 성남</div>
+      </article>
+      <article class="card m-hide"><span class="tag">AD</span>
+        <div class="who"><div class="photo">사진</div><div><div class="name">최○○<span>변호사</span></div><div class="firm">○○법률사무소 · 부산지방변호사회</div></div></div>
+        <div class="fields"><span class="chip">교통사고</span><span class="chip">음주운전</span></div>
+        <div class="region">부산 · 경남</div>
+      </article>
+    </div>
+    <div class="foot">
+      <a class="more" href="#">변호사 더 보기 (분야·지역별) →</a>
+      <div class="free">비용 부담 없이 먼저 상담하려면: 대한법률구조공단 132 · 노동부 1350 · 여성긴급전화 1366</div>
+    </div>
+  </div>
+</section>
+
+<section class="stats"><div class="wrap"><div class="g">
+  <div><b>110,000+</b><span>법률 데이터</span></div>
+  <div><b>30여 개</b><span>법률 분야</span></div>
+  <div><b>3분</b><span>진단 소요</span></div>
+  <div><b class="am">무료</b><span>회원가입 없음</span></div>
+</div></div></section>
+
+<!-- ───────────── 시안 A: 히어로 내부 (비교용) ───────────── -->
+<div class="sep" style="margin-top:40px">시안 A — 히어로 내부, 진단 CTA 아래 (비교용)</div>
+<section class="hero dark" style="padding-bottom:40px">
+  <div class="wrap">
+    <h1>변호사 만나기 전,<br>3분 정리가 결과를 바꿉니다</h1>
+    <a class="cta" href="#">💬 AI 무료 법률진단</a>
+    <p>변호사 만나기 전, AI가 빠르게 대응 전략을 세워드립니다.</p>
+    <small>평균 3분 · 무료 · 회원가입 없음</small>
+    <div class="adband" style="text-align:left">
+      <div class="adhead">
+        <h2><span class="badge">광고</span> 분야별 변호사</h2>
+        <div class="disc">유료 광고 · 광고주 간 순환 노출(광고비 차등 없음) · 사건 소개·알선 없음</div>
+      </div>
+      <div class="cards">
+        <article class="card"><span class="tag">AD</span>
+          <div class="who"><div class="photo">사진</div><div><div class="name">김○○<span>변호사</span></div><div class="firm">법무법인 ○○ · 서울지방변호사회</div></div></div>
+          <div class="fields"><span class="chip">부당해고</span><span class="chip">임금체불</span></div>
+          <div class="region">서울 서초</div>
+        </article>
+        <article class="card"><span class="tag">AD</span>
+          <div class="who"><div class="photo">사진</div><div><div class="name">이○○<span>변호사</span></div><div class="firm">○○법률사무소 · 서울지방변호사회</div></div></div>
+          <div class="fields"><span class="chip">이혼</span><span class="chip">양육비</span></div>
+          <div class="region">서울 강남</div>
+        </article>
+        <article class="card m-hide"><span class="tag">AD</span>
+          <div class="who"><div class="photo">사진</div><div><div class="name">박○○<span>변호사</span></div><div class="firm">법무법인 ○○ · 경기중앙지방변호사회</div></div></div>
+          <div class="fields"><span class="chip">사기</span><span class="chip">명예훼손</span></div>
+          <div class="region">수원</div>
+        </article>
+        <article class="card m-hide"><span class="tag">AD</span>
+          <div class="who"><div class="photo">사진</div><div><div class="name">최○○<span>변호사</span></div><div class="firm">○○법률사무소 · 부산지방변호사회</div></div></div>
+          <div class="fields"><span class="chip">교통사고</span><span class="chip">음주운전</span></div>
+          <div class="region">부산</div>
+        </article>
+      </div>
+      <div class="foot"><a class="more" href="#">변호사 더 보기 →</a><div class="free">무료 상담: 법률구조공단 132</div></div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
