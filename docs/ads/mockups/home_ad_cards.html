@@ -24,7 +24,7 @@
   .badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;padding:3px 7px;border-radius:5px;background:var(--gray100);color:var(--gray600);border:1px solid var(--gray200)}
   .adhead .disc{font-size:12px;color:var(--gray500);line-height:1.5}
   .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  .card{border:1px solid var(--gray200);border-radius:14px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:10px;position:relative}
+  .card{border:1px solid var(--gray200);border-radius:14px;padding:38px 16px 16px;background:#fff;display:flex;flex-direction:column;gap:10px;position:relative}
   .card .tag{position:absolute;top:12px;right:12px;font-size:10px;font-weight:700;color:var(--gray500);border:1px solid var(--gray200);border-radius:4px;padding:2px 5px;background:var(--gray50)}
   .who{display:flex;gap:12px;align-items:center}
   .photo{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#dbe3ef,#b8c5d9);flex:none;display:flex;align-items:center;justify-content:center;color:#4b5f7f;font-size:11px}
@@ -65,7 +65,7 @@
 </style>
 </head>
 <body>
-<div class="note">정적 시안 · 예시 데이터(실존 인물 아님) · 구현 전 · 2026-12-01 — 시안 B 확정(오너 2026-12-01): 히어로 CTA 바로 아래 흰색 독립 영역, 모바일 가로 스크롤은 광고 영역 내부만</div>
+<div class="note"><b>정적 시안(미구현·미배포)</b> · 카드의 인물·사무소·분야·지역은 모두 <b>예시 프로필(가상, 실존 변호사 아님)</b> · 2026-12-01 — 시안 B 확정(오너 2026-12-01): 히어로 CTA 바로 아래 흰색 독립 영역, 모바일 가로 스크롤은 광고 영역 내부만</div>
 
 <!-- ───────────── 시안 B: 히어로 바로 아래 흰 띠 (기본안) ───────────── -->
 <div class="sep">시안 B(확정) — 히어로(진단 CTA) 바로 아래 흰색 독립 영역, 4-배지 위</div>
@@ -85,22 +85,22 @@
       <div class="disc">유료 광고입니다. 광고비를 지불한 변호사가 표시되며, 순서는 광고주 간 순환(무작위)으로 광고비 차등이 없습니다. 로앤가이드는 사건을 소개·알선하지 않고 상담 내용을 전달하지 않습니다.</div>
     </div>
     <div class="cards" role="region" aria-label="광고 변호사 카드, 좌우로 스크롤" tabindex="0">
-      <article class="card"><span class="tag">AD</span>
+      <article class="card"><span class="tag">AD · 예시 프로필</span>
         <div class="who"><div class="photo">사진</div><div><div class="name">김○○<span>변호사</span></div><div class="firm">법무법인 ○○ · 서울지방변호사회</div></div></div>
         <div class="fields"><span class="chip">부당해고</span><span class="chip">임금체불</span><span class="chip">산재</span></div>
         <div class="region">서울 서초 · 경기 남부</div>
       </article>
-      <article class="card"><span class="tag">AD</span>
+      <article class="card"><span class="tag">AD · 예시 프로필</span>
         <div class="who"><div class="photo">사진</div><div><div class="name">이○○<span>변호사</span></div><div class="firm">○○법률사무소 · 서울지방변호사회</div></div></div>
         <div class="fields"><span class="chip">이혼</span><span class="chip">양육비</span><span class="chip">상속</span></div>
         <div class="region">서울 강남 · 송파</div>
       </article>
-      <article class="card m-hide"><span class="tag">AD</span>
+      <article class="card m-hide"><span class="tag">AD · 예시 프로필</span>
         <div class="who"><div class="photo">사진</div><div><div class="name">박○○<span>변호사</span></div><div class="firm">법무법인 ○○ · 경기중앙지방변호사회</div></div></div>
         <div class="fields"><span class="chip">사기</span><span class="chip">명예훼손</span><span class="chip">폭행</span></div>
         <div class="region">수원 · 성남</div>
       </article>
-      <article class="card m-hide"><span class="tag">AD</span>
+      <article class="card m-hide"><span class="tag">AD · 예시 프로필</span>
         <div class="who"><div class="photo">사진</div><div><div class="name">최○○<span>변호사</span></div><div class="firm">○○법률사무소 · 부산지방변호사회</div></div></div>
         <div class="fields"><span class="chip">교통사고</span><span class="chip">음주운전</span></div>
         <div class="region">부산 · 경남</div>

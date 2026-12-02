@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>상황 정리 결과 화면 — 관련 분야 변호사 보기 버튼 정적 시안 (2026-12-03, 미구현)</title>
+<style>
+  :root{--navy:#1B3155;--amber:#f59e0b;--amber600:#d97706;--gray50:#f9fafb;--gray100:#f3f4f6;--gray200:#e5e7eb;--gray400:#9ca3af;--gray500:#6b7280;--gray600:#4b5563;--gray800:#1f2937}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;color:#111827;background:var(--gray50);-webkit-font-smoothing:antialiased}
+  .note{background:#fff7ed;border-bottom:1px solid #fed7aa;color:#9a3412;font-size:13px;padding:10px 16px;text-align:center}
+  .sep{background:#111827;color:#fff;font-size:13px;padding:8px 16px;letter-spacing:.02em}
+  .top{background:#fff;border-bottom:1px solid var(--gray200);padding:12px 16px;font-size:14px;color:var(--gray600);display:flex;gap:10px;align-items:center}
+  .top b{color:var(--navy)}
+  .wrap{max-width:720px;margin:20px auto;padding:0 16px}
+  .bubble{font-size:13px;color:var(--gray500);margin:0 0 10px 4px}
+  /* ChatResultCard 와 동일 톤: 흰 카드, rounded-2xl, 그림자 */
+  .card{background:#fff;border-radius:16px;box-shadow:0 10px 15px -3px rgba(0,0,0,.08),0 4px 6px -4px rgba(0,0,0,.05);border:1px solid var(--gray100);overflow:hidden}
+  .hd{padding:20px 20px 16px}
+  .hd .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  .hd h3{margin:0;font-size:18px;font-weight:700}
+  .risk{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#fef3c7;color:#92400e}
+  .sum{font-size:14px;color:var(--gray800);line-height:1.7;margin:0}
+  .sec{padding:0 20px 20px}
+  .sec h4{font-size:14px;margin:18px 0 8px;color:var(--gray800);display:flex;gap:6px;align-items:center}
+  .sec ol,.sec ul{margin:0;padding-left:20px;font-size:13.5px;color:var(--gray600);line-height:1.75}
+  .chk{display:flex;flex-direction:column;gap:6px}
+  .chk label{display:flex;gap:8px;align-items:center;font-size:13.5px;color:var(--gray600)}
+  .chk i{width:16px;height:16px;border:1.5px solid var(--gray400);border-radius:4px;display:inline-block}
+  .chk i.on{background:var(--navy);border-color:var(--navy)}
+  .org{border:1px solid var(--gray200);border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+  .org .n{font-size:13.5px;font-weight:600;color:var(--gray800)}
+  .org .d{font-size:12px;color:var(--gray500)}
+  .org .tel{font-size:13px;font-weight:600;color:#fff;background:var(--navy);padding:6px 10px;border-radius:8px;white-space:nowrap}
+  /* ③ 결과 화면 광고 버튼 — 시안 B 와 같은 원칙: 광고주 카드는 결과 안에 직접 렌더하지 않고 버튼만 */
+  .adcta{margin-top:22px;padding-top:22px;border-top:1px solid var(--gray100)}
+  .adbox{background:linear-gradient(90deg,#fffbeb,#fef3c7);border-radius:12px;padding:20px;text-align:center}
+  .adbox .t{font-weight:700;color:var(--gray800);margin:0 0 4px;font-size:15px}
+  .adbox .s{font-size:13px;color:var(--gray600);margin:0 0 14px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{flex:1 1 220px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px;padding:14px 18px;border-radius:12px;text-decoration:none}
+  .btn.save{background:#fff;color:var(--navy);border:1px solid var(--gray200)}
+  .btn.ad{background:var(--amber);color:#0f1a2e;position:relative}
+  .badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.04em;padding:2px 6px;border-radius:4px;background:rgba(255,255,255,.75);color:var(--gray600);border:1px solid rgba(0,0,0,.08)}
+  .adbox .disc{font-size:11.5px;color:var(--gray500);margin:12px 0 0;line-height:1.6}
+  .foot{border-top:1px solid var(--gray100);padding:14px 20px;display:flex;gap:8px;flex-wrap:wrap}
+  .foot span{flex:1;min-width:80px;text-align:center;font-size:13px;color:var(--gray600);background:var(--gray100);padding:10px;border-radius:12px;font-weight:500}
+  .disclaimer{font-size:11.5px;color:var(--gray400);line-height:1.6;margin:16px 0 0}
+  @media (max-width:760px){
+    .wrap{margin:12px auto;padding:0 12px}
+    .hd,.sec{padding-left:16px;padding-right:16px}
+    .btn{flex:1 1 100%}
+  }
+</style>
+</head>
+<body>
+<div class="note"><b>정적 시안(미구현·미배포)</b> · 결과 내용·분야·기관은 <b>예시</b>이며 실제 진단 결과가 아님 · 2026-12-03 — 지면 ③: 결과 카드 안에 광고주 카드를 직접 넣지 않고 "{분야} 변호사 보기 (광고)" 버튼만 둠(03 §1-③). 법률 검토 결과에 따라 ③은 제외될 수 있음</div>
+<div class="sep">지면 ③ — /chat · /diagnosis 상황 정리 결과 카드 하단 (예: 노동 분야)</div>
+
+<div class="top"><b>로앤가이드</b> · 상황 정리 (예시 화면)</div>
+
+<div class="wrap">
+  <p class="bubble">선택하신 내용을 바탕으로 상담 준비를 정리했습니다.</p>
+  <div class="card">
+    <div class="hd">
+      <div class="row"><h3>노동 진단 결과</h3><span class="risk">상담 권장</span></div>
+      <p class="sum">입력하신 내용은 해고 통보 후 대응을 준비해야 하는 상황으로 보입니다. 아래 순서로 자료를 정리해두면 상담에 도움이 됩니다.</p>
+    </div>
+
+    <div class="sec">
+      <h4>⚖️ 관련 법조문</h4>
+      <ul><li>근로기준법 제23조(해고 등의 제한) · 제27조(해고사유 등의 서면통지) 관련 규정</li></ul>
+
+      <h4>📋 이렇게 진행됩니다</h4>
+      <ol>
+        <li>해고 통보 내용·날짜 기록, 서면 통지 여부 확인 (즉시)</li>
+        <li>노동위원회 부당해고 구제신청 검토 (해고일로부터 3개월 내)</li>
+        <li>조사·심문회의 → 판정 (접수 후 약 60일)</li>
+      </ol>
+
+      <h4>📎 준비서류 체크</h4>
+      <div class="chk">
+        <label><i class="on"></i> 근로계약서</label>
+        <label><i class="on"></i> 해고 통보 문자·메일·녹음</label>
+        <label><i></i> 급여명세서(최근 3개월)</label>
+        <label><i></i> 취업규칙·인사규정</label>
+      </div>
+
+      <h4>🏛️ 무료 상담 기관</h4>
+      <div class="org"><div><div class="n">고용노동부 고객상담센터</div><div class="d">임금·해고 상담, 평일 09~18시</div></div><span class="tel">1350</span></div>
+      <div class="org"><div><div class="n">대한법률구조공단</div><div class="d">무료 법률상담</div></div><span class="tel">132</span></div>
+
+      <!-- ③ 광고 버튼 영역 -->
+      <div class="adcta">
+        <div class="adbox">
+          <p class="t">변호사 상담을 검토 중이라면</p>
+          <p class="s">준비된 상태로 상담받으면 도움이 됩니다</p>
+          <div class="btns">
+            <a class="btn save" href="#">📄 상담 준비 리포트 저장</a>
+            <a class="btn ad" href="#">🔎 노동 분야 변호사 보기 <span class="badge">광고</span></a>
+          </div>
+          <p class="disc">※ 변호사 목록은 유료 광고이며 광고비를 지불한 변호사가 광고주 간 순환 순서로 표시됩니다. 이 화면의 답변·결과는 변호사에게 전달되지 않으며, 로앤가이드는 사건을 소개·알선하지 않습니다.</p>
+        </div>
+      </div>
+
+      <p class="disclaimer">이 정보는 법적 효력을 갖는 유권해석이 아닙니다. 이 리포트는 상담 전 정리를 돕는 정보 제공용이며 <strong>법률 자문을 대체하지 않습니다</strong>.</p>
+    </div>
+
+    <div class="foot"><span>링크 복사</span><span>PDF 저장</span><span style="color:var(--navy);background:#eef3fa">처음부터 다시</span></div>
+  </div>
+</div>
+</body>
+</html>
