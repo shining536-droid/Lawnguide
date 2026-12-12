@@ -10,3 +10,4 @@
 | 2026-12-01 | 6fa88c8 | static | 5221 | 초기 기준선 확정(압축 포맷): 관련글 추천 Math.random 제거 후 동일 입력 2회 빌드(8·9회차) 핵심 HTML 5,255페이지 전부 일치 확인 | seo/snapshots/static_build9.json |
 | 2026-12-01 | 3e30e78 | static | 5221 | 광고 설계 v2.1 홈 히어로 문구 완화 0259c97 | seo/snapshots/gate_latest.json |
 | 2026-12-01 | b75cbe1 | static | 5221 | 광고 설계 v2.1 후속: 미측정 3분 표기 제거 | seo/snapshots/gate_latest.json |
+| 2026-12-13 | 467ed6e | static | 5221 | 홈·가이드·진단 리뉴얼, 광고 비활성, 운영 검증 통과 467ed6e | seo/snapshots/renewal_467ed6e.json |
