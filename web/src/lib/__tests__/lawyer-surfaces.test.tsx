@@ -4,6 +4,8 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import { renderToStaticMarkup } from 'react-dom/server';
 import LawyerProfile from '@/app/lawyers/[id]/LawyerProfile';
 import LawyerAdList from '@/components/lawyer/LawyerAdList';
+import ResultLawyerAds from '@/components/lawyer/ResultLawyerAds';
+import * as registry from '@/lib/lawyer-ads';
 import { LAWYER_ADS_FIXTURES as fixtures } from '@/data/lawyer-ads-fixtures';
 
 beforeEach(() => {
@@ -14,11 +16,28 @@ beforeEach(() => {
 
 afterEach(() => {
   cleanup();
+  vi.restoreAllMocks();
   vi.unstubAllGlobals();
   vi.useRealTimers();
 });
 
 describe('광고 목록 및 공통 카드', () => {
+  it('광고주가 없으면 진단 결과에 빈 광고 영역이나 추적 이벤트가 생기지 않는다', () => {
+    vi.spyOn(registry, 'getLawyerAdCandidates').mockReturnValue([]);
+    expect(renderToStaticMarkup(<ResultLawyerAds domainKey="fraud" />)).toBe('');
+    const { container } = render(<ResultLawyerAds domainKey="fraud" />);
+    expect(container.firstChild).toBeNull();
+    expect(window.gtag).not.toHaveBeenCalled();
+  });
+
+  it('광고주가 있으면 진단 결과에서 해당 분야의 카드와 고지를 유지한다', () => {
+    vi.spyOn(registry, 'getLawyerAdCandidates').mockReturnValue(fixtures.slice(0, 3));
+    render(<ResultLawyerAds domainKey="drug-crime" />);
+    expect(screen.getAllByRole('article')).toHaveLength(1);
+    expect(screen.getByRole('article', { name: fixtures[0].name + ' 광고' })).toBeTruthy();
+    expect(screen.getByText(/표시 순서는 방문마다/)).toBeTruthy();
+  });
+
   it('서버 HTML에 고정 순서로 이름과 연락처를 내보내지 않는다', () => {
     const html = renderToStaticMarkup(<LawyerAdList placement="home" candidates={fixtures} />);
     expect(html).toContain('aria-busy="true"');
