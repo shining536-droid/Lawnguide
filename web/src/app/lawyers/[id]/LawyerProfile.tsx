@@ -12,10 +12,8 @@ import LawyerContactButtons from '@/components/lawyer/LawyerContactButtons';
 import { AdBadge, FixtureBadge } from '@/components/ui/Primitives';
 
 /**
- * 상세 프로필(2026-12-12 확장): 사진 자리 · 성명·직책 · 소속·지역 · 분야 · 한 줄 소개 · 상세 소개 · 주요 경력 · 학력 및 자격 ·
- * 사무소 주소 · 연락(전화·카카오톡·홈페이지). 카드에는 한 줄 소개(intro)만, 상세에는 경력·업무 내용까지.
- * - 값이 없는 항목(description/career/education/address, 연락 수단)은 섹션·버튼 자체를 그리지 않는다(추정 생성 금지).
- * - 사진: 변호사가 제공·사용 승인한 파일만 photo 에 넣는다. 없으면 같은 자리에 이니셜(레이아웃 유지).
+ * 사진, 한 줄 소개, 상세 소개는 각각 선택 사항이다. 제공되지 않은 항목은 공간도 남기지 않는다.
+ * 학력·경력·주소·연락처는 소개글 유무와 무관하게 표시한다.
  * - 게재기간 판정은 클라이언트 시각으로(빌드 시각 고정 방지). 기간 밖이면 연락 버튼 없이 안내만.
  * - lawyer_profile_view 는 실제로 공개 상태일 때만 1회.
  */
@@ -44,7 +42,7 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
 
         <article className="profile-layout" aria-busy={live === null}>
           <div className="profile-summary">
-            {/* 사진 자리 + 성명·직책 + 소속·지역 */}
+            {/* 성명·직책 + 소속·지역 */}
             <header className="flex items-start gap-4 md:gap-5" data-profile-header>
               <LawyerAvatar name={ad.name} photo={ad.photo} size="lg" />
               <div className="min-w-0 flex-1">
@@ -77,10 +75,11 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
               ))}
             </ul>
 
-            {/* 한 줄 소개 */}
-            <p className="mt-5 break-keep text-[17px] font-semibold leading-relaxed text-brand-ink" data-profile-intro>
-              {ad.intro}
-            </p>
+            {ad.intro?.trim() && (
+              <p className="mt-5 break-keep text-[17px] font-semibold leading-relaxed text-brand-ink" data-profile-intro>
+                {ad.intro}
+              </p>
+            )}
           </div>
 
           {/* 연락 */}

@@ -81,6 +81,30 @@ describe('광고 목록 및 공통 카드', () => {
 });
 
 describe('광고 프로필', () => {
+  it('사진과 소개가 없어도 홈·목록·결과 카드에서 이름, 등록 분야와 연락 버튼을 표시한다', () => {
+    const ad = { ...fixtures[0], photo: undefined, intro: undefined, description: undefined };
+    for (const placement of ['home', 'category', 'result'] as const) {
+      const { container, unmount } = render(<LawyerAdList placement={placement} candidates={[ad]} />);
+      expect(container.querySelector('.lawyer-identity')?.children).toHaveLength(1);
+      expect(container.querySelector('img, .lawyer-intro')).toBeNull();
+      expect(container.querySelector('.lawyer-identity')?.textContent).toContain(ad.name);
+      expect(container.querySelectorAll('.lawyer-tags li')).toHaveLength(ad.fields.length);
+      expect(container.querySelector('[data-contact="phone"]')).toBeTruthy();
+      expect(container.querySelector('.ad-badge')).toBeTruthy();
+      unmount();
+    }
+  });
+
+  it('상세 화면에서는 사진·소개 영역을 비우고 학력, 경력, 주소와 연락처를 유지한다', () => {
+    const ad = { ...fixtures[0], photo: undefined, intro: undefined, description: undefined,
+      career: ['예시 경력'], education: ['예시 학력'], address: ['예시 주소'] };
+    const { container } = render(<LawyerProfile ad={ad} />);
+    expect(container.querySelector('[data-profile-header]')?.children).toHaveLength(1);
+    expect(container.querySelector('img, [data-profile-intro], #profile-description')).toBeNull();
+    for (const line of [...ad.career, ...ad.education, ...ad.address]) expect(screen.getByText(line)).toBeTruthy();
+    expect(container.querySelector('[data-contact="phone"]')).toBeTruthy();
+  });
+
   it('빈 항목은 생략하고 제공된 상세 항목만 렌더링한다', () => {
     const ad = fixtures[0];
     const { rerender, container } = render(<LawyerProfile ad={ad} />);

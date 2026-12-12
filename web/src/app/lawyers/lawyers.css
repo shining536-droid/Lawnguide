@@ -81,8 +81,7 @@
 }
 .profile-summary { align-self: stretch; }
 .profile-summary [data-profile-header] { align-items: center; }
-.profile-summary [data-profile-header] > span:first-child { font-size: 2.45rem; }
-.profile-summary [data-profile-header] > :first-child { border-radius: 23px; }
+.profile-summary [data-profile-header] > img { border-radius: 23px; }
 .profile-summary h1 { letter-spacing: -.05em; color: var(--lawyer-ink); }
 .profile-summary [data-profile-header] p { color: var(--lawyer-muted); }
 .profile-tags { margin-top: 1.35rem; }
@@ -176,8 +175,7 @@
   .profile-layout { gap: .8rem; }
   .profile-layout > * { padding: 1.15rem; border-radius: 17px; }
   .profile-summary [data-profile-header] { gap: .9rem; }
-  .profile-summary [data-profile-header] > :first-child { width: 5rem; height: 5rem; border-radius: 18px; }
-  .profile-summary [data-profile-header] > span:first-child { font-size: 1.9rem; }
+  .profile-summary [data-profile-header] > img { width: 5rem; height: 5rem; border-radius: 18px; }
   .profile-summary [data-profile-header] p { font-size: .85rem; }
   .profile-summary h1 { font-size: 1.32rem; }
   .profile-summary [data-profile-intro] { margin-top: .9rem; padding-top: .9rem; font-size: 1rem; }
@@ -187,6 +185,6 @@
   .profile-layout h2 { font-size: 1.12rem; }
 }
 @media (max-width: 359px) {
-  .profile-summary [data-profile-header] > :first-child { width: 4rem; height: 4rem; }
+  .profile-summary [data-profile-header] > img { width: 4rem; height: 4rem; }
   .profile-summary h1 { font-size: 1.16rem; }
 }

@@ -127,20 +127,16 @@ function SkeletonGrid({ count, columns }: { count: number; columns: AdColumns })
   return (
     <ul className={`grid gap-3 md:gap-4 ${GRID[columns]}`} aria-hidden="true">
       {Array.from({ length: Math.max(count, 1) }).map((_, i) => (
-        <li key={i} className="card min-h-[310px] animate-pulse p-4 md:p-5">
-          <div className="flex items-start gap-3">
-            <div className="h-14 w-14 rounded-2xl bg-brand-sky" />
-            <div className="flex-1 space-y-2 pt-1">
-              <div className="h-4 w-1/2 rounded bg-brand-sky" />
-              <div className="h-3 w-2/3 rounded bg-brand-sky" />
-            </div>
-          </div>
+        <li key={i} className="card min-h-[260px] animate-pulse p-4 md:p-5">
+          <div className="h-5 w-1/2 rounded bg-brand-sky" />
+          <div className="mt-2 h-4 w-2/3 rounded bg-brand-sky" />
           <div className="mt-4 flex gap-1.5">
-            <div className="h-5 w-14 rounded-full bg-brand-sky" />
-            <div className="h-5 w-14 rounded-full bg-brand-sky" />
+            <div className="h-6 w-14 rounded-full bg-brand-sky" />
+            <div className="h-6 w-14 rounded-full bg-brand-sky" />
+            <div className="h-6 w-14 rounded-full bg-brand-sky" />
           </div>
-          <div className="mt-4 h-4 w-full rounded bg-brand-sky" />
-          <div className="mt-2 h-4 w-5/6 rounded bg-brand-sky" />
+          <div className="mt-5 h-11 w-full rounded-xl bg-brand-sky" />
+          <div className="mt-2 h-11 w-full rounded-xl bg-brand-sky" />
         </li>
       ))}
     </ul>

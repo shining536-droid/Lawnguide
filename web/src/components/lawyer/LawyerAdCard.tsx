@@ -10,7 +10,7 @@ import LawyerAvatar from './LawyerAvatar';
 import LawyerContactButtons from './LawyerContactButtons';
 
 /**
- * 공통 변호사 광고 카드: 사진·성명·사무소·지역·분야(≤3)·짧은 소개·프로필 보기·연락 버튼.
+ * 공통 변호사 광고 카드: 사진·성명·사무소·지역·분야(≤3)·선택 소개·프로필 보기·연락 버튼.
  * - 카드 자체에는 클릭 핸들러를 두지 않는다(연락 클릭 이벤트 버블링 중복 방지).
  * - 모바일: 연락 버튼을 별도 행으로. 데스크톱에서도 같은 순서를 유지한다.
  * - 노출 계측: useAdImpression (50%·1초·탭 활성·페이지뷰당 1회).
@@ -69,7 +69,7 @@ export default function LawyerAdCard({
         ))}
       </ul>
 
-      <p className="lawyer-intro line-clamp-3">{ad.intro}</p>
+      {ad.intro?.trim() && <p className="lawyer-intro line-clamp-3">{ad.intro}</p>}
 
       <div className="lawyer-actions">
         <Link href={profileHref} className="btn-primary" aria-label={ad.name + ' 프로필 보기'}>

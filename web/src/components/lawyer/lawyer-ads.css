@@ -29,17 +29,11 @@
   box-shadow: 0 7px 22px #162e5c08;
 }
 .lawyer-identity { display: flex; align-items: center; gap: .95rem; }
-.lawyer-identity > :first-child {
+.lawyer-identity > img {
   flex-shrink: 0;
   width: 4.25rem;
   height: 4.25rem;
   border-radius: 18px;
-}
-.lawyer-identity > span:first-child, .profile-summary [data-profile-header] > span:first-child {
-  color: #2259b4;
-  background: linear-gradient(145deg, #f0f7ff, #deebff);
-  box-shadow: inset 0 0 0 1px #d7e6fc;
-  font-size: 1.6rem;
 }
 .lawyer-identity :is(h3, h4) { color: #102341; font-size: 1.2rem; letter-spacing: -.04em; }
 .lawyer-firm { color: #50627a; line-height: 1.5; font-size: .91rem; margin-top: .25rem; }
@@ -92,7 +86,7 @@
 @container ad-slot (max-width: 25rem) {
   .lawyer-card { padding: 1.15rem; gap: .78rem; border-radius: 17px; }
   .lawyer-identity { gap: .7rem; }
-  .lawyer-identity > :first-child { height: 3.6rem; width: 3.6rem; border-radius: 15px; }
+  .lawyer-identity > img { height: 3.6rem; width: 3.6rem; border-radius: 15px; }
   .lawyer-identity :is(h3, h4) { font-size: 1.08rem; }
   .lawyer-firm { font-size: .85rem; }
   .lawyer-tags { gap: .3rem; }

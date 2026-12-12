@@ -87,11 +87,19 @@ describe('filterByField / fieldsOf', () => {
 });
 
 describe('validateLawyerAds', () => {
+  it('소개가 없는 프로필은 허용하고 공백과 글자 수 초과는 거부한다', () => {
+    const ad = mk({ id: 'no-bio', intro: undefined });
+    expect(validateLawyerAds([ad])).toEqual([]);
+    for (const intro of ['   ', '가'.repeat(161)]) {
+      expect(validateLawyerAds([{ ...ad, intro }]).some((e) => e.includes('소개'))).toBe(true);
+    }
+  });
+
   it('fixture 레지스트리는 검증을 통과한다', () => {
     expect(validateLawyerAds(LAWYER_ADS_FIXTURES, { source: 'fixture', now: NOW })).toEqual([]);
   });
 
-  it('실명 레지스트리(현재 비어 있음)도 통과하고 가상 플래그가 없다', () => {
+  it('실명 레지스트리도 통과하고 가상 플래그가 없다', () => {
     expect(validateLawyerAds(LAWYER_ADS_LIVE, { source: 'live', now: NOW })).toEqual([]);
     expect(LAWYER_ADS_LIVE.every((a) => !a.isFixture)).toBe(true);
   });
@@ -106,17 +114,17 @@ describe('validateLawyerAds', () => {
       expect(d.photo).toBeUndefined(); // 사진 사용 승인 전
       expect(d.isFixture).toBeFalsy();
       // 확인된 사실 정보로 교체됐는지: "(확인 필요)" 자리표시가 남아 있으면 실패
-      for (const v of [d.firm, d.region, d.intro, ...(d.description ?? []), ...(d.career ?? []), ...(d.education ?? []), ...(d.address ?? [])]) {
+      for (const v of [d.firm, d.region, d.intro ?? '', ...(d.description ?? []), ...(d.career ?? []), ...(d.education ?? []), ...(d.address ?? [])]) {
         expect(v).not.toMatch(/확인 필요|확인 후 확정/);
       }
-      expect(d.intro.length).toBeLessThanOrEqual(120);
-      // 상세 항목이 채워져 있다(카드=intro, 상세=경력·학력·주소)
+      expect(d.intro?.length ?? 0).toBeLessThanOrEqual(120);
+      // 상세 항목이 채워져 있다(경력·학력·주소)
       expect(d.title).toBeTruthy();
       expect(d.career?.length).toBeGreaterThan(0);
       expect(d.education?.length).toBeGreaterThan(0);
       expect(d.address?.length).toBeGreaterThan(0);
       // 규정 회피 표현(출신·전관·전문·승소율·후기·수임료) 금지
-      for (const v of [d.intro, ...(d.description ?? []), ...(d.career ?? [])]) {
+      for (const v of [d.intro ?? '', ...(d.description ?? []), ...(d.career ?? [])]) {
         expect(v).not.toMatch(/출신|전관|전문\s*변호사|승소율|후기|수임료|무료\s*상담/);
       }
     }

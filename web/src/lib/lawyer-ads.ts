@@ -31,7 +31,7 @@ export function getLawyerAdRegistry(): LawyerAd[] {
 
 /**
  * 레지스트리 검증. 빈 배열이면 통과.
- * - id 중복, fields 0개 또는 >max, 알 수 없는 slug, 소개·성명 누락
+ * - id 중복, fields 0개 또는 >max, 알 수 없는 slug, 성명 누락
  * - 실명 소스(live)에 isFixture=true
  * - 공개 후보(active+verified) 가 maxActive 초과
  */
@@ -44,7 +44,7 @@ export function validateLawyerAds(ads: LawyerAd[], opts?: { source?: 'live' | 'f
     if (ids.has(ad.id)) errors.push(`${tag} id 중복`);
     ids.add(ad.id);
     if (!ad.name?.trim()) errors.push(`${tag} 성명 누락`);
-    if (!ad.intro?.trim()) errors.push(`${tag} 소개 누락`);
+    if (ad.intro !== undefined && !ad.intro.trim()) errors.push(`${tag} 소개에 빈 값`);
     if (!ad.fields || ad.fields.length === 0) errors.push(`${tag} 분야 0개`);
     if (ad.fields && ad.fields.length > LAWYER_AD_POLICY.maxFieldsPerLawyer)
       errors.push(`${tag} 분야 ${ad.fields.length}개 > 최대 ${LAWYER_AD_POLICY.maxFieldsPerLawyer}`);
@@ -123,10 +123,4 @@ export function formatKST(iso: string | undefined): string | null {
     day: '2-digit',
   });
   return `${fmt.format(new Date(t))} (KST)`;
-}
-
-/** 사진이 없을 때 쓰는 이니셜 (한글 성명이면 첫 글자, 영문이면 첫 글자 대문자) */
-export function initialOf(name: string): string {
-  const m = name.replace(/^가상\s*/, '').trim();
-  return (m[0] ?? '?').toUpperCase();
 }
