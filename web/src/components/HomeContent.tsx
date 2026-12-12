@@ -7,6 +7,7 @@ import './home/hero.css';
 import './home/home.css';
 import DomainIcon from './DomainIcon';
 import LawyerAdList from './lawyer/LawyerAdList';
+import { useVisibleAds } from './lawyer/useAdPeriod';
 import { getLawyerAdCandidates } from '@/lib/lawyer-ads';
 
 /* ─── 실제 결과 예시 3개 ─── */
@@ -286,7 +287,7 @@ function Examples() {
 
 export default function HomeContent() {
   const [expandedCategories, setExpandedCategories] = useState(false);
-  const adCandidates = getLawyerAdCandidates();
+  const adCandidates = useVisibleAds(getLawyerAdCandidates());
 
   return (
     <div className="lg-home">

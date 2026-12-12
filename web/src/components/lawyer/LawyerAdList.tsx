@@ -64,7 +64,7 @@ export default function LawyerAdList({
   const serverCount = field ? candidates.filter((c) => c.fields.includes(field)).length : candidates.length;
 
   // 서버·클라이언트 동일 판단: 후보 자체가 없으면 hide 모드에선 아무것도 그리지 않는다.
-  if (serverCount === 0 && emptyMode === 'hide') return null;
+  if (emptyMode === 'hide' && (serverCount === 0 || ordered?.length === 0)) return null;
 
   const Heading = headingLevel;
   const category = sendCategory && field ? field : undefined;

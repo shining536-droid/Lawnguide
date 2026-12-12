@@ -2,7 +2,7 @@
 
 import '@/components/lawyer/lawyer-ads.css';
 import '../lawyers.css';
-import { useEffect, useState } from 'react';
+import { useAdPeriod } from '@/components/lawyer/useAdPeriod';
 import Link from 'next/link';
 import type { LawyerAd } from '@/data/lawyer-ads';
 import { fieldLabel, filterPublishable } from '@/lib/lawyer-ads';
@@ -18,11 +18,17 @@ import { AdBadge, FixtureBadge } from '@/components/ui/Primitives';
  * - lawyer_profile_view 는 실제로 공개 상태일 때만 1회.
  */
 export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
-  const [live, setLive] = useState<boolean | null>(null);
-  useEffect(() => {
-    setLive(filterPublishable([ad], new Date()).length === 1);
-  }, [ad]);
+  const now = useAdPeriod([ad]);
+  const live = now && filterPublishable([ad], now).length === 1;
   useProfileView(ad.id, live === true);
+  if (live === false) {
+    return (
+      <div className="lawyer-page container-wide py-12">
+        <h1 className="text-lg font-bold text-brand-ink">이 프로필은 현재 게재 기간이 아닙니다.</h1>
+        <Link href="/guide" className="btn-secondary mt-4">분야별 안내</Link>
+      </div>
+    );
+  }
 
   const description = (ad.description ?? []).filter((p) => p.trim());
   const career = (ad.career ?? []).filter((p) => p.trim());
@@ -85,17 +91,7 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
           {/* 연락 */}
           <section className="profile-contact" aria-labelledby="profile-contact">
             <h2 id="profile-contact" className="text-lg font-bold text-brand-ink">연락하기</h2>
-            {live === false ? (
-              <p className="card-sky mt-3 px-4 py-3 text-[14px] text-brand-muted">
-                이 프로필은 현재 게재 기간이 아닙니다. 다른 변호사는{' '}
-                <Link href="/lawyers" className="font-semibold text-brand-primary hover:underline">
-                  변호사 광고 목록
-                </Link>
-                에서 확인할 수 있습니다.
-              </p>
-            ) : (
-              <LawyerContactButtons ad={ad} placement="profile" showNumber allowCopy layout="flow" className="mt-3" />
-            )}
+            <LawyerContactButtons ad={ad} placement="profile" showNumber allowCopy layout="flow" className="mt-3" />
             <p className="mt-3 break-keep text-[13px] leading-relaxed text-brand-muted">
               광고 · 사무소·지역·분야·경력·연락처는 변호사가 확인한 정보만 표시합니다. 연락은 사무소로 직접 연결되며 버튼 클릭은
               상담 신청이나 수임을 뜻하지 않습니다. 로앤가이드는 이용자의 답변·진단 내용을 전달하지 않습니다.

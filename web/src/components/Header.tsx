@@ -3,24 +3,23 @@
 import HomeHeader from './home/HomeHeader';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useVisibleAds } from './lawyer/useAdPeriod';
 import { getLawyerAdCandidates } from '@/lib/lawyer-ads';
-
-// 광고 목록 링크는 공개 후보(active+verified)가 있을 때만 노출 — 빌드 시 결정되는 정적 값
-const HAS_LAWYER_ADS = getLawyerAdCandidates().length > 0;
 
 export default function Header() {
   const pathname = usePathname();
-  if (pathname === '/') return <HomeHeader hasAds={HAS_LAWYER_ADS} />;
+  const hasAds = useVisibleAds(getLawyerAdCandidates()).length > 0;
+  if (pathname === '/') return <HomeHeader hasAds={hasAds} />;
 
   if (pathname === '/guide' || pathname.startsWith('/guide/')) {
-    return <HomeHeader hasAds={HAS_LAWYER_ADS} active="/guide" />;
+    return <HomeHeader hasAds={hasAds} active="/guide" />;
   }
   if (pathname === '/chat' || pathname.startsWith('/diagnosis/')) {
-    return <HomeHeader hasAds={HAS_LAWYER_ADS} active="/chat" />;
+    return <HomeHeader hasAds={hasAds} active="/chat" />;
   }
 
   if (pathname === '/lawyers' || pathname.startsWith('/lawyers/')) {
-    return <HomeHeader hasAds={HAS_LAWYER_ADS} active="/lawyers" />;
+    return <HomeHeader hasAds={hasAds} active="/lawyers" />;
   }
 
   const showSolid = true;
@@ -83,7 +82,7 @@ export default function Header() {
           >
             AI 법률진단
           </Link>
-          {HAS_LAWYER_ADS && (
+          {hasAds && (
             <Link
               href="/lawyers"
               className={`text-sm font-medium transition-colors ${

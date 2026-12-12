@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { useAdPeriod } from './useAdPeriod';
 import type { LawyerAd } from '@/data/lawyer-ads';
 import { filterByField, filterPublishable } from '@/lib/lawyer-ads';
 import { getVisitSeed, orderForVisit } from '@/lib/visit-order';
@@ -12,17 +13,10 @@ import { getVisitSeed, orderForVisit } from '@/lib/visit-order';
  * - 분야 필터는 전체 순서를 유지한 채 걸러내므로 화면 이동·필터 변경에도 상대 순서가 그대로다.
  */
 export function useOrderedAds(candidates: LawyerAd[], field?: string | null): LawyerAd[] | null {
-  const [ordered, setOrdered] = useState<LawyerAd[] | null>(null);
-  // 후보 id 목록이 바뀔 때만 다시 계산(참조가 매 렌더 바뀌어도 안전)
-  const key = candidates.map((c) => c.id).join('|');
-
-  useEffect(() => {
-    const now = new Date();
-    const publishable = filterPublishable(candidates, now);
-    const seed = getVisitSeed(now.getTime());
-    setOrdered(filterByField(orderForVisit(publishable, seed), field));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [key, field]);
-
-  return ordered;
+  const [seed, setSeed] = useState<number | null>(null);
+  const now = useAdPeriod(candidates);
+  useEffect(() => { setSeed(getVisitSeed()); }, []);
+  if (!candidates.length) return [];
+  if (!now || seed === null) return null;
+  return filterByField(orderForVisit(filterPublishable(candidates, now), seed), field);
 }

@@ -2,6 +2,7 @@
 
 import { getLawyerAdCandidates, fieldLabel, isKnownField } from '@/lib/lawyer-ads';
 import LawyerAdList from './LawyerAdList';
+import { useVisibleAds } from './useAdPeriod';
 
 /**
  * 진단 결과 화면(/chat·/diagnosis) 하단 광고 블록.
@@ -12,9 +13,9 @@ import LawyerAdList from './LawyerAdList';
  */
 export default function ResultLawyerAds({ domainKey }: { domainKey?: string }) {
   const field = domainKey && isKnownField(domainKey) ? domainKey : undefined;
-  const candidates = getLawyerAdCandidates();
+  const candidates = useVisibleAds(getLawyerAdCandidates());
   // 공개 광고주가 없으면 진단 결과에서 제목·빈 목록·광고 고지를 모두 생략한다.
-  if (!field || candidates.length === 0) return null;
+  if (!field || !candidates.some(ad => ad.fields.includes(field))) return null;
   return (
     <div className="report-hide">
       <LawyerAdList

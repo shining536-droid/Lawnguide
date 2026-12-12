@@ -1,18 +1,65 @@
 import type { LawyerAd } from './lawyer-ads';
 
-/**
- * 실명 광고주 목록 — 변호사가 직접 확인한 사실만 기재한다.
- *
- * 현재 비어 있음: 실제 광고 공개는 이번 작업 범위 밖(오너 검토·법률 검토·의향서 확보 후).
- * 확인 전 초안은 비공개 검토 브랜치에서 관리한다. 공개 소스에 복사하지 않는다.
- * 추가 시 체크리스트:
- *   - id: 안정적 내부 식별자(예: 'lw-NNNN'), 성명·연락처 미포함
- *   - fields: DOMAINS 의 id 만, 최대 3개
- *   - contacts: 변호사 사무소가 제공·확인한 값만. 없는 수단은 키 자체를 생략(추정 생성 금지)
- *   - verified: 사실 확인 완료 후에만 true. startAt 은 실제 게재 개시 시각(초안 작성 시점 아님 — 무료 15일 기산점)
- *   - isFixture: 절대 true 금지
- *   - 이 배열은 클라이언트 번들에 통째로 실린다(헤더·홈·결과 화면이 레지스트리를 읽음). 공개 후보(active+verified+기간 내)가 아닌 항목
- *     (draft·paused·ended·미확인·만료)은 여기 두지 말고 lawyer-ads-drafts.ts(초안)·lawyer-ads-archive.ts(종료, 필요 시 생성)로 옮긴다 — verify:prod 가 FAIL 처리
- *   - 운영용 id↔성명 대응표는 docs/ads/LAWYER_ID_MAP.md 에 기록(방문자 정보 없음)
- */
-export const LAWYER_ADS_LIVE: LawyerAd[] = [];
+// 공개 항목만 포함한다. 사진·자기소개는 생략하고 기간 종료 시 목록에서 제거한다.
+// 노출 여부는 브라우저에서 게재 기간을 다시 검사한다.
+export const LAWYER_ADS_LIVE: LawyerAd[] = [
+  {
+    id: 'lw-0001',
+    intakeNo: 1,
+    name: '전우석',
+    title: '대표변호사',
+    firm: '법무법인 해방',
+    region: '서울',
+    career: [
+      '2019~2022 해군 법무관(합동참모본부 법제담당, 군검사, 법무실장)',
+      '2022~2024 법무법인(유) 세종 금융규제그룹',
+      '2024~2026 대구지방검찰청 검사(형사2부, 공판부 성폭력·교통 전담)',
+      '현재 법무법인 해방 대표변호사',
+    ],
+    education: ['연세대학교 상경대학 경제학과 졸업(2016)', '서울대학교 법학전문대학원 졸업(2019)'],
+    address: [
+      '서울특별시 강남구 테헤란로82길 15, 12층(대치동, 디아이타워) — 주사무소',
+      '서울특별시 구로구 시흥대로 557, 3층(구로동, 신영빌딩) — 분사무소',
+    ],
+    fields: ['sex-crime', 'drug-crime', 'dui'],
+    contacts: { phone: '02-6952-7659', website: 'https://haebanglaw.com/' },
+    status: 'active',
+    verified: true,
+    startAt: '2026-12-13T01:21:53+09:00',
+    endAt: '2026-12-28T01:59:59.999+09:00',
+  },
+  {
+    id: 'lw-0002',
+    intakeNo: 2,
+    name: '김성호',
+    title: '대표변호사',
+    firm: '김성호 법률사무소',
+    region: '인천 미추홀구',
+    career: ['공군 장교(대위) 복무 후 전역', '계양경찰서 수사민원상담관', '현재 김성호 법률사무소 대표변호사(인천지방변호사회)'],
+    education: ['공군사관학교 기계공학 전공', '건축기사 자격 보유'],
+    address: ['(22204) 인천광역시 미추홀구 매소홀로 262, 시티필드 14층 14016호(학익동)'],
+    fields: ['sex-crime', 'traffic-accident', 'real-estate-sale'],
+    contacts: { phone: '032-721-4588', kakao: 'https://pf.kakao.com/_whExnX', website: 'https://lawkimseongho.com/' },
+    status: 'active',
+    verified: true,
+    startAt: '2026-12-13T01:21:53+09:00',
+    endAt: '2026-12-28T01:59:59.999+09:00',
+  },
+  {
+    id: 'lw-0003',
+    intakeNo: 3,
+    name: '남권율',
+    title: '대표변호사',
+    firm: '법률사무소 국보',
+    region: '서울 서초구',
+    career: ['국무조정실 규제혁신추진단 기획총괄', '법무법인 대륜 여의도 본사 일반소송·중재그룹', '현재 법률사무소 국보 대표변호사'],
+    education: ['연세대학교 정치외교학과·경영학과 졸업', '고려대학교 법학전문대학원 우등 졸업'],
+    address: ['서울 서초구 서초중앙로 156 블루원빌딩 2층'],
+    fields: ['drug-crime', 'child-sex-crime', 'digital-sex-crime'],
+    contacts: { phone: '02-3495-0952', website: 'https://gukbo.co.kr/' },
+    status: 'active',
+    verified: true,
+    startAt: '2026-12-13T01:21:53+09:00',
+    endAt: '2026-12-28T01:59:59.999+09:00',
+  },
+];

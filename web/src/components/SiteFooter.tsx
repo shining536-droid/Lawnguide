@@ -1,4 +1,7 @@
+'use client';
+
 import Link from 'next/link';
+import { useVisibleAds } from './lawyer/useAdPeriod';
 import { getLawyerAdCandidates } from '@/lib/lawyer-ads';
 
 const CONTACT_EMAIL = 'shining8930@naver.com';
@@ -6,7 +9,7 @@ const CONTACT_EMAIL = 'shining8930@naver.com';
 // 네비게이션: 실제 존재하는 라우트만 사용
 const NAV_LINKS: { label: string; href: string }[] = [
   { label: '서비스 안내', href: '/guide' },
-  ...(getLawyerAdCandidates().length > 0 ? [{ label: '변호사 광고', href: '/lawyers' }] : []),
+  { label: '변호사 광고', href: '/lawyers' },
   { label: '이용약관', href: '/terms' },
   { label: '개인정보처리방침', href: '/privacy' },
   { label: '문의하기', href: `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('[로앤가이드] 문의')}` },
@@ -17,6 +20,7 @@ const NAV_LINKS: { label: string; href: string }[] = [
 ];
 
 export default function SiteFooter() {
+  const hasAds = useVisibleAds(getLawyerAdCandidates()).length > 0;
   return (
     <footer className="border-t border-gray-200 bg-white" aria-label="사이트 정보">
       <div className="container-wide py-8 md:py-10">
@@ -30,7 +34,7 @@ export default function SiteFooter() {
           {/* Navigation */}
           <nav aria-label="푸터 메뉴">
             <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-gray-600">
-              {NAV_LINKS.map((link) =>
+              {NAV_LINKS.filter(link => hasAds || link.href !== '/lawyers').map((link) =>
                 link.href.startsWith('mailto:') ? (
                   <li key={link.href}>
                     <a href={link.href} className="hover:text-navy-700 hover:underline">

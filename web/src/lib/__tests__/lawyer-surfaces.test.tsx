@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import LawyerProfile from '@/app/lawyers/[id]/LawyerProfile';
 import LawyerAdList from '@/components/lawyer/LawyerAdList';
@@ -36,6 +36,26 @@ describe('광고 목록 및 공통 카드', () => {
     expect(screen.getAllByRole('article')).toHaveLength(1);
     expect(screen.getByRole('article', { name: fixtures[0].name + ' 광고' })).toBeTruthy();
     expect(screen.getByText(/표시 순서는 방문마다/)).toBeTruthy();
+  });
+
+  it('분야가 일치하지 않으면 진단 결과에 빈 광고 안내도 표시하지 않는다', () => {
+    vi.spyOn(registry, 'getLawyerAdCandidates').mockReturnValue(fixtures.slice(0, 2));
+    const { container } = render(<ResultLawyerAds domainKey="fraud" />);
+    expect(container.firstChild).toBeNull();
+    expect(window.gtag).not.toHaveBeenCalled();
+  });
+
+  it('열어 둔 결과와 프로필도 기간 만료 직후 광고와 연락처를 숨긴다', () => {
+    const ad = { ...fixtures[0], endAt: new Date(Date.now() + 1000).toISOString() };
+    vi.spyOn(registry, 'getLawyerAdCandidates').mockReturnValue([ad]);
+    const { container } = render(<><ResultLawyerAds domainKey="drug-crime" /><LawyerProfile ad={ad} /></>);
+    expect(container.querySelector('.lawyer-card')).toBeTruthy();
+    act(() => { vi.advanceTimersByTime(1000); });
+    expect(container.querySelector('.profile-contact')).toBeTruthy();
+    act(() => { vi.advanceTimersByTime(1); });
+    expect(container.querySelector('.lawyer-ad-list, [data-contact], [data-profile-header]')).toBeNull();
+    expect(container.textContent).not.toContain(ad.name);
+    expect(screen.getByText(/현재 게재 기간이 아닙니다/)).toBeTruthy();
   });
 
   it('서버 HTML에 고정 순서로 이름과 연락처를 내보내지 않는다', () => {

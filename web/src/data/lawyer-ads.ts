@@ -4,7 +4,7 @@
  * 저장 방식: 빌드 시 TS 상수(import 만 사용). 런타임 fs 접근 금지(Vercel 함수 번들 NFT 사고 방지 — CLAUDE.md).
  *
  * 데이터 소스 2종(분리):
- *   - lawyer-ads-live.ts     : 실명 광고주. 변호사가 확인한 사실만 기재. 현재 비어 있음(광고 공개 전).
+ *   - lawyer-ads-live.ts     : 실명 광고주. 공개가 확인된 정보만 기재.
  *   - lawyer-ads-fixtures.ts : 로컬 프리뷰용 가상 프로필 6명. isFixture=true 로 화면에 "가상" 표시.
  *   선택: NEXT_PUBLIC_LAWYER_ADS_SOURCE=fixture 일 때만 fixture. 그 외(미설정·live) 는 live.
  *   → Vercel 에는 이 변수를 두지 않으므로 운영 빌드에 가상 프로필이 섞일 수 없다.
