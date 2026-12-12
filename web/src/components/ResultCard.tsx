@@ -600,7 +600,7 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       {actions?.this_week && actions.this_week.length > 0 && <ThisWeekItems items={actions.this_week} />}
 
       {/* 이 분야 변호사 광고 — 핵심 안내(지금 할 일) 바로 다음, 상세 절차 앞 (2026-12-11) */}
-      <section className="report-hide rounded-xl border border-gray-200 bg-white p-4 shadow-sm md:p-8">
+      <section className="report-hide rounded-xl border border-gray-200 bg-white p-4 shadow-sm empty:hidden md:p-8">
         <ResultLawyerAds domainKey={domain} />
       </section>
 
