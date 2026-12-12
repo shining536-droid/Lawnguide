@@ -1,0 +1,74 @@
+.lg-home {
+  color: #102341;
+  background: white;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  letter-spacing: -.035em;
+}
+.lg-home :is(button, a, summary, [role=tabpanel]):focus-visible {
+  outline: 3px solid #005ce7;
+  outline-offset: 3px;
+}
+.lg-home .btn-primary { background: #165be0; }
+.lg-home .btn-primary:hover { background: #104dc5; }
+.lg-home :is(#examples, #faq) { scroll-margin-top: 4rem; }
+.lg-home :is(.home-ads, .home-examples, .home-directory, .home-faq, .home-cta) { padding-block: clamp(38px, 5vw, 76px); }
+.home-ads, .home-directory, .home-stats { background: #f4f8fe; }
+.home-ads { border-block: 1px solid #e8effa; }
+/* 날짜 필터 후 모두 만료된 경우 안내와 여백도 함께 감춘다. */
+@supports selector(:has(*)) {
+  .home-ads:not(:has([aria-busy=true], [data-lawyer-id])) { display: none; }
+}
+.home-ads h2 { font-size: clamp(1.3rem, 2vw, 1.75rem); }
+.home-examples { border-top: 1px solid #e8effa; }
+.home-split { display: grid; grid-template-columns: 36% minmax(0,1fr); gap: 6%; }
+.home-overline { font-size: 1.05rem; font-weight: 700; color: #1656cf; margin: 10px 0 12px; }
+.home-title, .lg-home .section-title { font-size: clamp(1.45rem, 2.1vw, 2rem); font-weight: 750; line-height: 1.38; letter-spacing: -.055em; }
+.home-description { color: #465974; font-size: 1.06rem; line-height: 1.75; margin-top: 14px; max-width: 21em; }
+.home-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 25px; }
+.home-tabs button { background: white; color: #354962; min-height: 44px; padding: 0 17px; border: 1px solid #d9e2ee; border-radius: 24px; font-weight: 600; }
+.home-tabs button[aria-selected=true] { color: white; background: #173659; border-color: #173659; }
+.home-report {
+  background: white; border-radius: 22px; padding: clamp(22px, 2.5vw, 36px);
+  border: 1px solid #dfe7f4; box-shadow: 0 8px 32px #162e5c09;
+}
+.home-report h3 { display: flex; align-items: center; gap: 13px; font-size: 1.25rem; font-weight: 750; line-height: 1.5; }
+.home-report img { width: 50px; height: auto; }
+.home-report dl { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 17px 15px; border-block: 1px solid #e4eaf3; padding-block: 22px; margin: 20px 0 14px; line-height: 1.7; }
+.home-report dt { font-weight: bold; color: #1a56bf; }
+.home-report dd { color: #405168; }
+.home-report a { min-height: 44px; color: #1656d3; display: inline-flex; align-items: center; gap: 9px; font-weight: 700; }
+.home-stats { padding: 36px 0; }
+.home-prep { padding: 64px 0 24px; }
+.home-prep .card img { width: 54px; flex-shrink: 0; }
+.home-prep .card-sky { text-align: center; }
+.home-prep .card-sky > div { justify-content: center; }
+.home-group { display: grid; grid-template-columns: 18% minmax(0,1fr); padding-block: 21px; border-top: 1px solid #d9e4f2; }
+.home-group h3 { font-size: 1.07rem; font-weight: 700; margin-top: 13px; }
+.home-faq .home-split { grid-template-columns: 29% minmax(0,1fr); }
+.home-faq h2 { margin-top: 14px; }
+.home-faq summary { letter-spacing: -.035em; }
+.home-faq details:first-child { border-top: 1px solid #e4eaf3; }
+.home-cta { background: linear-gradient(115deg, #f1f7ff, #dcecff); }
+@media (max-width: 1023px) {
+  .home-split { grid-template-columns: 32% minmax(0,1fr); gap: 4%; }
+  .home-tabs button { font-size: .91rem; padding: 0 12px; }
+  .home-report dl { grid-template-columns: 78px minmax(0, 1fr); gap: 14px 8px; }
+}
+@media (max-width: 760px) {
+  .home-split, .home-faq .home-split, .home-group { display: block; }
+  .home-title, .lg-home .section-title { font-size: 1.34rem; }
+  .home-tabs { margin: 16px 0 18px; gap: 6px; }
+  .home-description { font-size: 1rem; max-width: 30em; }
+  .home-overline { margin-top: 0; font-size: .96rem; }
+  .home-report { border-radius: 16px; padding: 17px; }
+  .home-report img, .home-prep .card img { width: 38px; }
+  .home-report h3 { font-size: 1.05rem; gap: 9px; }
+  .home-report dl { grid-template-columns: minmax(0, 1fr); gap: 4px; font-size: .95rem; padding-block: 14px; margin: 16px 0 8px; }
+  .home-report dd + dt { margin-top: 9px; }
+  .home-prep { padding-top: 38px; }
+  .home-prep .card { padding: 18px 14px; }
+  .home-group h3, .home-faq h2 { margin: 0 0 15px; }
+  .home-group a { min-height: 56px; }
+}
+@media (max-width: 370px) { .home-tabs button { padding: 0 9px; font-size: .87rem; } }

@@ -1,22 +1,29 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import HomeHeader from './home/HomeHeader';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { getLawyerAdCandidates } from '@/lib/lawyer-ads';
+
+// 광고 목록 링크는 공개 후보(active+verified)가 있을 때만 노출 — 빌드 시 결정되는 정적 값
+const HAS_LAWYER_ADS = getLawyerAdCandidates().length > 0;
 
 export default function Header() {
-  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
-  const isHome = pathname === '/';
+  if (pathname === '/') return <HomeHeader hasAds={HAS_LAWYER_ADS} />;
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 10);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+  if (pathname === '/guide' || pathname.startsWith('/guide/')) {
+    return <HomeHeader hasAds={HAS_LAWYER_ADS} active="/guide" />;
+  }
+  if (pathname === '/chat' || pathname.startsWith('/diagnosis/')) {
+    return <HomeHeader hasAds={HAS_LAWYER_ADS} active="/chat" />;
+  }
 
-  const showSolid = scrolled || !isHome;
+  if (pathname === '/lawyers' || pathname.startsWith('/lawyers/')) {
+    return <HomeHeader hasAds={HAS_LAWYER_ADS} active="/lawyers" />;
+  }
+
+  const showSolid = true;
 
   return (
     <header
@@ -58,14 +65,34 @@ export default function Header() {
           >
             홈
           </Link>
+          {/* 2026-12-11: /guide/jeonse → /guide(분야별 안내 랜딩). 전 페이지 공통 링크라 SEO 가드 KEY_LINKS_LOST(WARN) 가
+              키 페이지 321곳에서 뜬다 → approvals lawyer-ads-design-20261211 로 승인. 배포 후 accept 로 기준선 갱신 필요 */}
           <Link
-            href="/guide/jeonse"
+            href="/guide"
             className={`text-sm font-medium transition-colors ${
               showSolid ? 'text-gray-600 hover:text-primary-600' : 'text-white/80 hover:text-white'
             }`}
           >
             분야별 안내
           </Link>
+          <Link
+            href="/chat"
+            className={`text-sm font-medium transition-colors ${
+              showSolid ? 'text-gray-600 hover:text-primary-600' : 'text-white/80 hover:text-white'
+            }`}
+          >
+            AI 법률진단
+          </Link>
+          {HAS_LAWYER_ADS && (
+            <Link
+              href="/lawyers"
+              className={`text-sm font-medium transition-colors ${
+                showSolid ? 'text-gray-600 hover:text-primary-600' : 'text-white/80 hover:text-white'
+              }`}
+            >
+              변호사 광고
+            </Link>
+          )}
         </nav>
       </div>
     </header>

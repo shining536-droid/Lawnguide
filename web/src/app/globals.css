@@ -15,6 +15,47 @@
   .container-wide {
     @apply mx-auto max-w-6xl px-4 sm:px-6;
   }
+
+  /* ── 공통 UI (2026-12-11 디자인 통일) ──
+     토큰: tailwind.config.js brand.* (primary/sky/ink/text/line). 화면별로 색을 새로 정하지 않고 아래 클래스를 쓴다.
+     - 버튼: 최소 높이 44px(터치), 키보드 포커스 링, 명도 대비 AA
+     - 카드: 둥근 모서리 16px, 1px 테두리, 절제된 그림자 */
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl px-4 text-[15px] font-semibold leading-none transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-brand-primary text-white hover:bg-brand-primary-hover active:bg-brand-primary-hover;
+  }
+  .btn-secondary {
+    @apply btn border border-brand-line bg-white text-brand-ink hover:border-brand-accent hover:text-brand-accent active:bg-brand-sky;
+  }
+  .btn-ghost {
+    @apply btn text-brand-ink hover:bg-brand-sky;
+  }
+  .btn-lg {
+    @apply min-h-[52px] px-6 text-base;
+  }
+  .btn-sm {
+    @apply min-h-[40px] px-3 text-sm;
+  }
+  .card {
+    @apply rounded-card border border-brand-line bg-white shadow-card;
+  }
+  .card-sky {
+    @apply rounded-card border border-brand-sky-line bg-brand-sky;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full bg-brand-sky px-2.5 py-1 text-[12px] font-medium leading-none text-brand-ink;
+  }
+  .ad-badge {
+    @apply inline-flex items-center rounded-md border border-brand-sky-line bg-brand-sky px-1.5 py-0.5 text-[11px] font-semibold leading-none text-brand-primary;
+  }
+  .section-title {
+    @apply break-keep text-xl font-bold leading-snug text-brand-ink md:text-2xl;
+  }
+  .section-desc {
+    @apply mt-1.5 break-keep text-[15px] leading-relaxed text-brand-muted;
+  }
 }
 
 /* ══════════════════════════════════════════════════════════════

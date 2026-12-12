@@ -12,6 +12,7 @@ import {
   ReportSaveBanner,
   ReportPrintTitle,
 } from './consult-report';
+import ResultLawyerAds from './lawyer/ResultLawyerAds';
 
 /**
  * Procedure 데이터 (서버에서 kb/{domain}/*_procedure.json 로드 후 전달).
@@ -58,7 +59,19 @@ function RiskBadge({ level }: { level: string }) {
     보통: { bg: 'bg-yellow-100', text: 'text-yellow-700', label: '위험도 보통' },
     낮음: { bg: 'bg-green-100', text: 'text-green-700', label: '위험도 낮음' },
   };
-  const c = config[level] ?? config['보통'];
+  const c = config[level];
+  // results.json 의 risk_level 은 전 도메인이 '즉시/빠른/차분히 … 확인이 필요한 상황입니다' 류 문장이고 세부유형 흐름도 문장을 넣는다.
+  // 예전에는 문장이면 무조건 '보통' 으로 떨어져 모든 결과에 '위험도 보통' 이 붙었다(2026-12-12 성폭행 피해 결과에서 발견).
+  // 문장은 등급이 아니므로 그 문장을 중립 배지로 그대로 보여준다. 등급(높음/보통/낮음) 값일 때만 위험도 배지.
+  if (!c) {
+    const text = level?.trim();
+    if (!text) return null;
+    return (
+      <span className="inline-flex items-center rounded-full bg-primary-50 px-3 py-1 text-sm font-medium text-primary-700">
+        {text}
+      </span>
+    );
+  }
   return (
     <span className={`inline-flex items-center px-3 py-1 rounded-full text-sm font-medium ${c.bg} ${c.text}`}>
       {c.label}
@@ -334,52 +347,9 @@ export default function ChatResultCard({ result, answers, answerLabels, domainNa
     setCheckedDocs((prev) => ({ ...prev, [index]: !prev[index] }));
   }, []);
 
-  /* ─── 전문가 상담 안내(베타) 모달 ─── */
-  const [expertModalOpen, setExpertModalOpen] = useState(false);
-  const [waitlistConfirmed, setWaitlistConfirmed] = useState(false);
-
-  // GA4 이벤트 공통 파라미터로 전송
-  const trackExpertEvent = useCallback(
-    (eventName: string, buttonText: string, ctaType: string) => {
-      if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
-        window.gtag('event', eventName, {
-          cta_type: ctaType,
-          page_path: window.location.pathname,
-          guide_domain: domainKey ?? domainName,
-          cta_location: 'result_bottom',
-          button_text: buttonText,
-        });
-      }
-    },
-    [domainKey, domainName]
-  );
-
-  const handleExpertCtaClick = useCallback(() => {
-    // 기존 cta_click 이벤트 유지
-    if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
-      window.gtag('event', 'cta_click', {
-        cta_type: 'expert_match',
-        page_path: window.location.pathname,
-        guide_domain: domainKey ?? domainName,
-        cta_location: 'result_bottom',
-        button_text: '전문가 상담 안내 보기',
-      });
-    }
-    // 모달 표시 + 노출 이벤트
-    setWaitlistConfirmed(false);
-    setExpertModalOpen(true);
-    trackExpertEvent('expert_modal_view', '전문가 상담 안내 보기', 'expert_match');
-  }, [domainKey, domainName, trackExpertEvent]);
-
-  const handleWaitlistClick = useCallback(() => {
-    trackExpertEvent('expert_waitlist_click', '관심 있어요 (연락처 미수집)', 'expert_waitlist');
-    setWaitlistConfirmed(true);
-  }, [trackExpertEvent]);
-
-  const closeExpertModal = useCallback(() => {
-    setExpertModalOpen(false);
-    setWaitlistConfirmed(false);
-  }, []);
+  /* 2026-12-11: '전문가 상담 안내 보기' 베타 모달(expert_modal_view·expert_waitlist_click·cta_click[expert_match])은
+     결과 하단 "{분야} 분야 변호사 · 광고" 목록(ResultLawyerAds)으로 대체됐다. 세 이벤트는 이 화면에서 더 이상 발생하지 않는다
+     (docs/ads/04 §1 표 갱신). */
 
   /* ─── 진단 퍼널 계측 (chat_start → chat_complete → diagnosis_save / diagnosis_share) ───
      PII 금지: answers(사용자 자유입력)·status_summary(사용자 값이 섞인 문장)는 절대 보내지 않는다.
@@ -450,11 +420,11 @@ export default function ChatResultCard({ result, answers, answerLabels, domainNa
   const hasCaution = (caution?.length ?? 0) + (do_not?.length ?? 0) + (important?.length ?? 0) > 0;
 
   return (
-    <div className="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden">
+    <div className="chat-report bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden">
       {/* ═══ Header ═══ */}
       <div className="px-5 pt-5 pb-4">
         <ReportPrintTitle domainName={domainName} />
-        <div className="flex items-center justify-between mb-2">
+        <div className="chat-report-title flex items-center justify-between mb-2">
           <h3 className="text-lg font-bold text-gray-900">{domainName} 진단 결과</h3>
           <RiskBadge level={result.risk_level} />
         </div>
@@ -567,6 +537,9 @@ export default function ChatResultCard({ result, answers, answerLabels, domainNa
             </div>
           )}
         </div>
+
+        {/* ═══ 2-A. 이 분야 변호사 광고 — "지금 할 일" 바로 다음 (인쇄본에서는 숨긴다) ═══ */}
+        <ResultLawyerAds domainKey={domainKey} />
 
         {/* ═══ 2.5. 자료 준비 상태 — 이미 준비된 / 추가로 준비하면 좋은 자료 ═══
              아래 체크리스트와 같은 데이터를 쓰지만, 상담 전에 "무엇이 비었는지" 를
@@ -681,22 +654,6 @@ export default function ChatResultCard({ result, answers, answerLabels, domainNa
           </div>
         )}
 
-        {/* ═══ 6. 변호사 연결 CTA ═══ (인쇄본에서는 숨긴다) */}
-        <div className="report-hide pt-6 border-t border-gray-100">
-          <div className="bg-gradient-to-r from-amber-50 to-amber-100 rounded-xl p-5 text-center">
-            <p className="text-gray-600 text-sm mb-2">변호사 만나기 전, AI가 빠르게 대응 전략을 세워드립니다.</p>
-            <p className="text-gray-800 font-bold mb-1">변호사 상담을 검토 중이라면</p>
-            <p className="text-gray-600 text-sm mb-4">준비된 상태로 상담받으면 도움이 됩니다</p>
-            <button
-              type="button"
-              onClick={handleExpertCtaClick}
-              className="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3.5 px-6 rounded-xl w-full transition-colors text-base shadow-md hover:shadow-lg"
-            >
-              전문가 상담 안내 보기
-            </button>
-          </div>
-        </div>
-
         {/* Safety warning */}
         {result.safety_warning && (
           <div className="border-l-4 border-red-400 bg-red-50 rounded-r-lg p-3 mt-4">
@@ -737,56 +694,6 @@ export default function ChatResultCard({ result, answers, answerLabels, domainNa
         )}
       </div>
 
-      {/* ═══ 전문가 상담 안내(베타) 모달 ═══ */}
-      {expertModalOpen && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="expert-modal-title"
-          onClick={closeExpertModal}
-        >
-          <div
-            className="bg-white rounded-2xl shadow-xl w-full max-w-sm p-6"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <h4 id="expert-modal-title" className="text-lg font-bold text-gray-900 mb-3">
-              전문가 상담 안내 기능은 아직 제공되지 않습니다
-            </h4>
-            <p className="text-sm text-gray-600 leading-relaxed mb-5">
-              로앤가이드는 현재 상담 전 상황 정리와 증거 체크를 도와드리는 정보 서비스입니다.
-              변호사 매칭·상담 신청·알림 기능은 아직 운영하지 않으며, 이 화면에서 상담이 접수되지 않습니다.
-              지금 상담이 필요하시면 대한법률구조공단(국번 없이 132) 등 공공 상담 창구를 이용하실 수 있습니다.
-            </p>
-
-            {waitlistConfirmed && (
-              <div className="bg-green-50 border border-green-200 rounded-xl p-3 mb-4">
-                <p className="text-sm text-green-800 font-medium">
-                  관심 표시가 기록되었습니다. 현재 연락처를 수집하지 않으며, 실제 상담 신청이나 알림 등록은 완료되지 않았습니다.
-                </p>
-              </div>
-            )}
-
-            <div className="flex flex-col gap-2">
-              <button
-                type="button"
-                onClick={handleWaitlistClick}
-                disabled={waitlistConfirmed}
-                className="bg-amber-500 hover:bg-amber-600 disabled:bg-gray-300 disabled:cursor-not-allowed text-white font-bold py-3 px-4 rounded-xl w-full transition-colors"
-              >
-                관심 있어요 (연락처 미수집)
-              </button>
-              <button
-                type="button"
-                onClick={closeExpertModal}
-                className="text-sm text-gray-600 hover:text-gray-800 bg-gray-100 hover:bg-gray-200 py-2.5 px-4 rounded-xl w-full transition-colors font-medium"
-              >
-                닫기
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

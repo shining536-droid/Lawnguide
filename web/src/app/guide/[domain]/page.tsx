@@ -4,6 +4,8 @@ import type { Metadata } from 'next';
 import { isValidDomain, getDomainMeta, DOMAINS } from '@/lib/domains';
 import { RICH_GUIDES } from '@/data/rich-hub-guides';
 import { getSpokePagesByDomain } from '@/data/spoke-pages';
+import { getLawyerAdCandidates } from '@/lib/lawyer-ads';
+import LawyerAdList from '@/components/lawyer/LawyerAdList';
 
 // 31개 도메인 검색어형 허브 제목 — "{도메인명} 준비사항 안내" 대신 사용자 검색어 중심
 const HUB_SEARCH_TITLES: Record<string, string> = {
@@ -571,19 +573,29 @@ export default function GuideHubPage({ params }: PageProps) {
             );
           })()}
 
-          {/* 6. CTA - Gold accent */}
-          <div className="mb-8 rounded-xl border-2 border-amber-400 bg-amber-50 px-6 py-8 text-center">
-            <h2 className="text-lg font-bold text-amber-900">3분 안에 내 상황 준비사항 확인하기</h2>
-            <p className="mt-2 text-sm text-amber-700">
+          {/* 6. CTA — 다음 행동 (공통 토큰: 하늘색 구역 + 진한 청색 버튼) */}
+          <div className="card-sky mb-8 px-6 py-8 text-center">
+            <h2 className="section-title">내 상황 준비사항 확인하기</h2>
+            <p className="section-desc">
               간단한 질문에 답하면 상황에 맞는 준비사항과 연락처를 정리해드립니다
             </p>
-            <Link
-              href={`/diagnosis/${params.domain}`}
-              className="mt-4 inline-block rounded-lg bg-amber-500 px-8 py-3.5 text-base font-semibold text-white shadow-sm hover:bg-amber-600"
-            >
+            <Link href={`/diagnosis/${params.domain}`} className="btn-primary btn-lg mt-5">
               준비사항 확인하기 {'\u2192'}
             </Link>
           </div>
+
+          {/* 6-1. 이 분야 변호사 광고 — 등록된 광고주가 있을 때만(없으면 블록 자체 비노출) */}
+          <LawyerAdList
+            className="mb-8"
+            candidates={getLawyerAdCandidates()}
+            placement="category"
+            field={params.domain}
+            columns={2}
+            title={`${meta.name} 분야 변호사 · 광고`}
+            description="이 분야를 선택한 광고 변호사입니다. 연락은 사무소로 직접 연결됩니다."
+            emptyMode="hide"
+            moreHref={`/lawyers?field=${params.domain}`}
+          />
 
           {/* 7. Case references */}
           {rich.caseRefs.length > 0 && (
@@ -727,19 +739,29 @@ export default function GuideHubPage({ params }: PageProps) {
           );
         })()}
 
-        {/* CTA */}
-        <div className="rounded-xl bg-primary-600 px-6 py-8 text-center text-white">
-          <h2 className="text-lg font-bold">상담 전에 필요한 준비를 정리해드립니다</h2>
-          <p className="mt-2 text-sm text-primary-100">
+        {/* CTA — 다음 행동 */}
+        <div className="card-sky px-6 py-8 text-center">
+          <h2 className="section-title">상담 전에 필요한 준비를 정리해드립니다</h2>
+          <p className="section-desc">
             간단한 질문에 답하면 상황에 맞는 준비사항과 연락처를 안내합니다
           </p>
-          <Link
-            href={`/diagnosis/${params.domain}`}
-            className="mt-4 inline-block rounded-lg bg-white px-6 py-3 text-sm font-semibold text-primary-600 hover:bg-primary-50"
-          >
+          <Link href={`/diagnosis/${params.domain}`} className="btn-primary btn-lg mt-5">
             준비사항 확인하기 {'\u2192'}
           </Link>
         </div>
+
+        {/* 이 분야 변호사 광고 — 등록된 광고주가 있을 때만 */}
+        <LawyerAdList
+          className="mt-8"
+          candidates={getLawyerAdCandidates()}
+          placement="category"
+          field={params.domain}
+          columns={2}
+          title={`${meta.name} 분야 변호사 · 광고`}
+          description="이 분야를 선택한 광고 변호사입니다. 연락은 사무소로 직접 연결됩니다."
+          emptyMode="hide"
+          moreHref={`/lawyers?field=${params.domain}`}
+        />
 
         {/* Other domains */}
         <div className="mt-12">

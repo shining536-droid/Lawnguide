@@ -1,0 +1,108 @@
+/* 홈·목록·진단 결과에서 실제로 배정된 카드 폭을 기준으로 연락 수단을 배치한다. */
+.lawyer-ad-list {
+  color: #102341;
+  letter-spacing: -.03em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.lawyer-ad-list > div:first-child > p, .lawyer-disclosure { color: #516580; }
+.lawyer-ad-list .ad-badge, .lawyer-page .ad-badge {
+  background: #edf4ff;
+  color: #154fae;
+  border: 1px solid #cadaf6;
+  padding: .26em .5em;
+  border-radius: 6px;
+  font-size: .76rem;
+  line-height: 1.2;
+  flex: none;
+}
+.lawyer-card-slot { container: ad-slot / inline-size; }
+.lawyer-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.5rem;
+  gap: .95rem;
+  border-radius: 21px;
+  border: 1px solid #dbe5f3;
+  background: #fff;
+  box-shadow: 0 7px 22px #162e5c08;
+}
+.lawyer-identity { display: flex; align-items: center; gap: .95rem; }
+.lawyer-identity > :first-child {
+  flex-shrink: 0;
+  width: 4.25rem;
+  height: 4.25rem;
+  border-radius: 18px;
+}
+.lawyer-identity > span:first-child, .profile-summary [data-profile-header] > span:first-child {
+  color: #2259b4;
+  background: linear-gradient(145deg, #f0f7ff, #deebff);
+  box-shadow: inset 0 0 0 1px #d7e6fc;
+  font-size: 1.6rem;
+}
+.lawyer-identity :is(h3, h4) { color: #102341; font-size: 1.2rem; letter-spacing: -.04em; }
+.lawyer-firm { color: #50627a; line-height: 1.5; font-size: .91rem; margin-top: .25rem; }
+.lawyer-tags, .profile-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+.lawyer-tags .chip, .profile-tags .chip {
+  color: #305686;
+  background: #f0f5fc;
+  padding: .35rem .65rem;
+  border-radius: 8px;
+  font-size: .85rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.lawyer-card .lawyer-intro { font-size: .975rem; color: #354863; line-height: 1.65; }
+.lawyer-actions { margin-top: auto; padding-top: .3rem; }
+.lawyer-actions .btn-primary, .lawyer-empty .btn-primary {
+  min-height: 46px;
+  background: #165be0;
+  border-radius: 11px;
+}
+.lawyer-actions .btn-primary { width: 100%; gap: .6rem; }
+.lawyer-actions .btn-primary:hover, .lawyer-empty .btn-primary:hover { background: #104dbf; }
+.lawyer-actions [data-ad-contacts] { display: grid; margin-top: .55rem; gap: .45rem; }
+.lawyer-actions [data-contact], .profile-contact [data-contact] {
+  min-height: 44px;
+  min-width: 0;
+  padding: .5rem .2rem;
+  gap: .3rem;
+  font-size: .9rem;
+  line-height: 1.35;
+  letter-spacing: -.035em;
+  border: 1px solid #d3dfef;
+  border-radius: 11px;
+  color: #263d5b;
+  background: #fff;
+}
+.lawyer-actions [data-contact] svg, .profile-contact [data-contact] svg { flex: none; }
+.lawyer-actions [data-contact]:hover, .profile-contact [data-contact]:hover {
+  color: #114dbb;
+  background: #f2f7ff;
+  border-color: #92b6f1;
+}
+.lawyer-ad-list :is(a,button):focus-visible, .lawyer-page :is(a,button):focus-visible {
+  outline: 3px solid #125ddf;
+  outline-offset: 2px;
+}
+.lawyer-card:focus-within { border-color: #abc7f3; }
+.lawyer-disclosure { line-height: 1.75; }
+.lawyer-empty { background: #fff; border: 1px dashed #bfd1eb; padding: 2rem 1rem; border-radius: 18px; }
+@container ad-slot (max-width: 25rem) {
+  .lawyer-card { padding: 1.15rem; gap: .78rem; border-radius: 17px; }
+  .lawyer-identity { gap: .7rem; }
+  .lawyer-identity > :first-child { height: 3.6rem; width: 3.6rem; border-radius: 15px; }
+  .lawyer-identity :is(h3, h4) { font-size: 1.08rem; }
+  .lawyer-firm { font-size: .85rem; }
+  .lawyer-tags { gap: .3rem; }
+  .lawyer-tags .chip { font-size: .8rem; padding: .3rem .48rem; }
+  .lawyer-actions [data-contact] { font-size: .85rem; gap: .25rem; }
+}
+@container ad-slot (max-width: 20rem) {
+  .lawyer-card { padding: .95rem; }
+  .lawyer-actions [data-contact-count="3"] svg { display: none; }
+}
+@container ad-slot (max-width: 15rem) {
+  .lawyer-actions [data-ad-contacts] { grid-template-columns: 1fr; }
+}

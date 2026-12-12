@@ -12,3 +12,7 @@ seo/snapshots/
 
 # 광고주 모집 연락처(개인정보) — 저장소 제외
 data/ads/recruitment/
+
+# 로컬 프리뷰 환경변수 (광고 fixture·GA 테스트 속성) — 커밋 금지
+web/.env.local
+web/.env*.local

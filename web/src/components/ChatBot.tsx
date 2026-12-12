@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
+import { useState, useCallback, useMemo, useEffect, useRef, type ReactNode } from 'react';
 import type { Question, BranchesFile, ResultsFile, ResultEntry, DomainMeta } from '@/lib/domains-client';
 import { DOMAINS } from '@/lib/domains-client';
 import ChatResultCard from './ChatResultCard';
@@ -73,6 +73,9 @@ interface ChatBotProps {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   procedureData?: Record<string, any>;
   initialDomain?: string;
+  /** 진입 히어로(서버 컴포넌트). 결과 화면에서는 숨겨 모바일 상단을 간소화한다 */
+  hero?: ReactNode;
+  restartHero?: ReactNode;
 }
 
 type Phase =
@@ -829,7 +832,7 @@ function BotAvatar() {
 
 /* ─────────────── ChatBot Component ─────────────── */
 
-export default function ChatBot({ allDomainData, subtypesData, procedureData, initialDomain }: ChatBotProps) {
+export default function ChatBot({ allDomainData, subtypesData, procedureData, initialDomain, hero, restartHero }: ChatBotProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const bottomRef = useRef<HTMLDivElement>(null);
 
@@ -1037,7 +1040,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         setSelectedSubtype('other');
         setSelectedSubtypeLabel('기타');
         setCurrentPhase('fact-check');
-        showFactCheckQuestion(perspKey, 0);
+        showFactCheckQuestion(perspKey, 0, 'other');
         return;
       }
 
@@ -1087,7 +1090,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
               setSelectedSubtypeLabel(subtypeLabel);
               setCurrentPhase('fact-check');
               setFactCheckIndex(0);
-              showFactCheckQuestion(selectedPerspectiveKey, 0);
+              showFactCheckQuestion(selectedPerspectiveKey, 0, subtypeId);
             },
           );
           return;
@@ -1098,17 +1101,19 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       setSelectedSubtypeLabel(subtypeLabel);
       setCurrentPhase('fact-check');
       setFactCheckIndex(0);
-      showFactCheckQuestion(selectedPerspectiveKey, 0);
+      showFactCheckQuestion(selectedPerspectiveKey, 0, subtypeId);
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [selectedPerspectiveKey, currentSubtypeData, selectedSubtype, addMessageImmediate, addBotMessage],
   );
 
-  /** Show a fact-check question */
+  /** Show a fact-check question.
+   *  subtypeId 를 인자로 받는다: 세부유형 선택 직후에는 selectedSubtype 상태가 아직 갱신되지 않아(같은 틱) 상위 목록의 첫 질문을
+   *  보여주고, 답변은 세부유형 목록의 첫 id 로 기록되는 어긋남이 있었다(2026-12-12 성범죄 '가해자와의 관계 → 강간' 오류). */
   const showFactCheckQuestion = useCallback(
-    (perspKey: string, index: number) => {
+    (perspKey: string, index: number, subtypeId: string | null) => {
       if (!currentSubtypeData) return;
-      const factChecks = resolveFactChecks(currentSubtypeData, perspKey, selectedSubtype);
+      const factChecks = resolveFactChecks(currentSubtypeData, perspKey, subtypeId);
       if (!factChecks || index >= factChecks.length) {
         // No more fact checks, go to evidence
         showEvidenceStep(perspKey);
@@ -1149,7 +1154,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       }
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [currentSubtypeData, selectedSubtype, addBotMessage],
+    [currentSubtypeData, addBotMessage],
   );
 
   /** Handle fact-check answer */
@@ -1176,7 +1181,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         setCurrentPhase('evidence');
         showEvidenceStep(selectedPerspectiveKey);
       } else {
-        showFactCheckQuestion(selectedPerspectiveKey, nextIndex);
+        showFactCheckQuestion(selectedPerspectiveKey, nextIndex, selectedSubtype);
       }
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -1498,8 +1503,12 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
      CATEGORY / DOMAIN / LIFE-LANGUAGE SELECTION
      ══════════════════════════════════════════════════════ */
 
-  /* ── Initialize ── */
+  /* 페이지에서 domain별 key를 부여한다. StrictMode의 재실행에서도 첫 질문은 한 번만 예약한다. */
+  const initialized = useRef(false);
+  const [restarted, setRestarted] = useState(false);
   useEffect(() => {
+    if (initialized.current) return;
+    initialized.current = true;
     if (initialDomain && allDomainData[initialDomain]) {
       startAfterDomain(initialDomain);
     } else {
@@ -1707,6 +1716,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
 
   /* ── Handle restart ── */
   const handleRestart = useCallback(() => {
+    setRestarted(true);
     setMessages([]);
     setCurrentPhase('category');
     setSelectedDomain(null);
@@ -1790,7 +1800,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
           <div key={msg.id} className="flex items-start gap-2">
             <BotAvatar />
             <div className="flex flex-col gap-0.5 max-w-[80%]">
-              <span className="text-[11px] font-semibold text-gray-400">로앤가이드 AI</span>
+              <span className="text-xs font-semibold text-slate-600">로앤가이드 AI</span>
               <div
                 className={`rounded-2xl rounded-tl-md border px-4 py-3 shadow-sm ${
                   msg.type === 'progress'
@@ -1822,17 +1832,17 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
             <div className="flex items-start gap-2">
               <BotAvatar />
               <div className="flex flex-col gap-0.5 max-w-[80%]">
-                <span className="text-[11px] font-semibold text-gray-400">로앤가이드 AI</span>
+                <span className="text-xs font-semibold text-slate-600">로앤가이드 AI</span>
                 <div className="rounded-2xl rounded-tl-md border border-gray-100 bg-white px-4 py-3 shadow-sm">
                   <p className="text-[15px] leading-relaxed text-gray-800">{msg.content}</p>
                   {msg.whyText && (
-                    <p className="text-[12px] text-gray-400 mt-1 leading-relaxed">{msg.whyText}</p>
+                    <p className="text-[13px] text-slate-600 mt-1 leading-relaxed">{msg.whyText}</p>
                   )}
                 </div>
               </div>
             </div>
             {isLastOptions && msg.options && (
-              <div className="flex flex-col gap-2 pl-2">
+              <div className="chat-options flex flex-col gap-2 pl-2">
                 {/* Multiselect (evidence or legacy multiselect) */}
                 {isCurrentMultiselect || msg.type === 'multiselect' ? (
                   <>
@@ -2012,27 +2022,39 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
   const showBackButton =
     (currentPhase === 'diagnosis' && history.length > 1 && !isTyping);
 
+  /* 결과 화면 상단 간소화(2026-12-12): 히어로·진행 전 안내 띠를 숨기고 제목은 "{분야} 분야 · 상황 정리 결과", 버튼은 "다시 시작".
+     360px 에서 제목은 truncate, 버튼은 줄바꿈 금지(shrink-0). 진행 중 화면은 기존 그대로. */
+  const isResultPhase = currentPhase === 'result';
+  const Heading = isResultPhase ? 'h1' : 'h2';
+  const headerTitle = isResultPhase
+    ? `${domainMeta?.name ? `${domainMeta.name} 분야 · ` : ''}상황 정리 결과`
+    : '로앤가이드 상황정리';
+
   return (
-    <div className="flex flex-col h-[calc(100vh-4rem)] md:h-[calc(100vh-4rem)] bg-gray-50">
+    <>
+    {!isResultPhase && (restarted && restartHero ? restartHero : hero)}
+    <div id="chat-questions" className="chat-session flex flex-col h-[calc(100vh-4rem)] md:h-[calc(100vh-4rem)] bg-gray-50">
       {/* Header */}
-      <div className="report-hide flex items-center justify-between border-b border-gray-200 bg-white px-4 py-3">
-        <div className="flex items-center gap-2">
-          <span className="text-lg">⚖️</span>
-          <h1 className="text-base font-bold text-gray-800">로앤가이드 상황정리</h1>
+      <div className="report-hide flex items-center justify-between gap-2 border-b border-gray-200 bg-white px-4 py-3" data-chat-header={isResultPhase ? 'result' : 'progress'}>
+        <div className="flex min-w-0 items-center gap-2">
+          {!isResultPhase && <img src="/lawnguide/art/mark.svg" width={23} height={23} alt="" />}
+          <Heading className={`truncate font-bold text-gray-800 ${isResultPhase ? 'text-[15px] tracking-tight md:text-base md:tracking-normal' : 'text-base'}`}>{headerTitle}</Heading>
         </div>
         <button
           onClick={handleRestart}
-          className="rounded-lg px-3 py-1.5 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-primary-600 transition-colors"
+          className="shrink-0 whitespace-nowrap rounded-lg px-2 py-1.5 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-primary-600 transition-colors md:px-3"
         >
-          처음부터 다시 시작
+          {isResultPhase ? '다시 시작' : '처음부터 다시 시작'}
         </button>
       </div>
-      <div className="report-hide bg-primary-50 px-4 py-2 text-center">
-        <p className="text-xs text-primary-700">변호사 만나기 전, AI가 빠르게 대응 전략을 세워드립니다.</p>
-      </div>
+      {!isResultPhase && (
+        <div className="report-hide bg-primary-50 px-4 py-2 text-center">
+          <p className="text-xs text-primary-700">변호사 만나기 전, AI가 빠르게 대응 전략을 세워드립니다.</p>
+        </div>
+      )}
 
       {/* Messages area */}
-      <div ref={scrollRef} className="flex-1 overflow-y-auto px-4 py-6 space-y-4">
+      <div ref={scrollRef} className="chat-stream flex-1 overflow-y-auto px-4 py-6 space-y-4">
         {messages.map((msg, i) => {
           const lastUserIdx = messages.reduce((acc, m, idx) => m.type === 'user' ? idx : acc, -1);
           const isScrollTarget = i === lastUserIdx + 1 && i > 0;
@@ -2080,5 +2102,6 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         </div>
       )}
     </div>
+    </>
   );
 }

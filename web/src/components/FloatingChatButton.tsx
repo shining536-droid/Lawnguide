@@ -72,7 +72,8 @@ export default function FloatingChatButton() {
   return (
     <div className="fixed bottom-6 right-6 z-50 hidden md:block">
       {/* Tooltip speech bubble */}
-      {showTooltip && !dismissed && (
+      {/* 홈에서는 자동 말풍선이 분야 바로가기와 광고 연락 버튼을 가리지 않게 한다. */}
+      {pathname !== '/' && !pathname.startsWith('/diagnosis/') && !pathname.startsWith('/lawyers') && showTooltip && !dismissed && (
         <div
           className="absolute bottom-16 right-0 w-64 rounded-2xl border border-gray-100 bg-white p-4 shadow-xl transition-all duration-500"
           style={{

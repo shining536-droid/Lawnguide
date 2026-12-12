@@ -3,6 +3,7 @@ import Script from 'next/script';
 import Header from '@/components/Header';
 import LayoutShell from '@/components/LayoutShell';
 import './globals.css';
+import './guide-reading.css';
 
 export const metadata: Metadata = {
   title: '로앤가이드 - 변호사 만나기 전에 이것만 챙기세요',
@@ -19,6 +20,10 @@ export const metadata: Metadata = {
   },
 };
 
+// GA4 측정 ID. 환경변수 미설정 = 운영 속성. NEXT_PUBLIC_GA_ID="" (빈 문자열) 이면 gtag 를 로드하지 않는다
+// → 로컬·프리뷰 클릭이 운영 통계에 섞이지 않게 하거나 별도 테스트 속성으로 보낼 때 사용 (web/.env.local.example).
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID === undefined ? 'G-DVMXWW15NR' : process.env.NEXT_PUBLIC_GA_ID;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ko">
@@ -29,15 +34,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#1e40af" />
         <link rel="manifest" href="/manifest.json" />
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-DVMXWW15NR" strategy="afterInteractive" />
-        <Script id="gtag" strategy="afterInteractive">
-          {`window.dataLayer = window.dataLayer || [];
+        {GA_ID && (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+            <Script id="gtag" strategy="afterInteractive">
+              {`window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'G-DVMXWW15NR', location.pathname.indexOf('/diagnosis/') === 0
+          gtag('config', '${GA_ID}', location.pathname.indexOf('/diagnosis/') === 0
             ? { page_location: location.origin + location.pathname }
             : {});`}
-        </Script>
+            </Script>
+          </>
+        )}
       </head>
       <body className="flex min-h-screen flex-col">
         <Header />

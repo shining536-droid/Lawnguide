@@ -1,0 +1,93 @@
+import { StrictMode } from 'react';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import LawyerProfile from '@/app/lawyers/[id]/LawyerProfile';
+import LawyerAdList from '@/components/lawyer/LawyerAdList';
+import { LAWYER_ADS_FIXTURES as fixtures } from '@/data/lawyer-ads-fixtures';
+
+beforeEach(() => {
+  vi.useFakeTimers();
+  vi.setSystemTime(new Date('2026-12-12T12:00:00+09:00'));
+  vi.stubGlobal('gtag', vi.fn());
+});
+
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+  vi.useRealTimers();
+});
+
+describe('광고 목록 및 공통 카드', () => {
+  it('서버 HTML에 고정 순서로 이름과 연락처를 내보내지 않는다', () => {
+    const html = renderToStaticMarkup(<LawyerAdList placement="home" candidates={fixtures} />);
+    expect(html).toContain('aria-busy="true"');
+    expect(html).not.toContain('data-lawyer-id');
+    expect(html).not.toContain('tel:');
+  });
+
+  it('카드마다 광고 표시, 프로필 주소, 제공된 연락 수단만 보여준다', () => {
+    render(<LawyerAdList placement="category" candidates={fixtures} />);
+    expect(screen.getAllByRole('article')).toHaveLength(6);
+    expect(screen.getByRole('status').textContent).toContain('6명');
+    for (const ad of fixtures.slice(0, 6)) {
+      const card = screen.getByRole('article', { name: ad.name + ' 광고' });
+      expect(within(card).getByLabelText('광고 표시')).toBeTruthy();
+      expect(within(card).getByText('가상 프로필')).toBeTruthy();
+      expect(within(card).getByRole('link', { name: ad.name + ' 프로필 보기' }).getAttribute('href'))
+        .toBe('/lawyers/' + ad.id);
+      const links = Array.from(card.querySelectorAll('[data-contact]'), a => a.getAttribute('data-contact'));
+      expect(links.sort()).toEqual(Object.keys(ad.contacts).sort());
+    }
+  });
+
+  it('결과에서 선택한 분야의 광고만 표시하고 클릭 정보에 진단 분야를 넣지 않는다', () => {
+    render(<LawyerAdList candidates={fixtures} placement="result" field="sex-crime" sendCategory={false} />);
+    const cards = screen.getAllByRole('article');
+    expect(cards.map(c => c.dataset.lawyerId).sort()).toEqual(['fx-a', 'fx-b', 'fx-c']);
+    const phone = cards[0].querySelector('a[data-contact="phone"]')!;
+    phone.addEventListener('click', event => event.preventDefault());
+    fireEvent.click(phone);
+    expect(window.gtag).toHaveBeenCalledWith('event', 'lawyer_contact_click', {
+      placement: 'result', position: 1, lawyer_id: cards[0].dataset.lawyerId, contact_type: 'phone',
+    });
+  });
+
+  it('게재 중인 사람이 없으면 다른 분야 광고로 채우지 않는다', () => {
+    render(<LawyerAdList candidates={fixtures} placement="category" field="fraud" emptyMode="notice" emptyGuideHref="/guide/fraud" />);
+    expect(screen.queryByRole('article')).toBeNull();
+    expect(screen.getByRole('status').textContent).toContain('0명');
+    expect(screen.getByRole('link', { name: /가이드 보기/ }).getAttribute('href')).toBe('/guide/fraud');
+  });
+});
+
+describe('광고 프로필', () => {
+  it('빈 항목은 생략하고 제공된 상세 항목만 렌더링한다', () => {
+    const ad = fixtures[0];
+    const { rerender, container } = render(<LawyerProfile ad={ad} />);
+    expect(container.querySelector('.profile-details')).toBeNull();
+    expect(screen.queryByRole('img')).toBeNull();
+    rerender(<LawyerProfile ad={{ ...ad, title: '예시 직책', description: ['예시 소개'], career: [' ', '예시 경력'],
+      address: ['예시 주소'], education: [''], photo: '/test-avatar.webp' }} />);
+    expect(screen.getByRole('img').getAttribute('src')).toBe('/test-avatar.webp');
+    expect(screen.getByText('예시 직책')).toBeTruthy();
+    expect(screen.getByText('예시 소개')).toBeTruthy();
+    expect(screen.getByText('예시 주소')).toBeTruthy();
+    expect(container.querySelectorAll('[data-profile-career] li')).toHaveLength(1);
+    expect(screen.queryByText('학력 및 자격')).toBeNull();
+  });
+
+  it('유효한 프로필만 조회로 집계하며 같은 프로필은 한 번만 집계한다', () => {
+    render(<StrictMode><LawyerProfile ad={fixtures[0]} /></StrictMode>);
+    expect(window.gtag).toHaveBeenCalledTimes(1);
+    expect(window.gtag).toHaveBeenCalledWith('event', 'lawyer_profile_view', { lawyer_id: 'fx-a', placement: 'profile' });
+  });
+
+  it('기간이 지난 프로필에는 연락 수단과 번호 복사 버튼이 없고 조회도 집계하지 않는다', () => {
+    vi.setSystemTime(new Date('2027-03-03T12:00:00+09:00'));
+    const { container } = render(<LawyerProfile ad={fixtures[0]} />);
+    expect(screen.getByText(/현재 게재 기간이 아닙니다/)).toBeTruthy();
+    expect(container.querySelector('[data-ad-contacts]')).toBeNull();
+    expect(window.gtag).not.toHaveBeenCalled();
+  });
+});

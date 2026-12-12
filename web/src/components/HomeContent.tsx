@@ -1,13 +1,17 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import DomainCard from './DomainCard';
+import { LawnGuideArtwork, ReportIcon, Tick, TopicIcon, type TopicIconKey } from './home/HomeArtwork';
+import './home/hero.css';
+import './home/home.css';
 import DomainIcon from './DomainIcon';
+import LawyerAdList from './lawyer/LawyerAdList';
+import { getLawyerAdCandidates } from '@/lib/lawyer-ads';
 
 /* ─── 실제 결과 예시 3개 ─── */
 interface ResultExample {
-  domain: string;
+  domain: TopicIconKey;
   badge: string;
   scenario: string;
   lawRef: string;
@@ -65,15 +69,15 @@ const RESULT_EXAMPLES: ResultExample[] = [
 
 /* ─── 인기 도메인 8개 ─── */
 const POPULAR_DOMAINS = [
-  { label: '사기/재산범죄', icon: '🎭', domain: 'fraud', desc: '사기 피해·혐의 대응' },
-  { label: '폭행/상해', icon: '⚠️', domain: 'assault', desc: '폭행·상해·협박' },
-  { label: '성범죄', icon: '🛡️', domain: 'sex-crime', desc: '성폭행·성추행' },
-  { label: '이혼/가족', icon: '💔', domain: 'divorce', desc: '이혼·재산분할·양육권' },
-  { label: '전세/부동산', icon: '🏠', domain: 'jeonse', desc: '보증금·전세사기' },
-  { label: '해고/임금', icon: '💰', domain: 'dismissal', desc: '부당해고·임금체불' },
-  { label: '음주운전', icon: '🚗', domain: 'dui', desc: '단속·사고 대응' },
-  { label: '교통사고', icon: '🚦', domain: 'traffic-accident', desc: '합의·보험·과실' },
-];
+  { label: '사기/재산범죄', domain: 'fraud', desc: '사기 피해·혐의 대응' },
+  { label: '폭행/상해', domain: 'assault', desc: '폭행·상해·협박' },
+  { label: '성범죄', domain: 'sex-crime', desc: '성폭행·성추행' },
+  { label: '이혼/가족', domain: 'divorce', desc: '이혼·재산분할·양육권' },
+  { label: '전세/부동산', domain: 'jeonse', desc: '보증금·전세사기' },
+  { label: '해고/임금', domain: 'dismissal', desc: '부당해고·임금체불' },
+  { label: '음주운전', domain: 'dui', desc: '단속·사고 대응' },
+  { label: '교통사고', domain: 'traffic-accident', desc: '합의·보험·과실' },
+] as const;
 
 /* ─── 분야별 카테고리 ─── */
 interface DomainItem {
@@ -173,7 +177,7 @@ const CATEGORIES: Category[] = [
 /* ─── Arrow icon ─── */
 function ArrowRight({ className }: { className?: string }) {
   return (
-    <svg className={className} fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+    <svg className={className} fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-hidden="true">
       <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
     </svg>
   );
@@ -182,215 +186,218 @@ function ArrowRight({ className }: { className?: string }) {
 /* ─── Chevron icon for accordion ─── */
 function ChevronDown({ className }: { className?: string }) {
   return (
-    <svg className={className} fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+    <svg className={className} fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" aria-hidden="true">
       <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
     </svg>
   );
 }
 
-export default function HomeContent() {
-  const [expandedCategories, setExpandedCategories] = useState(false);
+/** 분야 링크 카드 (분야별 안내 섹션 공용) */
+function CategoryLink({ domain }: { domain: DomainItem }) {
+  return (
+    <Link
+      href={`/chat?domain=${domain.id}`}
+      className="group flex items-center justify-between gap-3 rounded-[14px] border border-brand-line bg-white px-4 py-3.5 transition-colors hover:border-brand-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
+    >
+      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-brand-sky text-brand-primary">
+        <DomainIcon domain={domain.id} size={20} />
+      </span>
+      <div className="min-w-0 flex-1">
+        <span className="break-keep text-[15px] font-semibold text-brand-ink group-hover:text-brand-accent">{domain.name}</span>
+        <p className="mt-0.5 break-keep text-[13px] text-brand-muted">{domain.desc}</p>
+      </div>
+      <ArrowRight className="h-4 w-4 flex-shrink-0 text-gray-400 group-hover:text-brand-accent" />
+    </Link>
+  );
+}
+
+/** 홈에서만 쓰는 예시 탭. 자바스크립트를 끄면 세 예시와 진단 링크를 모두 읽을 수 있다. */
+function Examples() {
+  const [active, setActive] = useState<number | null>(null);
+  useEffect(() => setActive(0), []);
 
   return (
-    <div>
-      {/* ========== 히어로 섹션 ========== */}
-      <section className="relative -mt-14 overflow-hidden bg-gradient-to-br md:-mt-16 from-[#0f1a2e] via-[#162240] to-[#1e3050] pt-28 pb-16 md:pt-36 md:pb-20">
-        <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-          <svg
-            className="absolute -right-10 top-10 h-72 w-72 text-white/[0.04] md:h-[28rem] md:w-[28rem] md:-right-16 md:top-4"
-            viewBox="0 0 200 200"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.2"
-          >
-            <line x1="100" y1="20" x2="100" y2="180" />
-            <line x1="40" y1="50" x2="160" y2="50" />
-            <path d="M40 50 L25 100 Q25 120 40 120 Q55 120 55 100 Z" />
-            <path d="M160 50 L145 100 Q145 120 160 120 Q175 120 175 100 Z" />
-            <line x1="75" y1="180" x2="125" y2="180" />
-          </svg>
+    <section id="examples" className="home-examples" aria-labelledby="examples-title" tabIndex={-1}>
+      <div className="lg-wrap home-split">
+        <div>
+          <p className="home-overline">진단 예시</p>
+          <h2 id="examples-title" className="home-title">이런 결과가 나옵니다</h2>
+          <p className="home-description">상담 전 AI가 법조문 · 필요 자료 · 지금 할 일을 한 번에 정리해드립니다</p>
+          {active !== null && (
+            <div role="tablist" aria-label="진단 예시 선택" className="home-tabs">
+              {RESULT_EXAMPLES.map((ex, index) => (
+                <button key={ex.domain} type="button" role="tab" id={'tab-' + ex.domain}
+                  tabIndex={active === index ? 0 : -1}
+                  aria-selected={active === index} aria-controls={'example-' + ex.domain}
+                  onClick={() => setActive(index)}
+                  onKeyDown={event => {
+                    const count = RESULT_EXAMPLES.length;
+                    const next = { ArrowRight: (index + 1) % count, ArrowLeft: (index + count - 1) % count, Home: 0, End: count - 1 }[event.key];
+                    if (next === undefined) return;
+                    event.preventDefault();
+                    setActive(next);
+                    document.getElementById('tab-' + RESULT_EXAMPLES[next].domain)?.focus();
+                  }}>
+                  {ex.badge}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
+        <div>
+          {RESULT_EXAMPLES.map((ex, index) => (
+            <article key={ex.domain} className="home-report" id={'example-' + ex.domain}
+              role={active === null ? undefined : 'tabpanel'} tabIndex={active === null ? undefined : 0}
+              aria-labelledby={active === null ? undefined : 'tab-' + ex.domain}
+              hidden={active !== null && active !== index}>
+              <h3><TopicIcon topic={ex.domain} />&ldquo;{ex.scenario}&rdquo;</h3>
+              <dl>
+                <dt>해당 법조문</dt>
+                <dd>{ex.lawRef}</dd>
+                <dt>필요 자료</dt>
+                <dd>
+                  <ul>
+                    {ex.documents.map(doc => (
+                      <li key={doc.label} className="flex items-baseline gap-2">
+                        <span aria-hidden="true" className={doc.have ? 'text-emerald-700' : 'text-slate-500'}>{doc.have ? '✓' : '○'}</span>
+                        {doc.label}
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+                <dt>지금 할 일</dt>
+                <dd>
+                  <ol className="ml-5 list-decimal space-y-1">
+                    {ex.actions.map(action => <li key={action}>{action}</li>)}
+                  </ol>
+                </dd>
+              </dl>
+              <Link href={'/chat?domain=' + ex.domain}>
+                내 상황 AI로 무료 정리하기<ArrowRight className="h-4 w-4" />
+              </Link>
+            </article>
+          ))}
+          <p className="mt-4 text-[13px] leading-relaxed text-slate-600">위 결과는 AI 요약 예시이며, 법적 효력을 갖는 유권해석이 아닙니다.</p>
+        </div>
+      </div>
+    </section>
+  );
+}
 
-        <div className="container-wide relative z-10">
-          <div className="mx-auto max-w-3xl text-center">
-            <h1 className="font-bold tracking-tight text-white" style={{ lineHeight: '1.6' }}>
-              <span className="block text-[1.5rem] sm:text-[1.8rem] md:text-4xl lg:text-5xl">변호사 만나기 전,</span>
-              <span className="block mt-2 text-[1.5rem] sm:text-[1.8rem] md:text-4xl lg:text-5xl">짧은 질문 몇 개로 상담 준비가 정리됩니다</span>
+export default function HomeContent() {
+  const [expandedCategories, setExpandedCategories] = useState(false);
+  const adCandidates = getLawyerAdCandidates();
+
+  return (
+    <div className="lg-home">
+      <section className="lg-hero">
+        <div className="lg-wrap lg-stage">
+          <div className="lg-copy">
+            <div className="lg-kicker">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9ZM19 1v7m-3.5-3.5h7"/></svg>
+              법률정보 · 상담 준비
+            </div>
+            <h1>
+              <span className="block">막막한 법률 문제,</span>
+              <span className="block"><em>무엇부터</em> 해야 할지 정리하세요.</span>
             </h1>
+            <p>상황에 맞는 법률정보와 준비 자료를 확인하고,<br className="lg-wide" /> 필요한 다음 단계를 찾아보세요.</p>
+            <div className="lg-actions">
+              <Link href="/chat" className="lg-go">AI 무료 법률진단<ArrowRight /></Link>
+              <a href="#examples" className="lg-other"><ReportIcon />결과 예시 보기</a>
+            </div>
+            <div className="lg-perks">
+              <span><Tick />회원가입 없음</span><span><Tick />짧은 선택형 질문</span>
+            </div>
           </div>
-
-          <div className="mx-auto mt-10 max-w-md text-center md:mt-12">
-            <Link
-              href="/chat"
-              className="inline-flex items-center gap-2 rounded-2xl bg-amber-500 px-10 py-5 text-lg font-bold text-navy-900 transition-all hover:bg-amber-400 hover:shadow-lg hover:shadow-amber-500/20 active:scale-[0.98] md:text-xl"
-            >
-              <svg className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
-              </svg>
-              AI 무료 법률진단
-            </Link>
-            <p className="mx-auto mt-4 max-w-sm text-base leading-relaxed text-white/80 md:text-lg">
-              쟁점·준비서류·절차를{' '}<br className="sm:hidden" />AI로 미리 정리해 보세요.
-            </p>
-            <p className="mt-2 text-sm text-white/50">
-              짧은 선택형 질문 · 무료 · 회원가입 없음
-            </p>
-          </div>
+          <LawnGuideArtwork />
         </div>
       </section>
 
-      {/* ========== 숫자로 증명 (4-배지) ========== */}
-      <section className="border-b border-gray-100 bg-white py-10 md:py-12">
+      <section className="lg-topics lg-wrap">
+        <div className="lg-heading">
+          <h2>어떤 문제로 고민하고 계세요?</h2>
+          <Link href="/guide" aria-label="분야별 가이드 보기">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" />
+              <rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" />
+            </svg>전체 분야 보기
+          </Link>
+        </div>
+        <ul className="lg-list" role="list" aria-label="많이 찾는 분야">
+          {POPULAR_DOMAINS.map(d => (
+            <li key={d.domain}>
+              <Link href={'/chat?domain=' + d.domain} title={d.desc}>
+                <TopicIcon topic={d.domain} />
+                <span>{d.label.replace('/', '·')}</span>
+                <span className="sr-only">{d.desc}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* 광고의 노출 조건, 방문별 순서와 placement는 기존 구성 그대로 유지한다. */}
+      {adCandidates.length > 0 && (
+        <section className="home-ads" aria-label="변호사 광고">
+          <div className="lg-wrap">
+            <LawyerAdList
+              candidates={adCandidates}
+              placement="home"
+              columns={3}
+              title="변호사 광고"
+              description="분야와 사무소 정보를 보고 직접 선택하세요. 광고 프로필을 확인하고 전화·카카오톡·홈페이지 중 원하는 방법으로 직접 연락할 수 있습니다."
+              emptyMode="hide"
+              moreHref="/lawyers"
+            />
+            <p className="mt-3 text-[13px] text-brand-muted">
+              비용 부담 없이 먼저 상담하려면 대한법률구조공단 132 · 고용노동부 1350 · 여성긴급전화 1366
+            </p>
+          </div>
+        </section>
+      )}
+
+      <Examples />
+
+      {/* ========== ③ 숫자로 증명 (4-배지) ========== */}
+      <section className="home-stats">
         <div className="container-wide">
           <div className="mx-auto grid max-w-4xl grid-cols-2 gap-6 sm:grid-cols-4 md:gap-8">
             <div className="flex flex-col items-center text-center">
-              <span className="text-2xl font-bold text-navy-700 md:text-3xl lg:text-4xl">110,000+</span>
-              <span className="mt-2 text-xs font-medium text-gray-600 md:text-sm">법률 데이터</span>
+              <span className="text-2xl font-bold text-brand-ink md:text-3xl lg:text-4xl">110,000+</span>
+              <span className="mt-2 text-xs font-medium text-brand-muted md:text-sm">법률 데이터</span>
             </div>
             <div className="flex flex-col items-center text-center">
               {/* 마케팅 표기는 정확한 카운트를 하드코딩하지 않는다 (허브 통합·추가 시 유지보수 리스크).
                   실제 개수가 필요한 화면은 DOMAINS.length 를 쓸 것. */}
-              <span className="text-2xl font-bold text-navy-700 md:text-3xl lg:text-4xl">30여 개</span>
-              <span className="mt-2 text-xs font-medium text-gray-600 md:text-sm">법률 분야</span>
+              <span className="text-2xl font-bold text-brand-ink md:text-3xl lg:text-4xl">30여 개</span>
+              <span className="mt-2 text-xs font-medium text-brand-muted md:text-sm">법률 분야</span>
             </div>
             <div className="flex flex-col items-center text-center">
-              <span className="text-2xl font-bold text-navy-700 md:text-3xl lg:text-4xl">선택형</span>
-              <span className="mt-2 text-xs font-medium text-gray-600 md:text-sm">짧은 질문, 타이핑 없음</span>
+              <span className="text-2xl font-bold text-brand-ink md:text-3xl lg:text-4xl">선택형</span>
+              <span className="mt-2 text-xs font-medium text-brand-muted md:text-sm">짧은 질문, 타이핑 없음</span>
             </div>
             <div className="flex flex-col items-center text-center">
-              <span className="text-2xl font-bold text-amber-600 md:text-3xl lg:text-4xl">무료</span>
-              <span className="mt-2 text-xs font-medium text-gray-600 md:text-sm">회원가입 없음</span>
+              <span className="text-2xl font-bold text-brand-primary md:text-3xl lg:text-4xl">무료</span>
+              <span className="mt-2 text-xs font-medium text-brand-muted md:text-sm">회원가입 없음</span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ========== 이런 결과가 나옵니다 (실제 결과 예시 3개) ========== */}
-      <section className="border-b border-gray-100 bg-gray-50 py-14 md:py-20">
+      {/* ========== ⑤ 왜 상담 전 준비가 중요한가 ========== */}
+      <section className="home-prep">
         <div className="container-wide">
-          <div className="mb-10 text-center">
-            <h2 className="text-xl font-bold text-navy-700 md:text-2xl">
-              이런 결과가 나옵니다
-            </h2>
-            <p className="mt-3 text-sm text-gray-600 md:text-base">
-              상담 전 AI가 법조문 · 필요 자료 · 지금 할 일을 한 번에 정리해드립니다
-            </p>
-          </div>
-          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-3 md:gap-6">
-            {RESULT_EXAMPLES.map((ex) => (
-              <div
-                key={ex.domain}
-                className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm"
-              >
-                {/* 시나리오 헤더 */}
-                <div className="mb-5 rounded-lg bg-gray-100 px-4 py-3">
-                  <span className="inline-block rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-700">
-                    {ex.badge}
-                  </span>
-                  <p className="mt-2 text-sm font-semibold leading-relaxed text-navy-700">
-                    &ldquo;{ex.scenario}&rdquo;
-                  </p>
-                </div>
-
-                {/* 해당 법조문 */}
-                <div className="mb-4">
-                  <h3 className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-primary-600">
-                    해당 법조문
-                  </h3>
-                  <p className="text-[13px] leading-relaxed text-gray-700">{ex.lawRef}</p>
-                </div>
-
-                {/* 필요 자료 */}
-                <div className="mb-4">
-                  <h3 className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-600">
-                    필요 자료
-                  </h3>
-                  <ul className="space-y-1 text-[13px] text-gray-700">
-                    {ex.documents.map((doc) => (
-                      <li key={doc.label} className="flex items-start gap-2">
-                        <span
-                          className={
-                            doc.have
-                              ? 'mt-0.5 inline-flex h-4 w-4 flex-shrink-0 items-center justify-center rounded-full bg-emerald-100 text-[10px] font-bold text-emerald-700'
-                              : 'mt-0.5 inline-flex h-4 w-4 flex-shrink-0 items-center justify-center rounded-full bg-gray-200 text-[10px] font-bold text-gray-500'
-                          }
-                          aria-hidden="true"
-                        >
-                          {doc.have ? '✓' : '○'}
-                        </span>
-                        <span>{doc.label}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {/* 지금 할 일 */}
-                <div className="mb-5">
-                  <h3 className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-600">
-                    지금 할 일
-                  </h3>
-                  <ol className="space-y-1.5 text-[13px] text-gray-700">
-                    {ex.actions.map((action, i) => (
-                      <li key={i} className="flex items-start gap-2">
-                        <span className="mt-0.5 inline-flex h-4 w-4 flex-shrink-0 items-center justify-center rounded-full bg-amber-100 text-[10px] font-bold text-amber-700">
-                          {i + 1}
-                        </span>
-                        <span className="leading-relaxed">{action}</span>
-                      </li>
-                    ))}
-                  </ol>
-                </div>
-
-                {/* CTA */}
-                <Link
-                  href={`/chat?domain=${ex.domain}`}
-                  className="mt-auto inline-flex items-center justify-center gap-2 rounded-xl bg-amber-500 px-4 py-3 text-sm font-bold text-navy-900 transition-all hover:bg-amber-400 hover:shadow-md active:scale-[0.98]"
-                >
-                  내 상황 AI로 무료 정리하기
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-            ))}
-          </div>
-          <p className="mt-8 text-center text-xs text-gray-500">
-            위 결과는 AI 요약 예시이며, 법적 효력을 갖는 유권해석이 아닙니다.
-          </p>
-        </div>
-      </section>
-
-      {/* ========== 인기 도메인 8개 ========== */}
-      <section className="border-b border-gray-100 bg-white py-12 md:py-16">
-        <div className="container-wide">
-          <h2 className="mb-8 text-center text-lg font-bold text-navy-700 md:text-xl">
-            많은 분들이 이런 문제를 정리하고 있어요
-          </h2>
-          <ul className="mx-auto grid max-w-3xl grid-cols-1 gap-3 min-[360px]:grid-cols-2 sm:grid-cols-4" role="list">
-            {POPULAR_DOMAINS.map((d) => (
-              <li key={d.domain} className="min-w-0">
-                <DomainCard href={`/chat?domain=${d.domain}`} domainId={d.domain} name={d.label} description={d.desc} />
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      {/* ========== 신뢰 섹션 ========== */}
-      <section className="border-b border-gray-100 bg-gray-50 py-14 md:py-20">
-        <div className="container-wide">
-          <div className="mx-auto max-w-3xl">
-            <h2 className="mb-10 text-center text-xl font-bold text-navy-700 md:text-2xl">
-              왜 상담 전 준비가 중요한가요?
-            </h2>
+          <div className="mx-auto max-w-4xl">
+            <h2 className="section-title mb-10 text-center">왜 상담 전 준비가 중요한가요?</h2>
 
             {/* 블록 1: 비용 문제 */}
-            <div className="mb-6 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-7">
+            <div className="card mb-5 p-6 md:p-7">
               <div className="flex items-start gap-3">
-                <span className="text-2xl" aria-hidden="true">💰</span>
+                <TopicIcon topic="fraud" />
                 <div>
-                  <p className="text-sm font-bold text-navy-700 md:text-base">
-                    변호사 상담은 보통 30분에 10만원 내외입니다
-                  </p>
-                  <p className="mt-2 text-sm leading-relaxed text-gray-600 md:text-base">
+                  <p className="text-[15px] font-bold text-brand-ink md:text-base">변호사 상담은 보통 30분에 10만원 내외입니다</p>
+                  <p className="mt-2 break-keep text-[15px] leading-relaxed text-brand-text md:text-base">
                     준비 없이 가면 30분 중 20분을 상황 설명에 쓰고, 정작 전략 논의는 10분밖에 못 합니다.
                   </p>
                 </div>
@@ -398,28 +405,26 @@ export default function HomeContent() {
             </div>
 
             {/* 블록 2: 사전 정리 효과 */}
-            <div className="mb-6 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-7">
+            <div className="card mb-5 p-6 md:p-7">
               <div className="flex items-start gap-3">
-                <span className="text-2xl" aria-hidden="true">⏱</span>
+                <TopicIcon topic="dui" />
                 <div className="flex-1">
-                  <p className="text-sm font-bold text-navy-700 md:text-base">
-                    로앤가이드로 미리 정리하면
-                  </p>
-                  <ul className="mt-3 space-y-2 text-sm leading-relaxed text-gray-700 md:text-base">
+                  <p className="text-[15px] font-bold text-brand-ink md:text-base">로앤가이드로 미리 정리하면</p>
+                  <ul className="mt-3 space-y-2 text-[15px] leading-relaxed text-brand-text md:text-base">
                     <li className="flex items-start gap-2">
-                      <span className="mt-0.5 text-primary-500">✓</span>
+                      <span className="mt-0.5 text-brand-primary">✓</span>
                       <span>내 상황이 어떤 법률 쟁점인지 정리됩니다</span>
                     </li>
                     <li className="flex items-start gap-2">
-                      <span className="mt-0.5 text-primary-500">✓</span>
+                      <span className="mt-0.5 text-brand-primary">✓</span>
                       <span>필요한 증거와 서류가 무엇인지 파악됩니다</span>
                     </li>
                     <li className="flex items-start gap-2">
-                      <span className="mt-0.5 text-primary-500">✓</span>
+                      <span className="mt-0.5 text-brand-primary">✓</span>
                       <span>보유 자료와 부족한 자료가 구분됩니다</span>
                     </li>
                   </ul>
-                  <p className="mt-4 rounded-lg bg-primary-50 px-4 py-3 text-sm leading-relaxed text-primary-800">
+                  <p className="mt-4 rounded-lg bg-brand-sky px-4 py-3 text-[15px] leading-relaxed text-brand-ink">
                     정리된 내용을 변호사에게 보여주면 상담 시간을 줄이고 핵심 전략 논의로 바로 들어갈 수 있습니다.
                   </p>
                 </div>
@@ -427,11 +432,10 @@ export default function HomeContent() {
             </div>
 
             {/* 블록 3: 결정적 차이 */}
-            <div className="mb-8 rounded-2xl border-2 border-amber-300 bg-amber-50 p-6 md:p-7">
+            <div className="card-sky mb-8 p-6 md:p-7">
               <div className="flex items-start gap-3">
-                <span className="text-2xl" aria-hidden="true">📋</span>
-                <div>
-                  <p className="text-sm leading-relaxed text-amber-900 md:text-base">
+                  <div>
+                  <p className="break-keep text-[15px] leading-relaxed text-brand-ink md:text-base">
                     <strong>&ldquo;뭘 준비해야 할지 몰라서요&rdquo;</strong> 보다
                     <br />
                     <strong>&ldquo;여기까지 정리해왔습니다&rdquo;</strong>가
@@ -444,132 +448,60 @@ export default function HomeContent() {
 
             {/* CTA */}
             <div className="text-center">
-              <Link
-                href="/chat"
-                className="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-8 py-4 text-base font-bold text-navy-900 transition-all hover:bg-amber-400 hover:shadow-lg hover:shadow-amber-500/20 active:scale-[0.98]"
-              >
+              <Link href="/chat" className="btn-primary btn-lg">
                 무료로 내 상황 정리하기
                 <ArrowRight className="h-4 w-4" />
               </Link>
-              <p className="mt-3 text-xs text-gray-500">
-                개인정보 저장 안 함 · 무료 · 회원가입 없음
-              </p>
+              <p className="mt-3 text-xs text-brand-muted">개인정보 저장 안 함 · 무료 · 회원가입 없음</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* ========== "이 외에도 여러 분야" 연결 문구 ========== */}
-      <div className="bg-white py-8 text-center md:py-10">
-        <p className="text-sm text-gray-600 md:text-base">보증금·사기·해고·폭행 외에도</p>
-        <p className="mt-1 text-sm text-gray-600 md:text-base">
-          <span className="font-bold">음주운전</span>, <span className="font-bold">명예훼손</span>, <span className="font-bold">이혼</span>, <span className="font-bold">성범죄</span> 등
+      <div className="bg-white px-4 pb-12 text-center">
+        <p className="text-[15px] text-brand-muted md:text-base">보증금·사기·해고·폭행 외에도</p>
+        <p className="mt-1 text-[15px] text-brand-muted md:text-base">
+          <span className="font-bold text-brand-ink">음주운전</span>, <span className="font-bold text-brand-ink">명예훼손</span>,{' '}
+          <span className="font-bold text-brand-ink">이혼</span>, <span className="font-bold text-brand-ink">성범죄</span> 등
         </p>
-        <p className="mt-1 text-sm text-gray-600 md:text-base">
-          <span className="font-bold text-amber-600">30여 개 법률 분야</span>를 지원합니다
+        <p className="mt-1 text-[15px] text-brand-muted md:text-base">
+          <span className="font-bold text-brand-primary">30여 개 법률 분야</span>를 지원합니다
         </p>
       </div>
 
-      {/* ========== 분야별 안내 (접기/펼치기) ========== */}
-      <section className="border-t border-gray-100 bg-gray-50 py-14 md:py-20">
-        <div className="container-wide">
-          <div className="mb-8 text-center">
-            <h2 className="text-xl font-bold text-navy-700 md:text-2xl">
-              분야별 안내
-            </h2>
+      {/* ========== ⑥ 분야별 안내 (접기/펼치기) ========== */}
+      <section className="home-directory">
+        <div className="lg-wrap">
+          <div className="lg-heading">
+            <h2 className="home-title">분야별 안내</h2>
+            <Link href="/guide">전체 가이드 보기<ArrowRight /></Link>
           </div>
-
-          {/* 항상 보이는 카테고리 (상위 4개) */}
-          <div className="space-y-8">
-            {CATEGORIES.slice(0, 4).map((cat) => (
-              <div key={cat.id}>
-                <h3 className="mb-4 border-b border-gray-200 pb-2 text-base font-bold text-navy-700 md:text-lg">
-                  {cat.label}
-                </h3>
+          <div id="home-groups" className="mt-5">
+            {CATEGORIES.slice(0, expandedCategories ? CATEGORIES.length : 4).map(cat => (
+              <div className="home-group" key={cat.id}>
+                <h3>{cat.label}</h3>
                 <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                  {cat.domains.map((domain) => (
-                    <Link
-                      key={domain.id}
-                      href={`/chat?domain=${domain.id}`}
-                      className="group flex items-center justify-between gap-3 rounded-[14px] border border-brand-line bg-white px-4 py-3.5 transition-colors hover:border-brand-accent"
-                    >
-                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-brand-surface text-brand-accent">
-                        <DomainIcon domain={domain.id} size={20} />
-                      </span>
-                      <div className="min-w-0 flex-1">
-                        <span className="break-keep text-[15px] font-semibold text-navy-700 group-hover:text-brand-accent">{domain.name}</span>
-                        <p className="mt-0.5 break-keep text-[13px] text-brand-muted">{domain.desc}</p>
-                      </div>
-                      <ArrowRight className="h-4 w-4 flex-shrink-0 text-gray-400 group-hover:text-brand-accent" />
-                    </Link>
-                  ))}
+                  {cat.domains.map(domain => <CategoryLink key={domain.id} domain={domain} />)}
                 </div>
               </div>
             ))}
           </div>
-
-          {/* 접기/펼치기: 나머지 카테고리 */}
-          {!expandedCategories && (
-            <div className="mt-8 text-center">
-              <button
-                onClick={() => setExpandedCategories(true)}
-                className="inline-flex items-center gap-2 rounded-full border border-gray-300 bg-white px-6 py-3 text-sm font-medium text-navy-700 transition-all hover:border-primary-400 hover:text-primary-600"
-              >
-                더 많은 분야 보기
-                <ChevronDown className="h-4 w-4" />
-              </button>
-            </div>
-          )}
-
-          {expandedCategories && (
-            <div className="mt-8 space-y-8">
-              {CATEGORIES.slice(4).map((cat) => (
-                <div key={cat.id}>
-                  <h3 className="mb-4 border-b border-gray-200 pb-2 text-base font-bold text-navy-700 md:text-lg">
-                    {cat.label}
-                  </h3>
-                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                    {cat.domains.map((domain) => (
-                      <Link
-                        key={domain.id}
-                        href={`/chat?domain=${domain.id}`}
-                        className="group flex items-center justify-between gap-3 rounded-[14px] border border-brand-line bg-white px-4 py-3.5 transition-colors hover:border-brand-accent"
-                      >
-                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-brand-surface text-brand-accent">
-                          <DomainIcon domain={domain.id} size={20} />
-                        </span>
-                        <div className="min-w-0 flex-1">
-                          <span className="break-keep text-[15px] font-semibold text-navy-700 group-hover:text-brand-accent">{domain.name}</span>
-                          <p className="mt-0.5 break-keep text-[13px] text-brand-muted">{domain.desc}</p>
-                        </div>
-                        <ArrowRight className="h-4 w-4 flex-shrink-0 text-gray-400 group-hover:text-brand-accent" />
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              ))}
-
-              <div className="mt-4 text-center">
-                <button
-                  onClick={() => setExpandedCategories(false)}
-                  className="inline-flex items-center gap-2 rounded-full border border-gray-300 bg-white px-6 py-3 text-sm font-medium text-navy-700 transition-all hover:border-primary-400 hover:text-primary-600"
-                >
-                  접기
-                  <ChevronDown className="h-4 w-4 rotate-180" />
-                </button>
-              </div>
-            </div>
-          )}
+          <div className="mt-6 text-center">
+            <button type="button" className="btn-secondary rounded-full px-6" aria-controls="home-groups"
+              aria-expanded={expandedCategories} onClick={() => setExpandedCategories(value => !value)}>
+              {expandedCategories ? '접기' : '더 많은 분야 보기'}
+              <ChevronDown className={expandedCategories ? 'h-4 w-4 rotate-180' : 'h-4 w-4'} />
+            </button>
+          </div>
         </div>
       </section>
 
-      {/* ========== FAQ ========== */}
-      <section className="border-t border-gray-100 bg-white py-14 md:py-16">
-        <div className="container-wide">
-          <h2 className="mb-8 text-center text-lg font-bold text-navy-700 md:text-xl">
-            자주 묻는 질문
-          </h2>
-          <div className="mx-auto max-w-2xl space-y-4">
+      {/* ========== ⑦ FAQ ========== */}
+      <section id="faq" className="home-faq">
+        <div className="lg-wrap home-split">
+          <h2 className="home-title">자주 묻는 질문</h2>
+          <div className="min-w-0">
             {[
               { q: '로앤가이드는 어떤 서비스인가요?', a: '법률 문제가 생겼을 때, 변호사를 만나기 전에 지금 해야 할 일, 준비서류, 주의사항을 짧은 선택형 질문으로 정리해주는 무료 법률 준비 도우미입니다. 생성형 AI가 아니라 미리 설계된 질문 분기와 정리된 법률정보를 바탕으로 자동 안내합니다.' },
               { q: '정말 무료인가요?', a: '네, 완전 무료입니다. 회원가입도 필요 없고, 모든 진단과 결과 확인에 비용이 없습니다.' },
@@ -577,38 +509,33 @@ export default function HomeContent() {
               { q: '진단 결과는 법적 효력이 있나요?', a: '아닙니다. 로앤가이드의 결과는 법적 효력을 갖는 유권해석이 아닙니다. 정확한 판단은 전문가 상담을 받으시기 바랍니다. 상담 전 준비를 돕는 참고 자료로 활용해주세요.' },
               { q: '개인정보는 안전한가요?', a: '진단에서 선택하신 답변은 서버로 전송되거나 저장되지 않고 브라우저 안에서만 처리되며, 페이지를 닫으면 사라집니다. 다만 사이트 이용 통계를 위해 Google 애널리틱스(GA4)가 쿠키와 기기·방문 정보를 수집합니다. 자세한 내용은 개인정보처리방침에서 확인하실 수 있습니다.' },
             ].map((item, i) => (
-              <details key={i} className="group rounded-xl border border-gray-200 bg-white">
-                <summary className="flex cursor-pointer items-center justify-between px-5 py-4 text-sm font-semibold text-navy-700 md:text-base">
+              <details key={i} className="group border-b border-brand-line">
+                <summary className="flex cursor-pointer items-center justify-between gap-4 py-5 text-[15px] font-semibold text-brand-ink md:text-base">
                   <span>{item.q}</span>
                   <ChevronDown className="h-4 w-4 flex-shrink-0 text-gray-400 transition-transform group-open:rotate-180" />
                 </summary>
-                <div className="border-t border-gray-100 px-5 py-4 text-sm leading-relaxed text-gray-600">
-                  {item.a}
-                </div>
+                <div className="pb-5 text-[15px] leading-relaxed text-brand-text">{item.a}</div>
               </details>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ========== 하단 CTA ========== */}
-      <section className="py-16 md:py-20">
+      {/* ========== ⑧ 하단 CTA ========== */}
+      <section className="home-cta">
         <div className="container-wide">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-xl font-bold leading-snug text-navy-700 md:text-2xl">
-              변호사 만나기 전,<br />상담 준비를 먼저 정리해 보세요
+            <h2 className="section-title">
+              변호사 만나기 전,
+              <br />
+              상담 준비를 먼저 정리해 보세요
             </h2>
             <div className="mt-8">
-              <Link
-                href="/chat"
-                className="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-8 py-4 text-base font-bold text-navy-900 transition-all hover:bg-amber-400 hover:shadow-lg hover:shadow-amber-500/20"
-              >
+              <Link href="/chat" className="btn-primary btn-lg">
                 무료 AI 법률 도우미 시작
               </Link>
             </div>
-            <p className="mt-6 text-xs text-gray-500">
-              개인정보 저장 안 함 · 무료 · 회원가입 없음
-            </p>
+            <p className="mt-6 text-xs text-brand-muted">개인정보 저장 안 함 · 무료 · 회원가입 없음</p>
           </div>
         </div>
       </section>

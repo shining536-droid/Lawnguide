@@ -1,0 +1,171 @@
+'use client';
+
+import Link from 'next/link';
+import type { ReactNode } from 'react';
+import type { LawyerAd } from '@/data/lawyer-ads';
+import type { AdPlacement } from '@/lib/lawyer-ad-analytics';
+import { fieldLabel } from '@/lib/lawyer-ads';
+import { AdBadge } from '@/components/ui/Primitives';
+import LawyerAdCard from './LawyerAdCard';
+import { useOrderedAds } from './useOrderedAds';
+import './lawyer-ads.css';
+
+export type AdColumns = 1 | 2 | 3;
+
+const GRID: Record<AdColumns, string> = {
+  1: 'grid-cols-1',
+  2: 'grid-cols-1 md:grid-cols-2',
+  3: 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3',
+};
+
+/**
+ * 광고 목록 블록(홈·분야별·결과 공용).
+ * - candidates: 서버가 넘긴 active+verified 목록(날짜 필터 전). 날짜·순서·분야 필터는 useOrderedAds 가 클라이언트에서.
+ * - emptyMode 'hide': 광고주 0명이면 블록 자체를 숨긴다(홈·허브). 'notice': 안내 + 기존 가이드 동선(목록·결과).
+ * - 전원 노출: 처음 N명만 보여주고 나머지를 숨기는 방식은 쓰지 않는다.
+ */
+export default function LawyerAdList({
+  candidates,
+  placement,
+  field,
+  sendCategory = true,
+  columns = 2,
+  title,
+  description,
+  emptyMode = 'hide',
+  emptyGuideHref,
+  moreHref,
+  headingLevel = 'h2',
+  showDisclosure = true,
+  className,
+  id,
+}: {
+  candidates: LawyerAd[];
+  placement: AdPlacement;
+  /** 분야 slug 로 필터. 없으면 전체 */
+  field?: string | null;
+  /** GA4 category 매개변수 전송 여부. 결과 화면은 false(이용자 진단 분류 비전송) */
+  sendCategory?: boolean;
+  columns?: AdColumns;
+  title?: ReactNode;
+  description?: ReactNode;
+  emptyMode?: 'hide' | 'notice';
+  /** 비었을 때 안내할 기존 가이드 링크 */
+  emptyGuideHref?: string;
+  /** "이 분야 광고 전체 보기" 링크 */
+  moreHref?: string;
+  headingLevel?: 'h2' | 'h3';
+  /** 하단 고지 문구. 페이지 상단에 같은 고지를 이미 보여주면 false(중복 방지) */
+  showDisclosure?: boolean;
+  className?: string;
+  id?: string;
+}) {
+  const ordered = useOrderedAds(candidates, field);
+  const serverCount = field ? candidates.filter((c) => c.fields.includes(field)).length : candidates.length;
+
+  // 서버·클라이언트 동일 판단: 후보 자체가 없으면 hide 모드에선 아무것도 그리지 않는다.
+  if (serverCount === 0 && emptyMode === 'hide') return null;
+
+  const Heading = headingLevel;
+  const category = sendCategory && field ? field : undefined;
+  const label = field ? `${fieldLabel(field)} 분야 변호사 · 광고` : '변호사 광고';
+
+  return (
+    <section className={['lawyer-ad-list', className].filter(Boolean).join(' ')} id={id} aria-label={typeof title === 'string' ? title : label} aria-busy={ordered === null}>
+      {(title || description) && (
+        <div className="mb-4">
+          <div className="flex flex-wrap items-center gap-2">
+            <Heading className="break-keep text-lg font-bold leading-snug text-brand-ink md:text-xl">{title ?? label}</Heading>
+            <AdBadge />
+          </div>
+          {description && <p className="mt-1 break-keep text-[14px] leading-relaxed text-brand-muted">{description}</p>}
+        </div>
+      )}
+
+      {placement === 'category' && !title && (
+        <p className="lawyer-count" role="status">
+          {field ? fieldLabel(field) + ' 분야' : '전체 분야'}
+          {ordered && <span>{ordered.length}명</span>}
+        </p>
+      )}
+
+      {ordered === null ? (
+        <SkeletonGrid count={Math.min(serverCount, 6)} columns={columns} />
+      ) : ordered.length === 0 ? (
+        emptyMode === 'hide' ? null : (
+          <EmptyNotice field={field} guideHref={emptyGuideHref} />
+        )
+      ) : (
+        <ul className={`grid gap-3 md:gap-4 ${GRID[columns]}`} role="list">
+          {ordered.map((ad, i) => (
+            <li key={ad.id} className="lawyer-card-slot min-w-0">
+              <LawyerAdCard ad={ad} placement={placement} position={i + 1} category={category} headingLevel={headingLevel === 'h2' ? 'h3' : 'h4'} />
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {moreHref && ordered && ordered.length > 0 && (
+        <div className="mt-4">
+          <Link href={moreHref} className="btn-secondary">
+            {field ? '이 분야 광고 전체 보기' : '변호사 광고 전체 보기'}
+          </Link>
+        </div>
+      )}
+
+      {showDisclosure && (
+        <p className="lawyer-disclosure mt-4 break-keep text-[13px] leading-relaxed text-brand-muted">
+          광고 · 표시 순서는 방문마다 무작위이며 광고비 차등이 없습니다. 로앤가이드는 사건을 소개·알선하지 않고 이용자의
+          답변·진단 내용을 변호사에게 전달하지 않습니다.
+        </p>
+      )}
+    </section>
+  );
+}
+
+function SkeletonGrid({ count, columns }: { count: number; columns: AdColumns }) {
+  return (
+    <ul className={`grid gap-3 md:gap-4 ${GRID[columns]}`} aria-hidden="true">
+      {Array.from({ length: Math.max(count, 1) }).map((_, i) => (
+        <li key={i} className="card min-h-[310px] animate-pulse p-4 md:p-5">
+          <div className="flex items-start gap-3">
+            <div className="h-14 w-14 rounded-2xl bg-brand-sky" />
+            <div className="flex-1 space-y-2 pt-1">
+              <div className="h-4 w-1/2 rounded bg-brand-sky" />
+              <div className="h-3 w-2/3 rounded bg-brand-sky" />
+            </div>
+          </div>
+          <div className="mt-4 flex gap-1.5">
+            <div className="h-5 w-14 rounded-full bg-brand-sky" />
+            <div className="h-5 w-14 rounded-full bg-brand-sky" />
+          </div>
+          <div className="mt-4 h-4 w-full rounded bg-brand-sky" />
+          <div className="mt-2 h-4 w-5/6 rounded bg-brand-sky" />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function EmptyNotice({ field, guideHref }: { field?: string | null; guideHref?: string }) {
+  return (
+    <div className="lawyer-empty card-sky p-5 text-center">
+      <p className="break-keep text-[15px] font-semibold text-brand-ink">
+        {field ? `현재 ${fieldLabel(field)} 분야에 등록된 광고 변호사가 없습니다.` : '현재 등록된 광고 변호사가 없습니다.'}
+      </p>
+      <p className="mt-1 break-keep text-[14px] text-brand-muted">
+        다른 분야 변호사를 임의로 보여드리지 않습니다. 아래 가이드에서 절차와 준비 자료를 먼저 확인해 보세요.
+      </p>
+      <div className="mt-4 flex flex-col justify-center gap-2 sm:flex-row">
+        {guideHref && (
+          <Link href={guideHref} className="btn-secondary">
+            {field ? `${fieldLabel(field)} 가이드 보기` : '분야별 가이드 보기'}
+          </Link>
+        )}
+        <Link href={field ? `/chat?domain=${field}` : '/chat'} className="btn-primary">
+          상황 정리 시작하기
+        </Link>
+      </div>
+    </div>
+  );
+}

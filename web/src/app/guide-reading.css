@@ -1,0 +1,67 @@
+/* 법률 원문과 내부 링크를 유지하면서 가이드 화면에만 읽기 스타일을 적용한다. */
+@media screen {
+  [data-lg-section="/guide"] + main > :is(.bg-gray-50, main) {
+    --guide-ink: #102341;
+    --guide-line: #dfe8f6;
+    background: linear-gradient(#e9f3ff, #f5f8fd 30rem);
+    letter-spacing: -.015em;
+    overflow-wrap: anywhere;
+  }
+  [data-lg-section="/guide"] + main .container-narrow > .text-center:first-child {
+    padding-block: .5rem;
+    word-break: keep-all;
+  }
+  [data-lg-section="/guide"] + main > main > header {
+    background: transparent;
+    border-color: transparent;
+    padding-top: 1rem;
+  }
+  [data-lg-section="/guide"] + main > main > header + div { padding-top: .25rem; }
+  [data-lg-section="/guide"] + main :is(.container-narrow, main > header) h1 {
+    color: var(--guide-ink);
+    letter-spacing: -.045em;
+    line-height: 1.4;
+    text-wrap: balance;
+    word-break: keep-all;
+  }
+  [data-lg-section="/guide"] + main :is(.container-narrow,main > .max-w-3xl) :is(h2,h3) {
+    letter-spacing: -.035em;
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+  [data-lg-section="/guide"] + main section.bg-white.rounded-xl {
+    border: 1px solid var(--guide-line);
+    border-radius: 1.25rem;
+    box-shadow: 0 5px 18px #153b7506;
+  }
+  [data-lg-section="/guide"] + main section.bg-white > :is(p,ul,ol),
+  [data-lg-section="/guide"] + main > main section > div > p {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+  [data-lg-section="/guide"] + main .container-narrow > section.bg-primary-50.border-primary-200 {
+    padding: 1.35rem;
+    border: 1px solid #c7dcfc;
+    border-radius: 1.25rem;
+    background: #f3f8ff;
+  }
+  [data-lg-section="/guide"] + main .container-narrow > section.bg-primary-50 a.bg-white {
+    padding: .95rem 1rem;
+    border: 1px solid var(--guide-line);
+    border-radius: .85rem;
+    font-size: .95rem;
+    color: #183961;
+    word-break: keep-all;
+    box-shadow: none;
+  }
+  [data-lg-section="/guide"] + main .container-narrow > section.bg-primary-50 a.bg-white:hover {
+    border-color: #80abec;
+    color: #1454cb;
+  }
+  [data-lg-section="/guide"] + main :is(.container-narrow,main) [id] { scroll-margin-top: 5rem; }
+}
+@media screen and (max-width: 600px) {
+  [data-lg-section="/guide"] + main section.bg-white.rounded-xl { padding: 1.25rem; }
+  [data-lg-section="/guide"] + main .container-narrow > section.bg-primary-50.border-primary-200 { padding: 1rem; }
+  [data-lg-section="/guide"] + main .container-narrow > .mb-8 { margin-bottom: 1.35rem; }
+}

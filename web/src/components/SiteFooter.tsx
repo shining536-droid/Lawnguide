@@ -1,10 +1,12 @@
 import Link from 'next/link';
+import { getLawyerAdCandidates } from '@/lib/lawyer-ads';
 
 const CONTACT_EMAIL = 'shining8930@naver.com';
 
 // 네비게이션: 실제 존재하는 라우트만 사용
 const NAV_LINKS: { label: string; href: string }[] = [
   { label: '서비스 안내', href: '/guide' },
+  ...(getLawyerAdCandidates().length > 0 ? [{ label: '변호사 광고', href: '/lawyers' }] : []),
   { label: '이용약관', href: '/terms' },
   { label: '개인정보처리방침', href: '/privacy' },
   { label: '문의하기', href: `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('[로앤가이드] 문의')}` },

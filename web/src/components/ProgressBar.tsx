@@ -18,7 +18,8 @@ export default function ProgressBar({ current, total, stage }: ProgressBarProps)
           {current}/{total}
         </span>
       </div>
-      <div className="h-2 overflow-hidden rounded-full bg-gray-200">
+      <div role="progressbar" aria-label={stage || '진행 상황'} aria-valuenow={current} aria-valuemin={0}
+        aria-valuemax={total} className="h-2 overflow-hidden rounded-full bg-gray-200">
         <div
           className="h-full rounded-full bg-primary-500 transition-all duration-300"
           style={{ width: `${pct}%` }}

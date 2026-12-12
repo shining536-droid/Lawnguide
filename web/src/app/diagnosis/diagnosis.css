@@ -1,0 +1,63 @@
+@media screen {
+  .lg-diagnosis {
+    background: linear-gradient(#e8f2ff, #f6f9fe 33rem);
+    padding: 2rem 0 5rem;
+    letter-spacing: -.025em;
+    color: #102341;
+    overflow-wrap: anywhere;
+  }
+  .diagnosis-title { word-break: keep-all; }
+  .diagnosis-title > span { display: inline-grid; place-items: center; width: 4.5rem; height: 4.5rem; color: #195dd8; }
+  .diagnosis-title > span svg { padding: .75rem; width: 90%; height: 90%; border-radius: 1.1rem; background: white; }
+  .diagnosis-title h1 { margin-top: .25rem; font-size: clamp(1.4rem, 4vw, 1.95rem); color: #102341; letter-spacing: -.045em; }
+  .diagnosis-title p { margin-top: .45rem; color: #465e7b; font-size: .95rem; }
+  .diagnosis-step > :first-child { margin-bottom: 1.25rem; }
+  .diagnosis-step :is(.text-gray-400, .text-gray-500) { color: #526987; }
+  .diagnosis-step [role=progressbar] { background: #d3e2f8; height: .45rem; }
+  .diagnosis-step [role=progressbar] > div { background: #165be0; }
+  .diagnosis-question {
+    padding: clamp(1.2rem, 4vw, 2.25rem);
+    border: 1px solid #dae5f6;
+    box-shadow: 0 12px 32px #182f5b09;
+    border-radius: 1.4rem;
+    word-break: keep-all;
+  }
+  .diagnosis-question h2 { color: #102341; line-height: 1.4; letter-spacing: -.04em; }
+  .diagnosis-question :is(button.text-left, label) {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding: .95rem 1.1rem;
+    border-color: #dbe5f3;
+    color: #203859;
+    background: #fbfdff;
+    font-weight: 500;
+    line-height: 1.55;
+  }
+  .diagnosis-question button.text-left::after {
+    content: '';
+    margin-left: auto;
+    flex-shrink: 0;
+    width: .55rem;
+    height: .55rem;
+    border: solid #4873b2;
+    border-width: 2px 2px 0 0;
+    transform: rotate(45deg);
+  }
+  .diagnosis-question :is(button.text-left, label):is(:hover,:focus-within,:has(:checked)) {
+    border-color: #6097f1;
+    color: #104db9;
+    background: #edf5ff;
+  }
+  .diagnosis-question input { flex-shrink: 0; accent-color: #165be0; }
+  .diagnosis-question .btn-primary { background: #165be0; }
+  .diagnosis-result section.bg-white { border-radius: 1.25rem; border: 1px solid #dfe8f6; box-shadow: 0 4px 18px #17315708; }
+  .diagnosis-result h2, .diagnosis-result h3 { letter-spacing: -.035em; word-break: keep-all; }
+  .diagnosis-result .report-hide button { min-height: 44px; }
+}
+@media screen and (max-width: 600px) {
+  .lg-diagnosis { padding-top: 1.25rem; }
+  .diagnosis-title > span { width: 3.5rem; height: 3.5rem; }
+  .diagnosis-title p { font-size: .875rem; }
+  .diagnosis-result section { padding: 1.15rem; }
+}

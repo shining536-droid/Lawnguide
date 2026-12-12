@@ -1,0 +1,192 @@
+.lawyer-page {
+  --lawyer-line: #dce6f5;
+  --lawyer-ink: #102341;
+  --lawyer-blue: #165be0;
+  --lawyer-muted: #506580;
+  color: var(--lawyer-ink);
+  background: linear-gradient(150deg, #f2f7ff, #e0eeff) top / 100% 17rem no-repeat, #f6f9fe;
+  min-height: 70vh;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  letter-spacing: -.025em;
+}
+.lawyer-trail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  align-items: center;
+  color: #445d81;
+  font-size: .88rem;
+  margin-bottom: 1.25rem;
+}
+.lawyer-trail a { padding-block: .35rem; }
+.lawyer-trail [aria-current] { color: #174a99; font-weight: 600; }
+.directory-title { position: relative; padding-right: 7.5rem; }
+.directory-title h1 {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  font-weight: 750;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  letter-spacing: -.055em;
+  line-height: 1.35;
+}
+.directory-title p { margin-top: .6rem; color: #395476; line-height: 1.65; }
+.directory-title img { position: absolute; top: -.85rem; right: 2%; width: 6.8rem; }
+.directory-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  margin-top: 1.6rem;
+  padding: 1.1rem 1.3rem;
+  background: #fff;
+  box-shadow: 0 6px 18px #162e5c05;
+  border: 1px solid var(--lawyer-line);
+  border-radius: 16px;
+  color: var(--lawyer-muted);
+  font-size: .885rem;
+  line-height: 1.65;
+}
+.directory-notice p + p { margin-top: .28rem; }
+.lawyer-filter { display: flex; align-items: flex-start; gap: .4rem; margin-top: 1.65rem; }
+.lawyer-filter [role=group] { display: flex; flex-wrap: wrap; gap: .5rem; }
+.lawyer-filter a, .lawyer-filter button { min-height: 44px; flex: none; }
+.lawyer-filter a[aria-current] { background: var(--lawyer-blue); }
+.lawyer-filter button { display: none; }
+.lawyer-count {
+  display: flex;
+  gap: .5rem;
+  align-items: baseline;
+  margin-bottom: .85rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -.04em;
+}
+.lawyer-count span { color: #195ad3; font-size: .96rem; }
+
+/* 요약과 연락 패널을 먼저 읽는다. 상세 내용은 제공된 항목만 표시한다. */
+.profile-layout {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(21rem, 34%);
+  gap: 1.35rem;
+}
+.profile-summary, .profile-contact, .profile-details {
+  background: white;
+  box-shadow: 0 8px 30px #122e5508;
+  padding: clamp(1.25rem, 2.6vw, 2rem);
+  border-radius: 22px;
+  border: 1px solid var(--lawyer-line);
+  min-width: 0;
+}
+.profile-summary { align-self: stretch; }
+.profile-summary [data-profile-header] { align-items: center; }
+.profile-summary [data-profile-header] > span:first-child { font-size: 2.45rem; }
+.profile-summary [data-profile-header] > :first-child { border-radius: 23px; }
+.profile-summary h1 { letter-spacing: -.05em; color: var(--lawyer-ink); }
+.profile-summary [data-profile-header] p { color: var(--lawyer-muted); }
+.profile-tags { margin-top: 1.35rem; }
+.profile-tags .chip { font-size: .9rem; min-height: 36px; padding-inline: .85rem; }
+.profile-tags .chip:hover { color: #104cc2; background: #e3efff; }
+.profile-summary [data-profile-intro] {
+  border-top: 1px solid #e4edf8;
+  padding-top: 1.2rem;
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  line-height: 1.7;
+  letter-spacing: -.035em;
+  color: #1c385d;
+}
+.profile-contact { padding: 1.5rem; border-color: #c6daf8; }
+.profile-layout h2 { letter-spacing: -.04em; color: var(--lawyer-ink); font-size: 1.22rem; }
+.profile-contact [data-ad-contacts] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  margin-top: 1rem;
+  gap: .58rem;
+}
+.profile-contact [data-contact], .profile-contact button {
+  min-height: 46px;
+  font-weight: 600;
+}
+.profile-contact [data-contact=phone] {
+  grid-column: 1/-1;
+  min-height: 54px;
+  background: var(--lawyer-blue);
+  border-color: transparent;
+  color: white;
+  gap: .5rem;
+  font-size: 1rem;
+  flex-wrap: wrap;
+}
+.profile-contact [data-contact=phone] span { color: inherit; font-weight: 650; }
+.profile-contact [data-contact=phone]:hover { color: #fff; background: #124cbb; }
+.profile-contact [data-contact]:only-child,
+.profile-contact [data-contact-count="2"] [data-contact=phone] ~ [data-contact],
+.profile-contact button {
+  grid-column: 1/-1;
+}
+.profile-contact button {
+  background: #f1f6ff;
+  color: #1e50a4;
+  font-size: .9rem;
+  gap: .4rem;
+}
+.profile-contact button:hover { background: #e3efff; }
+.profile-contact > p:last-child { margin-top: 1.1rem; font-size: .83rem; color: var(--lawyer-muted); line-height: 1.7; }
+.profile-details { grid-column: 1; }
+.profile-details > :first-child { margin-top: 0; border-top: none; padding-top: 0; }
+.profile-details p, .profile-details li { line-height: 1.8; color: #374d68; }
+.profile-details [data-profile-address] { padding: 1rem; background: #f3f7fe; border-radius: 12px; }
+.profile-return a { font-size: .95rem; }
+@media (min-width: 960px) and (min-height: 600px) {
+  .profile-contact { grid-column: 2; grid-row: 1 / span 2; position: sticky; top: 5.5rem; }
+}
+@media (max-width: 959px) {
+  .profile-layout { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .lawyer-profile .container-wide { max-width: 45rem; }
+}
+@media (max-width: 767px) {
+  .lawyer-page { background-size: 100% 14rem; }
+  .lawyer-page .container-wide { padding-bottom: 5.5rem; padding-top: .9rem; }
+  .lawyer-trail { margin-bottom: .95rem; font-size: .82rem; gap: .5rem; }
+  .directory-title { padding-right: 0; }
+  .directory-title h1 { padding-right: 3.25rem; font-size: 1.5rem; gap: .4rem; }
+  .directory-title p { font-size: .9rem; padding-right: 1rem; }
+  .directory-title img { top: -.55rem; right: 0; width: 3.4rem; }
+  .directory-notice { margin-top: .95rem; padding: .88rem; gap: .55rem; font-size: .8rem; }
+  .lawyer-directory .lawyer-ad-list { margin-top: 1.1rem; }
+  .lawyer-count { font-size: 1.1rem; margin-bottom: .65rem; }
+  .lawyer-filter { margin-top: 1rem; }
+  .lawyer-filter [role=group] { min-width: 0; gap: .35rem; flex: 1; }
+  .lawyer-filter:not([data-expanded=true]) [role=group] { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .lawyer-filter [role=group]::-webkit-scrollbar { display: none; }
+  .lawyer-filter a { padding-inline: .85rem; scroll-margin-block: 5rem; }
+  .lawyer-filter [role=group] a:focus-visible { outline-offset: -3px; outline-color: #153c79; }
+  .lawyer-filter a[aria-current]:focus-visible { outline-color: white; }
+  .lawyer-filter button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    border: 1px solid var(--lawyer-line);
+    border-radius: 50%;
+    background: white;
+    color: #285398;
+  }
+  .lawyer-filter [aria-expanded=true] svg { transform: rotate(180deg); }
+  .profile-layout { gap: .8rem; }
+  .profile-layout > * { padding: 1.15rem; border-radius: 17px; }
+  .profile-summary [data-profile-header] { gap: .9rem; }
+  .profile-summary [data-profile-header] > :first-child { width: 5rem; height: 5rem; border-radius: 18px; }
+  .profile-summary [data-profile-header] > span:first-child { font-size: 1.9rem; }
+  .profile-summary [data-profile-header] p { font-size: .85rem; }
+  .profile-summary h1 { font-size: 1.32rem; }
+  .profile-summary [data-profile-intro] { margin-top: .9rem; padding-top: .9rem; font-size: 1rem; }
+  .profile-tags { gap: .32rem; margin-top: .95rem; }
+  .profile-tags .chip { font-size: .82rem; padding-inline: .62rem; }
+  .profile-contact [data-ad-contacts] { margin-top: .7rem; }
+  .profile-layout h2 { font-size: 1.12rem; }
+}
+@media (max-width: 359px) {
+  .profile-summary [data-profile-header] > :first-child { width: 4rem; height: 4rem; }
+  .profile-summary h1 { font-size: 1.16rem; }
+}

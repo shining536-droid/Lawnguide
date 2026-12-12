@@ -1,5 +1,6 @@
 'use client';
 
+import { hasTopicIcon, TopicIcon } from './home/HomeArtwork';
 import Link from 'next/link';
 
 declare global {
@@ -33,7 +34,7 @@ export default function ExampleQuestions({ questions }: { questions: ExampleQues
   };
 
   return (
-    <div className="mt-5">
+    <div className="chat-examples mt-5">
       <p className="mb-3 text-center text-xs font-medium text-gray-500 md:text-sm">
         이런 상황이시면 눌러보세요
       </p>
@@ -45,7 +46,7 @@ export default function ExampleQuestions({ questions }: { questions: ExampleQues
             onClick={() => track(ex)}
             className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-3 py-2.5 text-left text-sm text-gray-700 transition-all hover:border-primary-400 hover:bg-primary-50 hover:text-primary-700"
           >
-            <span className="text-base">{ex.icon}</span>
+            {hasTopicIcon(ex.domain) ? <TopicIcon topic={ex.domain} /> : <span aria-hidden="true">{ex.icon}</span>}
             <span className="flex-1 leading-tight">{ex.text}</span>
           </Link>
         ))}

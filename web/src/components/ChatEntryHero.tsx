@@ -1,4 +1,6 @@
 import { getDomainMeta } from '@/lib/domains';
+import { hasTopicIcon, TopicIcon } from './home/HomeArtwork';
+import DomainIcon from './DomainIcon';
 import ExampleQuestions, { type ExampleQuestion } from './ExampleQuestions';
 import ResultPreviewCard from './ResultPreviewCard';
 
@@ -32,10 +34,11 @@ export default function ChatEntryHero({
   examples: ExampleQuestion[];
 }) {
   const meta = domain ? getDomainMeta(domain) : undefined;
-  const compact = Boolean(meta);
+  // 다시 시작하면 주소의 기존 분야와 무관하게 채팅 안의 전체 분야 선택지로 돌아간다.
+  const compact = Boolean(meta) || examples.length === 0;
 
   return (
-    <section className="border-b border-gray-200 bg-white px-4 pt-5 pb-4">
+    <section className={compact ? 'chat-intro chat-compact' : 'chat-intro'}>
       <div className="mx-auto max-w-3xl">
         {/* 헤드라인 — domain 유무와 무관하게 항상 표시 */}
         <h1
@@ -45,7 +48,7 @@ export default function ChatEntryHero({
               : 'text-center text-lg font-bold leading-snug text-navy-700 md:text-2xl'
           }
         >
-          변호사 상담 전, 내 상황을 AI로 먼저 정리하세요
+          변호사 상담 전, <span>내 상황을 <em>AI로</em> 먼저 정리하세요</span>
         </h1>
 
         {/* 보조 문구 — 항상 표시 */}
@@ -80,17 +83,25 @@ export default function ChatEntryHero({
         {meta ? (
           /* domain 유입: 한 줄 문맥 안내만. 예시질문·예시카드는 넣지 않는다(입력 흐름 방해 방지). */
           <p className="mt-3 rounded-lg bg-primary-50/60 px-3 py-2 text-center text-xs text-primary-800">
-            <span className="mr-1">{meta.icon}</span>
+            <span className="chat-topic">
+              {hasTopicIcon(meta.id) ? <TopicIcon topic={meta.id} /> : <DomainIcon domain={meta.id} size={26} />}
+            </span>
             <strong className="font-semibold">{meta.name}</strong> 관련 상황을 정리합니다 — 아래 질문에
             답하면 지금 챙길 자료와 절차를 정리해드립니다.
           </p>
-        ) : (
+        ) : examples.length > 0 ? (
           /* 탐색 모드: 예시질문 + 결과 예시카드 */
           <>
             <ExampleQuestions questions={examples} />
-            <ResultPreviewCard />
+            <div className="chat-entry-actions">
+              <a href="#chat-questions">다른 상황 선택하기 <span aria-hidden="true">↓</span></a>
+              <details>
+                <summary>결과 예시 보기</summary>
+                <ResultPreviewCard />
+              </details>
+            </div>
           </>
-        )}
+        ) : null}
       </div>
     </section>
   );

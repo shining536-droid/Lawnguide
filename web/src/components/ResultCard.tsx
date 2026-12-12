@@ -22,6 +22,7 @@ import {
   FactTimeline,
   buildFacts,
 } from './consult-report';
+import ResultLawyerAds from './lawyer/ResultLawyerAds';
 
 // Fallback values for template variables that may not exist in answers
 const TEMPLATE_FALLBACKS: Record<string, string> = {
@@ -598,6 +599,11 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       {/* [F] This Week's Items */}
       {actions?.this_week && actions.this_week.length > 0 && <ThisWeekItems items={actions.this_week} />}
 
+      {/* 이 분야 변호사 광고 — 핵심 안내(지금 할 일) 바로 다음, 상세 절차 앞 (2026-12-11) */}
+      <section className="report-hide rounded-xl border border-gray-200 bg-white p-4 shadow-sm md:p-8">
+        <ResultLawyerAds domainKey={domain} />
+      </section>
+
       {/* [G] Timeline */}
       {result.timeline_steps && result.timeline_steps.length > 0 && <Timeline steps={result.timeline_steps} />}
 
@@ -623,7 +629,7 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
         <PublicConnections connections={result.connections.public} />
       )}
 
-      {/* [K] Professional Section */}
+      {/* [K] 전문가 상담 안내 */}
       {result.connections?.professional?.length > 0 && (
         <ProfessionalSection />
       )}

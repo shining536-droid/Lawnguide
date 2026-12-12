@@ -1,4 +1,7 @@
 import { notFound } from 'next/navigation';
+import { hasTopicIcon, TopicIcon } from '@/components/home/HomeArtwork';
+import DomainIcon from '@/components/DomainIcon';
+import '../diagnosis.css';
 import type { Metadata } from 'next';
 import DiagnosisFlow from '@/components/DiagnosisFlow';
 import { isValidDomain, getDomainMeta, getQuestions, getBranches, getResults, DOMAINS } from '@/lib/domains';
@@ -30,10 +33,12 @@ export default function DiagnosisPage({ params }: PageProps) {
   const resultsFile = getResults(params.domain);
 
   return (
-    <div className="bg-gray-50 py-8">
+    <div className="lg-diagnosis bg-gray-50 py-8">
       <div className="container-narrow">
-        <div className="mb-6 text-center">
-          <span className="text-3xl">{meta.icon}</span>
+        <div className="diagnosis-title mb-6 text-center">
+          <span aria-hidden="true">
+            {hasTopicIcon(meta.id) ? <TopicIcon topic={meta.id} /> : <DomainIcon domain={meta.id} size={34} />}
+          </span>
           <h1 className="mt-2 text-2xl font-bold text-navy-700">{meta.name} 상황 정리</h1>
           <p className="mt-1 text-sm text-gray-500">{meta.description}</p>
         </div>

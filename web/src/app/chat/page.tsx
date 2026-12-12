@@ -1,3 +1,4 @@
+import './chat.css';
 import type { Metadata } from 'next';
 import fs from 'fs';
 import path from 'path';
@@ -106,10 +107,18 @@ export default function ChatPage({ searchParams }: PageProps) {
   // (이전 `showWelcome = !searchParams.domain` 은 블로그 CTA 유입자에게 신뢰요소를 전부 숨겼다.)
   // domain 이 있을 때 무엇을 줄일지는 ChatEntryHero 내부에서 결정한다.
   return (
-    <div className="bg-gray-50 min-h-[calc(100vh-4rem)]">
+    <div className="lg-chat bg-gray-50 min-h-[calc(100vh-4rem)]">
       <ChatStartTracker domain={searchParams.domain} />
-      <ChatEntryHero domain={searchParams.domain} examples={EXAMPLE_QUESTIONS} />
-      <ChatBot allDomainData={allDomainData} subtypesData={subtypesData} procedureData={procedureData} initialDomain={searchParams.domain} />
+      {/* 히어로는 ChatBot 이 받아 결과 화면에서 숨긴다(모바일 상단 간소화, 2026-12-12). 진행 중에는 기존과 같은 위치에 렌더된다. */}
+      <ChatBot
+        key={searchParams.domain || ''}
+        allDomainData={allDomainData}
+        subtypesData={subtypesData}
+        procedureData={procedureData}
+        initialDomain={searchParams.domain}
+        restartHero={searchParams.domain ? <ChatEntryHero examples={[]} /> : undefined}
+        hero={<ChatEntryHero domain={searchParams.domain} examples={EXAMPLE_QUESTIONS} />}
+      />
     </div>
   );
 }

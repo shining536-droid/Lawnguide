@@ -77,13 +77,13 @@ function ShareButtons() {
     <>
       <button
         onClick={handleCopyLink}
-        className="rounded-lg border border-gray-300 px-4 py-2.5 text-sm font-medium text-gray-600 hover:border-primary-500 hover:text-primary-600"
+        className="btn-secondary btn-sm"
       >
         {copied ? '복사됨!' : '링크 복사'}
       </button>
       <button
         onClick={handleSavePDF}
-        className="rounded-lg bg-amber-500 px-4 py-2.5 text-sm font-medium text-white hover:bg-amber-600"
+        className="rounded-lg bg-[#165be0] px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700"
       >
         PDF 저장
       </button>
@@ -328,7 +328,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     const result = finishedResult ?? results.results[0];
 
     return (
-      <div>
+      <div className="diagnosis-result">
         {/* 조작 버튼 행은 인쇄본에서 숨긴다 (report-hide). 리포트 저장 버튼은
             ResultCard 상단 배너에도 있어 여기서 가려도 접근성이 떨어지지 않는다. */}
         <div className="report-hide mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
@@ -337,7 +337,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
             <ShareButtons />
             <button
               onClick={handleRestart}
-              className="rounded-lg border border-gray-300 px-4 py-2.5 text-sm font-medium text-gray-600 hover:border-primary-500 hover:text-primary-600"
+              className="btn-secondary btn-sm"
             >
               다시 정리하기
             </button>
@@ -351,14 +351,14 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
   if (!currentQuestion) return null;
 
   return (
-    <div>
+    <div className="diagnosis-step">
       <ProgressBar
         current={history.length}
         total={effectiveTotal}
         stage={currentQuestion.stage}
       />
 
-      <div className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm md:p-8">
+      <div className="diagnosis-question rounded-xl border border-gray-200 bg-white p-6 shadow-sm md:p-8">
         <h2 className="mb-2 text-xl font-bold leading-tight text-gray-900 md:text-2xl">{currentQuestion.text}</h2>
         {currentQuestion.description && (
           <p className="mb-5 text-base text-gray-500">{currentQuestion.description}</p>
@@ -388,7 +388,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
             ))}
             <button
               onClick={handleMultiSelectConfirm}
-              className="mt-4 w-full rounded-xl bg-primary-600 px-4 py-3.5 text-base font-semibold text-white hover:bg-primary-700"
+              className="btn-primary mt-4 w-full"
             >
               다음
             </button>
@@ -399,7 +399,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
               <button
                 key={String(option.value)}
                 onClick={() => handleSelect(String(option.value))}
-                className="w-full rounded-xl border border-gray-200 px-5 py-4 text-left text-base text-gray-700 transition-colors hover:border-primary-400 hover:bg-primary-50 active:bg-primary-100"
+                className="w-full rounded-xl border border-brand-line bg-white px-5 py-4 text-left text-base text-brand-text transition-colors hover:border-brand-accent hover:bg-brand-sky active:bg-brand-sky focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50"
               >
                 {option.label}
               </button>
