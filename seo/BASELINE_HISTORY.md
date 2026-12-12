@@ -11,3 +11,4 @@
 | 2026-12-01 | 3e30e78 | static | 5221 | 광고 설계 v2.1 홈 히어로 문구 완화 0259c97 | seo/snapshots/gate_latest.json |
 | 2026-12-01 | b75cbe1 | static | 5221 | 광고 설계 v2.1 후속: 미측정 3분 표기 제거 | seo/snapshots/gate_latest.json |
 | 2026-12-13 | 467ed6e | static | 5221 | 홈·가이드·진단 리뉴얼, 광고 비활성, 운영 검증 통과 467ed6e | seo/snapshots/renewal_467ed6e.json |
+| 2026-12-13 | ca1028c | static | 5221 | 광고 3인 개시, 홈과 7개 허브 광고 영역만 추가. 운영 385개 페이지·광고 3개·목록 확인 ca1028c | seo/snapshots/lawyer_ads_ca1028c.json |
