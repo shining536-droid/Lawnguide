@@ -1,8 +1,9 @@
 import type { SpokePage } from '@/data/spoke-pages';
 import reviews from '@/data/guide-series/citations.json';
+import partTwo from '@/data/guide-series/part-2.json';
 import partOne from '@/data/guide-series/part-1.json';
 
-export const series = [partOne];
+export const series = [partOne, partTwo];
 export const topics = series.flatMap((p) => p.groups);
 export const rulings = series.flatMap((p) => p.cases);
 export const shortAnswers = series.flatMap((p) => p.answers);

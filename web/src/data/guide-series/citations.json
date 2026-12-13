@@ -1,11 +1,59 @@
 {
+  "/guide/retirement/retirement-pay-formula-guide": {
+    "originalTitle": "2021다248299 (대법원, 2026.01.29)",
+    "ruling": "two-incentives"
+  },
+  "/guide/retirement/retirement-foreign-currency-bonus-fluctuation-track": {
+    "originalTitle": "판례 — 성과 인센티브 평균임금성",
+    "ruling": "two-incentives"
+  },
+  "/guide/fraud/secondhand-fraud-criminal-before-civil": {
+    "originalTitle": "대법원 2021다248299 — 경영성과급의 임금성 판단과 사기 기망 입증",
+    "ruling": null
+  },
+  "/guide/retirement/retirement-average-wage-bonus-dispute": {
+    "originalTitle": "판례 — 목표 인센티브의 평균임금 산입",
+    "ruling": "two-incentives"
+  },
   "/guide/traffic-accident/settlement-offer-dont-accept-immediately-reasons": {
     "originalTitle": "판례 — 대법원 2022다287284 (2026.01.29)",
     "ruling": "collision-deductible"
   },
+  "/guide/jeonse/jeonse-deposit-guarantee-insurance-guide": {
+    "originalTitle": "판례 — 세입자 등기 말소와 대항력 상실",
+    "ruling": null
+  },
+  "/guide/jeonse/jeonse-landlord-death-deposit-return": {
+    "originalTitle": "판례 — 임차인이 임차주택 소유권을 취득한 경우 대항력·우선변제권 소멸",
+    "ruling": null
+  },
+  "/guide/jeonse-fraud/jeonse-fraud-broker-liability": {
+    "originalTitle": "대법원 2024다283668 사건 — 중개사의 확인·설명 의무와 임차인 피해",
+    "ruling": "broker-prior-deposits"
+  },
+  "/guide/jeonse/deposit-lawsuit-docs": {
+    "originalTitle": "공인중개사의 선순위 임대차보증금 설명의무 — 대법원 2024다283668",
+    "ruling": "broker-prior-deposits"
+  },
   "/guide/wage/wage-shift-night-difference-no-applied-claim-track": {
     "originalTitle": "판례 — 야간근로 가산수당 적용 범위",
     "ruling": null
+  },
+  "/guide/retirement/retirement-business-suspension-period-average-wage-track": {
+    "originalTitle": "판례 — 휴업·휴직 평균임금 산정 제외",
+    "ruling": null
+  },
+  "/guide/fraud/fraud-account-freeze-recovery-steps": {
+    "originalTitle": "판례 — 보이스피싱 피해금 유입 계좌의 해제 판단",
+    "ruling": null
+  },
+  "/guide/fraud/fraud-secondhand-shipped-vanish-track": {
+    "originalTitle": "판례 — 중고거래 사기 다수 피해",
+    "ruling": null
+  },
+  "/guide/fraud/secondhand-trade-fraud-refund-method": {
+    "originalTitle": "판례 — 대법원 2022도1862 (2026.01.29)",
+    "ruling": "online-deception"
   },
   "/guide/wage/wage-night-shift-allowance-base-included-track": {
     "originalTitle": "판례 — 포괄임금제 효력",
@@ -21,6 +69,34 @@
   },
   "/guide/traffic-accident/traffic-accident-highway-multi-collision": {
     "originalTitle": "판례 — 음주운전 혈중알코올농도 기준과 교통사고 과실",
+    "ruling": null
+  },
+  "/guide/dismissal/recommended-resignation-before-signing": {
+    "originalTitle": "판례 — 부당노동행위 구제신청 제척기간 판단",
+    "ruling": null
+  },
+  "/guide/dismissal/dismissal-oral-notice-no-writing-track": {
+    "originalTitle": "판례 — 해고 서면통지(제27조)의 취지와 갱신거절 통보의 적용 여부",
+    "ruling": null
+  },
+  "/guide/dismissal/dismissal-recommended-resignation-refused-pressure": {
+    "originalTitle": "판례 — 사직서 제출 후 부당해고 다툼의 소의 이익",
+    "ruling": "resignation-before-remedy"
+  },
+  "/guide/fraud/fraud-secondhand-settlement-accept-criteria": {
+    "originalTitle": "판례 — 상습사기 합의 불이행 양형 가중",
+    "ruling": null
+  },
+  "/guide/fraud/fraud-concert-ticket-scalping-nonexistent": {
+    "originalTitle": "판례 — 컴퓨터사용사기와 친족상도례",
+    "ruling": null
+  },
+  "/guide/fraud/fraud-secondhand-escrow-fallback-response": {
+    "originalTitle": "판례 — 플랫폼 안심결제 우회 유도와 사기 성립",
+    "ruling": null
+  },
+  "/guide/fraud/fraud-second-hand-goods-noshow-platform": {
+    "originalTitle": "판례 — 중고거래 송금과 부당이득 반환 책임",
     "ruling": null
   }
 }
