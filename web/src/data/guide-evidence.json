@@ -1021,6 +1021,74 @@
     "summary": "대법원은 상속재산을 알고도 목록에서 뺐다는 사실만으로는 부족하며, 재산을 숨겨 상속채권자를 해치려는 의사가 있어야 한다고 판단했습니다. 그 의사는 이를 주장하는 쪽이 증명해야 합니다.",
     "note": "재산을 알게 된 날과 누락 경위, 발견 후 알리거나 보완한 내역을 기록하세요. 상속재산을 따로 처분하거나 소비했다면 그 행위의 법적 효과도 별도로 검토해야 합니다."
   },
+  "/guide/rehabilitation/rehabilitation-pre-check": {
+    "original": "2004다7235",
+    "label": "채무자 회생 및 파산에 관한 법률 제625조",
+    "url": "https://www.law.go.kr/법령/채무자회생및파산에관한법률/제625조",
+    "summary": "",
+    "note": "개인회생에서 채권자목록에 빠진 청구권은 면책 범위에서 제외됩니다. 신청 전 대출 내역과 보증채무, 채권 양도 통지를 대조하고 누락을 발견하면 바로 법원에 정정 가능 여부를 확인하세요."
+  },
+  "/guide/rehabilitation/rehabilitation-vs-bankruptcy": {
+    "original": [
+      "면책 후에도 빠뜨린 빚이 문제가 된 사례",
+      "면책의 범위가 어디까지인지 다퉈진 사례"
+    ],
+    "label": "채무자 회생 및 파산에 관한 법률 제566조",
+    "url": "https://www.law.go.kr/법령/채무자회생및파산에관한법률/제566조",
+    "summary": "",
+    "note": "파산 면책에서는 악의로 목록에서 뺀 청구권과 채권자가 파산선고 사실을 이미 알았는지가 쟁점입니다. 개인회생은 제625조에서 목록에 기재되지 않은 청구권을 별도로 면책에서 제외하므로 두 절차를 구분하세요."
+  },
+  "/guide/rehabilitation/rehabilitation-payment-calculation": {
+    "original": "2004다7235",
+    "label": "채무자 회생 및 파산에 관한 법률 제614조",
+    "url": "https://www.law.go.kr/법령/채무자회생및파산에관한법률/제614조",
+    "summary": "",
+    "note": "변제계획의 총액을 검토할 때 파산 시 채권자에게 돌아갈 배당액과 비교해 보세요. 인가 요건은 이의가 있는지에 따라서도 달라지므로 재산 평가표와 소득·생계비 자료를 함께 준비하세요."
+  },
+  "/guide/divorce/consensual-vs-trial-divorce": {
+    "original": [
+      "혼인신고 없이 10년 넘게 살다가 헤어진 사례",
+      "이혼의사 확인 절차에 하자가 있었던 사례"
+    ],
+    "label": "민법 제836조",
+    "url": "https://www.law.go.kr/법령/민법/제836조",
+    "summary": "",
+    "note": "협의이혼은 가정법원의 확인을 거쳐 이혼 신고를 해야 효력이 생깁니다. 합의가 되지 않아 재판을 고려한다면 민법 제840조에서 정한 이혼 사유에 해당하는지 따로 살펴보세요."
+  },
+  "/guide/divorce/custody-agreement-prep": {
+    "original": [
+      "양육환경의 안정성이 결정적이었던 사례",
+      "부모의 잘못보다 아이의 안정이 우선된 사례"
+    ],
+    "label": "민법 제837조",
+    "url": "https://www.law.go.kr/법령/민법/제837조",
+    "summary": "",
+    "note": "양육자를 정할 때는 자녀의 의사와 나이, 부모의 경제적 사정 등을 함께 고려합니다. 등하교 동선과 평소 돌봄 일정, 앞으로의 양육비 분담 및 면접교섭 계획을 구체적으로 적어 두세요."
+  },
+  "/guide/divorce/property-division-vs-alimony-comparison": {
+    "original": [
+      "대법원 2013므2250 — 재산분할과 위자료를 별개로 인정한 판결",
+      "대법원 2015므1689 — 위자료 액수 산정 시 고려 요소"
+    ],
+    "label": "민법 제843조",
+    "url": "https://www.law.go.kr/법령/민법/제843조",
+    "summary": "",
+    "note": "재판상 이혼에서 재산분할과 손해배상에 적용하는 조문은 다릅니다. 공동재산의 형성과 유지에 기여한 기록, 혼인 파탄의 원인과 정신적 피해를 보여 주는 자료를 나눠 준비하세요."
+  },
+  "/guide/fraud/fraud-civil-lawsuit-procedure": {
+    "original": "2022다1862",
+    "label": "민법 제750조",
+    "url": "https://www.law.go.kr/법령/민법/제750조",
+    "summary": "",
+    "note": "사기 피해를 이유로 손해배상을 청구하려면 상대방의 어떤 설명을 믿고 돈을 보냈으며 그 결과 얼마를 잃었는지 연결해 보여 주세요. 계약서, 대화 원본, 송금 및 일부 반환 내역을 날짜순으로 정리하세요."
+  },
+  "/guide/divorce/divorce-property-division-scope-faq": {
+    "original": "2024므876",
+    "label": "대법원 2026. 1. 15. 자 2024스876 결정",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616015",
+    "summary": "대법원은 이혼한 사람이 사망하면 재산분할의무가 상속인에게 승계되므로 특별한 사정이 없는 한 전 배우자가 상속인에게 재산분할을 청구할 수 있다고 보았습니다.",
+    "note": "이혼 후 전 배우자가 사망한 경우를 다룬 결정입니다. 사망으로 혼인이 끝난 경우와 구분하고, 이혼일과 청구일, 분할 합의가 있었는지부터 확인하세요."
+  },
   "/guide/dismissal/unfair-dismissal-relief-procedure": {
     "original": "2023다54914",
     "label": "근로기준법 제27조",
@@ -1028,12 +1096,33 @@
     "summary": "",
     "note": "해고 서면통지 규정이 적용된다면 통지서에 해고 사유와 시기가 모두 적혔는지 확인하세요. 노동위원회 구제신청 기간은 제28조에 따라 부당해고 등이 있었던 날부터 3개월이므로 통지일과 해고일을 따로 적어 두세요."
   },
+  "/guide/divorce/child-support-direct-vs-agency-comparison": {
+    "original": "2024므876",
+    "label": "가사소송법 제64조",
+    "url": "https://www.law.go.kr/법령/가사소송법/제64조",
+    "summary": "",
+    "note": "양육비 이행명령을 검토할 때는 판결이나 심판, 조정조서, 양육비부담조서 등에 정해진 의무와 실제 입금액부터 비교하세요. 미지급된 금액을 받는 절차와 장래 양육비 액수를 바꾸는 절차는 구분됩니다."
+  },
   "/guide/dismissal/dismissal-sns-criticism-legitimacy": {
     "original": "2023다54914",
     "label": "근로기준법 제23조",
     "url": "https://www.law.go.kr/법령/근로기준법/제23조",
     "summary": "",
     "note": "정당한 해고 사유가 있는지 살피려면 게시물 전문과 공개 범위, 업무와의 관련성, 회사가 통지한 징계 사유를 함께 확인하세요. 회사에 비판적인 표현이 있었다는 사실만으로 해고의 정당성을 단정하기는 어렵습니다."
+  },
+  "/guide/fraud/fraud-partnership-embezzlement-crime": {
+    "original": "2022다1862",
+    "label": "형법 제355조",
+    "url": "https://www.law.go.kr/법령/형법/제355조",
+    "summary": "",
+    "note": "동업자의 행동을 따질 때는 누가 어떤 돈을 맡아 보관했는지, 누구의 사무를 처리할 의무가 있었는지 구분하세요. 공동계좌 내역과 동업계약서, 지출 승인 기록을 대조하면 쟁점을 좁힐 수 있습니다."
+  },
+  "/guide/fraud/fraud-voice-phishing-relief-law-application": {
+    "original": "2022다1862",
+    "label": "통신사기피해환급법 제3조",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034231835",
+    "summary": "",
+    "note": "피해금을 보낸 금융회사나 사기이용계좌를 관리하는 금융회사에 신속히 지급정지 등 피해구제를 요청하세요. 이체 일시와 계좌번호를 준비하고 신청 접수 내역을 보관하세요. 지급정지 후에도 환급액은 달라질 수 있습니다."
   },
   "/guide/unemployment/unemployment-family-business-eligibility": {
     "original": "2023다54914",
@@ -1056,6 +1145,20 @@
     "summary": "",
     "note": "회사가 구체적으로 어떤 행위를 징계 사유로 삼았는지 확인하세요. 교제 사실과 직장 내 지위 이용, 이해충돌 또는 업무상 피해에 관한 주장을 구분하고 취업규칙과 징계통지서를 대조하세요."
   },
+  "/guide/fraud/fraud-phishing-app-immediate-response": {
+    "original": "2022다1862",
+    "label": "통신사기피해환급법 제3조",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034231835",
+    "summary": "",
+    "note": "앱을 설치한 뒤 돈이 빠져나갔다면 안전한 다른 기기로 금융회사에 연락해 지급정지와 피해구제 절차를 확인하세요. 설치 경위와 이체 내역을 정리하고 추가 거래가 있었는지도 알리세요."
+  },
+  "/guide/fraud/fraud-sns-lottery-scam": {
+    "original": "2022다1862",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "당첨 사실을 꾸며 수수료나 세금을 먼저 보내게 했다면 어떤 설명을 듣고 얼마를 송금했는지가 중요합니다. 계정 주소와 당첨 메시지 원본, 입금 요청 및 송금 기록을 함께 보관하세요."
+  },
   "/guide/dismissal/dismissal-fixed-term-non-renewal-remedy": {
     "original": "2023다54914",
     "label": "대법원 2021. 10. 28. 선고 2021두45114 판결",
@@ -1076,6 +1179,146 @@
     "url": "https://www.law.go.kr/법령/근로기준법/제23조",
     "summary": "",
     "note": "업무상 부상이나 질병으로 요양을 위해 휴업한 기간과 그 후 30일에는 법정 예외를 제외하고 해고가 제한됩니다. 업무 관련성, 휴업 기간과 실제 해고일을 대조하세요. 일반 질병의 경우에는 해고 사유를 따로 살펴야 합니다."
+  },
+  "/guide/divorce/divorce-domestic-violence-evidence-collection": {
+    "original": "2024므10234",
+    "label": "민법 제840조",
+    "url": "https://www.law.go.kr/법령/민법/제840조",
+    "summary": "",
+    "note": "배우자로부터 심히 부당한 대우를 받았는지 살필 때는 발생 일자와 당시 상황을 중심으로 기록하세요. 진료기록, 신고 내역과 메시지를 시점별로 맞춰 보고, 안전을 해치면서 자료를 모으지 마세요."
+  },
+  "/guide/divorce/divorce-foreign-spouse-visa-issue": {
+    "original": "2024므10234",
+    "label": "출입국관리법 제25조의2",
+    "url": "https://www.law.go.kr/법령/출입국관리법/제25조의2",
+    "summary": "",
+    "note": "한국인 배우자의 가정폭력 등으로 권리구제 절차가 진행 중이라면 체류기간 연장 특칙이 적용될 수 있습니다. 재판·수사 진행을 보여 주는 서류와 체류 만료일을 확인하세요. 이혼 사실만으로 연장이 보장되지는 않습니다."
+  },
+  "/guide/child-support/child-support-lump-sum-negotiation": {
+    "original": "2024므10234",
+    "label": "민법 제837조",
+    "url": "https://www.law.go.kr/법령/민법/제837조",
+    "summary": "",
+    "note": "양육비를 한 번에 지급하기로 한다면 대상 기간, 금액과 지급일, 추후 의료비나 교육비 분담을 합의서에 적어 두세요. 자녀의 복리를 위해 필요하면 가정법원이 양육에 관한 사항을 변경할 수 있습니다."
+  },
+  "/guide/divorce/divorce-alimony-tax-treatment": {
+    "original": "2024므10234",
+    "label": "민법 제843조",
+    "url": "https://www.law.go.kr/법령/민법/제843조",
+    "summary": "",
+    "note": "이혼 합의금 중 재산분할로 지급하는 금액과 손해배상으로 지급하는 금액을 구분하고 산정 근거를 남겨 두세요. 이 조문은 민사상 청구의 근거입니다. 자산의 종류와 이전 방식에 따른 세금은 별도로 확인해야 합니다."
+  },
+  "/guide/divorce/divorce-mediation-failure-next-step": {
+    "original": "2024므10234",
+    "label": "민법 제840조",
+    "url": "https://www.law.go.kr/법령/민법/제840조",
+    "summary": "",
+    "note": "조정에서 합의하지 못했다면 어떤 재판상 이혼 사유를 주장할지 확인하세요. 별거 경위나 혼인관계가 악화된 과정과 관련된 자료를 시점별로 정리하고 법원이 보낸 다음 기일 통지를 확인하세요."
+  },
+  "/guide/traffic-accident/traffic-accident-truck-compensation-special": {
+    "original": "2024다206521",
+    "label": "민법 제756조",
+    "url": "https://www.law.go.kr/법령/민법/제756조",
+    "summary": "",
+    "note": "화물차 운전자 외에 회사의 책임도 검토하려면 실질적으로 누가 운전자를 지휘했는지, 사고 당시 어떤 업무를 수행했는지 확인하세요. 차량 명의와 함께 배차표, 운송계약서와 운행기록을 살펴보세요."
+  },
+  "/guide/traffic-accident/traffic-accident-tunnel-multi-car": {
+    "original": "2024다206521",
+    "label": "민법 제760조",
+    "url": "https://www.law.go.kr/법령/민법/제760조",
+    "summary": "",
+    "note": "여러 차량이 잇달아 충돌했다면 최초 충격과 후속 충격의 순서, 각 충돌로 발생한 손해를 나눠 기록하세요. 공동불법행위가 성립하는지는 여러 운전자의 행위와 피해 사이의 관계를 살펴 판단합니다."
+  },
+  "/guide/traffic-accident/traffic-accident-emergency-vehicle-collision": {
+    "original": "2024다206521",
+    "label": "도로교통법 제29조",
+    "url": "https://www.law.go.kr/법령/도로교통법/제29조",
+    "summary": "",
+    "note": "긴급자동차가 중앙이나 좌측으로 통행하거나 정지 의무의 특례를 적용받을 때도 교통안전에 특히 주의해야 합니다. 당시 긴급 운행 상황과 차량별 시야, 교차로 진입 시점이 보이는 영상을 확보하세요."
+  },
+  "/guide/traffic-accident/traffic-accident-seatbelt-nonuse-fault": {
+    "original": "2024다206521",
+    "label": "민법 제763조",
+    "url": "https://www.law.go.kr/법령/민법/제763조",
+    "summary": "",
+    "note": "불법행위 손해배상에도 제396조의 과실상계 규정을 적용합니다. 안전띠 착용 여부와 부상이 커진 원인은 사고 발생 원인과 구분해 살펴보세요. 진료기록과 충격 방향이 보이는 자료가 도움이 됩니다."
+  },
+  "/guide/traffic-accident/traffic-accident-lost-wage-self-employed": {
+    "original": "2024다206521",
+    "label": "민법 제763조",
+    "url": "https://www.law.go.kr/법령/민법/제763조",
+    "summary": "",
+    "note": "휴업으로 잃은 소득을 설명하려면 사고 전후 매출과 비용을 대조하고 실제 영업을 쉬어야 했던 기간을 소명하세요. 세금 신고서, 대체인력 지출 내역과 진료기록을 같이 준비하세요."
+  },
+  "/guide/inheritance/inheritance-limited-acceptance-preparation": {
+    "original": "2024다215768",
+    "label": "민법 제1030조",
+    "url": "https://www.law.go.kr/법령/민법/제1030조",
+    "summary": "",
+    "note": "한정승인을 신고하려면 상속재산 목록을 첨부해야 합니다. 재산과 채무를 나눠 정리하고, 상속 개시 사실을 언제 알았는지와 제1019조에 따른 신고 기간을 확인하세요."
+  },
+  "/guide/inheritance/inheritance-renunciation-vs-limited-comparison": {
+    "original": "2024다215768",
+    "label": "민법 제1028조",
+    "url": "https://www.law.go.kr/법령/민법/제1028조",
+    "summary": "",
+    "note": "한정승인은 상속으로 얻은 재산의 범위에서 채무와 유증을 변제하는 방식입니다. 남아 있는 재산과 빚을 먼저 파악하고, 상속포기를 고려할 때는 다른 가족의 상속 순위도 살펴보세요."
+  },
+  "/guide/inheritance/inheritance-nephew-succession-scenario": {
+    "original": "2024다215768",
+    "label": "민법 제1000조",
+    "url": "https://www.law.go.kr/법령/민법/제1000조",
+    "summary": "",
+    "note": "조카라는 이유만으로 상속 여부가 결정되지는 않습니다. 가족관계증명서로 선순위 상속인과 배우자를 확인하고, 부모가 먼저 사망한 경우의 대습상속과 상속포기를 구분하세요."
+  },
+  "/guide/defamation/defamation-employer-review-defense": {
+    "original": "2023다54914",
+    "label": "형법 제310조",
+    "url": "https://www.law.go.kr/법령/형법/제310조",
+    "summary": "",
+    "note": "회사 리뷰에서 구체적 사실과 개인적인 평가를 구분하세요. 형법 제307조 제1항의 사실 적시에 관해 진실성과 공공의 이익을 살펴야 하므로 근거 자료와 글을 올린 목적, 공개 범위를 기록해 두세요."
+  },
+  "/guide/stalking/stalking-victim-restraining-petition": {
+    "original": "2024다215768",
+    "label": "스토킹범죄의 처벌 등에 관한 법률 제9조",
+    "url": "https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제9조",
+    "summary": "",
+    "note": "법원은 조사·심리나 피해자 보호를 위해 필요한 때 접근금지나 전기통신을 이용한 접근금지 등 잠정조치를 할 수 있습니다. 반복 연락 기록, 접근 장소와 시간, 보호가 필요한 사정을 구체적으로 알리세요."
+  },
+  "/guide/defamation/defamation-public-figure-standard": {
+    "original": "2023다54914",
+    "label": "형법 제310조",
+    "url": "https://www.law.go.kr/법령/형법/제310조",
+    "summary": "",
+    "note": "공적 인물에 관한 게시물도 사실을 적시한 부분과 의견을 구분하고, 해당 사실이 공적 활동과 어떻게 연결되는지 살펴야 합니다. 정보의 출처와 확인 과정, 게시 목적을 정리하세요."
+  },
+  "/guide/jeonse/jeonse-contract-termination-procedure": {
+    "original": "2024다215768",
+    "label": "주택임대차보호법 제6조의2",
+    "url": "https://www.law.go.kr/법령/주택임대차보호법/제6조의2",
+    "summary": "",
+    "note": "묵시적으로 갱신된 주택 임대차라면 임차인이 해지를 통지하고 임대인이 그 통지를 받은 날부터 3개월이 지나야 효력이 생깁니다. 최초 계약 기간 중 나가는 경우와 구분하고 도달일을 남겨 두세요."
+  },
+  "/guide/jeonse/jeonse-monthly-conversion-calculation": {
+    "original": "2024다215768",
+    "label": "주택임대차보호법 제7조의2",
+    "url": "https://www.law.go.kr/법령/주택임대차보호법/제7조의2",
+    "summary": "",
+    "note": "보증금 중 월세로 바꾸는 금액에 법에서 정한 두 비율 중 낮은 값을 적용해 상한을 확인하세요. 전환한 금액과 적용 시점의 기준금리, 합의한 월세가 적힌 문서를 보관하세요."
+  },
+  "/guide/child-support/child-support-modification-employer-income-change": {
+    "original": "2023므637",
+    "label": "민법 제837조",
+    "url": "https://www.law.go.kr/법령/민법/제837조",
+    "summary": "",
+    "note": "소득이 변했다면 기존 양육비가 정해진 시점과 현재의 소득 자료, 자녀의 실제 지출을 비교하세요. 급여가 달라졌다는 사실만으로 금액이 자동 조정되지는 않으며 자녀의 복리가 중요한 기준입니다."
+  },
+  "/guide/divorce/divorce-after-agreement-child-support-unpaid-modification": {
+    "original": "2023므637",
+    "label": "가사소송법 제64조",
+    "url": "https://www.law.go.kr/법령/가사소송법/제64조",
+    "summary": "",
+    "note": "기존 양육비부담조서 등에 정한 금액과 매달 실제 받은 돈을 비교해 미지급 내역을 만드세요. 이미 정한 의무의 이행을 구하는 것과 앞으로의 금액 변경을 구하는 것은 목적이 다릅니다."
   },
   "/guide/wage/wage-tai-opi-supreme-court-ruling-2026": {
     "original": "2021다219994",
@@ -1098,6 +1341,20 @@
     "summary": "",
     "note": "직장 내 성희롱이 확인되면 사업주는 지체 없이 징계 등 필요한 조치를 해야 하며 조치 전에 피해 근로자의 의견을 들어야 합니다. 징계 사유와 절차를 검토할 때 피해자나 신고자에 대한 불리한 처우 금지도 유의하세요."
   },
+  "/guide/fraud/fraud-kakao-family-phishing-4step-refund": {
+    "original": "2024도10141",
+    "label": "통신사기피해환급법 제3조",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034231835",
+    "summary": "",
+    "note": "가족을 사칭한 메시지에 속아 송금했다면 거래 금융회사 등에 즉시 지급정지 등 피해구제를 요청하세요. 상대 계정, 대화 내용과 송금 내역을 보관하고 본인 확인은 기존에 알고 있던 연락처로 하세요."
+  },
+  "/guide/fraud/fraud-insurance-broker-misexplain-refund": {
+    "original": "2007도8024",
+    "label": "금융소비자 보호에 관한 법률 제19조",
+    "url": "https://www.law.go.kr/법령/금융소비자보호에관한법률/제19조",
+    "summary": "",
+    "note": "어떤 상품을 권유받았고 환급 조건과 손실 위험을 어떻게 안내받았는지 확인하세요. 설명이 부족했다는 주장과 형사상 사기 성립은 따로 검토해야 합니다. 청약서와 상품설명서, 상담 녹취를 대조하세요."
+  },
   "/guide/dismissal/dismissal-foreign-worker-visa-end-fired-relief": {
     "original": "2014다82354",
     "label": "근로기준법 제6조",
@@ -1111,6 +1368,13 @@
     "url": "https://www.law.go.kr/법령/근로자퇴직급여보장법/제4조",
     "summary": "",
     "note": "계속근로기간과 4주 평균 1주 소정근로시간을 확인하세요. 계속근로기간이 1년 미만이거나 주 소정근로시간이 이 기준으로 15시간 미만이면 제4조의 퇴직급여제도 설정 의무에서 제외됩니다. 출국만기보험 가입 여부도 확인하세요."
+  },
+  "/guide/divorce/divorce-foreign-spouse-domestic-violence-protection-track": {
+    "original": "2014다82354",
+    "label": "출입국관리법 제25조의2",
+    "url": "https://www.law.go.kr/법령/출입국관리법/제25조의2",
+    "summary": "",
+    "note": "가정폭력으로 재판이나 수사 등 권리구제 절차가 진행 중인 국민의 외국인 배우자는 체류 연장 특칙을 검토할 수 있습니다. 사건 접수증 등 진행 자료를 준비하고 체류기간이 끝나기 전에 관할 출입국 기관에 문의하세요."
   },
   "/guide/unemployment/pre-application-checklist": {
     "original": "2018두63235",
