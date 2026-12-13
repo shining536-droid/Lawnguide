@@ -3,7 +3,7 @@ name: LawnGuide release checks
   pull_request:
     branches: [main]
   push:
-    branches: [main]
+    branches: [main, ci/guide-release-checks]
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   check:
-    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main' || (github.event_name == 'push' && github.ref == 'refs/heads/ci/guide-release-checks')
     runs-on: ubuntu-latest
     timeout-minutes: 55
     env:
@@ -25,7 +25,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           path: previous
-          ref: ${{ github.event.pull_request.base.sha || github.event.before || github.sha }}
+          ref: ${{ github.event.pull_request.base.sha || (github.ref == 'refs/heads/ci/guide-release-checks' && 'refs/heads/main') || github.event.before || github.sha }}
           persist-credentials: false
       - name: Check out proposed revision
         uses: actions/checkout@v6
