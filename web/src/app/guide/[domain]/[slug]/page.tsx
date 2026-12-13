@@ -1,3 +1,4 @@
+import { checkedEvidence } from '@/lib/guide-evidence';
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 import Link from 'next/link';
@@ -48,6 +49,7 @@ export default function GuideSpokePage({ params }: PageProps) {
   if (!isValidDomain(params.domain)) notFound();
   const page = getSpokePage(params.domain, params.slug);
   if (!page) notFound();
+  const evidence = checkedEvidence(page);
   const split = page.cta.layout === 'split';
   const domainMeta = getDomainMeta(params.domain);
   const { sameDomainTop, crossDomainTop2, sameDomainRest } = recommendGuides(
@@ -287,7 +289,16 @@ export default function GuideSpokePage({ params }: PageProps) {
         )}
 
         {/* Cases */}
-        {page.cases.length > 0 && (
+        {evidence && (
+          <section data-reviewed-citation className="rounded-xl bg-white p-6 shadow-sm">
+            <h2 className="mb-3 text-lg font-semibold text-gray-900">{evidence.summary ? '관련 판례와 적용 범위' : '법령으로 확인할 점'}</h2>
+            {evidence.summary && <p className="mb-3 leading-7 text-gray-800">{evidence.summary}</p>}
+            <p className="mb-3 leading-7 text-gray-700">{evidence.note}</p>
+            <a className="inline-block py-2 text-sm font-semibold text-blue-800 underline underline-offset-4"
+              href={evidence.url} target="_blank" rel="noopener noreferrer">{evidence.label} ↗</a>
+          </section>
+        )}
+        {!evidence && page.cases.length > 0 && (
           <section className="bg-white rounded-xl p-6 shadow-sm">
             <h2 className="text-lg font-semibold text-gray-900 mb-4">관련 판례 참고</h2>
             <div className="space-y-4">

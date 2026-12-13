@@ -1,0 +1,345 @@
+{
+  "/guide/retirement/retirement-irp-transfer-requirement": {
+    "original": "2021다248299",
+    "label": "근로자퇴직급여 보장법 제9조",
+    "url": "https://www.law.go.kr/법령/근로자퇴직급여보장법/제9조",
+    "summary": "",
+    "note": "퇴직금을 받을 계좌와 퇴직금 계산은 별도로 확인하세요. 회사에 퇴직금 산출 내역과 지급 예정일을 요청하고, 개인형퇴직연금 계좌로 받지 않아도 되는 사유가 있다면 해당 사유와 필요한 증빙을 확인하세요."
+  },
+  "/guide/wage/wage-annual-leave-unused-payout-claim-track": {
+    "original": "2021다248299",
+    "label": "근로기준법 제60조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제60조",
+    "summary": "",
+    "note": "근속기간과 출근율에 따라 생긴 휴가일수를 먼저 계산하세요. 회사 연차대장의 부여일·사용일과 대조하고, 퇴직 당시 남은 휴가와 사용촉진 통지 여부를 나눠 보세요."
+  },
+  "/guide/wage/wage-incentive-target-unilateral-revise-track": {
+    "original": "2021다248299",
+    "label": "근로기준법 제94조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제94조",
+    "summary": "",
+    "note": "평가 목표가 언제 누구에게 적용됐는지 확인하세요. 일률적으로 적용되는 취업규칙을 불리하게 바꾸는 경우와 기존 규정에 따라 개인별 목표를 정한 경우는 검토할 기준이 다릅니다. 변경 전후 문서를 함께 보관하세요."
+  },
+  "/guide/wage/wage-bonus-target-impossible-revised-mid-year-track": {
+    "original": "2021다248299",
+    "label": "근로기준법 제94조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제94조",
+    "summary": "",
+    "note": "보너스가 확정된 뒤 금액을 바꾼 것인지, 평가 도중 목표를 조정한 것인지 구분하세요. 공통 지급규정 변경이라면 해당 규정의 성격, 불리한 변경에 해당하는지와 동의 절차를 살펴야 합니다."
+  },
+  "/guide/wage/unpaid-wage-where-to-start": {
+    "original": "2021다248299",
+    "label": "대법원 2026.01.29. 선고 2021다248299 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616587",
+    "summary": "같은 회사의 인센티브라도 목표 달성 평가에 따른 급여와 회사의 경제적 부가가치에 연동된 이익 분배는 구분됩니다. 대법원은 이 사건의 목표 인센티브만 평균임금의 기초가 되는 임금으로 봤습니다.",
+    "note": "정기적으로 받았다는 이유만으로 모든 금품을 합치지 마세요. 항목별 지급 조건과 회사의 지급의무, 어떤 일을 한 대가인지 확인할 자료를 제출하세요."
+  },
+  "/guide/retirement/interim-retirement-pay-requirements": {
+    "original": "2021다248299",
+    "label": "대법원 2026.01.29. 선고 2021다248299 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616587",
+    "summary": "같은 회사의 인센티브라도 목표 달성 평가에 따른 급여와 회사의 경제적 부가가치에 연동된 이익 분배는 구분됩니다. 대법원은 이 사건의 목표 인센티브만 평균임금의 기초가 되는 임금으로 봤습니다.",
+    "note": "정산 대상 금액을 계산할 때에는 상여금·식대 등 항목별 지급 근거를 대조하세요. 중간정산이 허용되는 사유는 퇴직급여 법령에서 별도로 확인해야 합니다."
+  },
+  "/guide/traffic-accident/traffic-accident-bicycle-car-damage": {
+    "original": "2022다287284",
+    "label": "대법원 2026.01.29. 선고 2022다287284 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616249",
+    "summary": "쌍방 과실 사고로 자차보험에서 자기부담금을 뺀 수리비를 먼저 지급했습니다. 이 사건 약관에 따르면 차주는 자기부담금 중 상대방 책임 비율에 해당하는 금액을 따로 청구할 수 있습니다.",
+    "note": "피해 차주가 수리비를 먼저 처리했다면 자기부담금과 이미 지급한 돈을 구분하세요. 이 판결이 자전거 운전자의 과실비율까지 정해 주는 것은 아닙니다."
+  },
+  "/guide/traffic-accident/traffic-accident-bicycle-rider-vs-pedestrian-crosswalk-claim-track": {
+    "original": "2022다287284",
+    "label": "민법 제750조",
+    "url": "https://www.law.go.kr/법령/민법/제750조",
+    "summary": "",
+    "note": "자전거와 보행자의 사고에서는 충돌 지점과 신호, 이동 방향을 표시하고 각자의 행동과 실제 피해가 어떻게 연결되는지 확인하세요. 치료비 영수증과 당시 영상을 함께 보관하세요."
+  },
+  "/guide/traffic-accident/traffic-accident-parking-lot-collision": {
+    "original": "2022다287284",
+    "label": "대법원 2026.01.29. 선고 2022다287284 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616249",
+    "summary": "쌍방 과실 사고로 자차보험에서 자기부담금을 뺀 수리비를 먼저 지급했습니다. 이 사건 약관에 따르면 차주는 자기부담금 중 상대방 책임 비율에 해당하는 금액을 따로 청구할 수 있습니다.",
+    "note": "주차장 안에서 누가 어느 정도 책임을 지는지는 따로 정해야 합니다. 이 판결은 책임비율이 정해진 뒤 자차 수리비를 어떻게 나눠 청구할지에 관한 판단입니다."
+  },
+  "/guide/traffic-accident/traffic-accident-taxi-passenger-claim": {
+    "original": "2022다287284",
+    "label": "자동차손해배상 보장법 제10조",
+    "url": "https://www.law.go.kr/법령/자동차손해배상보장법/제10조",
+    "summary": "",
+    "note": "승객의 부상은 차량 수리비와 별개입니다. 운행자의 배상책임이 성립하는지 확인하고, 탑승 기록과 사고 사실, 부상 자료를 갖춰 해당 보험사나 공제조합에 직접 청구 절차를 문의하세요."
+  },
+  "/guide/traffic-accident/traffic-accident-self-insured-claim": {
+    "original": "2022다287284",
+    "label": "대법원 2026.01.29. 선고 2022다287284 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616249",
+    "summary": "쌍방 과실 사고로 자차보험에서 자기부담금을 뺀 수리비를 먼저 지급했습니다. 이 사건 약관에 따르면 차주는 자기부담금 중 상대방 책임 비율에 해당하는 금액을 따로 청구할 수 있습니다.",
+    "note": "예를 들어 자기부담금 30만 원에 상대 책임이 70%라면 같은 조건에서 청구 가능한 몫은 21만 원입니다. 약관과 이미 정산된 금액부터 확인하세요."
+  },
+  "/guide/traffic-accident/traffic-construction-zone-accident-liability": {
+    "original": "2022다287284",
+    "label": "대법원 2026.01.29. 선고 2022다287284 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616249",
+    "summary": "쌍방 과실 사고로 자차보험에서 자기부담금을 뺀 수리비를 먼저 지급했습니다. 이 사건 약관에 따르면 차주는 자기부담금 중 상대방 책임 비율에 해당하는 금액을 따로 청구할 수 있습니다.",
+    "note": "공사 구간의 안전조치와 시공사 책임은 별도 쟁점입니다. 상대 차량과 내 차의 과실이 경합한 경우에 한해 자차보험 처리 내역을 위 판결과 비교하세요."
+  },
+  "/guide/traffic-accident/traffic-accident-pregnant-victim-compensation": {
+    "original": "2022다287284",
+    "label": "민법 제750조",
+    "url": "https://www.law.go.kr/법령/민법/제750조",
+    "summary": "",
+    "note": "사고 전후의 산전 진료 내역과 추가 검사 필요성에 관한 의료진의 소견을 비교하세요. 현재 발생한 손해와 앞으로 예상하는 손해를 나눠 두고 사고와의 인과관계를 확인해야 합니다."
+  },
+  "/guide/traffic-accident/traffic-accident-delayed-report-consequence": {
+    "original": "2022다287284",
+    "label": "민법 제750조",
+    "url": "https://www.law.go.kr/법령/민법/제750조",
+    "summary": "",
+    "note": "신고일과 실제 사고일을 구분하세요. 첫 증상이 나타난 시각, 병원 방문, 차량 수리 기록과 목격자 연락 내용을 시간순으로 모으면 뒤늦게 드러난 피해를 설명하는 데 도움이 됩니다."
+  },
+  "/guide/jeonse/jeonse-landlord-tax-arrears-priority-loss-track": {
+    "original": "2025다213466",
+    "label": "주택임대차보호법 제3조의2",
+    "url": "https://www.law.go.kr/법령/주택임대차보호법/제3조의2",
+    "summary": "",
+    "note": "주택 인도일, 전입신고일과 확정일자를 따로 확인하세요. 국세와의 배당 순위를 정할 때에는 세목과 법정기일, 해당 부동산에 부과된 세금인지 등도 별도로 검토해야 합니다."
+  },
+  "/guide/jeonse/jeonse-monthly-rent-conversion-deposit-cap-track": {
+    "original": "2025다213466",
+    "label": "주택임대차보호법 제7조의2",
+    "url": "https://www.law.go.kr/법령/주택임대차보호법/제7조의2",
+    "summary": "",
+    "note": "기존 보증금 중 실제로 월세로 전환하는 액수와 전환 시점을 확인하세요. 월차임 전환 상한은 소액임차인 보호 한도와 계산 목적이 다릅니다."
+  },
+  "/guide/jeonse/jeonse-bank-mortgage-foreclosure-deposit-priority-track": {
+    "original": "2025다213466",
+    "label": "민사집행법 제88조",
+    "url": "https://www.law.go.kr/법령/민사집행법/제88조",
+    "summary": "",
+    "note": "등기된 권리의 종류와 등기일, 경매개시결정 등기일을 대조하세요. 배당요구를 따로 해야 하는지는 각 권리의 상태에 따라 다릅니다. 법원이 안내한 종기와 접수 여부를 확인하세요."
+  },
+  "/guide/rehabilitation/pre-application-5-prohibited-actions": {
+    "original": "2025다213466",
+    "label": "채무자 회생 및 파산에 관한 법률 제589조",
+    "url": "https://www.law.go.kr/법령/채무자회생및파산에관한법률/제589조",
+    "summary": "",
+    "note": "최근에 처분한 재산이 있으면 처분 사유와 거래 금액, 돈을 사용한 곳을 정리하세요. 신청서의 재산과 채무 내역을 계약서·계좌 내역과 맞춰 보고 누락된 항목을 확인하세요."
+  },
+  "/guide/jeonse/jeonse-reverse-gap-tenant-response": {
+    "original": "2025다213466",
+    "label": "대법원 2026.01.08. 선고 2025다213466 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615767",
+    "summary": "임차인이 임차주택을 직접 매수하고 소유권이전등기를 마쳤습니다. 대법원은 기존 주민등록이 더는 임차인의 점유를 공시하지 못해 대항력과 우선변제권이 사라진다고 판단했습니다.",
+    "note": "대항요건은 갖춘 뒤에도 유지되는지가 중요합니다. 다른 사람이 집을 사는 경우나 보증금을 못 받은 채 이사하는 경우에는 각자의 권리 보전 절차를 따로 확인하세요."
+  },
+  "/guide/jeonse/jeonse-contract-special-agreement-checklist": {
+    "original": "2025다213466",
+    "label": "민법 제390조",
+    "url": "https://www.law.go.kr/법령/민법/제390조",
+    "summary": "",
+    "note": "특약에 적힌 의무의 주체와 이행기한을 확인하세요. 계약을 위반했다면 어떤 손해가 실제로 생겼고 그 위반과 어떤 관련이 있는지 자료를 남기세요. 문구만으로 배상액까지 확정되지는 않습니다."
+  },
+  "/guide/jeonse/jeonse-broker-deposit-misappropriation-track": {
+    "original": "2024다283668",
+    "label": "공인중개사법 제30조",
+    "url": "https://www.law.go.kr/법령/공인중개사법/제30조",
+    "summary": "",
+    "note": "누구에게 돈을 받을 권한이 있었는지 위임장과 계약서로 확인하세요. 중개행위 중 생긴 재산상 손해와 별도의 금전 보관 경위를 구분하고 공제 가입 기간·한도는 증서로 확인하세요."
+  },
+  "/guide/jeonse/jeonse-house-fire-damage-deposit-recovery-rebuilding-track": {
+    "original": "2024다283668",
+    "label": "민법 제390조",
+    "url": "https://www.law.go.kr/법령/민법/제390조",
+    "summary": "",
+    "note": "화재 발생 원인과 주택의 사용 가능 상태를 확인하세요. 임대차가 끝난 경위, 열쇠 인도 여부, 수리비를 공제하겠다는 근거를 각각 기록하고 보증금 반환액과 손해배상액을 구분하세요."
+  },
+  "/guide/jeonse/jeonse-auction-deposit-priority": {
+    "original": "2024다283668",
+    "label": "대법원 2025.12.04. 선고 2024다283668 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613169",
+    "summary": "다가구주택의 다른 임차보증금 규모를 파악할 단서가 있었는데도 중개사가 선순위 세입자가 여럿이라는 설명에 그친 사안입니다. 대법원은 중개사의 주의의무에 관한 원심 판단을 파기환송했습니다.",
+    "note": "경매에서 돈을 얼마나 배당받게 되는지와 중개사의 설명이 부족해 별도 손해가 생겼는지는 구분하세요. 확인·설명서와 배당표가 서로 다른 쟁점에 쓰입니다."
+  },
+  "/guide/jeonse/jeonse-monthly-conversion-tenant-rights": {
+    "original": "2024다283668",
+    "label": "주택임대차보호법 제7조의2",
+    "url": "https://www.law.go.kr/법령/주택임대차보호법/제7조의2",
+    "summary": "",
+    "note": "기존 보증금 중 얼마를 월세로 바꾸기로 했는지와 합의 시점을 확인하세요. 전환 상한이 적용되는 거래인지 검토한 뒤 실제 지급한 금액과 계산 근거를 대조하세요."
+  },
+  "/guide/jeonse/jeonse-sublet-sublease-protection": {
+    "original": "2024다283668",
+    "label": "대법원 2025.12.04. 선고 2024다283668 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613169",
+    "summary": "다가구주택의 다른 임차보증금 규모를 파악할 단서가 있었는데도 중개사가 선순위 세입자가 여럿이라는 설명에 그친 사안입니다. 대법원은 중개사의 주의의무에 관한 원심 판단을 파기환송했습니다.",
+    "note": "이 사건은 다가구주택 임대차 중개에 관한 것입니다. 전대차라면 전대 권한과 임대인 동의, 중개사가 맡은 업무 범위부터 따로 확인하세요."
+  },
+  "/guide/jeonse/jeonse-monthly-rent-conversion-dispute": {
+    "original": "2024다283668",
+    "label": "주택임대차보호법 제7조의2",
+    "url": "https://www.law.go.kr/법령/주택임대차보호법/제7조의2",
+    "summary": "",
+    "note": "계약서에서 전환 대상 보증금과 변경되는 월세를 확인하세요. 기존 계약 도중의 전환인지 새 계약인지, 상한이 적용되는지와 전환 당시의 기준금리를 비교하세요."
+  },
+  "/guide/jeonse/jeonse-empty-house-warning-pre-contract-check": {
+    "original": "2024다283668",
+    "label": "대법원 2025.12.04. 선고 2024다283668 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613169",
+    "summary": "다가구주택의 다른 임차보증금 규모를 파악할 단서가 있었는데도 중개사가 선순위 세입자가 여럿이라는 설명에 그친 사안입니다. 대법원은 중개사의 주의의무에 관한 원심 판단을 파기환송했습니다.",
+    "note": "등기사항증명서에 드러나지 않는 다른 임차인의 보증금도 위험을 판단하는 자료가 됩니다. 중개사에게 확인한 내용과 설명을 듣고 결정한 조건을 기록하세요."
+  },
+  "/guide/wage/unpaid-wage-petition-writing": {
+    "original": "2024다294705",
+    "label": "대법원 2025.05.29. 선고 2024다294705 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606507",
+    "summary": "장례지도사들이 퇴직금을 청구하자 회사가 소멸시효 완성을 주장했습니다. 대법원은 권리행사를 방해한 사정 등이 충분히 확인되지 않았다고 보고 회사의 시효 항변을 배척한 원심 판단을 파기환송했습니다.",
+    "note": "퇴직금 시효 항변에 관한 판단입니다. 월급이나 수당은 지급일별로 따져야 하며 노동청에 진정한 사실만으로 민사상 시효에 관한 조치를 마쳤다고 생각하지 마세요."
+  },
+  "/guide/wage/delayed-salary-labor-office-report": {
+    "original": "2024다294705",
+    "label": "근로기준법 제49조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제49조",
+    "summary": "",
+    "note": "월별로 지급받아야 했던 날짜와 실제 입금일을 구분하세요. 임금채권에는 3년의 소멸시효가 있으므로 밀린 임금 전부를 퇴직일 기준으로 계산하지 말고 각 지급분의 권리행사 시점을 확인하세요."
+  },
+  "/guide/retirement/retirement-pay-standard-and-nonpayment": {
+    "original": "2024다294705",
+    "label": "대법원 2025.05.29. 선고 2024다294705 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606507",
+    "summary": "장례지도사들이 퇴직금을 청구하자 회사가 소멸시효 완성을 주장했습니다. 대법원은 권리행사를 방해한 사정 등이 충분히 확인되지 않았다고 보고 회사의 시효 항변을 배척한 원심 판단을 파기환송했습니다.",
+    "note": "회사에 청구했던 날짜와 답변을 모으세요. 단순히 나중에 주겠다는 말을 믿고 기다린 사정만으로 시효 항변이 배척된다고 단정할 수 없습니다."
+  },
+  "/guide/retirement/retirement-statute-of-limitations": {
+    "original": "2024다294705",
+    "label": "대법원 2025.05.29. 선고 2024다294705 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606507",
+    "summary": "장례지도사들이 퇴직금을 청구하자 회사가 소멸시효 완성을 주장했습니다. 대법원은 권리행사를 방해한 사정 등이 충분히 확인되지 않았다고 보고 회사의 시효 항변을 배척한 원심 판단을 파기환송했습니다.",
+    "note": "시효가 끝나기 전 권리행사를 막은 정황과 시효 완성 후 회사가 취한 태도를 구분하세요. 구체적인 자료 없이 예외를 기대해 청구를 늦추지 마세요."
+  },
+  "/guide/wage/unpaid-wage-employer-statute-bad-faith": {
+    "original": "2024다294705",
+    "label": "대법원 2025.05.29. 선고 2024다294705 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606507",
+    "summary": "장례지도사들이 퇴직금을 청구하자 회사가 소멸시효 완성을 주장했습니다. 대법원은 권리행사를 방해한 사정 등이 충분히 확인되지 않았다고 보고 회사의 시효 항변을 배척한 원심 판단을 파기환송했습니다.",
+    "note": "퇴직금 사례의 판단 기준을 살펴보되 월급의 시효는 각 임금채권을 행사할 수 있게 된 시점별로 검토하세요."
+  },
+  "/guide/wage/wage-final-pay-delay-penalty": {
+    "original": "2024다294705",
+    "label": "대법원 2025.05.29. 선고 2024다294705 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606507",
+    "summary": "장례지도사들이 퇴직금을 청구하자 회사가 소멸시효 완성을 주장했습니다. 대법원은 권리행사를 방해한 사정 등이 충분히 확인되지 않았다고 보고 회사의 시효 항변을 배척한 원심 판단을 파기환송했습니다.",
+    "note": "시효 완성 주장을 허용할지는 지급기일이나 처벌 성립과 다른 문제입니다. 최종 급여의 지급 약정과 실제 근무 종료일을 별도로 확인하세요."
+  },
+  "/guide/wage/wage-business-trip-allowance-ordinary-wage-track": {
+    "original": "2022다255454",
+    "label": "근로기준법 시행령 제6조",
+    "url": "https://www.law.go.kr/법령/근로기준법시행령/제6조",
+    "summary": "",
+    "note": "출장 때 실제로 쓴 비용을 돌려주는지, 일한 대가로 일정한 금액을 지급하기로 했는지 구분하세요. 정기성·일률성과 소정근로의 대가인지 확인할 수 있도록 지급 규정과 정산 증빙을 대조하세요."
+  },
+  "/guide/wage/wage-yearend-bonus-customary-revoke-track": {
+    "original": "2022다255454",
+    "label": "대법원 2026.01.29. 선고 2022다255454 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616575",
+    "summary": "당기순이익이 생겨야 지급하는 특별성과급이 문제 됐습니다. 대법원은 오랫동안 지급했어도 이 사건 금품은 이익을 배분하는 성격이 강해 평균임금에 포함되는 임금으로 보기 어렵다고 판단했습니다.",
+    "note": "장기간 지급 사실 외에 노사가 그 지급을 당연한 의무로 받아들였는지, 그 금품이 근로의 대가였는지 확인하세요. 실제 지급되지 않은 연도의 사유도 중요합니다."
+  },
+  "/guide/wage/wage-annual-leave-pay-calculation": {
+    "original": "2022다255454",
+    "label": "근로기준법 제60조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제60조",
+    "summary": "",
+    "note": "사용할 수 있었던 휴가일수와 실제 사용일수를 먼저 대조하세요. 휴가 중 지급할 임금의 기준과 미사용분 청구가 가능한지, 언제부터 청구할 수 있었는지를 각각 확인하세요."
+  },
+  "/guide/wage/post-resignation-overtime-claim": {
+    "original": "2022다255454",
+    "label": "근로기준법 제49조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제49조",
+    "summary": "",
+    "note": "미지급 야근수당은 해당 월의 급여 지급일과 누락된 시간을 먼저 대조하세요. 각 임금채권의 시효는 권리를 행사할 수 있는 때부터 따지므로 퇴사일만으로 판단하기 어렵습니다."
+  },
+  "/guide/retirement/retirement-pay-14day-rule-detail": {
+    "original": "2022다255454",
+    "label": "대법원 2026.01.29. 선고 2022다255454 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616575",
+    "summary": "당기순이익이 생겨야 지급하는 특별성과급이 문제 됐습니다. 대법원은 오랫동안 지급했어도 이 사건 금품은 이익을 배분하는 성격이 강해 평균임금에 포함되는 임금으로 보기 어렵다고 판단했습니다.",
+    "note": "특별성과급을 계산에 넣는지와 퇴직금의 지급기일은 별개입니다. 먼저 근로의 대가와 지급의무를 확인한 다음 실제 퇴직일과 정산일을 대조하세요."
+  },
+  "/guide/wage/annual-leave-pay-unpaid-response": {
+    "original": "2022다255454",
+    "label": "근로기준법 제61조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제61조",
+    "summary": "",
+    "note": "회사가 연차수당을 주지 않아 왔다는 사실만으로 지급의무가 없어지지는 않습니다. 해당 근로자에 대한 사용촉진 절차와 실제로 쉴 수 있었는지를 확인하세요."
+  },
+  "/guide/wage/partial-salary-payment-response-steps": {
+    "original": "2022다255454",
+    "label": "대법원 2026.01.29. 선고 2022다255454 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616575",
+    "summary": "당기순이익이 생겨야 지급하는 특별성과급이 문제 됐습니다. 대법원은 오랫동안 지급했어도 이 사건 금품은 이익을 배분하는 성격이 강해 평균임금에 포함되는 임금으로 보기 어렵다고 판단했습니다.",
+    "note": "반복 지급 사실 외에 회사가 지급할 의무를 부담했는지, 구성원이 근로조건으로 받아들였는지 확인하세요. 개별 임금 약정은 계약서와 대화를 함께 살펴야 합니다."
+  },
+  "/guide/retirement/retirement-maternity-leave-included": {
+    "original": "2022다255454",
+    "label": "근로기준법 시행령 제2조",
+    "url": "https://www.law.go.kr/법령/근로기준법시행령/제2조",
+    "summary": "",
+    "note": "휴직 기간이 평균임금 산정에서 제외되는지와 퇴직금의 계속근로기간에 포함되는지는 구분하세요. 휴직 종류와 시작일·종료일을 확인하고 그 기간의 급여 내역과 대조하세요."
+  },
+  "/guide/fraud/online-shopping-fraud-response": {
+    "original": "2025도14142",
+    "label": "대법원 2026.01.29. 선고 2022도1862 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616529",
+    "summary": "전산 처리 결과를 믿은 은행 담당자가 수수료를 지급한 사안입니다. 대법원은 사람을 직접 상대하지 않았더라도 전산 처리 결과로 지급 결정을 한 사람을 착오에 빠뜨렸다면 사기의 기망에 해당할 수 있다고 봤습니다.",
+    "note": "쇼핑몰 화면의 설명을 보고 직접 결제한 경우에는 어떤 표시를 믿고 누가 지급했는지가 중요합니다. 단순 배송 지연만으로 범죄단체 활동이라고 볼 수는 없습니다."
+  },
+  "/guide/assault/accused-of-assault-where-to-start": {
+    "original": "2025도14142",
+    "label": "형법 제260조",
+    "url": "https://www.law.go.kr/법령/형법/제260조",
+    "summary": "",
+    "note": "개별 폭행 사건에서는 구체적인 신체 접촉, 전후 상황과 당사자별 행동을 확인하세요. 피해자의 의사에 따른 처리 방식은 혐의와 피해 결과에 따라 달라질 수 있습니다."
+  },
+  "/guide/fraud/investment-fraud-criminal-vs-civil": {
+    "original": "2025도14142",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "원금 손실 자체와 투자 당시의 거짓 설명을 구별하세요. 권유 당시 제안서와 입금 자료를 모으고 손해 회복을 위한 민사상 청구는 형사 절차와 따로 검토하세요."
+  },
+  "/guide/fraud/voice-phishing-fund-recovery-process": {
+    "original": "2025도14142",
+    "label": "전기통신금융사기 피해 방지 및 피해자산 환급에 관한 특별법 제3조",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034231835",
+    "summary": "",
+    "note": "피해를 알게 되면 관련 금융회사에 즉시 피해구제와 지급정지 절차를 문의하세요. 이체 시각·금액·거래번호를 준비하고 피해구제 신청의 접수 여부를 확인하세요. 전액 환급을 보장하는 절차는 아닙니다."
+  },
+  "/guide/fraud/fraud-complaint-police-key-evidence-5": {
+    "original": "2025도14142",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "고소 자료는 상대방이 말한 내용, 그것을 믿고 돈을 보낸 과정과 실제 거래 결과 순으로 정리하세요. 여러 차례 송금했다는 이유만으로 모든 거래를 하나의 범죄로 묶지는 않습니다."
+  },
+  "/guide/fraud/fraud-dating-romance-scam-evidence": {
+    "original": "2025도14142",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "연인 사이의 차용이라도 돈을 빌릴 당시 상대방이 무엇을 속였는지와 그 설명이 송금 결정에 어떤 영향을 미쳤는지 확인하세요. 이별이나 상환 지연만으로 단정하기 어렵습니다."
+  },
+  "/guide/fraud/fraud-voice-phishing-money-laundering-defense": {
+    "original": "2025도14142",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "실제 맡은 일과 처음 들은 설명, 업무 도중 이상한 점을 인지한 시점과 이후 행동을 정리하세요. 수사 중인 혐의와 가담 정도는 사건 기록에 따라 별도로 검토해야 합니다."
+  },
+  "/guide/fraud/fraud-victim-refuses-settlement-alternatives": {
+    "original": "2022도1862",
+    "label": "대법원 2026.01.29. 선고 2022도1862 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616529",
+    "summary": "전산 처리 결과를 믿은 은행 담당자가 수수료를 지급한 사안입니다. 대법원은 사람을 직접 상대하지 않았더라도 전산 처리 결과로 지급 결정을 한 사람을 착오에 빠뜨렸다면 사기의 기망에 해당할 수 있다고 봤습니다.",
+    "note": "사기의 성립과 피해자가 합의를 받아들일지는 다른 문제입니다. 피해 회복 내역과 제안한 합의 조건은 별도 자료로 정리하세요."
+  }
+}
