@@ -286,8 +286,7 @@ export const spokesBatch51WageUnempRetire: SpokePage[] = [
       description:
         '외국법인 한국지사·연락사무소 퇴사도 사업자등록·고용보험 가입 시 실업급여 수급이 가능합니다. 가입 확인과 신청 절차를 지금 확인하세요.',
     },
-    intro:
-      '<p>"외국계 회사 한국지사에서 일하다 퇴사했는데 회사가 \'우리는 외국 본사 소속\'이라며 고용보험 가입을 안 했다고 합니다. 실업급여 받을 수 있을까요?" 외국법인이라도 한국에 사업자등록·고정사업장이 있으면 고용보험 가입 의무가 있고, 가입 누락이라도 사후 피보험자격 확인청구로 수급권을 회복할 가능성이 있습니다(대법원 2018두63235 사건 취지). 이직 후 14일 내 신청을 권장하되, 미가입 다툼은 시간이 더 걸릴 수 있어 자료 보존이 핵심입니다.</p>',
+    intro: "<p>외국계 회사의 한국지사에서 일했는데 고용보험 가입 기록이 없다면 계약 상대방과 근무 장소부터 확인하세요. 국내 적용 대상인데 신고가 누락된 경우라면 피보험자격 확인을 청구할 수 있습니다. 계약서와 급여 내역을 준비하고 이직 후 지체 없이 고용센터에 문의하세요.</p>",
     sections: [
       {
         title: 'Q. 외국법인 한국지사 — 고용보험 가입 의무 여부',
@@ -297,7 +296,7 @@ export const spokesBatch51WageUnempRetire: SpokePage[] = [
       {
         title: 'Q. 회사가 가입을 누락했다면 어떻게 회복하나요?',
         content:
-          '<p><strong style="color:#1e3a5f">A. 피보험자격 확인청구 + 사후 가입 절차로 수급권을 회복할 가능성이 있습니다.</strong></p>\n<ul>\n<li><strong>① 피보험자격 확인청구 (근로복지공단)</strong> — 근로복지공단에 본인이 직접 확인청구 가능. 근로 사실이 입증되면 직권으로 가입 처리 + 보험료 추징 + 피보험기간 인정.</li>\n<li><strong>② 가입 의사 확인 의무 위반 다툼</strong> — 회사가 가입 의사 확인을 게을리한 경우 가입자에게 귀책사유 없이 신청 기회가 박탈된 것으로 보아 사후 가입 가능성(대법원 2018두63235 취지).</li>\n<li><strong>③ 임금명세서·계약서 등 입증</strong> — 한국에서의 근로 사실, 사용자 통제·지휘 사실, 임금 지급 사실을 객관 자료로 입증. 외국 본사 직접 입금이라도 한국 사업장 지휘를 받았다면 한국 가입 가능성.</li>\n<li><strong>④ 결정 후 수급자격 신청</strong> — 피보험기간이 인정되면 그 기간을 기준으로 실업급여 수급자격 신청 진행.</li>\n<li><strong>⑤ 거부 시 심사·재심사·행정소송</strong> — 처분일 90일 이내 심사청구 → 재심사청구(고용보험심사위원회) → 행정소송.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 외국법인 한국지사 퇴사 실업급여, AI로 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">사업자등록·근무 형태·임금 지급 주체를 입력하면 가입 의무·수급 가능성을 확인할 수 있습니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">실업급여 받을 수 있는지 AI로 점검하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">A. 피보험자격 확인청구 + 사후 가입 절차로 수급권을 회복할 가능성이 있습니다.</strong></p>\n<ul>\n<li><strong>① 피보험자격 확인청구 (근로복지공단)</strong> — 근로복지공단에 본인이 직접 확인청구 가능. 근로 사실이 입증되면 직권으로 가입 처리 + 보험료 추징 + 피보험기간 인정.</li>\n<li><strong>② 가입 기록 확인</strong> — 근무 기간과 고용보험 이력이 다르면 급여명세서와 업무지시 자료를 준비해 피보험자격 확인을 청구하세요.</li>\n<li><strong>③ 임금명세서·계약서 등 입증</strong> — 한국에서의 근로 사실, 사용자 통제·지휘 사실, 임금 지급 사실을 객관 자료로 입증. 외국 본사 직접 입금이라도 한국 사업장 지휘를 받았다면 한국 가입 가능성.</li>\n<li><strong>④ 결정 후 수급자격 신청</strong> — 피보험기간이 인정되면 그 기간을 기준으로 실업급여 수급자격 신청 진행.</li>\n<li><strong>⑤ 거부 시 심사·재심사·행정소송</strong> — 처분일 90일 이내 심사청구 → 재심사청구(고용보험심사위원회) → 행정소송.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 외국법인 한국지사 퇴사 실업급여, AI로 점검하세요</strong></p>\n<p style="margin:0;font-size:0.95em">사업자등록·근무 형태·임금 지급 주체를 입력하면 가입 의무·수급 가능성을 확인할 수 있습니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">실업급여 받을 수 있는지 AI로 점검하기 →</a>\n</div>',
       },
       {
         title: '📌 이렇게 진행됩니다 — 외국법인 한국지사 실업급여 신청 절차',

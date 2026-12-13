@@ -28,8 +28,7 @@ export const spokesBatch57News: SpokePage[] = [
       description:
         '대법원이 TAI는 평균임금 포함, OPI는 임금성 부정으로 판단한 2026-01-29 선고 사안의 의미와 본인 사건 적용 5단계를 지금 확인하세요.',
     },
-    intro:
-      '<p>"삼성전자가 매년 지급해온 TAI(Target Achievement Incentive)와 OPI(Overall Performance Incentive)가 평균임금에 들어가는지 그동안 다툼이 있었다고 들었어요. 대법원이 정리해줬다는데 어느 부분은 인정되고 어느 부분은 안 됐는지 정리가 필요합니다." 대법원 2021다248299(2026-01-29 선고)에 따르면 회사 차원의 사업·인력 운영 결과물에 비례해 정기 지급된 TAI는 평균임금에 포함되는 것으로 판단됐고, EVA(경제적 부가가치) 등 외부 시장요인에 의해 좌우된 OPI는 임금성을 부정한 것으로 정리됐습니다. 같은 시기에 별건으로 SK하이닉스 사안(대법원 2021다219994, 2026-02-12 선고)과 한국유리 사안(2026-02-12 선고)이 있었으나 사실관계가 달라 본 페이지는 삼성전자 사안만 다룹니다. 평균임금이 재산정되면 퇴직금·연차수당 차액 청구 트랙이 열리는 영역이라 자료 정리부터 점검할 수 있어요.</p>',
+    intro: "<p>목표 인센티브와 성과 인센티브를 모두 받았다면 두 항목을 나눠 확인하세요. 대법원 2021다248299 판결은 이 회사의 목표 인센티브(TAI)는 평균임금의 기초가 되는 임금으로 봤지만, 성과 인센티브(OPI)는 근로 제공과의 관련성이 충분하지 않다고 봤습니다. 다른 회사도 지급 조건과 계산 방식이 같은지 확인해야 합니다.</p>",
     sections: [
       {
         title: 'Q. TAI vs OPI — 임금성 판단 4가지 갈림길',
@@ -39,7 +38,7 @@ export const spokesBatch57News: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 평균임금 재산정 청구 5단계',
         content:
-          '<p><strong style="color:#1e3a5f">A. 자료 보존 → 차액 산정 → 회사 청구 → 노동청 진정 → 민사 청구 순서로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 임금 자료 보존 (즉시)</strong> — 최근 3년치 급여명세서·성과급 지급 통지서·취업규칙·임금협정서·연봉계약서 보존. TAI/OPI 항목명·금액·지급주기·산정 기준 정리.</li>\n<li><strong>2단계 — 임금성 판단 자료 정리 (1~2주)</strong> — 본인 사건의 성과급이 정기성·근로 대가성·외부요인 비중 어느 영역인지 자료로 정리. 노무사 자문 검토.</li>\n<li><strong>3단계 — 차액 산정 (1~2주)</strong> — 평균임금 산입을 전제로 퇴직금·연차수당·해고예고수당 차액 계산. 3년 시효(근로기준법 제49조) 안에서 누적 산정.</li>\n<li><strong>4단계 — 회사 차액 지급 요구 (내용증명)</strong> — 미응답 시 노동청 임금체불 진정(labor.moel.go.kr).</li>\n<li><strong>5단계 — 민사 임금청구 소송 (소액심판·지급명령)</strong> — 3,000만원 이하 소액심판, 청구액 무관 지급명령 활용 가능.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 임금체불 대응 순서, AI로 바로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">TAI/OPI 임금성 판단 5단계를 AI가 점검해드립니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">A. 자료 보존 → 차액 산정 → 회사 청구 → 노동청 진정 → 민사 청구 순서로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 임금 자료 보존 (즉시)</strong> — 최근 3년치 급여명세서·성과급 지급 통지서·취업규칙·임금협정서·연봉계약서 보존. TAI/OPI 항목명·금액·지급주기·산정 기준 정리.</li>\n<li><strong>2단계 — 임금성 판단 자료 정리 (1~2주)</strong> — 본인 사건의 성과급이 정기성·근로 대가성·외부요인 비중 어느 영역인지 자료로 정리. 노무사 자문 검토.</li>\n<li><strong>3단계 — 차액 산정 (1~2주)</strong> — 퇴직금 산정서에서 해당 금품이 반영된 금액을 확인합니다. 퇴직금 채권의 소멸시효는 근로자퇴직급여 보장법 제10조에 따라 3년입니다.</li>\n<li><strong>4단계 — 회사 차액 지급 요구 (내용증명)</strong> — 미응답 시 노동청 임금체불 진정(labor.moel.go.kr).</li>\n<li><strong>5단계 — 민사 임금청구 소송 (소액심판·지급명령)</strong> — 3,000만원 이하 소액심판, 청구액 무관 지급명령 활용 가능.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 임금체불 대응 순서, AI로 바로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">TAI/OPI 임금성 판단 5단계를 AI가 점검해드립니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 체크리스트 — 6가지',
@@ -49,7 +48,7 @@ export const spokesBatch57News: SpokePage[] = [
       {
         title: '⚠️ 다툼 포인트 + 🏛️ 신청·상담 경로',
         content:
-          '<p><strong style="color:#1e3a5f">A. 회사 측 자주 주장과 무료 상담 기관을 정리하면 다음과 같습니다.</strong></p>\n<ul>\n<li><strong>"호의적 격려금이라 임금 아니다" 주장 반박</strong> — 정기성·근로 대가성이 인정되는 정황이라면 명목보다 실질로 평가될 여지가 있는 영역.</li>\n<li><strong>"EVA 기준이라 외부요인 좌우" 주장 검토</strong> — 대법원 2021다248299는 OPI에 한해 임금성 부정으로 정리. TAI는 사업·인력 운영 결과 비중이 큰 정황으로 임금성 인정. 회사 측 산정 자료를 확보해 어느 쪽인지 점검 영역.</li>\n<li><strong>"노사합의로 평균임금에서 제외" 주장 반박</strong> — 강행규정 위반 합의는 무효 정황(대법원 2012다89399).</li>\n<li><strong>3년 시효 주의</strong> — 미지급 임금 3년 시효, 퇴직금은 퇴직일로부터 3년.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·구제 기관</strong></p>\n<ul>\n<li><strong>대한법률구조공단 132</strong> — 임금체불·평균임금 무료 상담.</li>\n<li><strong>고용노동부 노동포털 (labor.moel.go.kr)</strong> — 임금체불 진정 트랙.</li>\n<li><strong>한국공인노무사회 02-6293-1500</strong> — 차액 산정 자문.</li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">A. 회사 측 자주 주장과 무료 상담 기관을 정리하면 다음과 같습니다.</strong></p>\n<ul>\n<li><strong>"호의적 격려금이라 임금 아니다" 주장 반박</strong> — 정기성·근로 대가성이 인정되는 정황이라면 명목보다 실질로 평가될 여지가 있는 영역.</li>\n<li><strong>"EVA 기준이라 외부요인 좌우" 주장 검토</strong> — 대법원 2021다248299는 OPI에 한해 임금성 부정으로 정리. TAI는 사업·인력 운영 결과 비중이 큰 정황으로 임금성 인정. 회사 측 산정 자료를 확보해 어느 쪽인지 점검 영역.</li>\n<li><strong>"노사합의로 평균임금에서 제외" 주장 반박</strong> — 합의서 문구와 함께 지급 의무와 실제 지급 기준을 대조하세요.</li>\n<li><strong>3년 시효 주의</strong> — 미지급 임금 3년 시효, 퇴직금은 퇴직일로부터 3년.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·구제 기관</strong></p>\n<ul>\n<li><strong>대한법률구조공단 132</strong> — 임금체불·평균임금 무료 상담.</li>\n<li><strong>고용노동부 노동포털 (labor.moel.go.kr)</strong> — 임금체불 진정 트랙.</li>\n<li><strong>한국공인노무사회 02-6293-1500</strong> — 차액 산정 자문.</li>\n</ul>',
       },
     ],
     cases: [
@@ -69,7 +68,7 @@ export const spokesBatch57News: SpokePage[] = [
       {
         question: 'SK하이닉스도 같은 결론인가요?',
         answer:
-          '<strong>같은 시기 별건이지만 사안이 분리됩니다.</strong> 대법원 2021다219994(2026-02-12 선고)는 별건이고, 한국유리 사안(2026-02-12 선고)도 별건. 본 페이지는 삼성전자 2021다248299 사안만 다루며, 다른 회사 사안은 사실관계별 별도 점검 영역.',
+          '다른 회사에는 이 판결의 결론이 자동으로 적용되지 않습니다. 지급 의무와 산정 지표가 같은지 확인하세요.',
       },
       {
         question: '재직 중인데 청구하면 불이익 있을까요?',
@@ -111,8 +110,7 @@ export const spokesBatch57News: SpokePage[] = [
       description:
         '대법원 2026-01-29 선고가 정기 경영성과급의 평균임금 산입을 인정한 흐름에서 본인 퇴직금 차액 청구 5단계 절차를 지금 확인하세요.',
     },
-    intro:
-      '<p>"퇴직 직전 5년간 매년 받은 TAI 성과급이 1년에 1,000만원 정도였는데, 퇴직금 계산할 때는 본봉만 들어가고 성과급은 다 빠졌어요. 이 부분이 평균임금에 산입돼야 한다는 얘기를 들어서 차액 청구가 가능한지 점검하고 싶어요." 대법원 2021다248299(2026-01-29 선고)에 따르면 사업·인력 운영 결과물에 비례해 정기 지급된 TAI 성과급은 근로 대가로서 평균임금에 포함되는 것으로 판단됐습니다. 평균임금 재산정이 인정되면 퇴직금 차액(근로자퇴직급여 보장법 제8조 평균임금 30일치 × 근속연수)이 발생하는 영역이고, 청구 시효는 퇴직일로부터 3년(근로기준법 제49조)입니다. 같은 시기에 별건으로 SK하이닉스 사안(대법원 2021다219994, 2026-02-12 선고)과 한국유리 사안(2026-02-12 선고)이 있었으나 본 페이지는 삼성전자 2021다248299 사안만 다룹니다.</p>',
+    intro: "<p>퇴직금 산정서에서 성과급이 빠졌다면 회사의 지급 규정과 실제 지급 내역을 비교하세요. 대법원 2021다248299 판결은 이 회사의 목표 인센티브(TAI)는 평균임금의 기초가 되는 임금으로 봤지만, 성과 인센티브(OPI)는 근로 제공과의 관련성이 충분하지 않다고 봤습니다. 다른 회사도 지급 조건과 계산 방식이 같은지 확인해야 합니다.</p>",
     sections: [
       {
         title: 'Q. 성과급 평균임금 산입 4가지 점검 포인트',
@@ -147,7 +145,7 @@ export const spokesBatch57News: SpokePage[] = [
       {
         question: '퇴직 후 몇 년이 지났는데 청구 가능한가요?',
         answer:
-          '<strong>퇴직일로부터 3년 시효 내라면 가능합니다(근로기준법 제49조).</strong> 시효 도과 부분은 청구 어려운 영역이라, 퇴직 후 빠른 자료 정리가 안전.',
+          '<strong>퇴직금 채권의 소멸시효는 3년입니다(근로자퇴직급여 보장법 제10조).</strong> 시효 도과 부분은 청구 어려운 영역이라, 퇴직 후 빠른 자료 정리가 안전.',
       },
       {
         question: 'DC형(확정기여형) 퇴직연금도 같은 기준 적용되나요?',

@@ -122,29 +122,24 @@ export const spokesBatch29Unemployment1: SpokePage[] = [
       description:
         '계약직 만료 후 갱신이 되지 않아 실직했다면, 실업급여 수급 가능 여부와 갱신기대권까지 지금 확인하세요.',
     },
-    intro:
-      "<p>계약이 끝났는데 회사가 연장을 거절했습니다. 구직급여를 신청할 수 있을까요? 계약이 만료돼 계속 근무할 수 없었던 사정과 피보험 단위기간 등 수급 요건을 함께 확인하세요. 계약 갱신을 기대할 권리가 있었는지와 구직급여를 받을 수 있는지는 따로 판단합니다.</p>",
+    intro: "<p>계약을 연장해 일하고 싶었는데 회사에서 이번 달까지만 일하라고 했다면, 먼저 마지막 계약서와 종료 통지를 챙기세요. 구직급여를 신청할 수 있는지와 회사의 갱신 거절이 정당했는지는 서로 다른 기준으로 판단합니다.</p>",
     sections: [
       {
-        title: '계약만료 퇴직이 비자발적 이직인 이유',
-        content:
-          '<p><strong style="color:#1e3a5f">기간제 근로계약의 만료는 고용보험법상 비자발적 이직에 해당할 소지가 있습니다.</strong></p>\n<p>근로자가 계약 갱신을 원했으나 사업주가 갱신을 거절한 경우, 이는 근로자의 의사에 반한 이직입니다. 고용보험법 시행규칙 별표2에 따라 수급자격이 제한되지 않는 이직 사유에 해당할 소지가 있습니다.</p>\n<ul>\n<li><strong>1회 이상 갱신된 적 있는 계약</strong> — 이전에 한 번이라도 갱신된 적 있다면 갱신기대권이 인정될 가능성이 높습니다.</li>\n<li><strong>갱신 기대를 줄 만한 사업주 언행</strong> — "계속 일할 수 있다", "내년에도 같이 일하자" 등의 발언이 있었다면 증거로 보관하세요.</li>\n<li><strong>동종 업무 후임 채용 여부</strong> — 계약 종료 후 같은 업무에 새 직원을 채용했다면 갱신 거절의 합리성이 약해집니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 계약 만료는 자발적 퇴사가 아닙니다. 별도의 증명 없이도 실업급여 신청이 가능합니다.</blockquote>\n<p>인턴·수습 기간이 끝나 정규직 전환이 무산된 경우도 같은 구조로 판단합니다. 자세한 요건은 <a href="/guide/unemployment/unemployment-internship-training-end">인턴·수습 종료 후 실업급여</a>에서 정리했습니다.</p>',
+        title: "계약만료 후 구직급여를 신청할 때 확인할 네 가지",
+        content: "<ol><li><strong>계약 종료 경위</strong> — 누가 어떤 조건으로 갱신을 제안하거나 거절했나요? 계속 일하고 싶었지만 만료로 일할 수 없게 된 사정이 중요합니다.</li><li><strong>피보험 단위기간</strong> — 일반 근로자는 원칙적으로 이직 전 18개월 동안 보수 지급의 기초가 된 날이 합계 180일 이상이어야 합니다. 일부 초단시간근로자 등은 기준기간이 달라질 수 있습니다.</li><li><strong>취업 가능 상태</strong> — 일할 의사와 능력이 있는데도 취업하지 못한 상태인가요?</li><li><strong>재취업 활동</strong> — 지원 내역 등 적극적으로 일자리를 찾은 기록을 남기세요.</li></ol><p>일용근로자 등은 추가 요건도 확인하세요. 인턴이었다면 <a href=\"/guide/unemployment/unemployment-internship-training-end\">인턴·수습 종료 후 실업급여</a>를 참고하세요.</p>",
       },
       {
-        title: '갱신기대권이 인정되면 부당해고 구제도 가능합니다',
-        content:
-          '<p><strong style="color:#1e3a5f">기간제법 제4조에 따라 2년 초과 사용 시 무기계약으로 전환됩니다.</strong></p>\n<p>기간제 근로자를 2년 이상 사용하면 무기계약 근로자로 간주됩니다. 또한 2년 미만이라도 갱신기대권이 인정되면 갱신 거절이 부당해고에 해당할 수 있습니다.</p>\n<ul>\n<li><strong>실업급여와 부당해고 구제 병행</strong> — 실업급여를 받으면서 동시에 노동위원회에 부당해고 구제신청을 할 수 있습니다.</li>\n<li><strong>복직되면 실업급여 반환</strong> — 부당해고 구제가 인정되어 복직하면 그동안 받은 실업급여는 반환해야 합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>계약만료 후 실업급여·갱신기대권 여부, AI가 즉시 판단합니다</strong></p>\n<p style="margin:0;font-size:0.95em">계약 기간, 갱신 횟수, 사업주 언행을 입력하면 수급 자격과 구제 가능성을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+        title: "정확히 2년 일했는데 무기계약이 되나요?",
+        content: "<p><strong>정확히 2년을 채웠다는 사실만으로 기간의 정함이 없는 계약이 되지는 않습니다.</strong> 기간제법 제4조가 적용되는 사업장에서 법정 예외 사유가 없거나 사라진 상태에서 기간제로 계속 일한 기간이 2년을 초과하면 기간을 정하지 않고 계약한 근로자로 봅니다.</p><p>예를 들어 1년 계약을 한 번 갱신해 총 2년 만에 끝난 경우와 그 뒤에도 계속 일한 경우를 구분하세요. 특정 사업 완료까지 일하기로 했거나 휴직자의 복귀 때까지 대체 근무한 경우 등에는 예외가 적용될 수 있습니다. 사업장 규모와 계약 목적도 확인하세요.</p>",
       },
       {
-        title: '계약만료 실업급여 신청 시 필요 서류',
-        content:
-          '<p><strong style="color:#1e3a5f">근로계약서와 이직확인서가 핵심 서류입니다.</strong></p>\n<ul>\n<li><strong>근로계약서</strong> — 계약 기간, 갱신 조건 등이 기재된 서류입니다. 갱신 횟수를 증명할 수 있습니다.</li>\n<li><strong>이직확인서</strong> — 이직 사유에 "계약 만료"로 기재되었는지 확인하세요.</li>\n<li><strong>갱신 거절 통보서(있는 경우)</strong> — 문자, 이메일, 공문 등 갱신 거절 사실을 증명하는 서류입니다.</li>\n<li><strong>사업주 발언 증거(선택)</strong> — 갱신을 약속한 문자, 녹음 등이 있으면 갱신기대권 입증에 유리합니다.</li>\n</ul>',
+        title: "2년을 넘기기 전에도 갱신 거절을 다툴 수 있나요?",
+        content: "<p>계약서나 취업규칙에 갱신 기준이 있거나 실제 관행 등으로 갱신을 기대할 정당한 근거가 생겼다면, 회사가 거절한 이유와 절차가 합리적인지도 살핍니다. 과거 갱신 횟수만으로 결정되지는 않습니다.</p><p>공고와 계약서, 갱신 평가표, 상사의 안내, 종료 통지를 시간순으로 정리하세요. 노동위원회 구제 대상이라면 부당해고 등이 있었던 날부터 3개월 이내에 신청해야 합니다. 구직급여 신청 결과를 기다리다 이 기간을 놓치지 않도록 주의하세요.</p><p><a href=\"/chat?domain=unemployment\" style=\"display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold\">무료 AI 상담 시작 →</a></p>",
       },
       {
-        title: '계약만료 퇴직자가 놓치기 쉬운 실수 3가지',
-        content:
-          '<p><strong style="color:#1e3a5f">계약 만료 후 12개월 이내에 신청하지 않으면 수급권이 소멸합니다.</strong></p>\n<ul>\n<li><strong>신청 기한 도과</strong> — 계약 만료일 다음 날부터 12개월 이내에 가능한 한 신청해야 합니다. 재취업을 시도하다가 기한을 놓치는 경우가 많습니다.</li>\n<li><strong>피보험기간 부족</strong> — 이직일 이전 18개월 중 180일 이상 피보험기간이 필요합니다. 단기 계약이 여러 건이면 합산하여 180일을 채울 수 있습니다.</li>\n<li><strong>합의 퇴직 서명</strong> — 사업주가 "원만한 퇴직"이라며 자발적 퇴사 동의서에 서명을 요구할 수 있습니다. 서명하면 비자발적 이직 입증이 어려워지니 주의하세요.</li>\n</ul>',
-      },
+        title: "종료 통지를 받으면 언제 무엇을 준비하나요?",
+        content: "<p>이직확인서에 기재된 퇴직 사유를 확인하고 사실과 다르면 계약서와 문자 등으로 고용센터에 설명하세요. 구직급여는 원칙적으로 이직일 다음 날부터 12개월 안에 소정급여일수만큼 받을 수 있어 신고를 늦추면 받을 수 있는 날이 줄어듭니다. 임신·출산 등 법정 사유로 취업할 수 없다면 수급기간 중 연장 신고 요건도 확인하세요.</p><p><a href=\"/guide/unemployment/contract-expiry-unemployment-benefit\">계약만료 후 신청 절차와 지급일수 확인하기</a></p>",
+      }
     ],
     cases: [
       {
@@ -156,26 +151,18 @@ export const spokesBatch29Unemployment1: SpokePage[] = [
       },
     ],
     faq: [
-      {
-        question: '계약 만료 통보를 구두로만 받았는데 증거가 될까요?',
-        answer:
-          '<p>구두 통보만으로도 계약 만료 사실은 인정될 수 있습니다. 다만 증거를 위해 사업주에게 문자나 이메일로 확인 요청을 보내고, 그 답변을 보관해두세요.</p>',
-      },
-      {
-        question: '1년 계약을 3번 갱신했는데 이번에 안 된다고 합니다. 부당해고인가요?',
-        answer:
-          '<p>3회 갱신은 갱신기대권이 인정될 가능성이 높습니다. 실업급여를 신청하면서 동시에 노동위원회에 부당해고 구제신청을 검토해보세요.</p>',
-      },
-      {
-        question: '계약직인데 고용보험 미가입이면 실업급여를 못 받나요?',
-        answer:
-          '<p>사업주가 고용보험 가입의무를 이행하지 않은 것이므로, 근로복지공단에 피보험자격 확인청구를 하면 소급 가입이 가능합니다. 근로계약서와 급여 입금 내역이 증거가 됩니다.</p>',
-      },
-      {
-        question: '계약 만료 후 프리랜서로 일하면 실업급여가 중단되나요?',
-        answer:
-          '<p>프리랜서 소득이 발생하면 실업인정 시 가능한 한 신고해야 합니다. 월 소득이 일정 금액을 초과하면 해당 기간의 구직급여가 감액되거나 중단될 수 있습니다.</p>',
-      },
+      { question: "계약 만료 통보를 구두로만 받았는데 증거가 될까요?", answer: "<p>대화 일시와 참석자를 메모하고 회사에 마지막 근무일과 갱신 여부를 문자나 이메일로 확인해 답변을 보관하세요.</p>" },
+      { question: "1년 계약을 3번 갱신했는데 이번에 안 된다고 합니다. 부당해고인가요?", answer: "<p>먼저 계속 근무한 총기간과 법정 예외 사유를 확인하세요. 이미 기간을 정하지 않은 계약으로 보는 경우라면 단순 계약만료로 처리할 수 있는지 살펴야 합니다. 그렇지 않더라도 갱신기대권과 거절 사유를 검토할 수 있습니다.</p>" },
+      { question: "계약직인데 고용보험 미가입이면 실업급여를 못 받나요?", answer: "<p>적용 대상인데 가입 기록이 누락됐다면 고용보험법 제17조에 따른 피보험자격 확인을 청구할 수 있습니다. 계약서와 급여 입금 내역을 준비하세요. 수급자격은 따로 심사합니다.</p>" },
+      { question: "계약 만료 후 프리랜서로 일하면 실업급여가 중단되나요?", answer: "<p>일한 날짜와 시간, 계약 내용, 소득을 고용센터에 알리고 취업 인정 기준에 해당하는지 확인하세요. 고용보험법 제47조에 따라 신고해야 하는 취업에 해당할 수 있습니다.</p>" }
+    ],
+    sources: [
+      { label: "기간제법 제4조", url: "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025587619" },
+      { label: "고용보험법 제40조", url: "https://www.law.go.kr/법령/고용보험법/제40조" },
+      { label: "고용보험법 제48조", url: "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029336825" },
+      { label: "대법원 2021두45114 판결", url: "https://www.law.go.kr/LSW/precInfoP.do?precSeq=218447" },
+      { label: "근로기준법 제28조", url: "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029729049" },
+      { label: "고용보험법 제47조", url: "https://www.law.go.kr/법령/고용보험법/제47조" }
     ],
     cta: { text: '계약만료 실업급여 자격 AI로 즉시 확인하기', link: '/chat?domain=unemployment' },
     internalLinks: [

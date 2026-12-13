@@ -1020,5 +1020,243 @@
     "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=227703",
     "summary": "대법원은 상속재산을 알고도 목록에서 뺐다는 사실만으로는 부족하며, 재산을 숨겨 상속채권자를 해치려는 의사가 있어야 한다고 판단했습니다. 그 의사는 이를 주장하는 쪽이 증명해야 합니다.",
     "note": "재산을 알게 된 날과 누락 경위, 발견 후 알리거나 보완한 내역을 기록하세요. 상속재산을 따로 처분하거나 소비했다면 그 행위의 법적 효과도 별도로 검토해야 합니다."
+  },
+  "/guide/dismissal/unfair-dismissal-relief-procedure": {
+    "original": "2023다54914",
+    "label": "근로기준법 제27조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제27조",
+    "summary": "",
+    "note": "해고 서면통지 규정이 적용된다면 통지서에 해고 사유와 시기가 모두 적혔는지 확인하세요. 노동위원회 구제신청 기간은 제28조에 따라 부당해고 등이 있었던 날부터 3개월이므로 통지일과 해고일을 따로 적어 두세요."
+  },
+  "/guide/dismissal/dismissal-sns-criticism-legitimacy": {
+    "original": "2023다54914",
+    "label": "근로기준법 제23조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제23조",
+    "summary": "",
+    "note": "정당한 해고 사유가 있는지 살피려면 게시물 전문과 공개 범위, 업무와의 관련성, 회사가 통지한 징계 사유를 함께 확인하세요. 회사에 비판적인 표현이 있었다는 사실만으로 해고의 정당성을 단정하기는 어렵습니다."
+  },
+  "/guide/unemployment/unemployment-family-business-eligibility": {
+    "original": "2023다54914",
+    "label": "대법원 2026. 1. 29. 선고 2023두54914 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616245",
+    "summary": "대법원은 협동조합 조합원도 실제로 임금을 목적으로 종속된 관계에서 근로를 제공했는지를 종합해 근로기준법상 근로자인지 판단해야 한다고 보았습니다.",
+    "note": "택시 협동조합 조합원의 근로자성에 관한 판결입니다. 가족회사에서도 근무표와 지시 내용, 급여 내역은 업무 실태를 설명하는 자료입니다. 고용보험 피보험자격과 구직급여 요건은 별도로 확인하세요."
+  },
+  "/guide/retirement/retirement-labor-commission-mediation": {
+    "original": "2023다54914",
+    "label": "근로자퇴직급여 보장법 제9조",
+    "url": "https://www.law.go.kr/법령/근로자퇴직급여보장법/제9조",
+    "summary": "",
+    "note": "퇴직금 지급이 지연됐다면 먼저 퇴직일과 지급기일을 확인하세요. 원칙적으로 퇴직 사유가 발생한 날부터 14일 안에 지급해야 하며, 특별한 사정이 있어 당사자가 기일을 늦추기로 합의했다면 그 내용도 확인해야 합니다."
+  },
+  "/guide/dismissal/dismissal-office-romance-unlawful": {
+    "original": "2023다54914",
+    "label": "근로기준법 제23조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제23조",
+    "summary": "",
+    "note": "회사가 구체적으로 어떤 행위를 징계 사유로 삼았는지 확인하세요. 교제 사실과 직장 내 지위 이용, 이해충돌 또는 업무상 피해에 관한 주장을 구분하고 취업규칙과 징계통지서를 대조하세요."
+  },
+  "/guide/dismissal/dismissal-fixed-term-non-renewal-remedy": {
+    "original": "2023다54914",
+    "label": "대법원 2021. 10. 28. 선고 2021두45114 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=218447",
+    "summary": "대법원은 갱신기대권이 있는 경우 갱신 거절 사유와 절차가 객관적이고 합리적이며 공정한지를 종합적으로 살피고, 합리적 이유는 사용자가 증명해야 한다고 보았습니다.",
+    "note": "갱신을 기대할 정당한 근거가 있었는지 먼저 확인하세요. 계약서와 취업규칙, 과거 갱신 관행, 평가표와 거절 통보를 함께 비교하면 거절 절차와 이유를 살피는 데 도움이 됩니다."
+  },
+  "/guide/dismissal/dismissal-ceo-change-unfair-dismissal": {
+    "original": "2022두45500",
+    "label": "근로기준법 제23조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제23조",
+    "summary": "",
+    "note": "대표자만 바뀌었는지, 실제로 고용주가 변경됐는지부터 확인하세요. 해고 통지 주체와 사유를 확인하고 회사가 경영상 이유를 들었다면 제24조의 별도 요건도 검토하세요."
+  },
+  "/guide/dismissal/dismissal-health-reason-defense": {
+    "original": "2022두45500",
+    "label": "근로기준법 제23조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제23조",
+    "summary": "",
+    "note": "업무상 부상이나 질병으로 요양을 위해 휴업한 기간과 그 후 30일에는 법정 예외를 제외하고 해고가 제한됩니다. 업무 관련성, 휴업 기간과 실제 해고일을 대조하세요. 일반 질병의 경우에는 해고 사유를 따로 살펴야 합니다."
+  },
+  "/guide/wage/wage-tai-opi-supreme-court-ruling-2026": {
+    "original": "2021다219994",
+    "label": "대법원 2026. 1. 29. 선고 2021다248299 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616587",
+    "summary": "대법원은 이 회사의 목표 인센티브는 근로 제공과 밀접하고 지급 의무가 있어 평균임금의 기초가 되는 임금이라고 보았습니다. 성과 인센티브는 근로 제공과의 관련성이 충분하지 않아 다르게 판단했습니다.",
+    "note": "성과급 명칭이 같아도 산정 기준은 다를 수 있습니다. 지급 규정에 회사의 지급 의무가 어떻게 정해졌는지, 목표 달성과 외부 수익 지표가 지급액에 어떤 영향을 주는지 대조하세요."
+  },
+  "/guide/retirement/retirement-bonus-included-supreme-2026": {
+    "original": "2021다219994",
+    "label": "대법원 2026. 1. 29. 선고 2021다248299 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616587",
+    "summary": "대법원은 이 회사의 목표 인센티브는 근로 제공과 밀접하고 지급 의무가 있어 평균임금의 기초가 되는 임금이라고 보았습니다. 성과 인센티브는 근로 제공과의 관련성이 충분하지 않아 다르게 판단했습니다.",
+    "note": "퇴직금 차액을 검토하려면 퇴직 전 지급 내역과 퇴직금 산정서, 성과급 지급 규정을 함께 확인하세요. 이 사건에서 구별한 두 인센티브의 구조가 본인 회사와 같은지 확인하는 것이 먼저입니다."
+  },
+  "/guide/dismissal/dismissal-sexual-harassment-perpetrator-discipline-dispute": {
+    "original": "2017두35588",
+    "label": "남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률 제14조",
+    "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029336127",
+    "summary": "",
+    "note": "직장 내 성희롱이 확인되면 사업주는 지체 없이 징계 등 필요한 조치를 해야 하며 조치 전에 피해 근로자의 의견을 들어야 합니다. 징계 사유와 절차를 검토할 때 피해자나 신고자에 대한 불리한 처우 금지도 유의하세요."
+  },
+  "/guide/dismissal/dismissal-foreign-worker-visa-end-fired-relief": {
+    "original": "2014다82354",
+    "label": "근로기준법 제6조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제6조",
+    "summary": "",
+    "note": "사용자는 국적을 이유로 근로조건을 차별할 수 없습니다. 체류기간 만료일과 근로계약 종료일, 취업 가능 여부와 회사의 해고 통지를 구분해 살펴보세요. 이 조문이 체류기간을 연장해 주는 것은 아닙니다."
+  },
+  "/guide/retirement/retirement-foreign-worker-departure-payout-track": {
+    "original": "2014다82354",
+    "label": "근로자퇴직급여 보장법 제4조",
+    "url": "https://www.law.go.kr/법령/근로자퇴직급여보장법/제4조",
+    "summary": "",
+    "note": "계속근로기간과 4주 평균 1주 소정근로시간을 확인하세요. 계속근로기간이 1년 미만이거나 주 소정근로시간이 이 기준으로 15시간 미만이면 제4조의 퇴직급여제도 설정 의무에서 제외됩니다. 출국만기보험 가입 여부도 확인하세요."
+  },
+  "/guide/unemployment/pre-application-checklist": {
+    "original": "2018두63235",
+    "label": "고용보험법 제40조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제40조",
+    "summary": "",
+    "note": "이직 사유와 피보험 단위기간, 일할 의사와 능력, 재취업 활동을 함께 점검하세요. 근로자라면 원칙적으로 이직 전 18개월 동안 보수 지급의 기초가 된 날을 합산해 180일 이상인지 살펴보세요. 기준기간 등의 예외도 있습니다."
+  },
+  "/guide/unemployment/contract-expiry-unemployment-benefit": {
+    "original": "2018두63235",
+    "label": "고용보험법 시행규칙 별표 2",
+    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=153968251&gubun=",
+    "summary": "",
+    "note": "계약기간이 끝나 회사에서 계속 일할 수 없었던 경우인지 확인하세요. 재계약을 제안받았다면 제안 내용과 본인의 답변까지 자료로 준비하세요. 계약 만료 사유 외에 구직급여의 다른 요건도 충족해야 합니다."
+  },
+  "/guide/unemployment/application-required-documents-checklist": {
+    "original": "2018두63235",
+    "label": "고용보험법 제42조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제42조",
+    "summary": "",
+    "note": "실업 신고에는 구직 신청과 수급자격 인정 신청이 포함됩니다. 퇴직일과 실제 이직 사유가 자료에 맞게 기록됐는지 확인하고, 누락된 서류가 있어도 신고 절차를 미루지 말고 고용센터에 문의하세요."
+  },
+  "/guide/unemployment/unemployment-illness-suspension": {
+    "original": "2018두63235",
+    "label": "고용보험법 제63조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제63조",
+    "summary": "",
+    "note": "실업 신고 후 질병·부상이나 출산으로 취업할 수 없어 실업인정을 받지 못했다면 상병급여를 검토하세요. 취업할 수 없었던 기간을 확인할 자료와 남은 소정급여일수를 함께 확인하세요."
+  },
+  "/guide/unemployment/unemployment-50plus-extended-period": {
+    "original": "2018두63235",
+    "label": "고용보험법 별표 1",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=164378919&gubun=",
+    "summary": "",
+    "note": "이직 당시 연령과 피보험기간에 따라 지급받을 수 있는 일수가 달라집니다. 50세 이상 구간에서 본인의 피보험기간 열을 확인하고, 그 일수를 사용할 수 있는 수급기간과 구별하세요."
+  },
+  "/guide/unemployment/unemployment-60-retirement-benefit": {
+    "original": "2018두63235",
+    "label": "고용보험법 시행규칙 별표 2",
+    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=153968251&gubun=",
+    "summary": "",
+    "note": "정년에 도달해 계속 일할 수 없게 된 경우가 포함됩니다. 취업규칙의 정년 조항과 퇴직 통보를 준비하고 이직 사유, 피보험 단위기간과 재취업 활동 등 다른 요건도 확인하세요."
+  },
+  "/guide/unemployment/unemployment-military-discharge-eligibility": {
+    "original": "2018두63235",
+    "label": "고용보험법 제40조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제40조",
+    "summary": "",
+    "note": "전역 전후에 고용보험이 적용된 근로 이력이 있는지 먼저 살펴보세요. 복무기간 전부를 피보험 단위기간으로 가정하지 말고, 피보험자격 이력과 수급자격을 판단할 이직일을 고용센터에 확인하세요."
+  },
+  "/guide/unemployment/unemployment-disability-worker-special-eligibility": {
+    "original": "2018두63235",
+    "label": "고용보험법 별표 1",
+    "url": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=164378919&gubun=",
+    "summary": "",
+    "note": "별표에서 정한 법률상 장애인에 해당하면 소정급여일수 표에서 50세 이상 구간을 적용합니다. 실제 지급일수는 피보험기간에 따라 달라지므로 해당 구간과 증빙을 함께 확인하세요."
+  },
+  "/guide/unemployment/unemployment-pregnancy-benefit-extension": {
+    "original": "2018두63235",
+    "label": "고용보험법 제48조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제48조",
+    "summary": "",
+    "note": "임신·출산·육아 등으로 취업할 수 없다면 수급기간 안에 그 사실을 신고해야 합니다. 인정되는 기간을 더해도 수급기간은 최장 4년입니다. 소정급여일수 자체가 늘어나는 제도와 구분하세요."
+  },
+  "/guide/unemployment/unemployment-severance-separate-payment": {
+    "original": "2018두63235",
+    "label": "고용보험법 제40조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제40조",
+    "summary": "",
+    "note": "퇴직금을 받았다는 사실만으로 구직급여 수급 여부가 결정되지는 않습니다. 피보험 단위기간과 이직 사유, 일할 의사와 능력, 재취업을 위한 노력 등 구직급여 요건을 따로 확인하세요."
+  },
+  "/guide/unemployment/unemployment-benefit-rejection-appeal-procedure": {
+    "original": "2018두63235",
+    "label": "고용보험법 제87조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제87조",
+    "summary": "",
+    "note": "심사청구는 해당 확인이나 처분이 있음을 안 날부터, 재심사청구는 심사결정이 있음을 안 날부터 각각 90일 이내에 해야 합니다. 통지서와 수령 일자를 보여 주는 기록을 보관하세요."
+  },
+  "/guide/unemployment/unemployment-pregnancy-high-risk-quit": {
+    "original": "2018두63235",
+    "label": "고용보험법 시행규칙 별표 2",
+    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=153968251&gubun=",
+    "summary": "",
+    "note": "임신으로 계속 업무를 하기 어려웠는지, 회사가 휴가나 휴직을 허용할 수 있었는지가 중요합니다. 진료 소견, 담당 업무, 휴가·휴직을 요청한 기록과 회사의 답변을 함께 준비하세요."
+  },
+  "/guide/unemployment/unemployment-short-term-parttime-apply-window": {
+    "original": "2018두63235",
+    "label": "고용보험법 제48조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제48조",
+    "summary": "",
+    "note": "구직급여를 받을 수 있는 기간은 원칙적으로 해당 이직일 다음 날부터 12개월입니다. 단기 근무가 끝난 날과 고용보험 이력을 확인하세요. 늦게 신청하면 받을 수 있는 날이 줄어들 수 있습니다."
+  },
+  "/guide/unemployment/unemployment-spouse-relocation-eligible": {
+    "original": "2018두63235",
+    "label": "고용보험법 시행규칙 별표 2",
+    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=153968251&gubun=",
+    "summary": "",
+    "note": "배우자와 동거하기 위한 이사로 통상의 교통수단을 이용한 출퇴근이 왕복 3시간 이상 걸리게 됐는지 확인하세요. 발령일과 이사일, 출퇴근 시간표를 맞춰 보세요."
+  },
+  "/guide/unemployment/unemployment-disabled-family-care": {
+    "original": "2018두63235",
+    "label": "고용보험법 시행규칙 별표 2",
+    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=153968251&gubun=",
+    "summary": "",
+    "note": "부모나 동거 친족의 질병·부상 등으로 본인이 30일 이상 간호해야 하고 회사 사정으로 휴가나 휴직이 허용되지 않았는지 살펴보세요. 장애 여부 외에 구체적인 돌봄 필요와 회사 답변을 확인하세요."
+  },
+  "/guide/unemployment/unemployment-graduate-school-eligible": {
+    "original": "2018두63235",
+    "label": "고용보험법 제58조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제58조",
+    "summary": "",
+    "note": "학업을 위해 스스로 일을 그만뒀다면 이직 당시 정당한 사유가 있었는지와 지금 취업할 의사와 능력이 있는지를 따로 살펴야 합니다. 수업 시간표와 실제 구직 가능 시간을 확인하세요."
+  },
+  "/guide/unemployment/unemployment-overseas-relocation-quit": {
+    "original": "2018두63235",
+    "label": "고용보험법 시행규칙 별표 2",
+    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=153968251&gubun=",
+    "summary": "",
+    "note": "해외 이주 경위와 이직 이유를 구분하세요. 배우자와의 동거 등 불가피한 사유로 통근이 곤란해졌다면 거주지 이동 시점과 통근 여건을 준비하고 해외 체류 중 구직활동 인정 여부도 고용센터에 확인하세요."
+  },
+  "/guide/unemployment/unemployment-foreign-employer-quit-eligibility": {
+    "original": "2018두63235",
+    "label": "고용보험법 제17조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제17조",
+    "summary": "",
+    "note": "외국법인과 계약했다면 실제 근무 장소, 급여 지급 주체와 고용보험 적용 여부를 확인하세요. 피보험자격 취득이나 상실 기록에 의문이 있으면 계약서와 급여 내역을 준비해 확인을 청구할 수 있습니다."
+  },
+  "/guide/unemployment/unemployment-family-care-commute-difficulty-resignation-track": {
+    "original": "2018두63235",
+    "label": "고용보험법 시행규칙 별표 2",
+    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=153968251&gubun=",
+    "summary": "",
+    "note": "친족 간호를 이유로 한 이직과 동거를 위한 거주지 이전으로 통근이 어려워진 이직의 요건은 다릅니다. 간호 필요 기간과 휴직 요청 기록, 이사 경위와 왕복 통근 시간을 나눠 정리하세요."
+  },
+  "/guide/unemployment/unemployment-fixed-term-public-official-insurance-enrollment-period-track": {
+    "original": "2018두63235",
+    "label": "대법원 2022. 10. 27. 선고 2018두63235 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=233061",
+    "summary": "대법원은 소속기관의 의무 불이행 등으로 본인 잘못 없이 직접 신청할 기회를 잃었다면 그 사정을 안 날부터 다시 3개월 안에 고용보험 가입을 신청할 수 있다고 판단했습니다.",
+    "note": "구 시행령이 적용된 별정직·임기제 공무원의 가입신청 사건입니다. 임용일과 가입 의사 확인일, 기관의 신청 여부와 누락을 안 날을 대조하세요. 일반 근로자의 구직급여 신청기간에 적용할 수 있는 판단은 아닙니다."
+  },
+  "/guide/retirement/retirement-dispatch-worker-employer": {
+    "original": "2020다287921",
+    "label": "대법원 2024. 7. 25. 선고 2020다287921 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=241219",
+    "summary": "대법원은 사용사업주가 지급할 임금 등에서 파견사업주가 지급한 퇴직금을 뺄 수 없다고 판단했습니다. 나중에 사용사업주에게 퇴직금을 청구할 때에는 이미 받은 퇴직금을 공제할 수 있다고 보았습니다.",
+    "note": "구법에서 이미 직접고용으로 간주된 사건입니다. 현행 파견법상 직접고용 의무가 생긴 경우와 구분하고, 어떤 기간의 임금과 퇴직금을 각각 청구하는지 확인하세요."
   }
 }
