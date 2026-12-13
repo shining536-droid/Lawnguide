@@ -277,27 +277,27 @@ export const spokesBatch48DefameJeonse: SpokePage[] = [
         '계약 종료 후 보증금이 미반환된 상태에서 이사하더라도 임차권등기명령으로 우선변제권 유지가 가능해요. 절차를 순서대로 확인해보세요.',
     },
     intro:
-      '<p>계약 종료 후 임대인이 보증금을 안 돌려주는 상황에서 이사를 가야 한다면, 임차권등기명령을 먼저 신청하는 것이 핵심이에요. 등기 완료 후 이사하면 대항력·우선변제권이 그대로 유지되는 영역이라 새 입주자가 들어와도 보호가 유지되는 사례가 일반적입니다. 주택임대차보호법 제3조의3 기준입니다.</p>',
+      "<p>보증금을 받지 못했는데 이사 날짜가 다가온다면 임차권등기명령을 신청한 날과 등기부에 실제로 기재된 날을 꼭 구분하세요. 기존 순위를 지키려면 대항력 등을 유지한 상태로 등기를 마쳤는지가 중요합니다.</p>",
     sections: [
       {
-        title: '보증금 미반환 이사 5단계 절차',
+        title: "임대차가 끝났는지 확인하기",
         content:
-          '<p><strong style="color:#1e3a5f">대한법률구조공단(KLAC) 임차권등기·반환소송 절차를 참고하면 아래 순서로 진행할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 계약 종료 통지 (이사 2~6개월 전)</strong> — 갱신 거절 의사를 내용증명으로 임대인에게 통보. 묵시적 갱신을 막고 계약 종료 시점을 명확히.</li>\n<li><strong>2단계 — 임차권등기명령 신청 (이사 1~2개월 전)</strong> — 관할 지방법원에 신청. 신청 후 등기 완료까지 통상 3~6주. 등기 완료 통지를 받기 전에는 이사 금지.</li>\n<li><strong>3단계 — 등기 완료 후 이사</strong> — 등기부등본에 임차권등기 표시 확인 후 이사. 대항력·우선변제권 유지됨.</li>\n<li><strong>4단계 — 보증금반환소송 또는 지급명령</strong> — 이사 후에도 보증금 미반환 시 지급명령(1~2개월) 또는 본안소송 제기.</li>\n<li><strong>5단계 — 강제집행·경매</strong> — 판결 확정 후에도 임대인이 미지급하면 보증금반환채권을 근거로 임대주택 경매 신청 → 배당으로 회수.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 전세보증금 반환 절차, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">이사 전 임차권등기·소송·경매 순서를 AI가 단계별로 정리해드립니다.</p>\n<a href="/chat?domain=jeonse" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">전세 보증금 AI 상담 →</a>\n</div>',
+          "<p>임대차가 종료됐고 보증금의 전부나 일부를 돌려받지 못했다면 주택임대차보호법 제3조의3에 따른 임차권등기명령을 검토할 수 있습니다. 계약기간과 갱신 여부, 계약 종료 통지가 도달한 날, 아직 받지 못한 금액을 정리하세요.</p>\n<div style=\"margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px\">\n<p style=\"margin:0 0 8px;font-size:1.05em\"><strong>💬 전세보증금 반환 절차, AI로 정리하기</strong></p>\n<p style=\"margin:0;font-size:0.95em\">이사 전 임차권등기·소송·경매 순서를 AI가 단계별로 정리해드립니다.</p>\n<a href=\"/chat?domain=jeonse\" style=\"display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold\">전세 보증금 AI 상담 →</a>\n</div>",
       },
       {
-        title: '📌 이렇게 진행됩니다 — 임차권등기명령 신청 실무',
+        title: "신청과 등기 완료 구분하기",
         content:
-          '<p><strong style="color:#1e3a5f">주택임대차보호법 제3조의3 절차를 참고하면 아래 순서로 진행할 수 있습니다.</strong></p>\n<ul>\n<li><strong>신청 자격</strong> — 임대차 종료 후 보증금이 반환되지 않은 임차인. 묵시적 갱신 종료·기간 만료·해지 모두 가능.</li>\n<li><strong>관할 법원</strong> — 임차주택 소재지 지방법원·시군법원.</li>\n<li><strong>신청 비용</strong> — 인지대(2,000원) + 송달료(3회분 × 5,200원). 등록면허세·교육세·등기 신청 수수료 별도.</li>\n<li><strong>심사·결정</strong> — 통상 신청 후 2~4주 내 임차권등기명령 결정. 임대인에게 송달 → 이의 기간 경과 시 확정.</li>\n<li><strong>등기 완료</strong> — 결정 확정 후 법원이 등기소에 촉탁 → 등기 완료까지 1~2주 추가. 전체 소요 기간 약 4~8주.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">⚠️ 흔한 실수: 등기 완료 통지 받기 전에 이사하면 대항력이 소멸할 수 있습니다. 등기부등본 발급으로 임차권등기 기재 여부를 직접 확인한 뒤 이사하세요.</blockquote>',
+          "<p>임차주택 소재지를 관할하는 법원에 신청합니다. 접수증을 받거나 법원 결정이 나왔을 때와 실제 임차권등기가 마쳐진 때는 다릅니다. 등기사항증명서에서 내 임차권과 보증금 내역을 확인하세요.</p>",
       },
       {
-        title: '준비서류 체크리스트',
+        title: "이미 이사했다면 살필 자료",
         content:
-          '<p><strong style="color:#1e3a5f">임차권등기명령과 반환소송에 필요한 서류를 미리 준비하세요.</strong></p>\n<ul>\n<li><strong>임차권등기명령 신청</strong> — 임차권등기명령 신청서 + 전세계약서(확정일자 날인) + 주민등록등본(전입신고 확인) + 건물등기부등본 + 계약 종료 증빙(내용증명·문자·통화 녹취).</li>\n<li><strong>반환소송·지급명령</strong> — 소장 또는 지급명령신청서 + 위 서류 + 임차권등기 완료 등기부등본 + 보증금 미반환 증빙 + 임대인 인적사항(주민등록번호 또는 사업자등록번호).</li>\n<li><strong>강제집행</strong> — 확정판결 또는 지급명령 결정문(집행문 부여) + 송달증명·확정증명.</li>\n<li><strong>HUG 보증보험 가입자</strong> — 추가로 보증증서 + 사고통지서 + 이행청구서.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 내용증명을 보낼 때 보증금 반환 기한(통상 2주)·미이행 시 법적 조치 예고를 명시하면 임대인이 자진 반환할 가능성이 올라갑니다.</blockquote>',
+          "<p>주택을 언제 인도받았는지, 실제 점유가 언제까지 이어졌는지, 전입신고와 전출 날짜가 언제인지 확인하세요. 이전 순위를 잃었다면 등기가 마쳐지기 전 사이에 생긴 담보권 때문에 보증금 회수 순서가 달라질 수 있습니다.</p>",
       },
       {
-        title: '대항력 유지하면서 이사하는 핵심 원칙',
+        title: "이사 전 마지막 점검",
         content:
-          '<p><strong style="color:#1e3a5f">임차권등기 외에 추가로 챙길 핵심 사항이 있습니다.</strong></p>\n<ul>\n<li><strong>전입신고 유지</strong> — 등기 완료 전 새 집으로 전입신고하면 대항력이 끊기는 시점이 발생할 수 있음. 등기 완료 후 전출이 안전.</li>\n<li><strong>점유 입증 자료 확보</strong> — 이사 전 가구 사진·입주 시점부터 종료 시점까지의 우편물·관리비 영수증 보관.</li>\n<li><strong>등기부등본 정기 확인</strong> — 이사 후에도 등기부에 임차권등기 기재 유지 여부 정기 확인. 임대인이 임의 말소 시도 가능성 차단.</li>\n<li><strong>HUG 보증보험 가입자</strong> — 계약 종료·해지 후 1개월 내 보증금 미반환 시 HUG 영업점에 사고통지 + 이행청구서 제출. 이행심사 약 2주 이내 결정.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 새 집 잔금 일정과 임차권등기 일정이 겹치면 임차권등기 우선. 새 집 매도인·임대인에게 사정을 미리 설명해 입주일 조정을 시도하세요.</blockquote>',
+          "<p>① 계약 종료일 ② 미반환 금액 ③ 점유와 주민등록 상태 ④ 임차권등기 완료일 ⑤ 다른 권리의 설정일을 나란히 적어 보세요. 보증보험 가입자는 보증기관의 이행청구 조건도 확인하세요.</p>",
       },
     ],
     cases: [
@@ -311,29 +311,29 @@ export const spokesBatch48DefameJeonse: SpokePage[] = [
     ],
     faq: [
       {
-        question: '임차권등기 신청만 하고 결정 전에 이사해도 되나요?',
+        question: "접수한 날 바로 전출해도 되나요?",
         answer:
-          '<strong>등기 완료 전 이사하면 대항력이 끊길 수 있습니다.</strong> 신청 후 결정·등기 완료까지 통상 4~8주 걸리니 이사 일정을 그에 맞춰 조정하는 것이 안전해요.',
+          "<p>접수한 사실만으로 기존 대항력과 우선변제권 유지가 보장되지 않습니다. 먼저 임차권등기가 실제로 완료됐는지 확인하세요.</p>",
       },
       {
-        question: '임대인이 임차권등기를 거부할 수 있나요?',
+        question: "결정문을 받았는데 등기부에 없으면요?",
         answer:
-          '<strong>임차권등기명령은 법원이 임대인 의사와 무관하게 발동합니다.</strong> 임대인은 이의제기만 가능하고, 통상 사유가 인정되지 않으면 등기 절차가 진행돼요.',
+          "<p>법원의 결정과 등기 완료에 시차가 있을 수 있습니다. 법원 또는 등기소에서 진행 상태를 확인한 뒤 이사 일정을 검토하세요.</p>",
       },
       {
-        question: '보증금 일부만 받고 이사할 수 있나요?',
+        question: "이미 이사했다면 신청할 수 없나요?",
         answer:
-          '<strong>가능하지만 미반환 부분에 대해서는 임차권등기를 신청해야 우선변제권이 유지됩니다.</strong> 일부 수령 시 합의서로 잔여 금액·이행 기한을 명확히 기재하세요.',
+          "<p>이사 자체만으로 신청 가능성을 단정할 수 없습니다. 임대차 종료와 미반환 여부를 확인하고, 기존 순위가 소급해 회복되는 문제와 구분하세요.</p>",
       },
       {
-        question: '지급명령과 본안소송 중 어느 게 빠른가요?',
+        question: "보증금을 일부만 못 받았어도 되나요?",
         answer:
-          '<strong>지급명령이 1~2개월로 더 빠릅니다.</strong> 다만 임대인이 이의제기하면 본안소송으로 이행되니 미리 본안 준비도 병행하는 것이 좋아요.',
+          "<p>일부가 남은 경우에도 검토할 수 있습니다. 반환된 금액과 남은 금액이 구분되도록 이체 내역을 챙기세요.</p>",
       },
       {
-        question: 'HUG 보증보험에 가입돼 있다면 더 빠른 길이 있나요?',
+        question: "등기를 하면 보증금이 바로 입금되나요?",
         answer:
-          '<strong>HUG 이행청구가 가장 빠른 회수 경로입니다.</strong> 계약 종료·해지 후 1개월 내 보증금 미반환 시 HUG 영업점에 이행청구하면 약 2주 내 이행 결정이 나와요.',
+          "<p>등기와 실제 반환은 별개입니다. 보증기관 이행청구나 임대인에 대한 반환청구도 별도로 검토해야 합니다.</p>",
       },
     ],
     cta: { text: '전세보증금 반환 절차, AI로 정리하기', link: '/chat?domain=jeonse' },

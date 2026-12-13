@@ -789,5 +789,236 @@
     "url": "https://www.law.go.kr/법령/고용보험법시행규칙/제101조",
     "summary": "",
     "note": "별표 2는 법령의 제정·개정으로 사업 내용이 위법해진 경우나 취업 당시와 달리 법령에서 금지하는 재화·용역을 제조하거나 판매하게 된 경우 등을 다룹니다. 입사 당시와 퇴사 시점의 업무, 관계기관의 확인 내용, 실제 퇴사 사유를 구분하세요. 신고만으로 수급자격이 정해지지는 않습니다."
+  },
+  "/guide/industrial-accident1/workers-comp-survivor-benefit": {
+    "original": "2023다297141",
+    "label": "산업재해보상보험법 제62조",
+    "url": "https://www.law.go.kr/법령/산업재해보상보험법/제62조",
+    "summary": "",
+    "note": "산재 유족급여를 신청할 때는 사망과 업무 사이의 관련성, 청구하는 유족의 관계와 수급 순위를 확인하세요. 사망진단서, 작업 기록, 가족관계 자료를 모으고 사업주나 제3자와의 손해배상 문제는 따로 구분하세요."
+  },
+  "/guide/industrial-accident1/occupational-disease-recognition": {
+    "original": "2022두50694",
+    "label": "산업재해보상보험법 제37조",
+    "url": "https://www.law.go.kr/법령/산업재해보상보험법/제37조",
+    "summary": "",
+    "note": "업무상 질병으로 볼 수 있는지는 진단명과 함께 작업 내용, 유해 요인에 노출된 기간과 경위, 발병 시점 등을 살펴봅니다. 이전 직장을 포함한 업무 이력과 검사·진료 기록을 시간순으로 준비하세요."
+  },
+  "/guide/industrial-accident1/workers-comp-temporary-disability": {
+    "original": "2024두50063",
+    "label": "산업재해보상보험법 제66조",
+    "url": "https://www.law.go.kr/법령/산업재해보상보험법/제66조",
+    "summary": "",
+    "note": "요양을 시작한 지 2년이 지났다는 사실만으로 상병보상연금이 자동 지급되지는 않습니다. 치료가 끝나지 않은 상태인지, 중증요양상태등급과 취업하지 못한 사유 등 법에서 정한 요건을 확인하세요."
+  },
+  "/guide/industrial-accident2/workplace-safety-violation-penalty": {
+    "original": "2025도15060",
+    "label": "대법원 2026. 1. 29. 선고 2025도15060 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616523",
+    "summary": "대법원은 중대재해처벌법의 적용 단위를 판단하면서, 경영상 하나로 운영되는 조직이라면 원칙적으로 그 단위 전체의 상시근로자 수를 합산한다고 봤습니다.",
+    "note": "사고가 난 장소의 인원만 세기 전에 본사와 각 사업장의 운영 관계를 확인하세요. 이 사건에서 개별 산업안전보건법 위반의 과태료나 벌금 액수를 정한 것은 아닙니다."
+  },
+  "/guide/industrial-accident2/risk-assessment-employer-obligation": {
+    "original": "2025도15060",
+    "label": "산업안전보건법 제36조",
+    "url": "https://www.law.go.kr/법령/산업안전보건법/제36조",
+    "summary": "",
+    "note": "위험성평가의 실시 의무를 확인할 때는 현장에서 파악한 유해·위험 요인, 근로자 참여 과정, 개선 조치와 기록을 함께 살펴보세요. 제재 여부는 구체적으로 어떤 의무를 언제 위반했는지에 따라 확인해야 합니다."
+  },
+  "/guide/unemployment/unemployment-short-term-worker": {
+    "original": "2010두20348",
+    "label": "고용보험법 제41조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제41조",
+    "summary": "",
+    "note": "마지막 직장에서 일한 개월 수와 피보험 단위기간은 다릅니다. 보수 지급의 기초가 된 날을 기준으로 계산하므로 이전 직장의 이직확인서와 임금 내역도 모아 법정 기준기간 안에 합산할 수 있는 날을 고용센터에 확인하세요."
+  },
+  "/guide/wage/unpaid-wage-after-resignation": {
+    "original": "2020다237117",
+    "label": "근로기준법 제36조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제36조",
+    "summary": "",
+    "note": "퇴직할 때 지급해야 할 임금 등은 원칙적으로 지급 사유가 생긴 때부터 14일 이내에 정산합니다. 특별한 사정으로 당사자끼리 기한을 연장했는지 확인하고, 이미 지급일이 지난 월급은 별도로 적어 두세요."
+  },
+  "/guide/wage/wage-pogual-security-guard": {
+    "original": "2020다237117",
+    "label": "대법원 2017. 7. 11. 선고 2015도13909 판결",
+    "url": "https://www.law.go.kr/precInfoP.do?precSeq=199740",
+    "summary": "대법원은 근로계약서와 급여명세서에 기본급과 수당이 나뉘어 있던 사안에서 포괄임금 약정이 성립했다고 쉽게 단정할 수 없다고 봤습니다.",
+    "note": "경비 업무라는 직종명만으로 약정이 성립하지는 않습니다. 감시·단속적 근로에 관한 승인 여부와 실제 휴게시간의 사용 실태도 별도로 확인하세요."
+  },
+  "/guide/wage/wage-pogual-academy-teacher": {
+    "original": "2020다237117",
+    "label": "대법원 2017. 7. 11. 선고 2015도13909 판결",
+    "url": "https://www.law.go.kr/precInfoP.do?precSeq=199740",
+    "summary": "대법원은 근무 방식과 계약서, 수당을 실제로 산정해 지급한 방법 등을 종합해 포괄임금 약정의 성립 여부를 판단해야 한다고 봤습니다.",
+    "note": "이 사건은 학원 강사에 관한 판결은 아닙니다. 강의 외에 출결 관리나 상담을 언제 누구의 지시로 했는지, 각 수당을 따로 계산했는지 확인하세요."
+  },
+  "/guide/wage/wage-asset-seizure-recovery": {
+    "original": "2024다294705",
+    "label": "대법원 2025. 5. 29. 선고 2024다294705 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606507",
+    "summary": "대법원은 회사가 퇴직금 청구권의 소멸시효 완성을 주장한 것만으로 권리남용이라고 단정하기 어렵다고 보고 원심 판단을 다시 심리하도록 했습니다.",
+    "note": "청구권을 행사할 수 있었던 시점과 지급 약속, 권리행사를 어렵게 한 사정을 각각 확인하세요. 가압류·압류에 필요한 요건과 서류는 별도 문제입니다."
+  },
+  "/guide/divorce/divorce-business-asset-division": {
+    "original": "2024므13669",
+    "label": "대법원 1993. 12. 28. 선고 93므409 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=109639",
+    "summary": "대법원은 재산분할에서 충분한 근거 없이 영업권의 존재를 인정하거나 토지수용 시의 폐업보상 방식을 적용한 평가를 받아들이지 않았습니다.",
+    "note": "사업체 매출만으로 영업권 금액을 정하지 말고 영업권이 별도로 존재하는 이유와 평가 방법을 확인하세요. 사업의 수익과 거래처, 실제 양도 사례 등이 검토 자료가 될 수 있습니다."
+  },
+  "/guide/divorce/divorce-spouse-debt-sole-responsibility": {
+    "original": "2023므14016",
+    "label": "대법원 2025. 8. 14. 선고 2023므14016, 14023 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615689",
+    "summary": "대법원은 부부 한쪽이 부담한 채무에 상대방이 그 형성이나 부담과 무관하다면 재산분할 대상에 포함할 수 없다고 봤습니다.",
+    "note": "채무 명의, 돈을 실제 사용한 곳, 공동생활 및 재산 형성과의 관계를 구분하세요. 부부 사이에 채무를 어떻게 반영할지와 채권자에게 누가 갚아야 하는지는 별도로 확인해야 합니다."
+  },
+  "/guide/defamation/defamation-false-review-perpetrator-defense": {
+    "original": "2022도699",
+    "label": "대법원 2024. 1. 4. 선고 2022도699 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239243",
+    "summary": "대법원은 온라인에서 사실을 드러내 명예를 훼손한 사건에서 사회적 평가를 떨어뜨릴 내용인지와 비방할 목적이 있었는지를 따로 심사해야 한다고 봤습니다.",
+    "note": "후기에 적은 구체적인 사실과 평가를 나누고 당시 무엇을 근거로 썼는지 살펴보세요. 허위인지, 허위임을 알았는지까지 이 판결로 판단할 수는 없습니다."
+  },
+  "/guide/defamation/defamation-company-chat-insult-vs-defamation": {
+    "original": "2022도14571",
+    "label": "대법원 2024. 1. 4. 선고 2022도14571 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239237",
+    "summary": "대법원은 소수에게 한 발언이 다른 사람들에게 퍼질 가능성을 판단할 때 표현의 내용과 전달 경위, 듣는 사람과의 관계 등을 신중하게 살펴야 한다고 봤습니다.",
+    "note": "단체방 인원수만으로 공연성을 단정하지 마세요. 방의 성격과 참여자 관계, 발언 전후의 대화를 보존하고 구체적인 사실을 적시했는지와 모욕적 평가인지 구분하세요."
+  },
+  "/guide/defamation/defamation-deceased-defamation-survivors-action": {
+    "original": "2022도10369",
+    "label": "형법 제308조",
+    "url": "https://www.law.go.kr/법령/형법/제308조",
+    "summary": "",
+    "note": "사망한 사람에 대한 명예훼손은 공연히 허위의 사실을 적시했는지가 중요합니다. 문제의 글이 누구를 가리키는지와 어떤 부분이 사실과 다른지, 어느 범위에 공개됐는지 원문과 반박 자료를 함께 정리하세요."
+  },
+  "/guide/jeonse/jeonse-deposit-not-returned-move-out-procedure": {
+    "original": "2024다326398",
+    "label": "대법원 2025. 4. 15. 선고 2024다326398 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=605771",
+    "summary": "대법원은 임차인이 점유를 잃어 대항력이 사라진 뒤 임차권등기를 마쳤다면 이전 순위가 소급해 되살아나지 않고, 등기를 마친 때부터 새로운 대항력이 생긴다고 봤습니다.",
+    "note": "임차권등기명령을 신청한 날과 실제 등기부에 기재된 날을 구분하세요. 이사나 전입신고 변경 전에 등기 완료 여부와 기존의 점유·주민등록 상태를 확인하세요."
+  },
+  "/guide/assault/assault-drinking-sudden-fight-simple-vs-injury": {
+    "original": "2025도11886",
+    "label": "대법원 2025. 12. 4. 선고 2025도11886 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613225",
+    "summary": "대법원은 진단서의 작성 경위와 진료 내용, 피해자의 신체 상태와 일상생활에 미친 영향 등을 살펴 상해 여부를 판단해야 한다고 봤습니다.",
+    "note": "진단서에 적힌 치료 기간만으로 결정되지 않습니다. 사건 직후 나타난 증상과 진료 시점, 실제 치료 경과와 다른 원인이 있었는지 정리하세요."
+  },
+  "/guide/assault/assault-family-parent-sibling-domestic-violence": {
+    "original": "2021도15745",
+    "label": "대법원 2023. 7. 13. 선고 2021도15745 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=236933",
+    "summary": "대법원은 주문에서 끝나는 시점을 따로 정하지 않은 임시보호명령은 원칙적으로 적법한 피해자보호명령을 행위자에게 고지해 효력이 생길 때까지 유효하다고 봤습니다.",
+    "note": "명령을 내린 날과 효력이 발생한 날을 구분하세요. 두 결정의 주문과 고지 시점, 금지된 행위의 범위를 확인해야 합니다."
+  },
+  "/guide/assault/assault-club-group-collective-sentencing": {
+    "original": "2023도6355",
+    "label": "대법원 2023. 8. 31. 선고 2023도6355 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238653",
+    "summary": "대법원은 두 명 이상이 공동으로 폭행했다는 가중 규정을 적용하려면 현장에서 실제로 누가 함께 범행을 실행했는지 따져야 한다고 봤습니다.",
+    "note": "모임에 소속됐다는 사실과 각자의 가담 행위를 구분하세요. 피해자와 합의했을 때 처벌이나 형량이 어떻게 달라지는지까지 정한 판결은 아닙니다."
+  },
+  "/guide/child-support/child-support-periodic-to-lump-sum-modification": {
+    "original": "2022스646",
+    "label": "대법원 2022. 9. 29. 자 2022스646 결정",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=231435",
+    "summary": "대법원은 정해 둔 양육비를 줄이는 것이 자녀의 복리를 위해 필요한지, 부모의 경제 사정과 자녀의 양육에 어떤 영향을 미칠지 살펴야 한다고 봤습니다.",
+    "note": "감액 사건에서 제시한 기준입니다. 일시금으로 전환하려면 앞으로의 지출과 지급의 안정성, 기존 약정의 내용, 자녀에게 미치는 영향을 구체적으로 정리하세요."
+  },
+  "/guide/dui/dui-after-driving-drank-widmark-counter": {
+    "original": "2020도6417",
+    "label": "대법원 2023. 12. 28. 선고 2020도6417 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238891",
+    "summary": "대법원은 음주운전 당시의 혈중알코올농도를 계산으로 추정하려면 계산에 쓰인 개별 사실들에 엄격한 증명이 필요하다고 봤습니다.",
+    "note": "기록에 기재된 운전 시각과 측정 시각, 계산에서 전제한 사실과 이를 뒷받침하는 자료가 일치하는지 확인하세요. 추정값과 실제 측정값을 구분해야 합니다."
+  },
+  "/guide/dismissal/dismissal-under-1year-wage-claim-bypass-track": {
+    "original": "94누13053",
+    "label": "대법원 1995. 4. 25. 선고 94누13053 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=94%EB%88%8413053",
+    "summary": "근속 1년이 되기 전에 시말서를 다섯 번 제출한 근로자의 징계해고가 문제 됐습니다. 대법원은 해고가 징계권 남용이라고 본 원심판결을 파기하고 사건을 돌려보냈습니다.",
+    "note": "시말서 횟수나 근속기간 하나로 정당성이 결정되지 않습니다. 단체협약의 문구와 비위의 내용, 평소 근무 태도, 종전 징계 이력을 함께 확인하세요."
+  },
+  "/guide/divorce/divorce-post-judgment-child-support-visitation-modify": {
+    "original": "2023스637",
+    "label": "대법원 2024. 10. 8. 자 2023스637 결정",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=241781",
+    "summary": "대법원은 자녀가 이미 성년이 된 뒤 과거 양육비를 청구한 사건에서, 이혼 때의 재산상 합의와 양육비 부담의 관계 및 부모 양쪽의 경제적 사정 등을 살피도록 했습니다.",
+    "note": "과거 양육비 분담 사건입니다. 앞으로의 양육비나 면접교섭 일정을 변경하려는 경우에는 자녀의 생활과 복리에 어떤 변화가 생겼는지 별도로 정리하세요."
+  },
+  "/guide/jeonse/jeonse-empty-deposit-gap-investment-pre-contract-identification": {
+    "original": "2024다305087",
+    "label": "대법원 2025. 12. 4. 선고 2024다305087 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613167",
+    "summary": "대법원은 여러 구분건물에 공동근저당권이 설정된 사안에서, 다른 담보 호실의 선순위권리와 임대차 내역까지 확인해 설명하지 않은 중개사가 의무를 위반했을 여지가 크다고 봤습니다.",
+    "note": "해당 호실의 등기부만 확인하지 말고 공동담보목록과 다른 담보의 권리관계, 임차보증금 정보를 어떤 자료로 확인했는지 중개사에게 물어보세요. 공동담보의 구조에 따라 회수 위험이 달라질 수 있습니다."
+  },
+  "/guide/dismissal/dismissal-management-position-demotion-resign-pressure-track": {
+    "original": "2005두8788",
+    "label": "근로기준법 제23조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제23조",
+    "summary": "",
+    "note": "직위해제 통보와 사직을 요구하는 연락을 구분해 보관하세요. 회사가 내린 조치가 무엇인지, 임금과 직무가 어떻게 달라졌는지, 사직서를 썼다면 어떤 경위로 작성했는지 시간순으로 정리하세요."
+  },
+  "/guide/divorce/divorce-childless-property-division-housewife-track": {
+    "original": "93므409",
+    "label": "민법 제839조의2",
+    "url": "https://www.law.go.kr/법령/민법/제839조의2",
+    "summary": "",
+    "note": "자녀 유무로 재산분할 비율을 정하지 않습니다. 부부가 함께 형성한 재산과 그 유지에 기여한 내용을 살펴봅니다. 혼인 중 가사 분담, 생활비 관리와 배우자의 사업을 도운 내역 등을 재산의 변동 과정과 함께 정리하세요."
+  },
+  "/guide/dismissal/dismissal-coworker-romance-disclosed-fire-track": {
+    "original": "2024두40493",
+    "label": "대법원 2024. 9. 13. 선고 2024두40493 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=241577",
+    "summary": "대법원은 대기발령이 끝났어도 근로자 지위가 유지되고 보수 감액이나 승진 제한 같은 불이익이 해소되지 않았다면 그 조치를 다툴 이익이 있을 수 있다고 봤습니다.",
+    "note": "대기발령에 대한 구제 필요성을 다룬 판결입니다. 사내 교제를 이유로 한 해고가 정당한지는 실제 업무상 문제와 징계 근거, 절차를 따로 확인하세요."
+  },
+  "/guide/fraud/fraud-membership-club-prepaid-sudden-shutdown-track": {
+    "original": "2025도17027",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "회원권 판매 당시 이미 서비스를 제공하기 어렵다는 사실을 알면서도 어떤 안내를 했는지 확인하세요. 영업 종료 공지와 결제 시점, 판매 당시 이용 조건과 환불 약속을 대조하세요. 폐업 사실만으로 사기가 성립한다고 단정할 수 없습니다."
+  },
+  "/guide/defamation/defamation-medical-malpractice-anonymous-blog-doctor-victim-track": {
+    "original": "2022도10369",
+    "label": "형법 제307조",
+    "url": "https://www.law.go.kr/법령/형법/제307조",
+    "summary": "",
+    "note": "실명을 가렸더라도 병원명, 진료 날짜, 지역과 진료과 등으로 누군지 알아볼 수 있는지 살펴보세요. 실제로 경험한 내용, 의무기록에서 확인한 사실, 의료진에 대한 평가를 구분하고 글의 공개 범위도 확인하세요."
+  },
+  "/guide/defamation/defamation-celebrity-tabloid-rumor-personal-life-track": {
+    "original": "2024도14555",
+    "label": "대법원 2025. 5. 29. 선고 2024도14555 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612083",
+    "summary": "대법원은 사실 적시가 공공의 이익에 관한 것인지 판단할 때 내용과 성질, 공개한 상대방의 범위와 표현 방식 등 여러 사정을 함께 살펴야 한다고 봤습니다.",
+    "note": "유명인에 관한 이야기라는 점만으로 사생활 공개가 정당화되지는 않습니다. 사실 확인 근거, 공개할 필요성, 게시 범위와 목적을 따로 점검하세요."
+  },
+  "/guide/stalking/stalking-coworker-after-work-following-route-track": {
+    "original": "2025도9717",
+    "label": "스토킹범죄의 처벌 등에 관한 법률 제2조",
+    "url": "https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제2조",
+    "summary": "",
+    "note": "직장 동료가 업무와 관계없이 따라오거나 연락했다면 각각의 장소와 시각, 본인의 의사와 상대방의 반응을 정리하세요. 온라인에서 공개된 글을 본 사실과 직접 메시지를 보내거나 접근한 행위를 구분해 구체적인 경위를 살펴야 합니다."
+  },
+  "/guide/assault/assault-customer-store-clerk-late-night-track": {
+    "original": "2025도11886",
+    "label": "대법원 2025. 12. 4. 선고 2025도11886 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613225",
+    "summary": "대법원은 상해진단서가 작성된 경위와 진료 자료, 실제로 신체 기능에 어떤 영향이 있었는지 등 구체적인 사정을 살펴보도록 했습니다.",
+    "note": "폭행에 따른 상해를 입증하는 문제와 산재 인정은 별개입니다. 근무표와 당시 업무 내용, 사건 직후 증상과 진료 기록을 함께 보관하세요."
+  },
+  "/guide/inheritance/inheritance-limited-acceptance-undisclosed-asset-simple-acceptance-track": {
+    "original": "2019다29853",
+    "label": "대법원 2022. 7. 28. 선고 2019다29853 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=227703",
+    "summary": "대법원은 상속재산을 알고도 목록에서 뺐다는 사실만으로는 부족하며, 재산을 숨겨 상속채권자를 해치려는 의사가 있어야 한다고 판단했습니다. 그 의사는 이를 주장하는 쪽이 증명해야 합니다.",
+    "note": "재산을 알게 된 날과 누락 경위, 발견 후 알리거나 보완한 내역을 기록하세요. 상속재산을 따로 처분하거나 소비했다면 그 행위의 법적 효과도 별도로 검토해야 합니다."
   }
 }

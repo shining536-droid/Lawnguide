@@ -362,27 +362,27 @@ export const spokesBatch79DivorceInheritTraffic: SpokePage[] = [
         '한정승인 후 재산목록에 일부를 빠뜨리면 단순승인이 돼 빚을 다 떠안는지, 사해의사는 누가 입증하는지 막막하다면 의제 판단 5가지 트랙을 지금 확인하세요.',
     },
     intro:
-      '<p>"아버지가 빚을 많이 남기고 돌아가셔서 한정승인을 신고했는데, 나중에 보니 미처 알지 못했던 소액 예금과 오래된 차량이 재산목록에서 빠져 있었습니다. 채권자 측은 \'재산을 숨겼으니 단순승인한 것\'이라며 상속 빚 전부를 갚으라고 합니다. 단순히 빠뜨린 것만으로도 한정승인이 깨지고 빚을 다 떠안게 되는 건지, 무엇을 입증해야 하는지 막막합니다." 민법 제1026조 제3호는 한정승인이나 포기 후 상속재산을 은닉·부정소비하거나 고의로 재산목록에 기입하지 않은 때 단순승인을 한 것으로 보도록 규정하는 영역입니다. 대법원 2019다29853(대법원, 2022.07.29)은 위 \'고의로 재산목록에 기입하지 아니한 때\'에 해당하려면 상속인이 상속재산을 은닉하여 상속채권자를 해할 의사가 있어야 하고 그 증명책임은 이를 주장하는 측에 있다는 취지를 판시한 사례입니다. 당사자라면 ① 누락 경위 정리 ② 사해의사 점검 ③ 자료 보완 ④ 채권자 대응 ⑤ 청산 진행 5중 트랙으로 정리해두는 것을 검토할 수 있습니다.</p>',
+      "<p>한정승인 뒤 돌아가신 분의 예금을 새로 발견했다고 해서 곧바로 빚 전부를 떠안는다고 단정할 수 없습니다. 민법 제1026조 제3호의 재산목록 누락 문제는 언제 재산을 알았고 왜 목록에 빠졌는지가 중요합니다.</p>",
     sections: [
       {
-        title: 'Q. 한정승인 재산 누락 단순승인 의제 5단계 점검',
+        title: "1단계. 빠진 재산 확인하기",
         content:
-          '<p><strong style="color:#1e3a5f">A. 누락정리·의사점검·자료보완·채권자대응·청산 5단계로 검토할 수 있습니다.</strong></p>\n<ul>\n<li><strong>① 누락 경위 정리</strong> — 어떤 재산이 왜 누락됐는지 경위 정리.</li>\n<li><strong>② 사해의사 점검</strong> — 채권자를 해할 의사로 고의 누락했는지 검토.</li>\n<li><strong>③ 자료 보완</strong> — 누락 재산을 재산목록에 보완·정정.</li>\n<li><strong>④ 채권자 대응</strong> — 단순승인 의제 주장에 대한 반박 자료 준비.</li>\n<li><strong>⑤ 청산 진행</strong> — 한정승인 효력 유지 전제 청산 절차 진행.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: \'고의로 재산목록에 기입하지 아니한 때\'로 인정되려면 단순한 누락이 아니라 상속재산을 은닉해 상속채권자를 해할 의사가 있어야 하는 영역입니다. 그 사해의사에 대한 증명책임은 단순승인 의제를 주장하는 채권자 측에 있습니다.</blockquote>',
+          "<p>제출한 재산목록과 금융조회 결과, 등기자료를 맞춰 보세요. 빠진 것이 상속재산인지, 상속이 시작될 때 금액이 얼마였는지, 이미 다른 항목에 반영했는지 확인하세요.</p>",
       },
       {
-        title: '📌 이렇게 진행됩니다 — 가정법원·민사법원 5단계',
+        title: "2단계. 알게 된 시점 기록하기",
         content:
-          '<p><strong style="color:#1e3a5f">A. 경위 정리·목록 보완·대응·심리·청산 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 누락 재산·경위 확인 (즉시)</strong> — 누락 항목·인지 시점·금액 정리.</li>\n<li><strong>2단계 — 재산목록 보완·정정 (가능한 한 신속)</strong> — 법원·청산 절차에 보완 반영.</li>\n<li><strong>3단계 — 채권자 주장 대응 (단순승인 의제 다툼)</strong> — 사해의사 부존재 입증.</li>\n<li><strong>4단계 — 사해의사 심리 (수개월)</strong> — 은닉·고의성 여부 다툼.</li>\n<li><strong>5단계 — 한정승인 효력 유지 시 청산 진행</strong> — 상속재산 한도 변제.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 한정승인 필요서류, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">한정승인 재산 누락 단순승인 의제 대응 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=inheritance" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          "<p>한정승인 신고일, 재산목록 작성일, 금융기관의 회신을 받은 날과 실제로 재산을 파악한 날을 구분하세요. 통지서와 조회 결과를 보관하세요.</p>\n<div style=\"margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px\">\n<p style=\"margin:0 0 8px;font-size:1.05em\"><strong>💬 한정승인 필요서류, AI로 정리하기</strong></p>\n<p style=\"margin:0;font-size:0.95em\">한정승인 재산 누락 단순승인 의제 대응 트랙을 AI가 안내합니다.</p>\n<a href=\"/chat?domain=inheritance\" style=\"display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold\">AI로 정리하기 →</a>\n</div>",
       },
       {
-        title: '📋 준비서류 체크리스트 — 7가지',
+        title: "3단계. 누락 이유와 채권자에게 미친 영향 살피기",
         content:
-          '<p><strong style="color:#1e3a5f">A. 신분·재산·경위 갈래입니다.</strong></p>\n<ul>\n<li><strong>피상속인 기본증명서·가족관계증명서</strong></li>\n<li><strong>한정승인 심판문·신고 재산목록</strong></li>\n<li><strong>누락 재산 자료 (예금·차량 등 시점·금액)</strong></li>\n<li><strong>재산 인지 시점 입증 자료 (통지·조회 내역)</strong></li>\n<li><strong>안심상속 원스톱 서비스 조회 결과</strong></li>\n<li><strong>재산목록 보완·정정 자료</strong></li>\n<li><strong>사해의사 부존재 입증 자료 (단순 착오·미인지 경위)</strong></li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 채권자가 \'재산 은닉\'을 주장하더라도 사해의사 증명책임은 채권자 측에 있는 영역입니다. 누락이 단순 착오·미인지였음을 보여줄 수 있는 조회 시점·인지 경위 자료를 정리해두는 것이 좋습니다.</blockquote>',
+          "<p>대법원은 재산을 알고 있었다는 사정 외에 이를 숨겨 상속채권자를 해치려는 의사까지 필요하다고 봤습니다. 채권자에게 어떤 정보를 제공했는지, 그 재산을 어떻게 관리했는지 정리하세요.</p>",
       },
       {
-        title: '⚠️ 다툼 포인트 + 🏛️ 신청·상담 경로',
+        title: "4~5단계. 처분 여부 확인과 목록 보완",
         content:
-          '<p><strong style="color:#1e3a5f">A. 자주 발생하는 다툼과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>사해의사 유무</strong> — 채권자를 해할 의사가 있었는지.</li>\n<li><strong>고의성 판단</strong> — 단순 착오·미인지인지 고의 누락인지.</li>\n<li><strong>증명책임</strong> — 단순승인 의제를 주장하는 측이 입증.</li>\n<li><strong>누락 보완</strong> — 정정·보완으로 의제를 막을 수 있는지.</li>\n<li><strong>청산 범위</strong> — 한정승인 유지 시 상속재산 한도 변제.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·신고 기관</strong></p>\n<ul>\n<li><strong>대한법률구조공단 132</strong></li>\n<li><strong>한국가정법률상담소 1644-7077</strong></li>\n<li><strong>가정법원·민사법원 민원실</strong></li>\n<li><strong>관할 행정복지센터 (안심상속 원스톱 서비스)</strong></li>\n</ul>',
+          "<p>④ 누락 재산을 인출하거나 사용했다면 금액과 용도, 시점, 영수증을 정리하세요. ⑤ 발견한 재산을 임의로 사용하지 말고 담당 법원에 목록 보완 방법을 확인한 뒤 채권자 통지와 청산에 반영할 방법도 검토하세요.</p>",
       },
     ],
     cases: [
@@ -396,29 +396,29 @@ export const spokesBatch79DivorceInheritTraffic: SpokePage[] = [
     ],
     faq: [
       {
-        question: '재산을 빠뜨리면 원칙적으로 단순승인이 되나요?',
+        question: "통장을 뒤늦게 발견했다면 어떤 자료를 남기나요?",
         answer:
-          '<strong>단순 누락이 아니라 채권자를 해할 의사로 은닉한 경우에 단순승인 의제가 검토되는 영역입니다.</strong> 고의·사해의사 유무가 핵심입니다.',
+          "<p>처음 계좌를 확인한 자료, 잔액증명서, 기존 재산목록과 보완을 요청한 내역을 함께 보관하세요.</p>",
       },
       {
-        question: '사해의사는 누가 입증하나요?',
+        question: "알고도 목록에 쓰지 않으면 무조건 단순승인인가요?",
         answer:
-          '<strong>단순승인 의제를 주장하는 채권자 측에 증명책임이 있는 영역입니다.</strong> 누락이 착오·미인지였음을 보여줄 자료를 갖춰두는 것이 좋습니다.',
+          "<p>2019다29853 판결은 재산을 알면서 기재하지 않았다는 점만으로는 부족하다고 봤습니다. 누락의 구체적인 동기와 경위를 따져야 합니다.</p>",
       },
       {
-        question: '몰랐던 재산이 뒤늦게 나오면 어떻게 하나요?',
+        question: "채권자를 해치려는 의사는 누가 증명하나요?",
         answer:
-          '<strong>재산목록을 보완·정정해 청산 절차에 반영하는 것을 검토할 수 있는 영역입니다.</strong> 인지 시점과 경위를 함께 기록해두는 것이 좋습니다.',
+          "<p>이 사유로 법정단순승인이 성립했다고 주장하는 쪽이 증명해야 합니다. 상속인도 누락 경위와 발견 후 조치를 보여 줄 자료를 보관하세요.</p>",
       },
       {
-        question: '한정승인 신고 전 재산 조회는 어떻게 하나요?',
+        question: "재산목록만 고치면 문제가 모두 해결되나요?",
         answer:
-          '<strong>안심상속 원스톱 서비스 등으로 피상속인 재산을 조회해 목록에 반영하는 것을 검토할 수 있는 영역입니다.</strong> 누락을 줄이는 데 도움이 됩니다.',
+          "<p>보완 자체가 종전 행위의 효과를 모두 없애지는 않습니다. 재산 은닉이나 부정소비, 상속재산 처분 등 다른 쟁점도 구분해야 합니다.</p>",
       },
       {
-        question: '단순승인으로 인정되면 빚을 다 갚아야 하나요?',
+        question: "빚을 빠뜨린 경우도 똑같나요?",
         answer:
-          '<strong>법정단순승인이 인정되면 고유재산으로도 변제 책임을 질 수 있는 영역입니다.</strong> 그렇기에 사해의사 부존재를 다투는 대응이 중요합니다.',
+          "<p>재산을 숨겼다는 쟁점과 채권자를 누락한 청산 문제는 구분해야 합니다. 채권을 알게 된 시점과 통지·변제 현황을 확인하세요.</p>",
       },
     ],
     cta: { text: '한정승인 필요서류, AI로 정리하기', link: '/chat?domain=inheritance' },
