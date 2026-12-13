@@ -1,0 +1,68 @@
+name: LawnGuide release checks
+'on':
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: guide-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      TZ: Asia/Seoul
+    steps:
+      - name: Check out comparison revision
+        uses: actions/checkout@v6
+        with:
+          path: previous
+          ref: ${{ github.event.pull_request.base.sha || github.event.before || github.sha }}
+          persist-credentials: false
+      - name: Check out proposed revision
+        uses: actions/checkout@v6
+        with:
+          path: candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Build comparison revision and read its SEO policy
+        working-directory: previous
+        run: |
+          npm --prefix web ci --no-audit --no-fund
+          npm --prefix web run verify:prod
+          python scripts/seo_release_guard.py snapshot --mode static --out "$RUNNER_TEMP/before.json"
+      - name: Verify proposed build
+        working-directory: candidate
+        run: |
+          npm --prefix web ci --no-audit --no-fund
+          python -I -X utf8 scripts/check_legal_citations.py
+          npm --prefix web test
+          npm --prefix web run verify:prod
+          npm --prefix web run typecheck
+          python scripts/seo_release_guard.py snapshot --mode static --out "$RUNNER_TEMP/current.json"
+      - name: Check candidate against base policy
+        working-directory: previous
+        run: |
+          python scripts/seo_release_guard.py compare --baseline "$RUNNER_TEMP/before.json" --current "$RUNNER_TEMP/current.json" --report "$RUNNER_TEMP/delta.md"
+      - name: Check public deployment on main
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        working-directory: candidate
+        run: python scripts/guide_release_live.py "$RUNNER_TEMP/before.json" "$RUNNER_TEMP/current.json"
+      - name: Publish check summary
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/delta.md"; then head -c 30000 "$RUNNER_TEMP/delta.md" >> "$GITHUB_STEP_SUMMARY"; fi
