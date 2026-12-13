@@ -30,6 +30,7 @@ export function SeriesPage({topic, ruling}: {topic: Topic; ruling?: Ruling}) {
   const name = getDomainMeta(domain)!.name;
   const title = ruling?.title ?? topic.name;
   const path = ruling ? rulingUrl(ruling) : hubUrl(topic);
+  const isOrder = ruling && 'kind' in ruling && ruling.kind === '결정';
   const slug = ruling?.key ?? topic.key;
   const crumbs = [{label:'홈', href:'/'}, {label:name, href:'/guide/'+domain}, {label:topic.name, href:hubUrl(topic)}];
   if (ruling) crumbs.push({label:title, href:path});
@@ -56,7 +57,7 @@ export function SeriesPage({topic, ruling}: {topic: Topic; ruling?: Ruling}) {
           {crumbs.slice(0,-1).map(v => <span key={v.href}><Link href={v.href} className="underline underline-offset-4">{v.label}</Link>  /</span>)}
           <span>{ruling ? '판례 해설' : '주제별 안내'}</span>
         </nav>
-        <p className="text-sm font-semibold text-teal-200">{ruling ? `대법원 · ${ruling.date.replace(/-/g,'. ')}. 선고 · ${ruling.number}` : `${name} · 상황별 질문 10개`}</p>
+        <p className="text-sm font-semibold text-teal-200">{ruling ? `대법원 · ${ruling.date.replace(/-/g,'. ')}. ${isOrder ? '자' : '선고'} · ${ruling.number}` : `${name} · 상황별 질문 10개`}</p>
         <h1 className="mt-3 break-keep text-2xl font-bold leading-snug tracking-tight sm:text-3xl sm:leading-snug">{title}</h1>
         {!ruling && <p className="mt-5 font-semibold text-white">{topic.question}</p>}
         <p className="mt-3 leading-7 text-blue-50">{ruling?.answer ?? topic.lead}</p>
@@ -69,7 +70,7 @@ export function SeriesPage({topic, ruling}: {topic: Topic; ruling?: Ruling}) {
             <div key={label} className={i ? 'mt-7 border-t border-slate-100 pt-6' : ''}>
               <h2 className={heading}>{label}</h2><p className="mt-3 leading-7">{text}</p>
             </div>)}
-          <a href={ruling.ref} className={row+' mt-3 underline underline-offset-4'} target="_blank" rel="noopener noreferrer">국가법령정보센터 · 대법원 {ruling.number} 판결문 ↗</a>
+          <a href={ruling.ref} className={row+' mt-3 underline underline-offset-4'} target="_blank" rel="noopener noreferrer">국가법령정보센터 · 대법원 {ruling.number} {isOrder ? '결정문' : '판결문'} ↗</a>
         </section>
         <section className={box}><h2 className={heading}>준비할 자료</h2>
           <ul className="mt-3 list-disc space-y-2 pl-5 leading-7 marker:text-blue-600">{ruling.evidence.map(text=><li key={text}>{text}</li>)}</ul>
@@ -82,7 +83,7 @@ export function SeriesPage({topic, ruling}: {topic: Topic; ruling?: Ruling}) {
         <h2 className={heading}><span className="mr-3 text-sm text-teal-700">0{i+1}</span>{s.label}</h2>
         <ul className="mt-3 divide-y divide-slate-100">{s.links.map(l => <li key={l.href}><Link href={l.href} className={row}>{l.title}<span aria-hidden>→</span></Link></li>)}</ul>
       </section>)}
-      {related.length>0 && <section className={box}><h2 className={heading}>판결문으로 읽는 사례</h2>
+      {related.length>0 && <section className={box}><h2 className={heading}>{related.some(r => 'kind' in r && r.kind === '결정') ? '결정문으로 읽는 사례' : '판결문으로 읽는 사례'}</h2>
         {related.map(r => <Link key={r.key} href={rulingUrl(r)} className={row}>{r.title}<span aria-hidden>→</span></Link>)}
       </section>}
       <aside className="rounded-2xl bg-blue-50 p-5 sm:p-7">

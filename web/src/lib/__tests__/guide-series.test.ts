@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { articles, topics, rulings, shortAnswers, discovery, hubUrl, rulingUrl, applyCitationReview } from '../guide-series';
+import additions from '@/data/guide-series/part-3.json';
 import corrections from '@/data/guide-series/citations.json';
 import { SPOKE_PAGES } from '@/data/spoke-pages';
 
@@ -51,6 +52,29 @@ describe('주제별 안내와 판결 해설', () => {
       expect(new Set(r.links).size).toBe(2);
       for (const href of r.links) expect(articles.get(href)?.topic.domain).toBe(r.domain);
       for (const text of [r.story,r.decision,r.caution]) expect(text.length).toBeGreaterThan(60);
+    }
+  });
+
+  it('후속 해설은 각 세부 주제와 일대일로 연결하고 질문과 추천도 같은 주제 안에 둔다', () => {
+    expect(additions.groups).toHaveLength(20);
+    expect(additions.answers).toHaveLength(50);
+    expect(additions.cases).toHaveLength(20);
+    expect(new Set(topics.map(t => t.key)).size).toBe(topics.length);
+    for (const t of additions.groups) {
+      const selected = rulings.filter(r => r.topic === t.key);
+      expect(selected).toHaveLength(1);
+      expect(selected[0].links.every(u => articles.get(u)?.topic.key === t.key)).toBe(true);
+      for (const section of t.sections) {
+        const local = section.links.map(l => l.href);
+        expect(section.links.every(l => local.includes(l.peer))).toBe(true);
+      }
+    }
+    for (const a of additions.answers) {
+      expect(discovery(a.href).answer).toEqual(a);
+      expect(additions.groups.some(t => articles.get(a.href)?.topic.key === t.key)).toBe(true);
+    }
+    for (const r of additions.cases) {
+      expect(r.kind).toBe(/[스으]/.test(r.number) ? '결정' : '판결');
     }
   });
 
