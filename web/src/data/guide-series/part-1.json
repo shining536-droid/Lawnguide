@@ -1,0 +1,549 @@
+{
+  "groups": [
+    {
+      "key": "leaving-work",
+      "domain": "unemployment",
+      "name": "퇴사 사유와 실업급여",
+      "question": "사직서에 적힌 이유와 실제로 그만둔 이유가 다른가요?",
+      "lead": "퇴사를 먼저 제안한 사람과 마지막으로 일한 날을 적으세요. 회사에 업무 조정이나 휴직을 요청했다면 답변받은 날짜도 함께 표시하세요.",
+      "sections": [
+        {
+          "label": "퇴사를 고민하고 있다면",
+          "links": [
+            {
+              "href": "/guide/unemployment/voluntary-quit-approved-case-types",
+              "title": "자발적으로 퇴사해도 실업급여를 검토할 수 있는 사유",
+              "peer": "/guide/unemployment/unemployment-recommendation-vs-resignation-boundary"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-burnout-mental-health-quit",
+              "title": "번아웃으로 일을 그만두기 전에 남겨 둘 기록",
+              "peer": "/guide/unemployment/unemployment-recurring-illness-quit-medical-track"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-workplace-bullying-evidence-quit",
+              "title": "직장 내 괴롭힘으로 퇴사한 경우의 자료",
+              "peer": "/guide/unemployment/unemployment-sexual-harassment-quit-benefit"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-sexual-harassment-quit-benefit",
+              "title": "성희롱 피해와 퇴사 사이의 경위를 설명하는 법",
+              "peer": "/guide/unemployment/unemployment-workplace-bullying-evidence-quit"
+            }
+          ]
+        },
+        {
+          "label": "회사의 권고와 신고 내용이 다르다면",
+          "links": [
+            {
+              "href": "/guide/unemployment/unemployment-recommendation-vs-resignation-boundary",
+              "title": "권고사직과 자진퇴사를 구별할 때 볼 대화",
+              "peer": "/guide/unemployment/unemployment-separation-code-recommendation-to-voluntary-correction"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-separation-code-recommendation-to-voluntary-correction",
+              "title": "이직확인서에 자진퇴사로 적혔다면",
+              "peer": "/guide/unemployment/unemployment-recommended-resignation-eligibility-track"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-recommended-resignation-eligibility-track",
+              "title": "회사의 퇴직 권고를 받고 구직급여를 신청할 때",
+              "peer": "/guide/unemployment/unemployment-recommendation-vs-resignation-boundary"
+            }
+          ]
+        },
+        {
+          "label": "일을 계속하기 어려웠다면",
+          "links": [
+            {
+              "href": "/guide/unemployment/unemployment-pregnancy-maternity-just-cause",
+              "title": "임신·출산으로 퇴직했다면 확인할 사항",
+              "peer": "/guide/unemployment/voluntary-quit-approved-case-types"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-spouse-relocation-job-transfer-resign-track",
+              "title": "배우자 발령으로 이사할 때 통근 시간 확인하기",
+              "peer": "/guide/unemployment/voluntary-quit-approved-case-types"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-recurring-illness-quit-medical-track",
+              "title": "질병이 재발해 기존 업무가 어렵다면",
+              "peer": "/guide/unemployment/unemployment-burnout-mental-health-quit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "job-search",
+      "domain": "unemployment",
+      "name": "실업인정과 소득 신고",
+      "question": "다음 실업인정일까지 무엇을 제출해야 하나요?",
+      "lead": "실업인정 대상 기간을 달력에 표시한 뒤 구직 활동일과 실제로 일한 날을 구분하세요. 제출한 기록과 접수 결과도 따로 보관하면 누락을 찾기 쉽습니다.",
+      "sections": [
+        {
+          "label": "구직 활동 증빙",
+          "links": [
+            {
+              "href": "/guide/unemployment/job-search-activity-recognition-procedure",
+              "title": "입사 지원부터 실업인정 신청까지의 순서",
+              "peer": "/guide/unemployment/unemployment-online-class-job-search"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-online-class-job-search",
+              "title": "온라인 강의를 들은 날과 수료 기록 확인하기",
+              "peer": "/guide/unemployment/unemployment-job-search-activity-recognition-rejected-objection-track"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-job-search-activity-recognition-rejected-objection-track",
+              "title": "구직 활동이 인정되지 않았을 때 다시 낼 자료",
+              "peer": "/guide/unemployment/job-search-activity-recognition-procedure"
+            }
+          ]
+        },
+        {
+          "label": "지정일이나 근무 상태가 달라졌다면",
+          "links": [
+            {
+              "href": "/guide/unemployment/unemployment-missed-attendance",
+              "title": "실업인정일에 출석하지 못했다면",
+              "peer": "/guide/unemployment/unemployment-job-search-activity-recognition-rejected-objection-track"
+            },
+            {
+              "href": "/guide/unemployment/reemployment-during-benefits-remaining",
+              "title": "재취업한 날과 남은 급여 확인하기",
+              "peer": "/guide/unemployment/unemployment-short-part-time-unreport-rescue"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-illness-suspension",
+              "title": "구직 중 질병이 생긴 경우의 상병급여",
+              "peer": "/guide/unemployment/unemployment-pregnancy-benefit-extension"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-pregnancy-benefit-extension",
+              "title": "임신·출산으로 구직이 어려워진 경우",
+              "peer": "/guide/unemployment/unemployment-illness-suspension"
+            }
+          ]
+        },
+        {
+          "label": "소득 신고와 반환 통지가 있다면",
+          "links": [
+            {
+              "href": "/guide/unemployment/unemployment-short-part-time-unreport-rescue",
+              "title": "하루 아르바이트를 신고에서 빠뜨렸다면",
+              "peer": "/guide/unemployment/unemployment-fraud-penalty-response"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-fraud-penalty-response",
+              "title": "부정수급 조사 통지를 받은 뒤 정리할 자료",
+              "peer": "/guide/unemployment/unemployment-fraud-collection-notice-appeal"
+            },
+            {
+              "href": "/guide/unemployment/unemployment-fraud-collection-notice-appeal",
+              "title": "반환 결정에 이의가 있을 때 확인할 문서",
+              "peer": "/guide/unemployment/unemployment-fraud-penalty-response"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "injury-settlement",
+      "domain": "traffic-accident",
+      "name": "교통사고 합의와 치료",
+      "question": "보험사가 합의를 제안했는데 치료가 남았나요?",
+      "lead": "지금까지 발생한 비용과 앞으로 예상되는 비용을 나누세요. 보험사가 보낸 산출 내역, 담당 의료진의 소견과 합의서 문구를 옆에 두고 확인하면 빠진 항목을 찾기 쉽습니다.",
+      "sections": [
+        {
+          "label": "합의서에 서명하기 전",
+          "links": [
+            {
+              "href": "/guide/traffic-accident/traffic-accident-settlement-mistakes",
+              "title": "서명 전에 놓치기 쉬운 합의 조건",
+              "peer": "/guide/traffic-accident/settlement-offer-dont-accept-immediately-reasons"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-delay-settlement-additional-treatment",
+              "title": "치료가 남아 있을 때 보험사에 확인할 사항",
+              "peer": "/guide/traffic-accident/insurance-lowball-settlement-response"
+            },
+            {
+              "href": "/guide/traffic-accident/settlement-offer-dont-accept-immediately-reasons",
+              "title": "첫 제안을 바로 받아들일지 고민된다면",
+              "peer": "/guide/traffic-accident/traffic-delay-settlement-additional-treatment"
+            }
+          ]
+        },
+        {
+          "label": "금액과 치료 경과를 비교할 때",
+          "links": [
+            {
+              "href": "/guide/traffic-accident/traffic-accident-whiplash-compensation",
+              "title": "경추 염좌와 후유장해를 구분하는 자료",
+              "peer": "/guide/traffic-accident/traffic-accident-aftereffect-additional-claim-settlement"
+            },
+            {
+              "href": "/guide/traffic-accident/how-much-settlement-appropriate-qa",
+              "title": "제안받은 합의금을 항목별로 비교하기",
+              "peer": "/guide/traffic-accident/insurance-lowball-settlement-response"
+            },
+            {
+              "href": "/guide/traffic-accident/insurance-lowball-settlement-response",
+              "title": "보험사 산정액이 낮아 보일 때 요청할 내역",
+              "peer": "/guide/traffic-accident/how-much-settlement-appropriate-qa"
+            }
+          ]
+        },
+        {
+          "label": "합의 후 증상과 사고 유형별 쟁점",
+          "links": [
+            {
+              "href": "/guide/traffic-accident/traffic-accident-aftereffect-additional-claim-settlement",
+              "title": "합의 뒤 새로 나타난 증상과 추가 청구",
+              "peer": "/guide/traffic-accident/traffic-accident-whiplash-compensation"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-accident-low-speed-rear-injury",
+              "title": "가벼운 추돌 후 늦게 통증이 시작됐다면",
+              "peer": "/guide/traffic-accident/traffic-accident-aftereffect-additional-claim-settlement"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-accident-bicycle-pedestrian-settlement",
+              "title": "자전거와 보행자가 부딪힌 경우의 합의",
+              "peer": "/guide/traffic-accident/traffic-accident-settlement-mistakes"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-accident-infant-carseat-nonuse-settlement-reduction-track",
+              "title": "카시트 미착용과 자녀의 손해배상 문제",
+              "peer": "/guide/traffic-accident/how-much-settlement-appropriate-qa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fault-evidence",
+      "domain": "traffic-accident",
+      "name": "과실비율과 사고 증거",
+      "question": "내 차의 과실이 높게 잡힌 이유를 어디서 확인할까요?",
+      "lead": "충돌 직전부터 정차할 때까지를 시간순으로 적으세요. 직접 확인한 사실과 다른 사람이 설명한 내용을 나누고, 각각 어떤 영상이나 사진이 있는지 표시하세요.",
+      "sections": [
+        {
+          "label": "영상이 남아 있다면",
+          "links": [
+            {
+              "href": "/guide/traffic-accident/traffic-accident-fault-ratio-dispute",
+              "title": "보험사가 적용한 과실 기준과 다른 점 찾기",
+              "peer": "/guide/traffic-accident/dashcam-fault-rebuttal"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-accident-dashcam-evidence-guide",
+              "title": "블랙박스 원본을 보관하고 제출하는 순서",
+              "peer": "/guide/traffic-accident/traffic-accident-dashcam-data-recovery-insurance-dispute"
+            },
+            {
+              "href": "/guide/traffic-accident/dashcam-fault-rebuttal",
+              "title": "내 차의 과실을 영상으로 반박하려면",
+              "peer": "/guide/traffic-accident/traffic-accident-dashcam-evidence-guide"
+            }
+          ]
+        },
+        {
+          "label": "영상이 없거나 여러 차가 부딪혔다면",
+          "links": [
+            {
+              "href": "/guide/traffic-accident/no-dashcam-fault-proof",
+              "title": "블랙박스가 없을 때 찾을 다른 자료",
+              "peer": "/guide/traffic-accident/traffic-accident-fault-ratio-dispute"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-accident-dashcam-data-recovery-insurance-dispute",
+              "title": "영상이 사라진 경우 복구와 대체 증거",
+              "peer": "/guide/traffic-accident/no-dashcam-fault-proof"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-accident-highway-multi-collision",
+              "title": "고속도로 다중 추돌의 충돌 순서 구분",
+              "peer": "/guide/traffic-accident/traffic-accident-multi-vehicle-pile-up-fault"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-accident-tunnel-multi-car",
+              "title": "터널 안에서 여러 대가 부딪힌 경우",
+              "peer": "/guide/traffic-accident/traffic-accident-highway-multi-collision"
+            }
+          ]
+        },
+        {
+          "label": "후방 추돌과 충돌 순서",
+          "links": [
+            {
+              "href": "/guide/traffic-accident/traffic-accident-rear-end-30-percent-fault-rebuttal",
+              "title": "뒤에서 받혔는데 내 과실도 있다면",
+              "peer": "/guide/traffic-accident/traffic-accident-rear-end-sudden-brake-fault"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-accident-multi-vehicle-pile-up-fault",
+              "title": "여러 차량의 주장이 서로 다를 때",
+              "peer": "/guide/traffic-accident/traffic-accident-highway-multi-collision"
+            },
+            {
+              "href": "/guide/traffic-accident/traffic-accident-rear-end-sudden-brake-fault",
+              "title": "앞차가 급정거했다는 주장에 대응하려면",
+              "peer": "/guide/traffic-accident/traffic-accident-rear-end-30-percent-fault-rebuttal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extra-pay",
+      "domain": "wage",
+      "name": "야간·연장·휴일 수당",
+      "question": "근무표에 있는 시간이 급여명세서에서 빠졌나요?",
+      "lead": "하루씩 출퇴근 시각과 실제로 쉰 시간을 적고 근로계약서의 고정수당 항목과 맞춰 보세요. 같은 달의 근무표와 급여명세서를 놓고 비교하는 게 좋습니다.",
+      "sections": [
+        {
+          "label": "누락된 시간부터 찾기",
+          "links": [
+            {
+              "href": "/guide/wage/wage-overtime-unpaid-claim",
+              "title": "퇴근 후 계속 일했는데 수당을 못 받았다면",
+              "peer": "/guide/wage/wage-overtime-no-prior-approval-tacit-acceptance-claim-track"
+            },
+            {
+              "href": "/guide/wage/wage-comprehensive-pay-overtime-cap-excess-track",
+              "title": "포괄임금 약정에서 정한 시간을 넘겼다면",
+              "peer": "/guide/wage/wage-comprehensive-night-holiday-overtime-shortfall"
+            },
+            {
+              "href": "/guide/wage/wage-shift-night-difference-no-applied-claim-track",
+              "title": "야간근무 시간이 급여에서 빠졌다면",
+              "peer": "/guide/wage/wage-night-shift-allowance-base-included-track"
+            }
+          ]
+        },
+        {
+          "label": "휴일·야간 근무가 겹친 경우",
+          "links": [
+            {
+              "href": "/guide/wage/wage-holiday-work-50-50-additional-pay-track",
+              "title": "휴일에 일한 시간과 지급액 대조하기",
+              "peer": "/guide/wage/wage-holiday-allowance-saturday-sunday-track"
+            },
+            {
+              "href": "/guide/wage/wage-night-shift-allowance-base-included-track",
+              "title": "야간수당이 기본급에 이미 들었다는 설명",
+              "peer": "/guide/wage/wage-shift-night-difference-no-applied-claim-track"
+            },
+            {
+              "href": "/guide/wage/wage-comprehensive-night-holiday-overtime-shortfall",
+              "title": "고정수당과 야간·휴일근로 차액 비교하기",
+              "peer": "/guide/wage/wage-comprehensive-pay-overtime-cap-excess-track"
+            },
+            {
+              "href": "/guide/wage/wage-alternate-day-shift-overtime-night-holiday-claim",
+              "title": "격일 근무 중 야간과 휴일이 겹쳤다면",
+              "peer": "/guide/wage/wage-holiday-work-50-50-additional-pay-track"
+            },
+            {
+              "href": "/guide/wage/wage-holiday-allowance-saturday-sunday-track",
+              "title": "토요일과 일요일 중 어느 날이 휴일일까",
+              "peer": "/guide/wage/wage-holiday-work-50-50-additional-pay-track"
+            }
+          ]
+        },
+        {
+          "label": "계산 기준과 업무 지시 기록",
+          "links": [
+            {
+              "href": "/guide/wage/wage-base-salary-hidden-allowance-revealed-track",
+              "title": "수당 명칭과 통상임금 산입 여부",
+              "peer": "/guide/wage/wage-comprehensive-pay-overtime-cap-excess-track"
+            },
+            {
+              "href": "/guide/wage/wage-overtime-no-prior-approval-tacit-acceptance-claim-track",
+              "title": "사전 승인이 없어도 야근 기록을 남겨야 하는 이유",
+              "peer": "/guide/wage/wage-overtime-unpaid-claim"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "href": "/guide/unemployment/voluntary-quit-approved-case-types",
+      "question": "자진퇴사라고 적힌 이직확인서만으로 수급 여부가 정해지나요?",
+      "answer": "이직확인서의 기재와 실제 퇴사 사유가 다를 때는 퇴사 경위를 설명할 자료를 고용센터에 함께 제시하세요. 누가 언제 퇴직을 제안했는지, 계속 근무하기 위해 어떤 조정을 요청했는지 날짜별로 정리하는 게 도움이 됩니다. 가입 기간과 구직 가능 여부도 별도로 심사합니다.",
+      "source": "고용보험법 시행규칙 별표 2",
+      "url": "https://www.law.go.kr/법령/고용보험법시행규칙/제101조"
+    },
+    {
+      "href": "/guide/unemployment/unemployment-burnout-mental-health-quit",
+      "question": "번아웃으로 사표를 냈는데 진단서만 있으면 될까요?",
+      "answer": "진단서에는 증상이 업무 수행에 어떤 영향을 주었는지 드러나는지가 중요합니다. 업무 전환이나 휴직을 할 수 없었던 사정도 확인하므로 당시 근무표, 의사 소견과 회사 답변을 함께 준비하세요. 퇴사 뒤 지금은 일을 구할 수 있는지도 구분해 설명하세요.",
+      "source": "고용보험법 시행규칙 별표 2",
+      "url": "https://www.law.go.kr/법령/고용보험법시행규칙/제101조"
+    },
+    {
+      "href": "/guide/unemployment/unemployment-separation-code-recommendation-to-voluntary-correction",
+      "question": "회사가 퇴사 사유를 잘못 신고하면 무엇부터 요청할까요?",
+      "answer": "이직확인서의 사유와 실제 대화를 대조한 뒤 회사에 사실과 다른 부분을 구체적으로 적어 정정을 요청하세요. 답을 받지 못해도 신청을 미루지 말고 고용센터에 신고 내용과 다른 점을 알리세요. 원본 대화와 정정 요청을 남겨 두면 경위를 설명할 수 있습니다.",
+      "source": "고용보험법 제58조",
+      "url": "https://www.law.go.kr/법령/고용보험법/제58조"
+    },
+    {
+      "href": "/guide/unemployment/job-search-activity-recognition-procedure",
+      "question": "채용 사이트에서 지원한 뒤 공고가 사라지면 어떻게 증명하나요?",
+      "answer": "공고가 내려가기 전에 회사명·모집 직무가 보이는 공고와 지원일이 남은 접수 내역을 함께 저장하세요. 이미 사라졌다면 지원 완료 메일이나 취업활동증명서를 확보하고, 담당 고용센터에 해당 회차에 필요한 증빙을 확인하세요.",
+      "source": "고용보험법 제44조",
+      "url": "https://www.law.go.kr/법령/고용보험법/제44조"
+    },
+    {
+      "href": "/guide/unemployment/unemployment-missed-attendance",
+      "question": "실업인정일을 하루 놓쳤다면 다음 회차까지 기다려도 될까요?",
+      "answer": "바로 관할 고용센터에 연락해 지정일 변경이나 별도 절차가 가능한지 확인하세요. 단순 착오와 출석이 어려웠던 사유는 처리 기준이 다를 수 있습니다. 원래 지정일과 사유가 발생한 시점, 진료확인서 등 관련 기록을 준비하세요.",
+      "source": "고용보험법 제44조",
+      "url": "https://www.law.go.kr/법령/고용보험법/제44조"
+    },
+    {
+      "href": "/guide/unemployment/unemployment-short-part-time-unreport-rescue",
+      "question": "하루 일한 아르바이트비가 다음 달에 입금되면 언제 알리나요?",
+      "answer": "급여 입금일만 보고 신고 시점을 정하지 마세요. 실제로 일한 날, 시간, 약정한 금액과 지급 예정일을 나눠 적고 그 근무일이 속한 실업인정 신청에서 알리세요. 이미 제출했다면 고용센터에 정정 방법을 문의하세요.",
+      "source": "고용보험법 제47조",
+      "url": "https://www.law.go.kr/법령/고용보험법/제47조"
+    },
+    {
+      "href": "/guide/traffic-accident/traffic-delay-settlement-additional-treatment",
+      "question": "물리치료가 끝나기 전에 보험사에 합의 금액을 물어봐도 될까요?",
+      "answer": "산출 내역을 받아 검토하는 것과 합의 조건에 동의하는 것은 구분해 두세요. 아직 치료 중이라면 통화나 문자에서 검토 중이라고 밝히고 향후 치료비가 어디까지 포함됐는지 물어보세요. 동의 의사로 읽힐 답변은 범위를 확인한 뒤에 하세요.",
+      "source": "민법 제731조",
+      "url": "https://www.law.go.kr/법령/민법/제731조"
+    },
+    {
+      "href": "/guide/traffic-accident/insurance-lowball-settlement-response",
+      "question": "보험사 제안에는 치료비가 포함됐는지 어떻게 알 수 있나요?",
+      "answer": "보험사가 병원에 이미 지급한 금액, 앞으로의 치료 예상액, 본인에게 지급할 금액을 나눠 적은 내역을 요청하세요. 통장에 들어올 돈만 비교하면 항목이 겹치거나 빠진 이유를 찾기 어렵습니다. 계산 기준이 다른 항목만 표시해 다시 물어보세요.",
+      "source": "민법 제763조",
+      "url": "https://www.law.go.kr/법령/민법/제763조"
+    },
+    {
+      "href": "/guide/traffic-accident/traffic-accident-dashcam-evidence-guide",
+      "question": "블랙박스 시간이 실제 사고 시각과 다르면 영상을 편집해야 하나요?",
+      "answer": "원본은 그대로 보관하세요. 실제 시각을 확인할 수 있는 신고 기록이나 다른 영상과 비교해 몇 분 차이가 나는지 메모하고, 제출할 사본에만 설명을 붙이세요. 사고 직전과 직후가 함께 담긴 구간도 남겨 두세요.",
+      "source": "과실비율정보포털",
+      "url": "https://accident.knia.or.kr/fault-dispute"
+    },
+    {
+      "href": "/guide/traffic-accident/no-dashcam-fault-proof",
+      "question": "상가 CCTV가 유일한 사고 영상이면 누구에게 요청하나요?",
+      "answer": "관리 주체를 확인해 사고 시각, 위치와 차량 진행 방향을 적어 해당 구간 보관을 먼저 요청하세요. 보관 요청만으로 원본 제공이 보장되지는 않습니다. 다른 사람이 촬영됐다면 열람 범위와 가림 처리 절차를 확인하고 경찰이나 보험사에도 위치를 알리세요.",
+      "source": "개인정보 보호법 제35조",
+      "url": "https://www.law.go.kr/법령/개인정보보호법/제35조"
+    },
+    {
+      "href": "/guide/wage/wage-shift-night-difference-no-applied-claim-track",
+      "question": "야간 근무 중 자정을 넘긴 시간은 어떻게 표시할까요?",
+      "answer": "출근한 날짜와 실제 퇴근 날짜를 모두 적고 오후 10시부터 다음 날 오전 6시까지 실제로 일한 구간을 따로 표시하세요. 그중 자유롭게 쉰 시간과 대기 지시를 받은 시간을 나눠야 합니다. 가산수당 규정 적용 여부는 사업장 규모 등도 확인하세요.",
+      "source": "근로기준법 제56조",
+      "url": "https://www.law.go.kr/법령/근로기준법/제56조"
+    },
+    {
+      "href": "/guide/wage/wage-overtime-no-prior-approval-tacit-acceptance-claim-track",
+      "question": "야근 신청이 반려됐는데 팀장이 일을 계속 시켰다면요?",
+      "answer": "반려된 신청서와 그 뒤 받은 지시를 한 줄의 시간표에 놓고 보세요. 마감 요청, 수정 지시와 제출 시각이 이어지는 메시지를 보존하세요. 회사에 머문 시간과 업무를 지시받아 실제 일한 시간을 구분하는 게 중요합니다.",
+      "source": "근로기준법 제50조",
+      "url": "https://www.law.go.kr/법령/근로기준법/제50조"
+    },
+    {
+      "href": "/guide/unemployment/unemployment-after-childcare-leave-eligibility",
+      "question": "육아휴직이 끝난 날 바로 퇴사하면 실업급여를 받을 수 있나요?",
+      "answer": "복직한 날 수만으로 결정되지 않습니다. 돌봄 때문에 업무를 계속하기 어려웠고 회사가 휴가나 휴직을 허용할 수 없었는지 등 실제 사정을 봅니다. 보육 시간표, 근무 조정 요청과 답변을 준비하세요. 구직급여를 받을 때에는 다시 일할 의사와 능력 등도 필요합니다.",
+      "source": "고용보험법 시행규칙 별표 2",
+      "url": "https://www.law.go.kr/법령/고용보험법시행규칙/제101조"
+    },
+    {
+      "href": "/guide/wage/wage-unused-annual-leave-claim",
+      "question": "회사가 바쁘다는 이유로 신청한 연차를 거부할 수 있나요?",
+      "answer": "연차 규정이 적용되는 근로자에게는 원칙적으로 청구한 시기에 휴가를 줍니다. 다만 그 시기에 쉬면 사업 운영에 막대한 지장이 있는 경우 사용자가 시기를 변경할 수 있습니다. 거절 이유와 가능한 다른 날짜를 서면으로 물어보고, 사용촉진 통지가 있었다면 별도로 보관하세요.",
+      "source": "근로기준법 제60조",
+      "url": "https://www.law.go.kr/법령/근로기준법/제60조"
+    },
+    {
+      "href": "/guide/traffic-accident/traffic-accident-victim-direct-claim-against-insurer-procedure-track",
+      "question": "상대방이 대인접수를 거부하면 병원비를 전부 제가 내야 하나요?",
+      "answer": "상대 운전자가 접수하지 않아도 자동차손해배상 보장법상 배상책임이 성립하면 피해자가 보험사 등에 직접 보험금 등을 청구할 수 있습니다. 사고 경위와 부상 사이의 관계를 보여 줄 사고 자료, 진단서와 영수증을 챙겨 보험사에 절차를 확인하세요. 청구와 전액 지급은 별개의 문제입니다.",
+      "source": "자동차손해배상 보장법 제10조",
+      "url": "https://www.law.go.kr/법령/자동차손해배상보장법/제10조"
+    }
+  ],
+  "cases": [
+    {
+      "key": "parental-benefit-deadline",
+      "domain": "unemployment",
+      "topic": "leaving-work",
+      "title": "육아휴직급여 신청을 늦게 하면 소멸시효가 남아 있어도 못 받나요?",
+      "answer": "구법을 적용한 이 사건에서는 신청 기간을 넘긴 청구를 인정하지 않았습니다. 퇴사한 뒤 구직급여를 받을 수 있는지와는 다른 문제입니다.",
+      "story": "근로자는 2015년 12월 29일 육아휴직을 마치고 2017년 2월 24일에야 급여를 신청했습니다. 고용센터는 신청 기간이 지났다는 이유로 거절했습니다. 쟁점은 별도의 소멸시효가 남아 있다면 뒤늦게라도 신청할 수 있는지였습니다.",
+      "decision": "대법원 전원합의체 다수의견은 당시 법이 정한 휴직 종료 후 12개월을 권리를 행사할 수 있는 기간으로 해석했습니다. 급여가 필요한 시점에 생활을 지원하려는 목적 등을 고려했습니다. 신청을 독려하는 절차에 불과하다는 반대의견도 있었지만 대법원은 원심을 파기환송했습니다.",
+      "caution": "이 판결에는 2019년 개정 전 법이 적용됐습니다. 본인의 휴직 기간에 적용되는 법령과 신청할 수 없었던 사유에 관한 예외를 별도로 확인하세요. 구직급여를 신청한다면 퇴사 사유와 구직 가능성을 따로 정리하세요.",
+      "evidence": [
+        "휴직 시작일과 종료일이 적힌 확인서",
+        "신청서 접수증과 고용센터 결정서",
+        "기간 안에 신청하기 어려웠던 사정을 보여 주는 자료"
+      ],
+      "number": "2018두47264",
+      "date": "2021-03-18",
+      "ref": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=217397",
+      "links": [
+        "/guide/unemployment/unemployment-pregnancy-maternity-just-cause",
+        "/guide/unemployment/voluntary-quit-approved-case-types"
+      ]
+    },
+    {
+      "key": "collision-deductible",
+      "domain": "traffic-accident",
+      "topic": "fault-evidence",
+      "title": "자차보험으로 먼저 수리하면 자기부담금도 돌려받을 수 있나요?",
+      "answer": "양쪽에 과실이 있었다면 이 판결과 같은 약관과 처리 조건에서 자기부담금 중 상대방 책임 비율에 해당하는 금액을 청구할 수 있습니다.",
+      "story": "여러 차량 소유자가 자기차량손해보험으로 차를 고쳤습니다. 보험사가 자기부담금을 뺀 수리비를 먼저 지급하자 차주들은 남은 자기부담금을 상대 차량 측에 청구했습니다. 보험사도 자신이 지급한 돈을 상대방에게 청구할 수 있어 두 권리가 어디까지 겹치는지가 문제였습니다.",
+      "decision": "대법원은 약관과 자기부담금의 취지를 함께 봤습니다. 해당 약관 아래에서는 보험사와 차주가 실제로 부담한 금액에 따라 상대방의 책임액을 나눠야 한다고 판단했습니다. 일부 원고에 관한 원심 판단을 파기해 다시 심리하도록 했습니다.",
+      "caution": "자기부담금이 30만 원이고 상대방 책임이 70%라면 이 방식의 계산 예시는 21만 원입니다. 이미 지급받은 금액, 실제 약관과 보험사의 선처리 여부를 대조하세요. 부상 치료비와 후유증 합의에는 이 계산식을 그대로 쓰지 않습니다.",
+      "evidence": [
+        "사고 당시의 자차보험 약관",
+        "수리비 명세와 자기부담금 영수증",
+        "과실비율 자료와 양쪽 보험사의 지급 내역"
+      ],
+      "number": "2022다287284",
+      "date": "2026-01-29",
+      "ref": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616249",
+      "links": [
+        "/guide/traffic-accident/traffic-accident-fault-ratio-dispute",
+        "/guide/traffic-accident/traffic-accident-multi-vehicle-pile-up-fault"
+      ]
+    },
+    {
+      "key": "inclusive-minimum-wage",
+      "domain": "wage",
+      "topic": "extra-pay",
+      "title": "야근수당이 포함된 월급이면 최저임금을 어떻게 비교할까요?",
+      "answer": "월급에 시간외 수당까지 섞여 있다면 총액을 근무시간으로 단순히 나눈 값만으로 판단하기 어렵습니다. 먼저 최저임금과 비교할 임금 항목을 가려야 합니다.",
+      "story": "근로자가 운반 작업 중 사망한 뒤 손해배상액을 산정하면서 생전 임금이 최저임금에 미달했는지가 문제가 됐습니다. 월 단위 포괄임금에 어떤 수당이 얼마나 들어 있었는지 명확히 나뉘지 않은 사안이었습니다.",
+      "decision": "대법원은 최저임금에 못 미치는 포괄임금 약정의 효력을 인정할 수 없다고 봤습니다. 이 사건에서는 약정한 근로시간과 가산율 등을 반영해 월급에서 비교 대상 임금을 따로 구해야 했습니다. 원심에서 피고가 패소한 부분을 파기환송했습니다.",
+      "caution": "판결은 당시 최저임금법 시행령을 적용했습니다. 근무 연도와 주휴시간 처리 기준이 다르면 계산 결과가 달라집니다. 최저임금 미달 여부와 별도의 미지급 연장수당이 있는지는 나누어 계산하세요.",
+      "evidence": [
+        "적용 연도별 임금 약정서",
+        "기본급과 고정수당이 표시된 명세서",
+        "출퇴근과 밤 근무·휴일 근무를 구분한 기록"
+      ],
+      "number": "2020다300299",
+      "date": "2024-12-26",
+      "ref": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=600493",
+      "links": [
+        "/guide/wage/wage-comprehensive-pay-overtime-cap-excess-track",
+        "/guide/wage/wage-comprehensive-night-holiday-overtime-shortfall"
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { TopicDirectory } from '@/components/GuideSeries';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
@@ -390,6 +391,8 @@ export default function GuideHubPage({ params }: PageProps) {
             <p className="mt-2 text-gray-600">{meta.description}</p>
           </div>
 
+          <TopicDirectory domain={params.domain} />
+
           {/* Top Questions - 많이 찾는 상황 */}
           {rich.topQuestions && rich.topQuestions.length > 0 && (
             <section className="mb-8 rounded-xl border-2 border-primary-200 bg-primary-50 p-6">
@@ -673,6 +676,8 @@ export default function GuideHubPage({ params }: PageProps) {
           <h1 className="mt-3 text-2xl font-bold text-navy-700">{getHubTitle(params.domain, meta.name)}</h1>
           <p className="mt-2 text-gray-600">{meta.description}</p>
         </div>
+
+        <TopicDirectory domain={params.domain} />
 
         {/* Introduction */}
         {guide && (

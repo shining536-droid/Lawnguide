@@ -1,3 +1,4 @@
+import { topics, rulings, hubUrl, rulingUrl } from '@/lib/guide-series';
 import { MetadataRoute } from 'next';
 import { DOMAINS } from '@/lib/domains';
 import { SPOKE_PAGES } from '@/data/spoke-pages';
@@ -33,5 +34,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...home, ...guide, ...spoke];
+  const seriesPages = [...topics.map(hubUrl), ...rulings.map(rulingUrl)].map(path => ({
+    url: baseUrl + path,
+    lastModified: '2026-12-13',
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }));
+  return [...home, ...guide, ...spoke, ...seriesPages];
 }

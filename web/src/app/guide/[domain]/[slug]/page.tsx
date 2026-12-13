@@ -1,4 +1,5 @@
-import { checkedEvidence } from '@/lib/guide-evidence';
+import { checkedEvidence, reviewedText } from '@/lib/guide-evidence';
+import { discovery, applyCitationReview } from '@/lib/guide-series';
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 import Link from 'next/link';
@@ -26,8 +27,9 @@ export function generateStaticParams() {
 }
 
 export function generateMetadata({ params }: PageProps): Metadata {
-  const page = getSpokePage(params.domain, params.slug);
-  if (!page) return {};
+  const source = getSpokePage(params.domain, params.slug);
+  if (!source) return {};
+  const page = reviewedText(source);
   const domainMeta = getDomainMeta(params.domain);
   return {
     title: page.meta.title,
@@ -47,8 +49,10 @@ export function generateMetadata({ params }: PageProps): Metadata {
 
 export default function GuideSpokePage({ params }: PageProps) {
   if (!isValidDomain(params.domain)) notFound();
-  const page = getSpokePage(params.domain, params.slug);
-  if (!page) notFound();
+  const source = getSpokePage(params.domain, params.slug);
+  if (!source) notFound();
+  const page = applyCitationReview(reviewedText(source));
+  const { links, answer } = discovery(`/guide/${params.domain}/${params.slug}`);
   const evidence = checkedEvidence(page);
   const split = page.cta.layout === 'split';
   const domainMeta = getDomainMeta(params.domain);
@@ -139,7 +143,7 @@ export default function GuideSpokePage({ params }: PageProps) {
 
   return (
     <main className="min-h-screen bg-gray-50">
-      <ScrollDepthTracker pageSlug={page.slug} pageDomain={page.domain} trackGuideLinks={split} />
+      <ScrollDepthTracker pageSlug={page.slug} pageDomain={page.domain} trackGuideLinks={split || links.length > 0} />
       {/* JSON-LD Structured Data */}
       <script
         type="application/ld+json"
@@ -168,6 +172,14 @@ export default function GuideSpokePage({ params }: PageProps) {
       </header>
 
       <div className="max-w-3xl mx-auto px-4 py-8 space-y-10">
+        {answer && (
+          <section className="rounded-xl border-l-4 border-teal-600 bg-white p-5 shadow-sm" data-quick-answer>
+            <h2 className="break-keep text-xl font-bold leading-snug text-slate-900">{answer.question}</h2>
+            <p className="mt-3 leading-7 text-slate-800">{answer.answer}</p>
+            <a className="mt-3 inline-block py-2 text-sm font-semibold text-blue-800 underline underline-offset-4"
+              href={answer.url} target="_blank" rel="noopener noreferrer">{answer.source} ↗</a>
+          </section>
+        )}
         {/* Intro */}
         <section className="bg-blue-50 rounded-xl p-5 text-gray-800 leading-relaxed">
           <div dangerouslySetInnerHTML={{ __html: page.intro }} />
@@ -189,7 +201,11 @@ export default function GuideSpokePage({ params }: PageProps) {
         )}
 
         {/* Sections with Mid-CTA after 2nd section */}
-        {page.sections.map((section, i) => (
+        {page.sections.map((original, i) => {
+          const section = i === 0 && links.length
+            ? { ...original, links: [...(original.links ?? []), ...links] as typeof original.links }
+            : original;
+          return (
           <div key={i}>
             <section className="bg-white rounded-xl p-6 shadow-sm">
               <h2 className="text-lg font-semibold text-gray-900 mb-3 flex items-start gap-2">
@@ -203,7 +219,7 @@ export default function GuideSpokePage({ params }: PageProps) {
                 dangerouslySetInnerHTML={{ __html: section.content }}
               />
               {section.links && section.links.length > 0 && (
-                <div data-guide-zone={split ? 'context' : undefined} className="mt-5 pt-4 border-t border-gray-100">
+                <div data-guide-zone={split || links.length ? 'context' : undefined} className="mt-5 pt-4 border-t border-gray-100">
                   <p className="text-xs font-semibold text-gray-500 mb-3 tracking-wide">관련 가이드</p>
                   <ul className="grid gap-2 sm:grid-cols-2">
                     {section.links.map((lnk, j) => (
@@ -256,7 +272,8 @@ export default function GuideSpokePage({ params }: PageProps) {
               </section>
             ))}
           </div>
-        ))}
+          );
+        })}
 
         {/* Comparison Table */}
         {page.comparison && (
