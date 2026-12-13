@@ -907,27 +907,27 @@ export const spokesBatch44Nonlabor1: SpokePage[] = [
         '외국인 배우자와 이혼 시 자녀 양육권 결정 관할·준거법·집행까지 국제가사소송 절차를 단계별로 지금 확인하세요.',
     },
     intro:
-      '<p>미국인 남편과 한국에서 살다 이혼을 결심했지만 "아이 양육권은 한국 법원이 결정하나, 미국 법원이 결정하나?" 혼란스럽습니다. 자녀가 한국 거주 중이면 한국 법원 관할이 인정될 가능성이 높고, 국제사법 제73조에 따라 자녀 상거소 기준으로 준거법이 결정됩니다. 국제아동탈취방지협약 적용 여부도 중요한 쟁점입니다.</p>',
+      "<p>국적이 다른 부부가 이혼할 때 자녀 문제도 한국 법원에서 다룰 수 있을까요? 아이가 실제로 어디에서 생활해 왔는지, 부모와 자녀의 국적이 무엇인지부터 확인하세요. 이혼 관할과 자녀 양육에 관한 관할은 근거 규정이 다릅니다.</p>",
     sections: [
       {
-        title: '한국 법원 관할 — 4가지 인정 기준',
+        title: "1. 자녀가 평소 생활해 온 곳 확인하기",
         content:
-          '<p><strong style="color:#1e3a5f">국제사법 제2조 실질적 관련성 + 자녀 상거소 기준으로 한국 관할이 인정될 수 있습니다.</strong></p>\n<ul>\n<li><strong>자녀 한국 거주</strong> — 자녀 상거소가 한국이면 한국 가정법원 관할.</li>\n<li><strong>원고 상거소 한국</strong> — 한국에서 1년 이상 거주 + 생활 기반.</li>\n<li><strong>피고 한국 거주</strong> — 외국인이어도 한국 체류 중이면 인정.</li>\n<li><strong>혼인신고 한국</strong> — 한국 가족관계등록부 기재 사실.</li>\n<li><strong>응소 사정</strong> — 외국인 피고가 한국 법원 응소 시 관할 강화.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 자녀가 한국 거주 중이면 한국 법원이 양육권 결정 관할 가장 확실.</blockquote>',
+          "<p>국제사법 제59조는 미성년 자녀의 친권·양육권·면접교섭 사건을 다룹니다. 아이가 한국에 일상거소를 두고 있다면 한국 법원이 사건을 심리할 근거가 있습니다. 단기 방문인지 일상의 중심을 옮긴 것인지 구분할 수 있게 거주 기간, 다닌 학교와 돌봄 상황을 정리하세요.</p>",
       },
       {
-        title: '양육권 결정 기준 — 자녀 복리 우선',
+        title: "2. 부모와 자녀의 국적, 청구 내용 나누기",
         content:
-          '<p><strong style="color:#1e3a5f">민법 제837조, 자녀 복리 최우선 원칙으로 5가지 요소를 종합 판단합니다.</strong></p>\n<ul>\n<li><strong>자녀의 의사</strong> — 만 13세 이상 의사 청취, 만 15세 이상 적극 반영.</li>\n<li><strong>양육 능력</strong> — 소득·주거·양육시간·가족 지원.</li>\n<li><strong>자녀와의 정서 유대</strong> — 과거 주 양육자·애착 관계.</li>\n<li><strong>양육 환경의 안정성</strong> — 학교·친구·생활 기반 유지.</li>\n<li><strong>국가·문화 이동</strong> — 외국 이주 시 적응 난이도·언어 문제.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">국제이혼 변호사 상담 전, AI가 양육권 가능성과 관할 전략을 분석해드립니다.</p>\n<a href="/chat?domain=divorce" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          "<p>부모 중 한쪽과 자녀가 모두 대한민국 국민인 경우도 확인하세요. 자녀가 해외에 살고 있다면 어느 나라에서 어떤 사건이 이미 진행 중인지 기록합니다. 부부의 이혼 자체는 국제사법 제56조의 관할 요건을 별도로 살펴야 합니다.</p>\n<div style=\"margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px\">\n<p style=\"margin:0 0 8px;font-size:1.05em\"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style=\"margin:0;font-size:0.95em\">국제이혼 변호사 상담 전, AI가 양육권 가능성과 관할 전략을 분석해드립니다.</p>\n<a href=\"/chat?domain=divorce\" style=\"display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold\">무료 AI 상담 시작 →</a>\n</div>",
       },
       {
-        title: '국제아동탈취 방지 — 해외 이동 대응',
+        title: "3. 적용할 법과 돌봄 계획 확인하기",
         content:
-          '<p><strong style="color:#1e3a5f">배우자가 자녀를 외국으로 데려갔을 때 헤이그아동탈취협약 절차 활용.</strong></p>\n<ul>\n<li><strong>협약 가입국</strong> — 미국·일본·유럽 대부분, 한국도 2013년 가입.</li>\n<li><strong>반환 신청</strong> — 법무부 중앙당국 경유, 6주~6개월 반환 결정.</li>\n<li><strong>16세 미만 자녀</strong> — 협약 적용 대상, 상거소지 반환 원칙.</li>\n<li><strong>예외 사유</strong> — 자녀 중대한 위험·적응 완료·자녀 의사.</li>\n<li><strong>비가입국</strong> — 중국·베트남 등 일부, 개별 외교 경로 이용.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 해외 이동 징후 보이면 출국금지 가처분 신청, 법무부·법원 동시 접수.</blockquote>',
+          "<p>어느 나라 법원이 심리하는지와 그 법원이 어느 나라 법을 적용하는지는 별도 문제입니다. 자녀의 국적과 생활 장소를 확인한 뒤 적용 법률을 검토하고, 지금까지 누가 양육했는지와 앞으로의 거주·교육·돌봄 계획을 구체적으로 정리하세요.</p>",
       },
       {
-        title: '판결 집행·외국 승인 절차',
+        title: "4. 해외 절차와 이행 가능성 살피기",
         content:
-          '<p><strong style="color:#1e3a5f">한국 양육권 판결을 외국에서 효력 있게 하려면 외국 법원 승인 필수.</strong></p>\n<ul>\n<li><strong>판결 번역·공증</strong> — 아포스티유 또는 영사 인증 후 제출.</li>\n<li><strong>외국 법원 집행 판결</strong> — 각국 승인 요건 별도, 전문 변호사 필요.</li>\n<li><strong>양육비 국제 집행</strong> — 헤이그 양육비 협약, 한국 미가입이나 개별 공조.</li>\n<li><strong>면접교섭 국제 조정</strong> — 국제 조정 센터, 비용 무료.</li>\n<li><strong>영사 조력</strong> — 재외공관 통한 자녀 안부 확인·보호 요청.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 국가별 양육권 승인 요건이 달라 판결 전 집행 가능성 검토 필수.</blockquote>',
+          "<p>다른 나라에 자녀 관련 재판이 있다면 결정문과 송달 자료, 확정 여부를 확인하세요. 다른 나라에서 그 결정을 인정받거나 집행하려면 해당 국가의 절차를 따로 알아봐야 합니다. 자녀를 국경 밖으로 옮기기 전에는 기존 결정과 다른 부모의 권리도 확인하세요.</p>",
       },
     ],
     cases: [
@@ -941,29 +941,29 @@ export const spokesBatch44Nonlabor1: SpokePage[] = [
     ],
     faq: [
       {
-        question: '외국인 남편이 본국에 있는데 양육권 소송 가능한가요?',
+        question: "아이가 외국 국적이면 한국에 신청할 수 없나요?",
         answer:
-          '<strong>자녀·원고가 한국 거주면 한국 법원 관할 인정될 수 있습니다.</strong>',
+          "<p>국적 외에 자녀의 일상거소가 한국인지도 봅니다. 아이가 실제로 생활하는 곳을 보여 주는 자료를 준비하세요.</p>",
       },
       {
-        question: '양육권 결정 시 국적 차이가 불리하게 작용하나요?',
+        question: "잠깐 한국에 머물러도 일상거소가 되나요?",
         answer:
-          '<strong>국적 자체는 기준 아님, 자녀 복리·양육 환경이 기준.</strong>',
+          "<p>주소 한 줄이나 방문 사실만으로 결론을 내리기 어렵습니다. 체류 목적과 기간, 교육과 생활의 중심을 확인하세요.</p>",
       },
       {
-        question: '아이가 외국 학교에 다니는데 한국 양육권 가능한가요?',
+        question: "이혼 사건과 양육 사건의 관할은 항상 같나요?",
         answer:
-          '<strong>자녀 상거소가 외국이면 해당 국가 법원 관할 가능성.</strong>',
+          "<p>혼인관계와 부모·자녀 관계는 별도 조문이 있습니다. 어떤 청구를 함께 심리할 수 있는지도 확인해야 합니다.</p>",
       },
       {
-        question: '배우자가 자녀를 외국에 데려가려 하면 어떻게 막나요?',
+        question: "한국 법원에서 진행하면 한국 법만 적용되나요?",
         answer:
-          '<strong>즉시 출국금지 가처분 + 법원 사전처분 신청.</strong>',
+          "<p>관할과 준거법은 구분됩니다. 국적과 일상거소, 청구 내용에 따라 적용할 법을 따로 검토하세요.</p>",
       },
       {
-        question: '한국 판결을 외국에서 집행하려면요?',
+        question: "해외에서 받은 결정은 어떻게 준비하나요?",
         answer:
-          '<strong>외국 법원 승인 절차 별도 필요, 국가별 요건 확인.</strong>',
+          "<p>결정문 전체와 송달·확정 자료, 번역문을 모으고 어느 나라에서 어떤 내용을 이행해야 하는지 적어 두세요.</p>",
       },
     ],
     cta: {
@@ -1168,27 +1168,27 @@ export const spokesBatch44Nonlabor1: SpokePage[] = [
         '이혼 시 반려동물 양육자 결정 후 상대방의 면접·방문 권리를 합의서로 정리하는 5가지 필수 항목을 지금 확인하세요.',
     },
     intro:
-      '<p>10년간 같이 키운 강아지를 이혼하면서 누가 키울지 정리했는데 "비양육자도 가끔 볼 수 있나?" 고민이 생깁니다. 현행 법상 반려동물은 "물건"으로 분류되어 자녀 면접교섭과 달리 법원이 강제할 수 없지만, 당사자 간 합의서로 구체적 방문 권리를 약정하면 민사 효력이 있습니다. 5가지 항목만 잘 정리하면 분쟁 없이 반려동물을 함께 돌볼 수 있습니다.</p>',
+      "<p>이혼 후에도 반려동물을 번갈아 돌보고 싶다면, 우선 누가 주로 돌보고 언제 어떤 비용을 부담할지 정하세요. 자녀에 관한 면접교섭 절차와 구분해 두 사람이 정한 약속을 기록하는 방법입니다.</p>",
     sections: [
       {
-        title: '합의서 필수 5항목 — 반려동물 면접교섭',
+        title: "합의서에 담을 다섯 가지",
         content:
-          '<p><strong style="color:#1e3a5f">반려동물 합의서는 자녀 면접교섭 준용해 5가지 항목을 구체화합니다.</strong></p>\n<ul>\n<li><strong>양육자 지정</strong> — 주 양육자 1인 명시, 소유권·책임 분명.</li>\n<li><strong>방문 주기·시간</strong> — 월 1~2회, 2~4시간 등 구체 일정.</li>\n<li><strong>방문 장소</strong> — 양육자 주거지 또는 중립 장소(공원·펫카페).</li>\n<li><strong>비용 분담</strong> — 사료·병원비·미용비 분담 비율 명시.</li>\n<li><strong>긴급 상황</strong> — 병원 입원·사망 시 즉시 통지 의무.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: "비양육자도 인생에 함께한 가족"임을 전제로 구체적·현실적 조건을 정합니다.</blockquote>',
+          "<p>① 동물의 이름·등록번호 등 식별 정보 ② 주된 돌봄 담당자와 거주 장소 ③ 만날 시간·인계 장소와 이동 책임 ④ 사료비·진료비 분담 ⑤ 질병·이사 등으로 일정을 바꿀 때의 연락 방법을 적어 보세요. 법정 서식은 아니며 실제 돌봄 방식에 맞춰 조정할 수 있습니다.</p>",
       },
       {
-        title: '합의서 샘플 조항 — 실제 문구',
+        title: "일정과 진료비 조항 예시",
         content:
-          '<p><strong style="color:#1e3a5f">아래 샘플 조항을 상황에 맞게 수정해 사용하면 충분합니다.</strong></p>\n<ul>\n<li><strong>제1조(양육자)</strong> — "반려견 ○○(견종·출생일)의 양육자는 갑(OOO)으로 한다."</li>\n<li><strong>제2조(면접)</strong> — "을(OOO)은 매월 둘째·넷째 토요일 14:00~18:00 면접 가능."</li>\n<li><strong>제3조(장소)</strong> — "면접 장소는 갑의 주거지 또는 양 당사자 합의 장소."</li>\n<li><strong>제4조(비용)</strong> — "의료비·예방접종비는 양 당사자 각 1/2 부담."</li>\n<li><strong>제5조(긴급통지)</strong> — "위급 상황 발생 시 24시간 내 상대방에 통지."</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">이혼 변호사 상담 전, AI가 반려동물 면접교섭 합의서 샘플을 작성해드립니다.</p>\n<a href="/chat?domain=divorce" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          "<p>“매월 둘째 토요일 오전 10시에 지정한 장소에서 만나 오후 4시에 같은 곳에서 인계한다. 동물이 아프면 상태와 진료 일정을 서로 알리고, 회복한 뒤 대체 날짜를 정한다.” 응급진료가 필요할 때 누가 먼저 결정하고 영수증을 언제 공유할지도 정해 두세요.</p>\n<div style=\"margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px\">\n<p style=\"margin:0 0 8px;font-size:1.05em\"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style=\"margin:0;font-size:0.95em\">이혼 변호사 상담 전, AI가 반려동물 면접교섭 합의서 샘플을 작성해드립니다.</p>\n<a href=\"/chat?domain=divorce\" style=\"display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold\">무료 AI 상담 시작 →</a>\n</div>",
       },
       {
-        title: '법적 효력 — 민사 강제 가능 범위',
+        title: "약속을 지키지 않을 때 확인할 점",
         content:
-          '<p><strong style="color:#1e3a5f">반려동물 면접교섭 합의는 민사 계약으로 법적 효력이 있습니다.</strong></p>\n<ul>\n<li><strong>민사 이행 청구</strong> — 합의 불이행 시 이행 청구 소송 가능.</li>\n<li><strong>손해배상</strong> — 약속 위반·방해 시 위자료 청구 가능.</li>\n<li><strong>공증 권장</strong> — 공정증서 작성 시 집행력 확보.</li>\n<li><strong>가정법원 조정</strong> — 이혼 조정·협의 시 합의 내용 포함.</li>\n<li><strong>한계 — 신체 강제 없음</strong> — 자녀와 달리 반려동물은 강제 인도 집행 제한.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 합의서 + 공증 + 이혼 조정 조서 포함이 가장 강력한 3중 보호.</blockquote>',
+          "<p>상대방에게 어떤 이행을 요구할 수 있는지는 합의 내용이 얼마나 구체적인지와 성립 경위 등에 따라 달라집니다. 합의서를 썼거나 공증받았다는 이유만으로 만남이나 인도를 곧바로 강제할 수 있다고 단정하지 마세요.</p>",
       },
       {
-        title: '양육자 변경·분쟁 — 예외 상황',
+        title: "돌봄 사정이 달라졌다면",
         content:
-          '<p><strong style="color:#1e3a5f">양육 환경 악화·학대 시 양육자 변경·소유권 분쟁 가능성.</strong></p>\n<ul>\n<li><strong>양육 환경 악화</strong> — 학대·방치 증거 있으면 양육자 변경 청구.</li>\n<li><strong>양육자 사망</strong> — 합의서에 사후 양육자 지정 조항 추가.</li>\n<li><strong>이주·해외 이동</strong> — 면접 곤란 시 합의서 수정 필요.</li>\n<li><strong>동물보호법 위반</strong> — 학대 시 형사 고발 + 소유권 박탈 가능.</li>\n<li><strong>분쟁 조정 기관</strong> — 동물복지지원센터, 민간 중재 서비스.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 반려동물 복지 최우선, 합의는 당사자 편의보다 동물 안정성 기준으로.</blockquote>',
+          "<p>이사, 장기 입원, 동물의 질병 등으로 기존 일정을 지키기 어렵다면 바뀐 사정과 대안을 문서로 제시하세요. 일정이 바뀐 날과 합의한 내용을 보관하고 동물의 치료와 휴식에 지장이 없는지 확인하세요.</p>",
       },
     ],
     cases: [
@@ -1202,29 +1202,29 @@ export const spokesBatch44Nonlabor1: SpokePage[] = [
     ],
     faq: [
       {
-        question: '반려동물도 자녀처럼 면접교섭 강제되나요?',
+        question: "자녀처럼 면접교섭을 신청할 수 있나요?",
         answer:
-          '<strong>아닙니다. 법적으로 물건이라 강제 인도 제한, 합의서 민사 계약 효력만.</strong>',
+          "<p>민법 제837조의2는 부모와 자녀 등의 면접교섭을 다룹니다. 반려동물에 관한 당사자 사이의 약속은 별도의 합의 내용과 법적 성격을 검토해야 합니다.</p>",
       },
       {
-        question: '합의서 없이 구두 약속만 해도 되나요?',
+        question: "구두 약속만 있다면 무엇을 모을까요?",
         answer:
-          '<strong>가능하지만 분쟁 시 입증 어려움, 가능한 한 서면 작성 권장.</strong>',
+          "<p>일정을 정한 메시지와 실제 인계 기록, 진료비 분담 내역을 모아 각자 동의한 범위를 확인하세요.</p>",
       },
       {
-        question: '공증까지 해야 하나요?',
+        question: "공증을 하면 바로 집행할 수 있나요?",
         answer:
-          '<strong>공증은 집행력 확보용, 분쟁 예상 시 필수.</strong>',
+          "<p>문서의 종류와 무엇을 이행하도록 정했는지에 따라 다릅니다. 공증만으로 모든 약속의 집행력이 생긴다고 보기는 어렵습니다.</p>",
       },
       {
-        question: '면접 중 반려동물이 다치면 누가 책임지나요?',
+        question: "만나는 동안 반려동물이 다치면 누가 부담하나요?",
         answer:
-          '<strong>과실 있는 측 책임, 합의서에 면책·책임 조항 명시 권장.</strong>',
+          "<p>사고 경위와 당시 돌봄 상황, 비용 분담 약정을 함께 확인하세요. 치료 기록과 영수증을 보관하는 것이 좋습니다.</p>",
       },
       {
-        question: '상대가 일방적으로 합의 파기하면 어떻게 하나요?',
+        question: "상대방이 일정을 계속 바꾸면 어떻게 할까요?",
         answer:
-          '<strong>이행 청구 + 손해배상 소송 가능, 공증 있으면 집행 용이.</strong>',
+          "<p>취소 사유와 날짜를 정리한 뒤 대체 일정과 변경 통지 기한을 제안하세요. 합의가 어려우면 원하는 조치와 기존 약속을 가지고 개별 상담을 받아보세요.</p>",
       },
     ],
     cta: {

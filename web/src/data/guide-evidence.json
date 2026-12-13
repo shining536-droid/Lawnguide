@@ -509,5 +509,285 @@
     "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=600493",
     "summary": "대법원은 이 사건 포괄임금 약정에서 최저임금에 넣을 수 없는 수당을 구분해 비교대상 시급을 산정해야 한다고 봤습니다. 해당 근무 당시의 구 법령을 적용한 판결입니다.",
     "note": "월급에서 최저임금에 넣을 항목을 가려내고 해당 연도 법령이 정한 기준시간으로 환산하세요. 판결이 적용한 구 시행령의 시간 수를 현재 근로계약에 그대로 대입하지 마세요."
+  },
+  "/guide/real-estate-auction/auction-property-with-tenant": {
+    "original": "2024다298448",
+    "label": "주택임대차보호법 제3조의2",
+    "url": "https://www.law.go.kr/법령/주택임대차보호법/제3조의2",
+    "summary": "",
+    "note": "매각물건명세서에 적힌 임차인의 전입일과 실제로 집을 인도받은 날, 확정일자를 확인하세요. 매각대금에서 보증금을 돌려받는 순위와 낙찰자가 인수할 금액은 같은 문제가 아닙니다. 등기 순서와 배당요구 내역도 함께 살펴보세요."
+  },
+  "/guide/industrial-accident1/workers-comp-rehabilitation": {
+    "original": "2024두50063",
+    "label": "산업재해보상보험법 제72조",
+    "url": "https://www.law.go.kr/법령/산업재해보상보험법/제72조",
+    "summary": "",
+    "note": "산재 뒤 훈련을 받으려는지, 원래 직장으로 복귀하려는지에 따라 확인할 급여가 다릅니다. 장해급여 대상 여부와 훈련 필요성, 사업주에게 지급하는 지원금인지부터 구분해 근로복지공단에 문의하세요."
+  },
+  "/guide/unemployment/unemployment-contract-end-no-renewal": {
+    "original": "2010두20348",
+    "label": "고용보험법 시행규칙 제101조 제2항 및 별표 2",
+    "url": "https://www.law.go.kr/법령/고용보험법시행규칙/제101조",
+    "summary": "",
+    "note": "계약 기간이 끝난 뒤 계속 일하고 싶었지만 회사가 갱신을 거절한 경우와 회사가 제안한 계약을 본인이 거절한 경우는 경위가 다릅니다. 계약서와 갱신 제안 내용, 종료 통보를 모아 별표 2의 정당한 이직 사유와 다른 수급 요건을 함께 확인하세요."
+  },
+  "/guide/unemployment/unemployment-health-quit": {
+    "original": "2008구합8216",
+    "label": "고용보험법 시행규칙 제101조 제2항 및 별표 2",
+    "url": "https://www.law.go.kr/법령/고용보험법시행규칙/제101조",
+    "summary": "",
+    "note": "별표 2는 건강 문제로 기존 업무를 하기 어렵고 회사 사정으로 전환 배치나 휴직도 허용되지 않은 경위를 살핍니다. 의사의 소견과 회사 답변을 함께 준비하고, 지금 구직할 수 있는 상태인지도 따로 확인하세요."
+  },
+  "/guide/unemployment/unemployment-company-no-separation": {
+    "original": "2010두20348",
+    "label": "고용보험법 시행규칙 제82조의2",
+    "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1019645315",
+    "summary": "",
+    "note": "전화로만 독촉했다면 이직확인서 발급요청서를 제출하고 회사가 받은 날짜를 남기세요. 사업주가 고용센터에 직접 제출했는지도 확인하세요. 처리가 늦어지면 요청서와 수령 내역을 가지고 관할 고용센터에 문의하세요."
+  },
+  "/guide/traffic-accident/traffic-accident-dashcam-evidence-guide": {
+    "original": "2022다225897",
+    "label": "민사소송법 제202조",
+    "url": "https://www.law.go.kr/법령/민사소송법/제202조",
+    "summary": "",
+    "note": "블랙박스 영상은 다른 증거와 함께 판단합니다. 충돌 직전과 직후가 담긴 원본을 보관하고 촬영 시각의 오차, 진행 방향, 신호와 차선이 실제로 보이는 구간을 구분해 두세요."
+  },
+  "/guide/traffic-accident/traffic-accident-rideshare-proxy-liability": {
+    "original": "2021다220628",
+    "label": "자동차손해배상 보장법 제3조",
+    "url": "https://www.law.go.kr/법령/자동차손해배상보장법/제3조",
+    "summary": "",
+    "note": "사고 당시 운전한 사람과 자기 이익을 위해 차를 운행한 주체가 누구인지 나눠 살피세요. 대리운전 요청·배차 내역, 이용 경위와 보험증권을 모으고 인명 피해와 차량 손해를 구분하세요."
+  },
+  "/guide/fraud/fraud-fake-contractor-home-repair-prepayment": {
+    "original": "2024도11686",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "선금을 받은 뒤 공사가 늦어진 사실만으로는 계약 당시부터 속였다고 단정하기 어렵습니다. 입금 전에 공사업체가 설명한 자재 발주와 착공 일정, 실제 발주 내역, 이후 연락 기록을 시간순으로 정리하세요."
+  },
+  "/guide/fraud/fraud-accused-comprehensive-intent-defense": {
+    "original": "2025도13674",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "돈이 오갈 때 어떤 설명을 했고 상대방이 무엇을 믿고 돈을 건넸는지가 중요합니다. 당시의 계약서, 자금 사정과 이행 계획을 보여 주는 자료를 이후 변제 기록과 구분해서 살펴보세요."
+  },
+  "/guide/fraud/fraud-partial-repayment-settlement-reduction": {
+    "original": "2023도6106",
+    "label": "형법 제51조",
+    "url": "https://www.law.go.kr/법령/형법/제51조",
+    "summary": "",
+    "note": "일부 변제나 합의는 범행 뒤의 사정으로 검토될 수 있습니다. 돌려준 금액, 실제 입금일, 아직 남은 금액과 피해자의 의사를 구분하세요. 합의만으로 특정한 감형 폭이 정해지지는 않습니다."
+  },
+  "/guide/traffic-accident/traffic-accident-commute-work-injury-double-claim": {
+    "original": "2021다220628",
+    "label": "산업재해보상보험법 제87조",
+    "url": "https://www.law.go.kr/법령/산업재해보상보험법/제87조",
+    "summary": "",
+    "note": "제3자가 낸 출퇴근 사고로 산재급여를 받으면 공단이 지급액 범위에서 손해배상청구권을 대신 행사할 수 있습니다. 보험사 지급내역과 공단 급여내역을 치료비, 휴업 손해 등 항목별로 대조하세요."
+  },
+  "/guide/traffic-accident/traffic-accident-child-carpool-driver-liability": {
+    "original": "2025다210853",
+    "label": "자동차손해배상 보장법 제3조",
+    "url": "https://www.law.go.kr/법령/자동차손해배상보장법/제3조",
+    "summary": "",
+    "note": "카풀 차량에 탄 자녀가 다쳤다면 누가 차를 운행했고 자녀가 어떤 지위로 탔는지부터 확인하세요. 함께 탄 가족이라는 사실만으로 배상책임이나 보험 보상 범위를 단정하지 말고 사고 경위와 약관을 따로 살피세요."
+  },
+  "/guide/traffic-accident/traffic-accident-taxi-rideshare-passenger-injury": {
+    "original": "2023다297141",
+    "label": "자동차손해배상 보장법 제10조",
+    "url": "https://www.law.go.kr/법령/자동차손해배상보장법/제10조",
+    "summary": "",
+    "note": "운행자가 법에서 정한 손해배상책임을 지는 경우 피해자가 보험회사 등에 직접 청구할 수 있는 절차가 있습니다. 이용 기록과 차량번호, 사고 접수번호를 확보하고 해당 차량의 보험사나 공제조합을 확인하세요."
+  },
+  "/guide/traffic-accident/traffic-accident-dashcam-data-recovery-insurance-dispute": {
+    "original": "2025다203058",
+    "label": "민사소송법 제202조",
+    "url": "https://www.law.go.kr/법령/민사소송법/제202조",
+    "summary": "",
+    "note": "영상이 복구되지 않아도 다른 증거를 함께 살펴볼 수 있습니다. 원본 저장매체와 복구 결과를 보관하고 주변 영상, 현장 사진, 목격 자료에서 사고 진행 경위를 대조하세요. 영상 유무만으로 과실비율이 정해지지는 않습니다."
+  },
+  "/guide/traffic-accident/traffic-accident-hit-and-run-identify-witness": {
+    "original": "2023다274056",
+    "label": "형사소송법 제307조",
+    "url": "https://www.law.go.kr/법령/형사소송법/제307조",
+    "summary": "",
+    "note": "목격자가 차량이나 운전자를 직접 본 사실과 나중에 전해 들은 내용을 구분하세요. 당시 위치와 시각, 차량의 이동 방향, 확인 가능한 주변 영상의 위치를 정리해 수사기관에 전달하세요."
+  },
+  "/guide/divorce/divorce-foreign-spouse-custody-jurisdiction": {
+    "original": "2025스595",
+    "label": "국제사법 제59조",
+    "url": "https://www.law.go.kr/법령/국제사법/제59조",
+    "summary": "",
+    "note": "국제 양육권 사건에서는 자녀가 평소 생활하던 곳과 자녀·부모의 국적을 확인하세요. 자녀의 일상거소가 한국에 있거나 부모 중 한 명과 자녀가 모두 한국 국적이면 이 조문의 관할 근거가 될 수 있습니다. 양육자를 정하는 판단은 별개입니다."
+  },
+  "/guide/divorce/divorce-inherited-property-division-exclude": {
+    "original": "2023다285162",
+    "label": "민법 제839조의2",
+    "url": "https://www.law.go.kr/법령/민법/제839조의2",
+    "summary": "",
+    "note": "상속받은 재산의 취득 시기와 경위, 혼인 중 재산을 유지하거나 가치가 달라진 과정에서 각자 한 일을 나눠 정리하세요. 등기 자료, 상속 당시 평가액과 수리비 내역 등을 모아 분할 대상과 기여도를 따로 검토하세요."
+  },
+  "/guide/divorce/divorce-pet-visitation-agreement-template": {
+    "original": "2023다283401",
+    "label": "민법 제105조",
+    "url": "https://www.law.go.kr/법령/민법/제105조",
+    "summary": "",
+    "note": "반려동물을 누가 돌보고 병원비를 어떻게 나눌지는 당사자가 작성한 합의의 문구와 경위를 살펴야 합니다. 동물을 인도할 시기, 정기 비용과 긴급 진료비, 일정 변경 절차를 구체적으로 적고 실제로 이행을 청구할 수 있는 범위는 따로 확인하세요."
+  },
+  "/guide/divorce/divorce-international-jurisdiction-spouse": {
+    "original": "2018스34",
+    "label": "국제사법 제56조",
+    "url": "https://www.law.go.kr/법령/국제사법/제56조",
+    "summary": "",
+    "note": "한국 법원에서 국제이혼을 진행할 수 있는지는 부부의 일상거소와 국적, 마지막 공동생활지 등을 법에서 정한 조합에 맞춰 살펴야 합니다. 한국 법원이 재판할 수 있는지와 어느 나라 법을 적용할지는 따로 판단합니다."
+  },
+  "/guide/divorce/divorce-prenup-property-validity": {
+    "original": "2013므2250",
+    "label": "민법 제829조",
+    "url": "https://www.law.go.kr/법령/민법/제829조",
+    "summary": "",
+    "note": "혼인 전에 재산관계를 정한 약정이라면 작성일과 혼인 성립일, 약정한 재산 범위와 등기 여부를 확인하세요. 혼인 중의 재산관리 약정과 장래 이혼 때 재산분할을 포기한다는 문구의 효력은 구분해야 합니다."
+  },
+  "/guide/divorce/divorce-step-child-custody-claim": {
+    "original": "2017므11856",
+    "label": "민법 제837조",
+    "url": "https://www.law.go.kr/법령/민법/제837조",
+    "summary": "",
+    "note": "자녀의 양육에 관한 내용을 정하기에 앞서 가족관계증명서와 입양 기록에서 법률상 부모가 누구인지 확인하세요. 실제 돌봄 기간과 자녀의 생활환경을 보여 주는 자료도 준비하세요. 재혼 사실만으로 양육자 지위가 정해지지는 않습니다."
+  },
+  "/guide/defamation/defamation-online-review-truth-defense": {
+    "original": "2023노3777",
+    "label": "형법 제310조",
+    "url": "https://www.law.go.kr/법령/형법/제310조",
+    "summary": "",
+    "note": "사실을 적은 후기라면 확인한 사실과 평가를 나누고, 누구에게 어떤 정보를 알리려 했는지 정리하세요. 이 조문은 형법 제307조 제1항의 행위에서 진실성과 공공의 이익 등 요건을 살피는 규정입니다. 모든 온라인 게시물에 일률적으로 적용되지는 않습니다."
+  },
+  "/guide/defamation/defamation-business-star-rating-attack-victim": {
+    "original": "2020도1669",
+    "label": "형법 제307조",
+    "url": "https://www.law.go.kr/법령/형법/제307조",
+    "summary": "",
+    "note": "별점만 남긴 경우와 음식의 원산지나 위생 상태에 관해 구체적인 사실을 적은 경우를 구분하세요. 게시글 전체와 공개 범위, 작성 당시 확인한 자료를 보존하세요. 낮은 평점 자체만으로 명예훼손을 단정할 수 없습니다."
+  },
+  "/guide/fraud/fraud-bitcoin-mining-machine-fake-rental-track": {
+    "original": "2020도10330",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "채굴기 보유 여부, 실제 가동 장소, 수익 산정 방식과 원금 보장에 관해 계약 전에 어떤 설명을 들었는지 확인하세요. 수익이 줄어든 사실과 투자 결정 당시 거짓 정보가 제공됐는지를 구분해 보세요."
+  },
+  "/guide/divorce/divorce-marriage-fake-document-cancel-track": {
+    "original": "2009므2628",
+    "label": "민법 제815조",
+    "url": "https://www.law.go.kr/법령/민법/제815조",
+    "summary": "",
+    "note": "혼인신고 당시 두 사람 사이에 실제 혼인의 합의가 있었는지가 핵심입니다. 신고서에 누가 서명했는지와 신고 경위, 당사자가 주고받은 연락을 확인하세요. 서류의 진정성과 혼인 의사 유무를 함께 살펴야 합니다."
+  },
+  "/guide/stalking/stalking-ex-spouse-visitation-handover-pretext-track": {
+    "original": "2024노711",
+    "label": "스토킹범죄의 처벌 등에 관한 법률 제2조",
+    "url": "https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제2조",
+    "summary": "",
+    "note": "자녀를 인계하기로 정한 시간과 장소, 그 범위를 벗어난 연락이나 접근을 구분해 기록하세요. 상대방 의사와 정당한 이유, 불안감이나 공포심을 일으켰는지, 행위가 계속되거나 반복됐는지를 살핍니다."
+  },
+  "/guide/dismissal/dismissal-pip-impossible-target-after-low-rating-fire-track": {
+    "original": "2023두54914",
+    "label": "근로기준법 제23조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제23조",
+    "summary": "",
+    "note": "성과개선계획의 목표가 실제 업무와 맞는지, 평가한 기간에 필요한 인력과 자료를 받았는지 확인하세요. 회사가 제시한 해고 사유와 평가표, 개선을 위한 지원 내용을 시간순으로 대조하세요."
+  },
+  "/guide/dismissal/dismissal-overseas-relocation-refuse-then-fire-track": {
+    "original": "2024두41038",
+    "label": "근로기준법 제23조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제23조",
+    "summary": "",
+    "note": "해외 발령의 근거가 된 계약 조항, 업무상 필요성, 이주에 따른 생활상 부담과 회사와 협의한 내용을 모으세요. 발령의 정당성 문제와 발령을 거부한 데 대한 해고의 정당성을 나누어 살펴야 합니다."
+  },
+  "/guide/dismissal/dismissal-customer-named-bad-review-blame-fire-track": {
+    "original": "2023다300559",
+    "label": "근로기준법 제23조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제23조",
+    "summary": "",
+    "note": "후기의 내용과 실제 근무기록을 먼저 대조하세요. 회사가 어떤 행위를 문제 삼았는지, 다른 근거도 확인했는지, 본인에게 설명할 기회가 있었는지를 정리하세요. 한 건의 후기만으로 해고의 정당성을 판단할 수 없습니다."
+  },
+  "/guide/dismissal/dismissal-religious-headscarf-uniform-violation-fire-track": {
+    "original": "2024두32973",
+    "label": "근로기준법 제23조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제23조",
+    "summary": "",
+    "note": "회사가 복장 기준을 둔 목적과 구체적 업무, 안전이나 위생에 어떤 영향이 있었는지 확인하세요. 종교적 사유를 설명한 기록, 대체 복장 제안과 회사의 답변, 실제 해고 사유를 나누어 정리하세요."
+  },
+  "/guide/unemployment/unemployment-recurring-illness-extension-treatment-track": {
+    "original": "2018두63235",
+    "label": "고용보험법 제48조",
+    "url": "https://www.law.go.kr/법령/고용보험법/제48조",
+    "summary": "",
+    "note": "구직급여를 받던 중 다시 아팠다면 구직할 수 없게 된 시점과 예상 치료기간을 남기세요. 수급기간을 연장하는 절차와 상병급여 신청은 요건이 다르므로 진단 자료와 실업신고일을 가지고 고용센터에 확인하세요."
+  },
+  "/guide/retirement/retirement-merger-succession-tenure-recount-track": {
+    "original": "2025다214605",
+    "label": "상법 제235조",
+    "url": "https://www.law.go.kr/법령/상법/제235조",
+    "summary": "",
+    "note": "법인 합병이면 존속회사나 신설회사가 소멸한 회사의 권리와 의무를 승계합니다. 합병등기, 근로계약서와 인사기록을 대조해 근로관계가 어떻게 이어졌는지 확인하세요. 영업양도나 실제 퇴사 후 재입사와 구분해야 합니다."
+  },
+  "/guide/retirement/retirement-bonus-included-average-wage-dispute-track": {
+    "original": "2020다287921",
+    "label": "근로기준법 제2조",
+    "url": "https://www.law.go.kr/법령/근로기준법/제2조",
+    "summary": "",
+    "note": "정기보너스가 근로의 대가인지와 회사에 지급 의무가 있었는지부터 확인하세요. 취업규칙과 지급기준, 실제 지급내역을 비교하고, 임금에 해당한다면 어느 기간에 대응하는 금액인지 구분해 평균임금을 검토하세요."
+  },
+  "/guide/fraud/fraud-livestream-product-review-misleading-undisclosed-paid-track": {
+    "original": "2025도15970",
+    "label": "표시·광고의 공정화에 관한 법률 제3조",
+    "url": "https://www.law.go.kr/법령/표시·광고의공정화에관한법률/제3조",
+    "summary": "",
+    "note": "협찬이나 판매 수수료가 있었는지와 방송에서 직접 써 봤다고 설명한 근거를 나눠 확인하세요. 시청자가 실제로 본 화면의 고지 위치, 발언 전후 맥락과 구매 자료를 보관하세요. 광고 규제와 사기죄의 성립은 별개입니다."
+  },
+  "/guide/fraud/fraud-art-painting-authentic-certificate-fake-track": {
+    "original": "2025도14142",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "판매자가 작품의 출처와 작가, 감정서 발급 경위를 어떻게 설명했는지 정리하세요. 거래 당시의 보증 문구와 감정기관의 답변, 대금 지급 자료를 비교해야 판매자가 어떤 사실을 알고 설명했는지 살펴볼 수 있습니다."
+  },
+  "/guide/fraud/fraud-online-job-recruit-deposit-required-vanish-track": {
+    "original": "2025도11906",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "채용공고에 표시된 회사와 돈을 요구한 사람의 관계를 확인하세요. 보증금이 왜 필요하다고 했는지, 채용과 반환에 관해 어떤 약속을 믿고 돈을 보냈는지 공고 원본과 이체 내역을 함께 정리하세요."
+  },
+  "/guide/fraud/fraud-secondhand-luxury-watch-fake-swap-track": {
+    "original": "2024도11686",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/법령/형법/제347조",
+    "summary": "",
+    "note": "정품이라고 명시한 판매글과 대화, 거래 당시 제시한 보증서, 서비스센터의 확인 결과를 보관하세요. 제품이 가품인지와 판매자가 당시 그 사실을 알고도 정품으로 설명했는지는 구분해서 살펴야 합니다."
+  },
+  "/guide/stalking/stalking-online-game-voice-chat-repeat-private-message-track": {
+    "original": "2025도6707",
+    "label": "스토킹범죄의 처벌 등에 관한 법률 제2조",
+    "url": "https://www.law.go.kr/법령/스토킹범죄의처벌등에관한법률/제2조",
+    "summary": "",
+    "note": "게임 안의 대화와 이후 다른 계정이나 서비스에서 이어진 연락을 구분하세요. 연락을 원하지 않는다는 뜻을 전한 시점과 전후의 행위를 정리하고, 반복성 및 불안감이나 공포심을 일으킨 사정을 기록하세요."
+  },
+  "/guide/assault/assault-school-parent-teacher-classroom-track": {
+    "original": "2025도14142",
+    "label": "교원의 지위 향상 및 교육활동 보호를 위한 특별법 제19조",
+    "url": "https://www.law.go.kr/법령/교원의지위향상및교육활동보호를위한특별법/제19조",
+    "summary": "",
+    "note": "보호자가 교원에게 한 행위가 교육활동 중에 일어났는지와 어떤 피해가 있었는지 학교 업무기록과 진료 자료를 바탕으로 정리하세요. 교육활동 침해에 대한 보호 절차와 폭행에 대한 형사절차는 구분해서 확인하세요."
+  },
+  "/guide/unemployment/unemployment-illegal-business-report-voluntary-quit-just-cause-track": {
+    "original": "2023재결 제18호",
+    "label": "고용보험법 시행규칙 제101조 제2항 및 별표 2",
+    "url": "https://www.law.go.kr/법령/고용보험법시행규칙/제101조",
+    "summary": "",
+    "note": "별표 2는 법령의 제정·개정으로 사업 내용이 위법해진 경우나 취업 당시와 달리 법령에서 금지하는 재화·용역을 제조하거나 판매하게 된 경우 등을 다룹니다. 입사 당시와 퇴사 시점의 업무, 관계기관의 확인 내용, 실제 퇴사 사유를 구분하세요. 신고만으로 수급자격이 정해지지는 않습니다."
   }
 }
