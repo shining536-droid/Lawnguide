@@ -45,7 +45,8 @@ export const DOMAIN_CLUSTERS: { [domain: string]: string[] } = {
   // 교통 클러스터 — dui는 형사 성격도 있어 criminal-property와도 연결 가능하나 운전자 시점에서 traffic 우선
   'traffic-accident': ['traffic'],
   dui: ['traffic'],
-  'drug-crime': ['traffic'], // 음주운전·마약 모두 운전자 시점 형사
+  // 마약 수사와 교통사고에 공통된 절차가 있어도 서로 추천하지 않는다.
+  'drug-crime': ['drug-crime'],
 
   // 도산 클러스터 — 회생·파산·소액사건
   rehabilitation: ['insolvency'],

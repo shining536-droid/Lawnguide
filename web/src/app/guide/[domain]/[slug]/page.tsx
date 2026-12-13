@@ -6,7 +6,7 @@ import { getSpokePage, getSpokePagesByDomain, SPOKE_PAGES } from '@/data/spoke-p
 import { spokePublishedDate, spokeModifiedDate } from '@/lib/spoke-dates';
 import { loadProcedureForDomain } from '@/lib/procedure-data';
 import SpokeProcedureBlock from '@/components/SpokeProcedureBlock';
-import { inSameCluster, hasProcedure } from '@/lib/cluster';
+import { recommendGuides } from '@/lib/guide-recommendations';
 import CtaButton from '@/components/CtaButton';
 import GuideAction from '@/components/GuideAction';
 import ScrollDepthTracker from '@/components/ScrollDepthTracker';
@@ -50,12 +50,9 @@ export default function GuideSpokePage({ params }: PageProps) {
   if (!page) notFound();
   const split = page.cta.layout === 'split';
   const domainMeta = getDomainMeta(params.domain);
-  const sameDomain = getSpokePagesByDomain(params.domain).filter((p) => p.slug !== params.slug);
-  const crossDomain = SPOKE_PAGES.filter(
-    (p) => p.domain !== params.domain && inSameCluster(params.domain, p.domain)
-      && !(split && params.domain === 'traffic-accident' && p.domain === 'drug-crime')
+  const { sameDomainTop, crossDomainTop2, sameDomainRest } = recommendGuides(
+    page, getSpokePagesByDomain(params.domain), SPOKE_PAGES
   );
-  const siblings = [...sameDomain, ...crossDomain];
 
   // Structured Data: Article
   // 날짜 정직화 (2026-09-16): 이전에는 전 페이지가 '2026-04-01'/'2026-04-17' 로 하드코딩돼 있었다.
@@ -387,108 +384,71 @@ export default function GuideSpokePage({ params }: PageProps) {
         </section>
         )}
 
-        {/* Related Spoke Pages - Smart Recommendations
-            ─ 같은 도메인 3개 + 같은 클러스터 cross-domain 2개 = 5개 추천
-            ─ 사용자가 자기 도메인 깊이 + 옆 도메인 탐색 동시에 가능
-            ─ score: same type +1, same perspective +1, has procedure +0.5, randomize +0.5 */}
-        {siblings.length > 0 && (() => {
-          // 2026-12-01: Math.random() 제거 → 빌드마다 추천 링크·순서가 바뀌어(비결정 빌드) 배포 때마다 전 스포크의
-          // 내부링크 그래프가 흔들리고 SEO Release Guard 의 산출물 비교도 불가능했다. 같은 입력이면 같은 HTML 이 나오도록
-          // (현재 slug, 후보 slug) 해시로 0~0.5 의 고정 가중치를 만든다 — 다양성은 유지, 결과는 재현 가능.
-          const tieBreak = (a: string, b: string) => {
-            let h = 2166136261;
-            for (const ch of `${a}|${b}`) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
-            return (h % 1000) / 2000; // 0 ~ 0.4995
-          };
-          const scoreItem = (s: typeof page) => {
-            let score = 0;
-            if (s.type === page.type) score += 1;
-            if (s.perspective && page.perspective && s.perspective === page.perspective) score += 1;
-            if (hasProcedure(s.domain)) score += 0.5;
-            score += tieBreak(page.slug, s.slug);
-            return score;
-          };
-          // 같은 도메인 풀에서 top 3
-          const sameDomainScored = sameDomain
-            .map((s) => ({ ...s, score: scoreItem(s) + 2 /* same domain bonus */ }))
-            .sort((a, b) => b.score - a.score);
-          const sameDomainTop3 = sameDomainScored.slice(0, 3);
-
-          // cross-domain 풀에서 top 2
-          const crossDomainScored = crossDomain
-            .map((s) => ({ ...s, score: scoreItem(s) + 1.5 /* cross cluster bonus */ }))
-            .sort((a, b) => b.score - a.score);
-          const crossDomainTop2 = crossDomainScored.slice(0, 2);
-
-          // 더보기에는 같은 도메인 나머지
-          const sameDomainRest = sameDomainScored.slice(3);
-
-          return (
-            <section className="bg-white rounded-xl p-6 shadow-sm">
-              <h2 className="text-lg font-semibold text-gray-900 mb-3">{split ? '함께 읽으면 좋은 글' : '📌 이 글을 읽은 분이 함께 본 글'}</h2>
-              {sameDomainTop3.length > 0 && (
+        {(sameDomainTop.length > 0 || crossDomainTop2.length > 0) && (
+          <section className="bg-white rounded-xl p-6 shadow-sm">
+            <h2 className="text-lg font-semibold text-gray-900 mb-3">{split ? '함께 읽으면 좋은 글' : '📌 이 글을 읽은 분이 함께 본 글'}</h2>
+            {sameDomainTop.length > 0 && (
+              <ul className="space-y-3">
+                {sameDomainTop.map((s) => (
+                  <li key={`${s.domain}/${s.slug}`}>
+                    <Link
+                      href={`/guide/${s.domain}/${s.slug}`}
+                      className="flex items-start gap-2 text-blue-600 hover:text-blue-800 hover:underline text-sm"
+                    >
+                      <span className="text-blue-400 mt-0.5">▸</span>
+                      <span>{s.questionKeyword || s.keyword}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {crossDomainTop2.length > 0 && (
+              <>
+                <h3 className="mt-5 mb-3 text-sm font-semibold text-gray-700">🔗 함께 검토하면 좋은 다른 분야 글</h3>
                 <ul className="space-y-3">
-                  {sameDomainTop3.map((s) => (
+                  {crossDomainTop2.map((s) => {
+                    const otherDomainMeta = getDomainMeta(s.domain);
+                    return (
+                      <li key={`${s.domain}/${s.slug}`}>
+                        <Link
+                          href={`/guide/${s.domain}/${s.slug}`}
+                          className="flex items-start gap-2 text-blue-600 hover:text-blue-800 hover:underline text-sm"
+                        >
+                          <span className="text-blue-400 mt-0.5">▸</span>
+                          <span>
+                            <span className="inline-block px-1.5 py-0.5 mr-1.5 text-xs rounded bg-gray-100 text-gray-600">
+                              {otherDomainMeta?.name || s.domain}
+                            </span>
+                            {s.questionKeyword || s.keyword}
+                          </span>
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
+            )}
+            {sameDomainRest.length > 0 && (
+              <details className="mt-4">
+                <summary className="text-sm text-gray-500 cursor-pointer hover:text-gray-700">
+                  {domainMeta?.name} 관련 글 {sameDomainRest.length}개 더보기
+                </summary>
+                <ul className="mt-2 space-y-2">
+                  {sameDomainRest.map((s) => (
                     <li key={`${s.domain}/${s.slug}`}>
                       <Link
                         href={`/guide/${s.domain}/${s.slug}`}
-                        className="flex items-start gap-2 text-blue-600 hover:text-blue-800 hover:underline text-sm"
+                        className="text-blue-600 hover:underline text-sm"
                       >
-                        <span className="text-blue-400 mt-0.5">▸</span>
-                        <span>{s.questionKeyword || s.keyword}</span>
+                        {s.questionKeyword || s.keyword}
                       </Link>
                     </li>
                   ))}
                 </ul>
-              )}
-              {crossDomainTop2.length > 0 && (
-                <>
-                  <h3 className="mt-5 mb-3 text-sm font-semibold text-gray-700">🔗 함께 검토하면 좋은 다른 분야 글</h3>
-                  <ul className="space-y-3">
-                    {crossDomainTop2.map((s) => {
-                      const otherDomainMeta = getDomainMeta(s.domain);
-                      return (
-                        <li key={`${s.domain}/${s.slug}`}>
-                          <Link
-                            href={`/guide/${s.domain}/${s.slug}`}
-                            className="flex items-start gap-2 text-blue-600 hover:text-blue-800 hover:underline text-sm"
-                          >
-                            <span className="text-blue-400 mt-0.5">▸</span>
-                            <span>
-                              <span className="inline-block px-1.5 py-0.5 mr-1.5 text-xs rounded bg-gray-100 text-gray-600">
-                                {otherDomainMeta?.name || s.domain}
-                              </span>
-                              {s.questionKeyword || s.keyword}
-                            </span>
-                          </Link>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </>
-              )}
-              {sameDomainRest.length > 0 && (
-                <details className="mt-4">
-                  <summary className="text-sm text-gray-500 cursor-pointer hover:text-gray-700">
-                    {domainMeta?.name} 관련 글 {sameDomainRest.length}개 더보기
-                  </summary>
-                  <ul className="mt-2 space-y-2">
-                    {sameDomainRest.map((s) => (
-                      <li key={`${s.domain}/${s.slug}`}>
-                        <Link
-                          href={`/guide/${s.domain}/${s.slug}`}
-                          className="text-blue-600 hover:underline text-sm"
-                        >
-                          {s.questionKeyword || s.keyword}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </details>
-              )}
-            </section>
-          );
-        })()}
+              </details>
+            )}
+          </section>
+        )}
 
         {/* Internal Links */}
         <nav data-guide-zone={split ? 'footer' : undefined} className="border-t border-gray-200 pt-6">
