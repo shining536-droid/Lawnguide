@@ -202,7 +202,7 @@ export const spokesBatch40Labor1: SpokePage[] = [
       {
         title: '증빙 자료 — 근로시간 입증 수단',
         content:
-          '<p><strong style="color:#1e3a5f">사업주 주장과 실제 근로시간이 다를 때 객관 자료가 승부를 가릅니다.</strong></p>\n<ul>\n<li><strong>출퇴근 기록</strong> — 지문·카드 출입기록, 사내 ERP 로그.</li>\n<li><strong>업무 메신저 기록</strong> — 카톡·슬랙의 야간·주말 업무 지시 스크린샷.</li>\n<li><strong>이메일 시간</strong> — 업무 메일 발송 시간으로 실근로 증명.</li>\n<li><strong>택시비·야식비 영수증</strong> — 심야 근무 정황 보조 증거.</li>\n<li><strong>급여명세서</strong> — 연장수당 미지급 여부로 초과근로 입증.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 근로시간 증빙 수준과 수급 인정 가능성을 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">사업주 주장과 실제 근로시간이 다를 때 객관 자료가 승부를 가릅니다.</strong></p>\n<ul>\n<li><strong>출퇴근 기록</strong> — 지문·카드 출입기록, 사내 ERP 로그.</li>\n<li><strong>업무 메신저 기록</strong> — 카톡·슬랙의 야간·주말 업무 지시 스크린샷.</li>\n<li><strong>이메일 시간</strong> — 업무 메일 발송 시간으로 실근로 증명.</li>\n<li><strong>택시비·야식비 영수증</strong> — 심야 근무 정황 보조 증거.</li>\n<li><strong>급여명세서</strong> — 연장수당 미지급 여부로 초과근로 입증.</li>\n</ul>',
       },
       {
         title: '신청 순서 — 노동청 진정 + 실업급여',
@@ -294,10 +294,7 @@ export const spokesBatch40Labor1: SpokePage[] = [
           '<strong>필수는 아니지만 크게 유리합니다.</strong> 진정 접수증만 있어도 고용센터 판단에 결정적 영향을 줍니다.',
       },
     ],
-    cta: {
-      text: '실업급여 받을 수 있는지 AI로 점검하기',
-      link: '/chat?domain=unemployment',
-    },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '자발적 퇴사 예외 사례 정리', href: '/guide/unemployment/voluntary-quit-unemployment-eligibility' },
       { label: '주52시간 초과 연장수당 계산', href: '/guide/wage/wage-overtime-over-weekly-52' },

@@ -282,11 +282,13 @@ export const spokesBatch29Unemployment1: SpokePage[] = [
         title: '가족돌봄이 정당한 이직 사유인 기준',
         content:
           '<p><strong style="color:#1e3a5f">고용보험법 시행규칙 별표2에 따라 가족의 질병·부상 간병으로 인한 퇴사는 정당한 이직 사유입니다.</strong></p>\n<ul>\n<li><strong>가족 범위</strong> — 배우자, 부모, 배우자의 부모, 조부모, 자녀, 손자녀가 해당됩니다.</li>\n<li><strong>간병 필요성</strong> — 가족이 질병·부상으로 30일 이상 간병이 필요하고, 다른 간병인을 구할 수 없는 경우입니다.</li>\n<li><strong>돌봄 사유</strong> — 영유아 돌봄, 장애인 가족 돌봄 등도 가족돌봄 사유에 포함될 수 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 간병 대상 가족의 진단서와 가족관계증명서가 핵심 증빙서류입니다.</blockquote>',
+        links: [{ label: '직접 사직서를 쓴 경우에 확인할 이직 사유', href: '/guide/unemployment/unemployment-voluntary-quit-benefits' }],
       },
       {
         title: '가족돌봄 퇴사 실업급여 신청 서류',
         content:
-          '<p><strong style="color:#1e3a5f">간병 필요성을 증명할 서류를 미리 준비하세요.</strong></p>\n<ul>\n<li><strong>가족 진단서</strong> — 간병이 필요하다는 의사 소견이 포함된 진단서입니다.</li>\n<li><strong>가족관계증명서</strong> — 간병 대상과의 가족 관계를 증명합니다.</li>\n<li><strong>간병 불가피성 증빙</strong> — 다른 가족이 간병할 수 없는 사정(해외 거주, 질병, 미성년 등)을 설명하는 자료입니다.</li>\n<li><strong>가족돌봄휴직 신청 거부 기록(있는 경우)</strong> — 회사에 가족돌봄휴직을 신청했으나 거부당한 기록이 있으면 더욱 유리합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>가족돌봄 퇴사 실업급여 자격, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">간병 사유와 가족 관계를 입력하면 수급 가능 여부를 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">간병 필요성을 증명할 서류를 미리 준비하세요.</strong></p>\n<ul>\n<li><strong>가족 진단서</strong> — 간병이 필요하다는 의사 소견이 포함된 진단서입니다.</li>\n<li><strong>가족관계증명서</strong> — 간병 대상과의 가족 관계를 증명합니다.</li>\n<li><strong>간병 불가피성 증빙</strong> — 다른 가족이 간병할 수 없는 사정(해외 거주, 질병, 미성년 등)을 설명하는 자료입니다.</li>\n<li><strong>가족돌봄휴직 신청 거부 기록(있는 경우)</strong> — 회사에 가족돌봄휴직을 신청했으나 거부당한 기록이 있으면 더욱 유리합니다.</li>\n</ul>',
+        links: [{ label: '고용센터에 처음 갈 때 준비할 서류', href: '/guide/unemployment/first-application-employment-center-checklist' }],
       },
       {
         title: '가족돌봄휴직을 먼저 활용할 수 있는지 확인하세요',
@@ -325,7 +327,7 @@ export const spokesBatch29Unemployment1: SpokePage[] = [
           '<p>고령 자체만으로는 어렵고, 질병·부상으로 인해 일상생활이 어렵다는 의사 소견이 필요합니다. 장기요양등급 인정서가 있으면 증빙에 도움이 됩니다.</p>',
       },
     ],
-    cta: { text: '가족돌봄 퇴사 실업급여 자격 AI로 확인하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '자발적 퇴사 실업급여 유형', href: '/guide/unemployment/unemployment-voluntary-quit-benefits' },
@@ -360,12 +362,14 @@ export const spokesBatch29Unemployment1: SpokePage[] = [
       {
         title: '수습 해고가 부당해고일 수 있습니다',
         content:
-          '<p><strong style="color:#1e3a5f">수습기간이라도 해고 사유와 절차가 정당해야 합니다.</strong></p>\n<p>근로기준법 제23조에 따라 수습 중이라도 정당한 이유 없이 해고할 수 없습니다. 다만 수습 3개월 이내에는 해고예고 의무가 면제됩니다.</p>\n<ul>\n<li><strong>정당한 해고 사유</strong> — 업무 적격성, 근무태도 등 객관적 사유가 있어야 합니다.</li>\n<li><strong>평가 기준의 공정성</strong> — 수습 평가 기준이 사전에 고지되지 않았거나, 동일 기준이 다른 수습직원에게는 적용되지 않았다면 부당합니다.</li>\n<li><strong>부당해고 구제</strong> — 수습 해고가 부당하다면 노동위원회에 구제신청이 가능하며, 실업급여 신청과 병행할 수 있습니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>수습 해고 후 실업급여·부당해고 가능성, AI가 즉시 판단합니다</strong></p>\n<p style="margin:0;font-size:0.95em">수습 기간, 해고 사유, 이전 직장 근무기간을 입력하면 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">수습기간이라도 해고 사유와 절차가 정당해야 합니다.</strong></p>\n<p>근로기준법 제23조에 따라 수습 중이라도 정당한 이유 없이 해고할 수 없습니다. 다만 수습 3개월 이내에는 해고예고 의무가 면제됩니다.</p>\n<ul>\n<li><strong>정당한 해고 사유</strong> — 업무 적격성, 근무태도 등 객관적 사유가 있어야 합니다.</li>\n<li><strong>평가 기준의 공정성</strong> — 수습 평가 기준이 사전에 고지되지 않았거나, 동일 기준이 다른 수습직원에게는 적용되지 않았다면 부당합니다.</li>\n<li><strong>부당해고 구제</strong> — 수습 해고가 부당하다면 노동위원회에 구제신청이 가능하며, 실업급여 신청과 병행할 수 있습니다.</li>\n</ul>',
+        links: [{ label: '수습 중 해고의 정당성을 다툴 수 있을까?', href: '/guide/dismissal/probation-dismissal-unfair-recognition-cases' }],
       },
       {
         title: '수습 해고 시 확인해야 할 체크리스트',
         content:
           '<p><strong style="color:#1e3a5f">해고 통보를 받으면 즉시 확인할 3가지입니다.</strong></p>\n<ul>\n<li><strong>이직확인서 이직 사유</strong> — "회사 사정에 의한 이직" 또는 "수습 불합격에 의한 해고"로 기재되었는지 확인하세요.</li>\n<li><strong>피보험기간 합산 가능 여부</strong> — 고용보험 홈페이지에서 이전 직장 포함 총 피보험기간을 확인하세요.</li>\n<li><strong>해고예고수당</strong> — 수습 3개월 초과 시 해고예고(30일 전 통보 또는 30일분 해고예고수당)가 필요합니다.</li><li><strong>공식 확인처</strong> — <a href="https://www.law.go.kr/법령/근로기준법" target="_blank" rel="noopener">국가법령정보센터 「근로기준법」</a>, <a href="https://www.nlrc.go.kr/" target="_blank" rel="noopener">노동위원회 부당해고 구제신청 안내</a>, <a href="https://eiac.ei.go.kr/ei/m/pf/MOW-PF-00-140-C.html" target="_blank" rel="noopener">고용보험 실업급여 공식 안내</a></li>\n</ul>',
+        links: [{ label: '이직확인서에 자진 퇴사라고 적혔다면?', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' }],
       },
     ],
     comparison: {
@@ -442,7 +446,7 @@ export const spokesBatch29Unemployment1: SpokePage[] = [
           '<p>고용센터에 이의신청하세요. 해고 통보 문자, 이메일 등 해고 사실을 증명할 수 있는 자료를 첨부하면 고용센터가 사실관계를 확인합니다.</p>',
       },
     ],
-    cta: { text: '수습 해고 실업급여 자격 AI로 즉시 확인하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '수습기간 해고 부당해고 인정', href: '/guide/dismissal/probation-dismissal-unfair-recognition-cases' },

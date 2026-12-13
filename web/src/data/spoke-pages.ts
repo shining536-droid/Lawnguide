@@ -41,7 +41,7 @@ export interface SpokePage {
   comparison?: ComparisonTable;
   cases: CaseRef[];
   faq: FAQ[];
-  cta: { text: string; link: string };
+  cta: { text: string; link: string; layout?: 'split' };
   internalLinks: InternalLink[];
   /** 공식 출처(법령·기관 안내). 2026-11-30 체질개선부터 핵심 스포크에 기록. 없으면 렌더 생략. */
   sources?: { label: string; url: string }[];

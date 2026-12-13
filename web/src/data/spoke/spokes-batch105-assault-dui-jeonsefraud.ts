@@ -120,7 +120,7 @@ export const spokesBatch105AssaultDuiJeonseFraud: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 고소·대응 5단계',
         content:
-          '<p><strong>A. 경찰·검찰·범죄피해자 지원 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 영상·진료 확보 (즉시~당일)</strong> — 술집 CCTV·일행 영상·휴대폰 영상 보존 요청, 병원 진료·상해진단서와 부상 사진 확보.</li>\n<li><strong>2단계 — 경위·상해 정리 (수일 내)</strong> — 어깨 부딪힘·시비 경위와 밀침·멱살·구타의 선후, 상처 부위·치유기간이 경위와 맞는지 기록.</li>\n<li><strong>3단계 — 경찰 신고·고소장 접수 (가능한 빨리)</strong> — 112 신고 또는 관할 경찰서 고소장 제출, 술집 시비·폭행 경위 첨부.</li>\n<li><strong>4단계 — 조사·검찰 송치 (수사기관 일정)</strong> — 진술·영상·진단서 검토 → 검찰 송치·처분.</li>\n<li><strong>5단계 — 합의 또는 민사 손배 (병행)</strong> — 형사 합의 검토 또는 치료비·위자료 민사 청구.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 폭행 증거 수집 순서, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">술집 어깨 시비 폭행 상해 CCTV·진단서 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=assault" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰·검찰·범죄피해자 지원 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 영상·진료 확보 (즉시~당일)</strong> — 술집 CCTV·일행 영상·휴대폰 영상 보존 요청, 병원 진료·상해진단서와 부상 사진 확보.</li>\n<li><strong>2단계 — 경위·상해 정리 (수일 내)</strong> — 어깨 부딪힘·시비 경위와 밀침·멱살·구타의 선후, 상처 부위·치유기간이 경위와 맞는지 기록.</li>\n<li><strong>3단계 — 경찰 신고·고소장 접수 (가능한 빨리)</strong> — 112 신고 또는 관할 경찰서 고소장 제출, 술집 시비·폭행 경위 첨부.</li>\n<li><strong>4단계 — 조사·검찰 송치 (수사기관 일정)</strong> — 진술·영상·진단서 검토 → 검찰 송치·처분.</li>\n<li><strong>5단계 — 합의 또는 민사 손배 (병행)</strong> — 형사 합의 검토 또는 치료비·위자료 민사 청구.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -168,7 +168,7 @@ export const spokesBatch105AssaultDuiJeonseFraud: SpokePage[] = [
           '<strong>업주·관리주체가 보존 요청 대상이 되는 영역입니다.</strong> 덮어쓰기 전 빨리 보존 요청하세요.',
       },
     ],
-    cta: { text: '폭행 증거 수집 순서, AI로 정리하기', link: '/guide/assault' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=assault', layout: 'split' },
     internalLinks: [
       { label: 'assault 도메인 허브', href: '/guide/assault' },
       { label: '술집 모르는 취객 폭행 트랙', href: '/guide/assault/assault-bar-drunk-stranger-strike-report-track' },
@@ -525,7 +525,7 @@ export const spokesBatch105AssaultDuiJeonseFraud: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 형사·행정 대응 5단계',
         content:
-          '<p><strong>A. 경찰·검찰·국선변호인 안내 절차와 행정심판 90일 별도 트랙입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 적발·측정 자료 확보 (즉시~당일)</strong> — 단속 경위서·음주측정 결과지·측정 시각·운전 종료 시각 자료, 현장 CCTV·바디캠·블랙박스 보존 요청.</li>\n<li><strong>2단계 — 운전·측정 시각 정리 (수일 내)</strong> — 운전 종료 시각과 측정 시각 사이 간격, 음주 시작·종료 시각과 음주량을 정리.</li>\n<li><strong>3단계 — 상승기·운전 당시 수치 검토 (조사 전)</strong> — 운전 시점이 상승기인지, 측정치보다 운전 당시 수치가 낮았을 가능성과 간격·진행 정도를 종합해 점검.</li>\n<li><strong>4단계 — 조사·검찰 처분 대응 (수사기관 일정)</strong> — 진술·자료 정리 후 조사 출석, 방어권·국선변호인 활용.</li>\n<li><strong>5단계 — 면허 구제 (처분 안 날부터 90일 이내)</strong> — 배달이 생계라는 사정을 들어 이의신청·행정심판·집행정지 신청 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 음주운전 행정심판 준비서류, AI로 체크하기</strong></p>\n<p style="margin:0;font-size:0.95em">초범 배달라이더 면허취소 상승기·운전 당시 수치·구제 트랙을 AI가 안내합니다.</p>\n<a href="/guide/dui" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰·검찰·국선변호인 안내 절차와 행정심판 90일 별도 트랙입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 적발·측정 자료 확보 (즉시~당일)</strong> — 단속 경위서·음주측정 결과지·측정 시각·운전 종료 시각 자료, 현장 CCTV·바디캠·블랙박스 보존 요청.</li>\n<li><strong>2단계 — 운전·측정 시각 정리 (수일 내)</strong> — 운전 종료 시각과 측정 시각 사이 간격, 음주 시작·종료 시각과 음주량을 정리.</li>\n<li><strong>3단계 — 상승기·운전 당시 수치 검토 (조사 전)</strong> — 운전 시점이 상승기인지, 측정치보다 운전 당시 수치가 낮았을 가능성과 간격·진행 정도를 종합해 점검.</li>\n<li><strong>4단계 — 조사·검찰 처분 대응 (수사기관 일정)</strong> — 진술·자료 정리 후 조사 출석, 방어권·국선변호인 활용.</li>\n<li><strong>5단계 — 면허 구제 (처분 안 날부터 90일 이내)</strong> — 배달이 생계라는 사정을 들어 이의신청·행정심판·집행정지 신청 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -573,7 +573,7 @@ export const spokesBatch105AssaultDuiJeonseFraud: SpokePage[] = [
           '<strong>운전 당시 수치·상승기 판단과 면허 처분 통지일 정리가 출발점인 영역입니다.</strong> 측정 결과지·운전 측정 시각·처분서부터 확보하세요.',
       },
     ],
-    cta: { text: '음주운전 행정심판 준비서류, AI로 체크하기', link: '/guide/dui' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=dui', layout: 'split' },
     internalLinks: [
       { label: 'dui 도메인 허브', href: '/guide/dui' },
       { label: '초범 정지·취소 기준 트랙', href: '/guide/dui/dui-first-offense-license-suspension-vs-revocation-criteria' },
@@ -768,7 +768,7 @@ export const spokesBatch105AssaultDuiJeonseFraud: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 회수 5단계',
         content:
-          '<p><strong>A. HUG·전세피해지원·법률구조 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 권리·매각 현황 확인 (즉시~수일)</strong> — 등기부등본·전입세대 열람으로 법인 임대인·매수인·선순위 권리와 내 전입·확정일자 시점, 매매·채무인수 약정을 확인.</li>\n<li><strong>2단계 — 채무인수 성격 정리 (수일 내)</strong> — 매수인의 보증금반환채무 인수가 면책적·병존적·이행인수 중 무엇인지, 임차인 동의 여부를 정리.</li>\n<li><strong>3단계 — 임차권등기·청구 상대방 점검 (계약 종료·이사 전)</strong> — 임차권등기명령으로 대항력·우선변제권 유지, 종전 법인 임대인·매수인 중 청구 상대방을 점검.</li>\n<li><strong>4단계 — 경매·배당·도산 대응 (분쟁 진행 시)</strong> — 배당요구 종기 내 배당요구·권리신고, 법인 도산·회생·파산 절차 시 채권신고 검토.</li>\n<li><strong>5단계 — 회수·지원 절차 (병행)</strong> — 보증금반환청구·전세피해 지원·중개사 책임 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 전세사기 피해 대응 순서, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">법인 임대인 도산 채무인수 성격·중개사 설명·회수 트랙을 AI가 안내합니다.</p>\n<a href="/guide/jeonse-fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. HUG·전세피해지원·법률구조 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 권리·매각 현황 확인 (즉시~수일)</strong> — 등기부등본·전입세대 열람으로 법인 임대인·매수인·선순위 권리와 내 전입·확정일자 시점, 매매·채무인수 약정을 확인.</li>\n<li><strong>2단계 — 채무인수 성격 정리 (수일 내)</strong> — 매수인의 보증금반환채무 인수가 면책적·병존적·이행인수 중 무엇인지, 임차인 동의 여부를 정리.</li>\n<li><strong>3단계 — 임차권등기·청구 상대방 점검 (계약 종료·이사 전)</strong> — 임차권등기명령으로 대항력·우선변제권 유지, 종전 법인 임대인·매수인 중 청구 상대방을 점검.</li>\n<li><strong>4단계 — 경매·배당·도산 대응 (분쟁 진행 시)</strong> — 배당요구 종기 내 배당요구·권리신고, 법인 도산·회생·파산 절차 시 채권신고 검토.</li>\n<li><strong>5단계 — 회수·지원 절차 (병행)</strong> — 보증금반환청구·전세피해 지원·중개사 책임 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -816,7 +816,7 @@ export const spokesBatch105AssaultDuiJeonseFraud: SpokePage[] = [
           '<strong>대항력 유지를 위한 임차권등기와 채무인수 성격·청구 상대방 정리가 출발점인 영역입니다.</strong> 등기부·계약서·약정 자료부터 확보하세요.',
       },
     ],
-    cta: { text: '전세사기 피해 대응 순서, AI로 정리하기', link: '/guide/jeonse-fraud' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=jeonse-fraud', layout: 'split' },
     internalLinks: [
       { label: 'jeonse-fraud 도메인 허브', href: '/guide/jeonse-fraud' },
       { label: '법인 임대인 도산 보증금 트랙', href: '/guide/jeonse-fraud/jeonse-fraud-corporate-landlord-insolvency-track' },

@@ -201,7 +201,7 @@ export const spokesBatch107AssaultDuiJeonseFraud: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 고소·대응 5단계',
         content:
-          '<p><strong>A. 경찰·검찰·범죄피해자 지원 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 영상·진료 확보 (즉시~당일)</strong> — 오토바이 블랙박스·도로·상가 CCTV·휴대폰 영상 보존 요청, 병원 진료·상해진단서와 부상 사진 확보.</li>\n<li><strong>2단계 — 경위·상해 정리 (수일 내)</strong> — 끼어들기·경적 시비 경위와 합세·밀침·구타의 선후, 상처 부위·치유기간이 경위와 맞는지 기록.</li>\n<li><strong>3단계 — 경찰 신고·고소장 접수 (가능한 빨리)</strong> — 112 신고 또는 관할 경찰서 고소장 제출, 도로 시비·폭행 경위와 상대 차량번호 첨부.</li>\n<li><strong>4단계 — 조사·검찰 송치 (수사기관 일정)</strong> — 진술·영상·진단서 검토 → 검찰 송치·처분.</li>\n<li><strong>5단계 — 합의 또는 민사 손배 (병행)</strong> — 형사 합의 검토 또는 치료비·위자료 민사 청구.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 폭행 증거 수집 순서, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">배달 라이더 도로 시비 폭행 상해 블랙박스·진단서 트랙을 AI가 안내합니다.</p>\n<a href="/guide/assault" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰·검찰·범죄피해자 지원 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 영상·진료 확보 (즉시~당일)</strong> — 오토바이 블랙박스·도로·상가 CCTV·휴대폰 영상 보존 요청, 병원 진료·상해진단서와 부상 사진 확보.</li>\n<li><strong>2단계 — 경위·상해 정리 (수일 내)</strong> — 끼어들기·경적 시비 경위와 합세·밀침·구타의 선후, 상처 부위·치유기간이 경위와 맞는지 기록.</li>\n<li><strong>3단계 — 경찰 신고·고소장 접수 (가능한 빨리)</strong> — 112 신고 또는 관할 경찰서 고소장 제출, 도로 시비·폭행 경위와 상대 차량번호 첨부.</li>\n<li><strong>4단계 — 조사·검찰 송치 (수사기관 일정)</strong> — 진술·영상·진단서 검토 → 검찰 송치·처분.</li>\n<li><strong>5단계 — 합의 또는 민사 손배 (병행)</strong> — 형사 합의 검토 또는 치료비·위자료 민사 청구.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -249,7 +249,7 @@ export const spokesBatch107AssaultDuiJeonseFraud: SpokePage[] = [
           '<strong>차량번호·블랙박스가 인적 특정의 출발점이 되는 영역입니다.</strong> 배달 앱 시각과 함께 단서를 남기세요.',
       },
     ],
-    cta: { text: '폭행 증거 수집 순서, AI로 정리하기', link: '/guide/assault' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=assault', layout: 'split' },
     internalLinks: [
       { label: 'assault 도메인 허브', href: '/guide/assault' },
       { label: '배달 라이더 손님 시비 트랙', href: '/guide/assault/assault-delivery-rider-customer-track' },
@@ -525,7 +525,7 @@ export const spokesBatch107AssaultDuiJeonseFraud: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 형사·행정 대응 5단계',
         content:
-          '<p><strong>A. 경찰·검찰·국선변호인 안내 절차와 행정 처분 90일 별도 트랙입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 적발·측정 자료 확보 (즉시~당일)</strong> — 단속 경위서·음주측정 요구·거부 경위 자료·사고 경위 자료, 현장 CCTV·바디캠·블랙박스 보존 요청.</li>\n<li><strong>2단계 — 적용 조항·전력 정리 (수일 내)</strong> — 적용된 가중처벌 조항과 전력 가중요건, 측정 요구·거부 경위를 정리.</li>\n<li><strong>3단계 — 위헌·소급·측정 요구 검토 (조사 전)</strong> — 적용 조항이 위헌결정으로 소급해 효력을 잃은 조항과 같은지, 측정 요구가 정당했고 정당한 사유가 있었는지 점검.</li>\n<li><strong>4단계 — 조사·검찰 처분·심급 대응 (수사기관·법원 일정)</strong> — 진술·자료 정리 후 조사·공판 출석, 죄가 되지 않는 경우 여부를 다투며 방어권·국선변호인 활용.</li>\n<li><strong>5단계 — 행정 대응 (처분 안 날부터 90일 이내)</strong> — 면허 정지·취소 처분 시 이의신청·행정심판·집행정지 별도 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 음주운전 행정심판 준비서류, AI로 체크하기</strong></p>\n<p style="margin:0;font-size:0.95em">사고 후 음주측정거부 가중조항 위헌·소급 효력 트랙을 AI가 안내합니다.</p>\n<a href="/guide/dui" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰·검찰·국선변호인 안내 절차와 행정 처분 90일 별도 트랙입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 적발·측정 자료 확보 (즉시~당일)</strong> — 단속 경위서·음주측정 요구·거부 경위 자료·사고 경위 자료, 현장 CCTV·바디캠·블랙박스 보존 요청.</li>\n<li><strong>2단계 — 적용 조항·전력 정리 (수일 내)</strong> — 적용된 가중처벌 조항과 전력 가중요건, 측정 요구·거부 경위를 정리.</li>\n<li><strong>3단계 — 위헌·소급·측정 요구 검토 (조사 전)</strong> — 적용 조항이 위헌결정으로 소급해 효력을 잃은 조항과 같은지, 측정 요구가 정당했고 정당한 사유가 있었는지 점검.</li>\n<li><strong>4단계 — 조사·검찰 처분·심급 대응 (수사기관·법원 일정)</strong> — 진술·자료 정리 후 조사·공판 출석, 죄가 되지 않는 경우 여부를 다투며 방어권·국선변호인 활용.</li>\n<li><strong>5단계 — 행정 대응 (처분 안 날부터 90일 이내)</strong> — 면허 정지·취소 처분 시 이의신청·행정심판·집행정지 별도 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -573,7 +573,7 @@ export const spokesBatch107AssaultDuiJeonseFraud: SpokePage[] = [
           '<strong>적용 조항·위헌 소급 효력 정리가 출발점인 영역입니다.</strong> 적용 법조·전력·측정 요구 경위 자료부터 확보하세요.',
       },
     ],
-    cta: { text: '음주운전 행정심판 준비서류, AI로 체크하기', link: '/guide/dui' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=dui', layout: 'split' },
     internalLinks: [
       { label: 'dui 도메인 허브', href: '/guide/dui' },
       { label: '사고 후 음주측정 거부 트랙', href: '/guide/dui/dui-test-refusal-after-accident-track' },
@@ -768,7 +768,7 @@ export const spokesBatch107AssaultDuiJeonseFraud: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 보증금 회수 5단계',
         content:
-          '<p><strong>A. 임차권등기·우선변제·전세사기 피해지원 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 권리관계·체납 점검 (즉시)</strong> — 등기부상 임대인 체납·압류·선순위 채권과 전입신고·확정일자·점유 유지 여부를 확인.</li>\n<li><strong>2단계 — 임차권등기명령 신청 (이사 전, 1~2개월)</strong> — 전출 전 임차권등기명령을 신청해 대항력·우선변제권을 유지.</li>\n<li><strong>3단계 — 보증금반환소송 등 시효 관리 (시효 완성 전)</strong> — 임차권등기만으로는 시효가 중단되지 않으므로 반환소송·지급명령 등으로 시효를 관리.</li>\n<li><strong>4단계 — 경매·배당요구 (배당요구 종기까지)</strong> — 경매 시 배당요구를 해 우선변제권을 행사하고 회수.</li>\n<li><strong>5단계 — 전세사기 피해지원 (요건 검토)</strong> — 전세사기피해지원센터·HUG 안내 절차와 지원 요건을 확인.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 전세보증금 반환 절차, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">임대인 체납 압류 경매 임차권등기·시효 보증금 회수 트랙을 AI가 안내합니다.</p>\n<a href="/guide/jeonse-fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 임차권등기·우선변제·전세사기 피해지원 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 권리관계·체납 점검 (즉시)</strong> — 등기부상 임대인 체납·압류·선순위 채권과 전입신고·확정일자·점유 유지 여부를 확인.</li>\n<li><strong>2단계 — 임차권등기명령 신청 (이사 전, 1~2개월)</strong> — 전출 전 임차권등기명령을 신청해 대항력·우선변제권을 유지.</li>\n<li><strong>3단계 — 보증금반환소송 등 시효 관리 (시효 완성 전)</strong> — 임차권등기만으로는 시효가 중단되지 않으므로 반환소송·지급명령 등으로 시효를 관리.</li>\n<li><strong>4단계 — 경매·배당요구 (배당요구 종기까지)</strong> — 경매 시 배당요구를 해 우선변제권을 행사하고 회수.</li>\n<li><strong>5단계 — 전세사기 피해지원 (요건 검토)</strong> — 전세사기피해지원센터·HUG 안내 절차와 지원 요건을 확인.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -816,7 +816,7 @@ export const spokesBatch107AssaultDuiJeonseFraud: SpokePage[] = [
           '<strong>배당요구 종기까지 배당요구를 하는 것이 출발점인 영역입니다.</strong> 우선변제권 입증 자료를 함께 제출하세요.',
       },
     ],
-    cta: { text: '전세보증금 반환 절차, AI로 정리하기', link: '/guide/jeonse-fraud' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=jeonse-fraud', layout: 'split' },
     internalLinks: [
       { label: 'jeonse-fraud 도메인 허브', href: '/guide/jeonse-fraud' },
       { label: '임대인 체납 우선변제 보증금 트랙', href: '/guide/jeonse-fraud/jeonse-fraud-landlord-tax-arrears-priority-deposit-track' },

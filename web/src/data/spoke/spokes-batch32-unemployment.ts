@@ -310,16 +310,18 @@ export const spokesBatch32Unemployment: SpokePage[] = [
         title: '실업급여 수급 중 허용되는 소득 범위',
         content:
           '<p><strong style="color:#1e3a5f">월 60시간(주 15시간) 미만의 단시간 근로는 취업으로 보지 않으며, 실업급여와 병행할 수 있습니다.</strong></p>\n<p>다만 모든 소득 활동은 고용센터에 가능한 한 신고해야 합니다. 미신고 시 부정수급에 해당할 소지가 있습니다.</p>\n<ol>\n<li><strong>주 15시간(월 60시간) 미만</strong> — 1주 소정근로시간이 15시간 미만이면 취업으로 보지 않습니다. 다만 3개월 이상 계속 근로하면 취업으로 간주됩니다.</li>\n<li><strong>일용직 근로</strong> — 1일 단위로 고용되는 일용직 근로를 한 날은 그날의 실업급여가 지급되지 않지만, 나머지 날의 실업급여는 정상 지급됩니다.</li>\n<li><strong>자영업 준비 활동</strong> — 사업자등록 없이 단순 준비 활동(시장조사, 사업계획서 작성 등)을 하는 것은 허용됩니다. 다만 실제 영업을 시작하면 취업으로 봅니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 주 15시간 미만 단시간 근로는 실업급여와 병행 가능하지만, 가능한 한 고용센터에 신고해야 합니다.</blockquote>',
+        links: [{ label: '짧게 일한 아르바이트는 어떻게 신고할까?', href: '/guide/unemployment/part-time-work-while-receiving-benefit' }],
       },
       {
         title: '소득 발생 시 신고 방법과 실업급여 조정',
         content:
-          '<p><strong style="color:#1e3a5f">실업인정일에 소득 활동 내역을 정확히 신고해야 합니다. 미신고는 부정수급입니다.</strong></p>\n<ul>\n<li><strong>실업인정 신청서에 기재</strong> — 실업인정일에 제출하는 신청서의 "취업·소득 활동" 란에 근로 날짜, 시간, 소득 금액을 정확히 기재합니다.</li>\n<li><strong>근로한 날 실업급여 미지급</strong> — 근로를 한 날에 대해서는 그날의 구직급여가 지급되지 않습니다. 다만 소정급여일수는 소진되지 않고 뒤로 밀립니다.</li>\n<li><strong>소득에 따른 감액</strong> — 1일 소득이 구직급여 일액의 일정 비율을 초과하면 그날의 구직급여가 감액됩니다. 구체적 기준은 고용센터에 확인하세요.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>실업급여 수급 중 부업, 얼마까지 괜찮은지 AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">예상 근로시간과 소득을 입력하면 실업급여 감액 여부를 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">실업인정일에 소득 활동 내역을 정확히 신고해야 합니다. 미신고는 부정수급입니다.</strong></p>\n<ul>\n<li><strong>실업인정 신청서에 기재</strong> — 실업인정일에 제출하는 신청서의 "취업·소득 활동" 란에 근로 날짜, 시간, 소득 금액을 정확히 기재합니다.</li>\n<li><strong>근로한 날 실업급여 미지급</strong> — 근로를 한 날에 대해서는 그날의 구직급여가 지급되지 않습니다. 다만 소정급여일수는 소진되지 않고 뒤로 밀립니다.</li>\n<li><strong>소득에 따른 감액</strong> — 1일 소득이 구직급여 일액의 일정 비율을 초과하면 그날의 구직급여가 감액됩니다. 구체적 기준은 고용센터에 확인하세요.</li>\n</ul>',
       },
       {
         title: '부정수급 위험을 피하기 위한 체크리스트',
         content:
           '<p><strong style="color:#1e3a5f">부정수급이 적발되면 받은 금액의 최대 5배를 반환해야 합니다. 신고를 철저히 지키세요.</strong></p>\n<ul>\n<li><strong>☑ 모든 소득 활동 신고</strong> — 현금 아르바이트, 프리랜서 수입, 온라인 판매 수익 등 어떤 형태든 소득이 발생하면 가능한 한 신고합니다.</li>\n<li><strong>☑ 근로시간 관리</strong> — 주 15시간 이상 근로하면 "취업"으로 간주되어 실업급여가 중단됩니다. 근로시간을 정확히 기록하세요.</li>\n<li><strong>☑ 3개월 이상 반복 근로 주의</strong> — 주 15시간 미만이라도 동일 사업장에서 3개월 이상 계속 근로하면 취업으로 봅니다.</li>\n<li><strong>☑ 가족 사업 참여 주의</strong> — 배우자나 가족의 사업을 무급으로 돕는 것도 취업 활동으로 간주될 수 있습니다. 고용센터에 미리 확인하세요.</li>\n</ul>',
+        links: [{ label: '신고를 빠뜨리기 쉬운 경우 살펴보기', href: '/guide/unemployment/benefit-fraud-top-5-cases' }],
       },
       {
         title: '부업 유형별 실업급여 영향 비교',
@@ -363,7 +365,7 @@ export const spokesBatch32Unemployment: SpokePage[] = [
           '<p>근로한 날의 구직급여 일액보다 부업 소득이 적으면 차액만 지급되고, 많으면 그날의 구직급여는 지급되지 않습니다. 정확한 감액 기준은 본인의 구직급여 일액에 따라 다르므로 고용센터에 확인하세요.</p>',
       },
     ],
-    cta: { text: '실업급여 수급 중 부업 가능 여부 AI로 확인하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 수급 요건 총정리', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '수급 중 소득 제한', href: '/guide/unemployment/part-time-work-while-receiving-benefit' },

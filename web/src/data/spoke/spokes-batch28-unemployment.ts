@@ -159,7 +159,7 @@ export const spokesBatch28Unemployment: SpokePage[] = [
       {
         title: '정년퇴직자 수급기간과 금액 계산',
         content:
-          '<p><strong style="color:#1e3a5f">60세 정년퇴직자는 50세 이상 수급일수 테이블이 적용되어 최대 270일까지 받을 수 있습니다.</strong></p>\n<p>50세 이상 근로자는 동일 피보험기간 대비 일반 근로자보다 30일 더 많은 수급기간이 적용됩니다. 30년 이상 근무했다면 피보험기간 10년 이상에 해당하므로 최대 270일 수급이 가능합니다.</p>\n<ul>\n<li><strong>1일 수급액</strong> — 퇴직 전 평균임금의 60%로 계산하며, 1일 상한액과 하한액이 따로 정해져 있습니다. 고용보험 공식 안내 기준 상한액은 1일 66,000원입니다(이직일이 속한 연도 기준으로 달라질 수 있으니 신청 전 공식 안내에서 확인하세요).</li>\n<li><strong>총액은 모의계산으로 확인</strong> — 나이·가입기간·평균임금에 따라 달라지므로 <a href="https://eiac.ei.go.kr/ei/m/pf/MOW-PF-00-180-C.html" target="_blank" rel="noopener">고용보험 실업급여 모의계산</a>으로 본인 기준 금액을 확인하는 것이 정확합니다.</li>\n<li><strong>대기기간</strong> — 신청 후 7일은 대기기간으로 급여가 지급되지 않습니다</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>정년퇴직 후 실업급여 총액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 근속연수, 퇴직 전 급여를 입력하면 수급기간과 총액을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">60세 정년퇴직자는 50세 이상 수급일수 테이블이 적용되어 최대 270일까지 받을 수 있습니다.</strong></p>\n<p>50세 이상 근로자는 동일 피보험기간 대비 일반 근로자보다 30일 더 많은 수급기간이 적용됩니다. 30년 이상 근무했다면 피보험기간 10년 이상에 해당하므로 최대 270일 수급이 가능합니다.</p>\n<ul>\n<li><strong>1일 수급액</strong> — 퇴직 전 평균임금의 60%로 계산하며, 1일 상한액과 하한액이 따로 정해져 있습니다. 고용보험 공식 안내 기준 상한액은 1일 66,000원입니다(이직일이 속한 연도 기준으로 달라질 수 있으니 신청 전 공식 안내에서 확인하세요).</li>\n<li><strong>총액은 모의계산으로 확인</strong> — 나이·가입기간·평균임금에 따라 달라지므로 <a href="https://eiac.ei.go.kr/ei/m/pf/MOW-PF-00-180-C.html" target="_blank" rel="noopener">고용보험 실업급여 모의계산</a>으로 본인 기준 금액을 확인하는 것이 정확합니다.</li>\n<li><strong>대기기간</strong> — 신청 후 7일은 대기기간으로 급여가 지급되지 않습니다</li>\n</ul>',
       },
       {
         title: '정년퇴직 후 재취업하면 조기재취업수당도 가능',
@@ -254,7 +254,7 @@ export const spokesBatch28Unemployment: SpokePage[] = [
           '<p>네, 국민연금 수령과 실업급여 수급은 별개이므로 동시에 받을 수 있습니다. 국민연금 수령 사실을 신고할 의무도 없습니다.</p>',
       },
     ],
-    cta: { text: '정년퇴직 실업급여 총액 AI로 즉시 계산하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '50세 이상 수급기간 연장', href: '/guide/unemployment/unemployment-50plus-extended-period' },
@@ -285,11 +285,13 @@ export const spokesBatch28Unemployment: SpokePage[] = [
         title: '투잡 중 실직 시 실업급여 수급 가능 여부',
         content:
           '<p><strong style="color:#1e3a5f">겸업 중 한 곳을 잃었을 때 실업급여 수급 가능 여부는 나머지 직장의 근로시간에 달려 있습니다.</strong></p>\n<p>고용보험법상 실업급여는 "이직 후 근로의 의사와 능력이 있음에도 취업하지 못한 상태"에서 지급됩니다. 따라서 나머지 직장에서의 근로시간이 주 15시간 이상이거나 월 60시간 이상이면 "취업 상태"로 보아 실업급여 수급이 제한될 수 있습니다.</p>\n<ul>\n<li><strong>나머지 직장 주 15시간 미만</strong> → 실업급여 수급 가능 (해당일 급여 차감)</li>\n<li><strong>나머지 직장 주 15시간 이상</strong> → 취업 상태로 간주, 실업급여 수급 제한</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 나머지 직장의 주당 근로시간이 15시간 미만이면 실업급여를 받을 수 있지만, 일한 날의 급여는 차감됩니다.</blockquote>',
+        links: [{ label: '남은 일자리가 있다면 먼저 확인할 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' }],
       },
       {
         title: '소득신고와 실업인정 시 주의사항',
         content:
-          '<p><strong style="color:#1e3a5f">나머지 직장에서의 근로 사실을 가능한 한 실업인정 시 신고해야 합니다.</strong></p>\n<p>실업급여를 수급하면서 다른 곳에서 근로하는 경우, 실업인정일마다 해당 기간 중 일한 날과 소득을 신고해야 합니다. 신고하지 않으면 부정수급으로 처벌받을 수 있습니다.</p>\n<ol>\n<li><strong>근로일 신고</strong> — 나머지 직장에서 일한 날짜를 모두 기재합니다.</li>\n<li><strong>소득 신고</strong> — 해당 기간 중 받은 급여 금액을 기재합니다.</li>\n<li><strong>취업 상태 변경 신고</strong> — 나머지 직장의 근로시간이 늘어나 주 15시간 이상이 되면 즉시 신고해야 합니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>투잡 실직 후 수급 가능 여부, AI가 즉시 판단합니다</strong></p>\n<p style="margin:0;font-size:0.95em">각 직장의 근로시간과 이직 사유를 입력하면 수급 가능 여부를 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">나머지 직장에서의 근로 사실을 가능한 한 실업인정 시 신고해야 합니다.</strong></p>\n<p>실업급여를 수급하면서 다른 곳에서 근로하는 경우, 실업인정일마다 해당 기간 중 일한 날과 소득을 신고해야 합니다. 신고하지 않으면 부정수급으로 처벌받을 수 있습니다.</p>\n<ol>\n<li><strong>근로일 신고</strong> — 나머지 직장에서 일한 날짜를 모두 기재합니다.</li>\n<li><strong>소득 신고</strong> — 해당 기간 중 받은 급여 금액을 기재합니다.</li>\n<li><strong>취업 상태 변경 신고</strong> — 나머지 직장의 근로시간이 늘어나 주 15시간 이상이 되면 즉시 신고해야 합니다.</li>\n</ol>',
+        links: [{ label: '수급 중 단시간 근로를 시작했다면 어떻게 신고할까?', href: '/guide/unemployment/part-time-work-while-receiving-benefit' }],
       },
       {
         title: '투잡 실업급여에서 흔한 실수',
@@ -328,7 +330,7 @@ export const spokesBatch28Unemployment: SpokePage[] = [
           '<p>먼저 실직한 직장 기준으로 실업급여를 신청하고, 나머지 직장을 그만둘 때 소득 변동을 신고하면 됩니다. 두 번째 직장도 비자발적 이직이면 피보험기간이 합산될 수 있습니다.</p>',
       },
     ],
-    cta: { text: '투잡 실직 후 수급 가능 여부 AI로 즉시 확인하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '수급 중 파트타임 근로', href: '/guide/unemployment/part-time-work-while-receiving-benefit' },
@@ -692,16 +694,18 @@ export const spokesBatch28Unemployment: SpokePage[] = [
         title: '통근곤란 사유 인정 기준 3가지',
         content:
           '<p><strong style="color:#1e3a5f">고용보험법 시행규칙 별표2에서 통근곤란을 정당한 이직 사유로 인정하는 기준을 확인하세요.</strong></p>\n<ol>\n<li><strong>사업장 이전으로 통근이 곤란한 경우</strong> — 회사가 이전하여 왕복 통근시간이 3시간 이상이 되거나, 대중교통 수단이 없어 통근이 사실상 불가능한 경우입니다.</li>\n<li><strong>근로자의 주거 이전이 불가피한 경우</strong> — 배우자의 전근, 부모 간병 등 본인의 의사와 무관하게 거주지를 옮겨야 해서 통근이 곤란해진 경우입니다.</li>\n<li><strong>통근 비용이 과도한 경우</strong> — 대중교통이 없어 자차 통근만 가능한데 교통비가 임금의 상당 부분을 차지하는 경우도 인정될 수 있습니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 왕복 통근시간 3시간 이상이 핵심 기준입니다. 사업장 이전이나 불가피한 주거 이전을 증빙할 수 있어야 합니다.</blockquote>',
+        links: [{ label: '통근 문제 외에 이직 사유가 더 있다면?', href: '/guide/unemployment/voluntary-quit-approved-case-types' }],
       },
       {
         title: '통근곤란 증빙서류 준비',
         content:
-          '<p><strong style="color:#1e3a5f">통근곤란 사유로 실업급여를 신청하려면 아래 증빙서류를 가능한 한 준비하세요.</strong></p>\n<ul>\n<li><strong>사업장 이전 확인서</strong> — 회사 이전 공문, 사업자등록증 변경 내역 등으로 사업장 이전 사실을 증빙합니다.</li>\n<li><strong>통근시간 증빙</strong> — 네이버 지도, 카카오맵 등에서 대중교통 경로 검색 결과를 캡처하세요. 출발지(자택)에서 도착지(사업장)까지의 편도 소요시간이 표시되어야 합니다.</li>\n<li><strong>주민등록등본</strong> — 현재 거주지를 확인하기 위한 서류입니다.</li>\n<li><strong>주거 이전 사유 증빙(해당 시)</strong> — 배우자 전근 발령, 부모 간병 사실 확인서 등을 준비하세요.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>통근곤란 사유 인정 가능성, AI가 즉시 판단합니다</strong></p>\n<p style="margin:0;font-size:0.95em">통근시간, 이전 사유, 거주지 정보를 입력하면 수급 가능 여부를 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">통근곤란 사유로 실업급여를 신청하려면 아래 증빙서류를 가능한 한 준비하세요.</strong></p>\n<ul>\n<li><strong>사업장 이전 확인서</strong> — 회사 이전 공문, 사업자등록증 변경 내역 등으로 사업장 이전 사실을 증빙합니다.</li>\n<li><strong>통근시간 증빙</strong> — 네이버 지도, 카카오맵 등에서 대중교통 경로 검색 결과를 캡처하세요. 출발지(자택)에서 도착지(사업장)까지의 편도 소요시간이 표시되어야 합니다.</li>\n<li><strong>주민등록등본</strong> — 현재 거주지를 확인하기 위한 서류입니다.</li>\n<li><strong>주거 이전 사유 증빙(해당 시)</strong> — 배우자 전근 발령, 부모 간병 사실 확인서 등을 준비하세요.</li>\n</ul>',
       },
       {
         title: '통근곤란 퇴사 전 확인할 것 3가지',
         content:
           '<p><strong style="color:#1e3a5f">통근곤란 사유로 퇴사하기 전에 가능한 한 아래 사항을 확인하세요.</strong></p>\n<ul>\n<li><strong>회사에 배치전환 요청</strong> — 사업장 이전으로 통근이 곤란해졌다면 먼저 회사에 가까운 지점이나 재택근무 전환을 요청하세요. 회사가 거부한 사실이 있으면 정당한 이직 사유로 인정받기 더 쉽습니다.</li>\n<li><strong>이직확인서 기재 사항 확인</strong> — 퇴사 시 이직확인서에 "사업장 이전에 따른 통근곤란"이 이직 사유로 기재되는지 회사와 미리 협의하세요.</li>\n<li><strong>3개월 내 퇴사 권장</strong> — 사업장 이전 후 너무 오래 근무하면 "통근곤란을 감수한 것"으로 판단될 수 있습니다. 이전 후 3개월 이내에 퇴사하는 것이 인정 가능성이 높습니다.</li>\n</ul>',
+        links: [{ label: '회사에서 기록한 퇴사 사유가 다를 때', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' }],
       },
     ],
     cases: [
@@ -740,7 +744,7 @@ export const spokesBatch28Unemployment: SpokePage[] = [
           '<p>고용센터에 이직확인서 기재 내용에 이의를 제기하세요. 통근곤란 증빙서류(지도 경로, 사업장 이전 확인서 등)를 제출하면 고용센터가 실질적 이직 사유를 검토하여 수급자격을 판단합니다.</p>',
       },
     ],
-    cta: { text: '통근곤란 퇴사 실업급여 가능 여부 AI로 즉시 확인하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '자발적 퇴직 실업급여 가능 사유', href: '/guide/unemployment/voluntary-quit-approved-case-types' },
       { label: '자발적 퇴직 수급 가능 사례', href: '/guide/unemployment/voluntary-resignation-benefit-eligible-cases' },

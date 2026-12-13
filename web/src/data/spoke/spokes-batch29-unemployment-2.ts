@@ -265,11 +265,13 @@ export const spokesBatch29Unemployment2: SpokePage[] = [
         title: '재수급 기본 조건',
         content:
           '<p><strong style="color:#1e3a5f">새로운 직장에서 180일 이상 피보험기간을 쌓으면 됩니다.</strong></p>\n<p>이전에 실업급여를 수급했더라도, 재취업 후 새로 쌓은 피보험기간이 180일 이상이면 다시 실업급여를 신청할 수 있습니다.</p>\n<ul>\n<li><strong>이전 수급 기간은 리셋</strong> — 실업급여를 수급하면 그 이전의 피보험기간은 소멸됩니다. 새 직장에서 0일부터 다시 쌓아야 합니다.</li>\n<li><strong>18개월 중 180일</strong> — 이직일 이전 18개월 내 180일 이상의 피보험기간이 필요합니다.</li>\n<li><strong>비자발적 이직 요건</strong> — 새 직장에서의 이직도 비자발적이어야 합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 실업급여 재수급에 횟수 제한은 없습니다. 매번 새 직장에서 180일 피보험기간을 충족하면 됩니다.</blockquote>',
+        links: [{ label: '재취업 후 다시 퇴사한 경우의 신청 절차', href: '/guide/unemployment/unemployment-rehire-second-claim' }],
       },
       {
         title: '반복수급 제한이란',
         content:
-          '<p><strong style="color:#1e3a5f">5년 이내 3회 이상 수급하면 수급기간이 줄어듭니다.</strong></p>\n<p>고용보험법 시행규칙에 따라 최근 5년간 3회 이상 실업급여를 수급한 경우, 수급기간의 1/2이 감소합니다.</p>\n<ul>\n<li><strong>감소 기준</strong> — 3회차부터 소정급여일수의 50%만 지급됩니다.</li>\n<li><strong>5년 기준 산정</strong> — 직전 5년간의 수급 횟수를 기준으로 판단합니다.</li>\n<li><strong>감소되어도 수급은 가능</strong> — 수급기간이 줄어들 뿐, 실업급여 자체를 못 받는 것은 아닙니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>재수급 가능 여부와 수급기간, AI가 즉시 확인합니다</strong></p>\n<p style="margin:0;font-size:0.95em">이전 수급 이력과 새 직장 근무기간을 입력하면 재수급 가능성을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">5년 이내 3회 이상 수급하면 수급기간이 줄어듭니다.</strong></p>\n<p>고용보험법 시행규칙에 따라 최근 5년간 3회 이상 실업급여를 수급한 경우, 수급기간의 1/2이 감소합니다.</p>\n<ul>\n<li><strong>감소 기준</strong> — 3회차부터 소정급여일수의 50%만 지급됩니다.</li>\n<li><strong>5년 기준 산정</strong> — 직전 5년간의 수급 횟수를 기준으로 판단합니다.</li>\n<li><strong>감소되어도 수급은 가능</strong> — 수급기간이 줄어들 뿐, 실업급여 자체를 못 받는 것은 아닙니다.</li>\n</ul>',
+        links: [{ label: '여러 차례 신청할 때 확인할 사항', href: '/guide/unemployment/unemployment-repeat-claim-limit' }],
       },
       {
         title: '재수급 시 주의사항',
@@ -351,7 +353,7 @@ export const spokesBatch29Unemployment2: SpokePage[] = [
           '<p>실업급여를 실제로 수급하지 않았다면 반복수급 횟수에 포함되지 않습니다. 신청만 하고 수급하지 않은 경우도 마찬가지입니다.</p>',
       },
     ],
-    cta: { text: '실업급여 재수급 가능성 AI로 즉시 확인하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 수급 요건', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '반복수급 제한', href: '/guide/unemployment/unemployment-repeat-claim-limit' },

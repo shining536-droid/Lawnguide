@@ -336,7 +336,7 @@ export const spokesBatch34Nonlabor: SpokePage[] = [
       {
         title: '2~3단계: 증거 확보와 보험 청구',
         content:
-          '<p><strong style="color:#1e3a5f">사고 직후 증거를 확보하고, 운송사업자의 보험을 통해 보상을 청구합니다.</strong></p>\n<ul>\n<li><strong>사고 현장 조치</strong> — 사고 발생 즉시 운전기사에게 사고 발생을 알리고, 차량 번호, 노선, 시간을 기록합니다. 차량 내 CCTV 영상 보존을 요청하세요.</li>\n<li><strong>의료 기록 확보</strong> — 사고 당일 병원에서 진료를 받고, 사고로 인한 부상임을 기재한 진단서를 발급받습니다. 초기 치료 기록이 인과관계 입증에 핵심입니다.</li>\n<li><strong>목격자 확보</strong> — 같이 탑승했던 승객의 연락처를 받아둡니다. 목격자 진술은 급정거 상황을 입증하는 중요한 증거입니다.</li>\n<li><strong>보험 청구</strong> — 버스·택시 운송사업자는 의무적으로 공제조합 또는 책임보험에 가입합니다. 해당 공제조합(버스공제조합, 택시공제조합 등)에 손해배상을 청구합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 본인 상황에 맞는 대응 전략을 분석해드립니다.</p>\n<a href="/chat?domain=traffic-accident" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">사고 직후 증거를 확보하고, 운송사업자의 보험을 통해 보상을 청구합니다.</strong></p>\n<ul>\n<li><strong>사고 현장 조치</strong> — 사고 발생 즉시 운전기사에게 사고 발생을 알리고, 차량 번호, 노선, 시간을 기록합니다. 차량 내 CCTV 영상 보존을 요청하세요.</li>\n<li><strong>의료 기록 확보</strong> — 사고 당일 병원에서 진료를 받고, 사고로 인한 부상임을 기재한 진단서를 발급받습니다. 초기 치료 기록이 인과관계 입증에 핵심입니다.</li>\n<li><strong>목격자 확보</strong> — 같이 탑승했던 승객의 연락처를 받아둡니다. 목격자 진술은 급정거 상황을 입증하는 중요한 증거입니다.</li>\n<li><strong>보험 청구</strong> — 버스·택시 운송사업자는 의무적으로 공제조합 또는 책임보험에 가입합니다. 해당 공제조합(버스공제조합, 택시공제조합 등)에 손해배상을 청구합니다.</li>\n</ul>',
       },
       {
         title: '4단계: 손해배상 범위와 소송 절차',
@@ -418,7 +418,7 @@ export const spokesBatch34Nonlabor: SpokePage[] = [
           '<p>네, 택시도 동일한 안전운송의무가 적용됩니다. 택시공제조합 또는 택시 회사의 보험을 통해 보상을 청구하며, 절차는 버스 사고와 유사합니다.</p>',
       },
     ],
-    cta: { text: '대중교통 사고 보상 전략 AI 분석', link: '/chat?domain=traffic-accident' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=traffic-accident', layout: 'split' },
     internalLinks: [
       { label: '통원치료·합의·후유증 종합 가이드', href: '/guide/traffic-accident/traffic-accident-treatment-settlement-guide' },
       { label: '교통사고 합의 절차', href: '/guide/traffic-accident/accident-settlement-process' },

@@ -209,7 +209,7 @@ export const spokesBatch105DefameDivorceInheritTraffic: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 5단계',
         content:
-          '<p><strong>A. 가정법원·대한법률구조공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 관할·거주 확인 (즉시)</strong> — 배우자의 외국 거주·국적·관련성 등 국제재판관할 자료 확인.</li>\n<li><strong>2단계 — 송달 절차 정리 (1~2주)</strong> — 외국 송달·공시송달 등 절차와 주소·연락 정황 정리.</li>\n<li><strong>3단계 — 파탄 사유 정리 (2~3주)</strong> — 별거·연락두절·파탄 경위, 중대한 사유 정황 정리.</li>\n<li><strong>4단계 — 소 제기·심리 (소 제기 시)</strong> — 재판상 이혼·위자료·재산분할 청구, 송달·심리 진행.</li>\n<li><strong>5단계 — 판결·이행 (확정 후)</strong> — 판결 확정·가족관계등록 정정 등 이행 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 협의이혼 준비서류, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">외국 거주 배우자 재판관할 이혼 절차·중대한 사유 트랙을 AI가 안내합니다.</p>\n<a href="/guide/divorce" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 가정법원·대한법률구조공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 관할·거주 확인 (즉시)</strong> — 배우자의 외국 거주·국적·관련성 등 국제재판관할 자료 확인.</li>\n<li><strong>2단계 — 송달 절차 정리 (1~2주)</strong> — 외국 송달·공시송달 등 절차와 주소·연락 정황 정리.</li>\n<li><strong>3단계 — 파탄 사유 정리 (2~3주)</strong> — 별거·연락두절·파탄 경위, 중대한 사유 정황 정리.</li>\n<li><strong>4단계 — 소 제기·심리 (소 제기 시)</strong> — 재판상 이혼·위자료·재산분할 청구, 송달·심리 진행.</li>\n<li><strong>5단계 — 판결·이행 (확정 후)</strong> — 판결 확정·가족관계등록 정정 등 이행 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -257,7 +257,7 @@ export const spokesBatch105DefameDivorceInheritTraffic: SpokePage[] = [
           '<strong>이혼 사유가 인정되는 경우 위자료·재산분할을 함께 청구하는 것을 검토할 수 있는 영역입니다.</strong> 손해·재산 자료를 정리.',
       },
     ],
-    cta: { text: '협의이혼 준비서류, AI로 정리하기', link: '/guide/divorce' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=divorce', layout: 'split' },
     internalLinks: [
       { label: 'divorce 도메인 허브', href: '/guide/divorce' },
       { label: '외국인 배우자 관할·서류', href: '/guide/divorce/divorce-foreign-spouse-procedure-jurisdiction' },
@@ -545,7 +545,7 @@ export const spokesBatch105DefameDivorceInheritTraffic: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 5단계',
         content:
-          '<p><strong>A. 경찰·대한법률구조공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 게시·노출 보존 (즉시)</strong> — 단톡방 글 내용·작성자·게시 시점·참여자 범위 캡처로 보존.</li>\n<li><strong>2단계 — 허위·인식 정리 (1주)</strong> — 적시 사실의 거짓 여부·거짓임의 인식 정황 정리.</li>\n<li><strong>3단계 — 비방 목적·특정 정리 (2주)</strong> — 비방할 목적·공익 관련성, 피해자 특정·집합명사 표현 정리.</li>\n<li><strong>4단계 — 고소·신고 (조사 시)</strong> — 명예훼손 고소·증거 제출, 게시글 삭제 요청 검토.</li>\n<li><strong>5단계 — 합의·대응 (병행)</strong> — 합의·후속 대응 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 명예훼손 삭제·합의·방어 포인트, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">학부모 단톡방 허위사실 명예훼손·피해자 특정 트랙을 AI가 안내합니다.</p>\n<a href="/guide/defamation" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰·대한법률구조공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 게시·노출 보존 (즉시)</strong> — 단톡방 글 내용·작성자·게시 시점·참여자 범위 캡처로 보존.</li>\n<li><strong>2단계 — 허위·인식 정리 (1주)</strong> — 적시 사실의 거짓 여부·거짓임의 인식 정황 정리.</li>\n<li><strong>3단계 — 비방 목적·특정 정리 (2주)</strong> — 비방할 목적·공익 관련성, 피해자 특정·집합명사 표현 정리.</li>\n<li><strong>4단계 — 고소·신고 (조사 시)</strong> — 명예훼손 고소·증거 제출, 게시글 삭제 요청 검토.</li>\n<li><strong>5단계 — 합의·대응 (병행)</strong> — 합의·후속 대응 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -593,7 +593,7 @@ export const spokesBatch105DefameDivorceInheritTraffic: SpokePage[] = [
           '<strong>집합적 명사 표현이라도 구성원 개개인을 지목하는 것으로 여겨질 수 있으면 명예훼손이 성립할 수 있는 영역입니다.</strong> 표현 맥락 자료를 정리.',
       },
     ],
-    cta: { text: '명예훼손 삭제·합의·방어 포인트, AI로 정리하기', link: '/guide/defamation' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=defamation', layout: 'split' },
     internalLinks: [
       { label: 'defamation 도메인 허브', href: '/guide/defamation' },
       { label: '학부모 단톡방 신고', href: '/guide/defamation/defamation-parent-group-chat-track' },

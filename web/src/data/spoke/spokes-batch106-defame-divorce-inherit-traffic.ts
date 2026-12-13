@@ -545,7 +545,7 @@ export const spokesBatch106DefameDivorceInheritTraffic: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 5단계',
         content:
-          '<p><strong>A. 경찰·대한법률구조공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 영상·노출 보존 (즉시)</strong> — 영상 내용·게시 시점·채널·조회수·댓글·노출 정황 보존.</li>\n<li><strong>2단계 — 사실 적시 정리 (1주)</strong> — 구체적 사실관계·입증 가능성·허위 여부 정황 정리.</li>\n<li><strong>3단계 — 공연성·비방 목적 정리 (2주)</strong> — 소문 재공개 공연성, 표현 방법·상대 범위 정리.</li>\n<li><strong>4단계 — 고소·신고 (조사 시)</strong> — 정보통신망 명예훼손 고소·증거 제출, 영상 삭제 요청 검토.</li>\n<li><strong>5단계 — 합의·대응 (병행)</strong> — 합의·후속 대응 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 명예훼손 삭제·합의·방어 포인트, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">유튜브 영상 허위 폭로 명예훼손·사실 적시 공연성 트랙을 AI가 안내합니다.</p>\n<a href="/guide/defamation" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰·대한법률구조공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 영상·노출 보존 (즉시)</strong> — 영상 내용·게시 시점·채널·조회수·댓글·노출 정황 보존.</li>\n<li><strong>2단계 — 사실 적시 정리 (1주)</strong> — 구체적 사실관계·입증 가능성·허위 여부 정황 정리.</li>\n<li><strong>3단계 — 공연성·비방 목적 정리 (2주)</strong> — 소문 재공개 공연성, 표현 방법·상대 범위 정리.</li>\n<li><strong>4단계 — 고소·신고 (조사 시)</strong> — 정보통신망 명예훼손 고소·증거 제출, 영상 삭제 요청 검토.</li>\n<li><strong>5단계 — 합의·대응 (병행)</strong> — 합의·후속 대응 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -593,7 +593,7 @@ export const spokesBatch106DefameDivorceInheritTraffic: SpokePage[] = [
           '<strong>영상 원본 다운로드·URL·게시 시점·조회수·댓글을 원형 그대로 저장해 두는 것이 좋은 영역입니다.</strong> 영상·캡처 자료를 정리.',
       },
     ],
-    cta: { text: '명예훼손 삭제·합의·방어 포인트, AI로 정리하기', link: '/guide/defamation' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=defamation', layout: 'split' },
     internalLinks: [
       { label: 'defamation 도메인 허브', href: '/guide/defamation' },
       { label: '유튜브 폭로 영상 신고', href: '/guide/defamation/defamation-youtube-expose-video-track' },

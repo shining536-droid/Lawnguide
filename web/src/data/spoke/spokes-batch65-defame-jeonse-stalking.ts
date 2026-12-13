@@ -286,7 +286,7 @@ export const spokesBatch65DefameJeonseStalking: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 5단계',
         content:
-          '<p><strong style="color:#1e3a5f">A. 입증·신고·청구 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 실거주 자료 수집 (즉시)</strong> — 사진·관리비·우편물.</li>\n<li><strong>2단계 — 전입신고·확정일자 확인 (즉시)</strong> — 대항력·우선변제권.</li>\n<li><strong>3단계 — 임대인에 내용증명 (1~2주)</strong> — 주임법 적용·반환 청구.</li>\n<li><strong>4단계 — 주임분조위 분쟁조정 (60일 내)</strong></li>\n<li><strong>5단계 — 임차권등기·민사 보증금 반환</strong></li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 전세보증금 반환 절차, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">오피스텔 주거용 입증 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=jeonse" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">A. 입증·신고·청구 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 실거주 자료 수집 (즉시)</strong> — 사진·관리비·우편물.</li>\n<li><strong>2단계 — 전입신고·확정일자 확인 (즉시)</strong> — 대항력·우선변제권.</li>\n<li><strong>3단계 — 임대인에 내용증명 (1~2주)</strong> — 주임법 적용·반환 청구.</li>\n<li><strong>4단계 — 주임분조위 분쟁조정 (60일 내)</strong></li>\n<li><strong>5단계 — 임차권등기·민사 보증금 반환</strong></li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -334,7 +334,7 @@ export const spokesBatch65DefameJeonseStalking: SpokePage[] = [
           '<strong>실제 주거 사용이 입증되면 적용될 여지가 있는 영역입니다.</strong>',
       },
     ],
-    cta: { text: '전세보증금 반환 절차, AI로 정리하기', link: '/guide/jeonse' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=jeonse', layout: 'split' },
     internalLinks: [
       { label: '주택임대차 종합 가이드', href: '/guide/jeonse' },
       { label: '전세 보증금 우선변제권 경합', href: '/guide/jeonse/jeonse-deposit-priority-competing' },

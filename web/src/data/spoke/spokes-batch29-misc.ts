@@ -191,12 +191,14 @@ export const spokesBatch29Misc: SpokePage[] = [
       {
         title: '피추돌 차량에 과실이 인정되는 예외 5가지',
         content:
-          '<p><strong style="color:#1e3a5f">다음의 경우에만 앞차에 과실이 일부 인정될 수 있습니다.</strong></p>\n<ol>\n<li><strong>합리적 이유 없는 급정거</strong> — 도로 위에서 갑자기 정차한 경우(고장 제외). 과실 10~20%</li>\n<li><strong>후미등 고장</strong> — 브레이크등이 작동하지 않아 감속을 알 수 없었던 경우. 과실 10~20%</li>\n<li><strong>무단 후진</strong> — 앞차가 후진하다가 충돌한 경우. 오히려 앞차 과실이 더 클 수 있습니다.</li>\n<li><strong>끼어들기 직후 급제동</strong> — 차선 변경 직후 급정거한 경우. 과실 20~30%</li>\n<li><strong>고속도로 갓길 정차</strong> — 고속도로에서 적법하게 갓길에 정차하지 않은 경우. 과실 10~20%</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>추돌사고 과실비율, AI가 즉시 판단합니다</strong></p>\n<p style="margin:0;font-size:0.95em">사고 상황을 입력하면 예상 과실비율을 무료로 확인하세요.</p>\n<a href="/chat?domain=traffic-accident" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">다음의 경우에만 앞차에 과실이 일부 인정될 수 있습니다.</strong></p>\n<ol>\n<li><strong>합리적 이유 없는 급정거</strong> — 도로 위에서 갑자기 정차한 경우(고장 제외). 과실 10~20%</li>\n<li><strong>후미등 고장</strong> — 브레이크등이 작동하지 않아 감속을 알 수 없었던 경우. 과실 10~20%</li>\n<li><strong>무단 후진</strong> — 앞차가 후진하다가 충돌한 경우. 오히려 앞차 과실이 더 클 수 있습니다.</li>\n<li><strong>끼어들기 직후 급제동</strong> — 차선 변경 직후 급정거한 경우. 과실 20~30%</li>\n<li><strong>고속도로 갓길 정차</strong> — 고속도로에서 적법하게 갓길에 정차하지 않은 경우. 과실 10~20%</li>\n</ol>',
+        links: [{ label: '블랙박스 영상에서 어떤 장면을 남겨야 할까?', href: '/guide/traffic-accident/traffic-accident-dashcam-evidence-guide' }],
       },
       {
         title: '과실비율 분쟁 시 대응법',
         content:
           '<p><strong style="color:#1e3a5f">블랙박스 영상이 과실비율 판단의 결정적 증거입니다.</strong></p>\n<ul>\n<li><strong>블랙박스 확보</strong> — 자신의 블랙박스 + 상대방 블랙박스 영상을 모두 확보하세요.</li>\n<li><strong>보험 과실비율 이의</strong> — 보험회사의 과실 주장에 동의하지 않으면 보험개발원에 과실비율 분쟁조정을 신청하세요.</li>\n<li><strong>교통사고 자동차보험 분쟁조정위원회</strong> — 금융감독원 산하 조정위원회에 분쟁 조정을 신청할 수 있습니다.</li>\n</ul>',
+        links: [{ label: '보험사가 제시한 과실비율에 이의가 있을 때', href: '/guide/traffic-accident/traffic-accident-fault-ratio-dispute' }],
       },
     ],
     cases: [
@@ -230,7 +232,7 @@ export const spokesBatch29Misc: SpokePage[] = [
           '<p>경찰 사고 조사 보고서, 사고 현장 사진, 차량 파손 부위 사진 등으로도 과실비율을 다툴 수 있습니다. CCTV 확보도 시도하세요.</p>',
       },
     ],
-    cta: { text: '추돌사고 과실비율 AI로 즉시 확인하기', link: '/chat?domain=traffic-accident' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=traffic-accident', layout: 'split' },
     internalLinks: [
       { label: '교통사고 치료·합의 종합 가이드', href: '/guide/traffic-accident/traffic-accident-treatment-settlement-guide' },
       { label: '교통사고 과실비율', href: '/guide/traffic-accident/traffic-accident-fault-ratio-dispute' },

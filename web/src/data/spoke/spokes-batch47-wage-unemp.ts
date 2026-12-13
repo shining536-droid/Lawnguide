@@ -296,7 +296,7 @@ export const spokesBatch47WageUnemp: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 배우자 발령 실업급여 신청 절차',
         content:
-          '<p><strong style="color:#1e3a5f">고용센터 안내 절차를 참고하면 다음 흐름으로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 이직 전 서류 준비</strong> (이직 전) — 배우자 발령장 사본 또는 재직증명서(근무지 변경 내용 포함) 수령. 이사 예정 계획서 또는 임대차 계약서 준비.</li>\n<li><strong>2단계 — 이직확인서 확인</strong> (이직일 전후) — 회사에 이직확인서 이직 사유를 "거주이전 필요" 또는 "배우자 발령"으로 기재 요청. 개인사정 기재 시 불인정 위험 있음.</li>\n<li><strong>3단계 — 수급자격 신청</strong> (이직일로부터 14일 이내 권장) — 거주지 관할 고용센터 방문 또는 워크넷(work.go.kr) 온라인 신청. 14일 이후에도 신청 가능하나 그 기간은 수급 기간에서 제외됩니다.</li>\n<li><strong>4단계 — 구직 활동 계획 제출</strong> — 수급자격 인정 후 취업희망카드 제출. 이후 2~4주 간격으로 실업인정일에 구직활동 보고.</li>\n<li><strong>5단계 — 구직급여 수령</strong> — 인정 후 피보험기간에 따라 120~270일 분 지급. 1일 지급액 = 이직 전 평균임금의 60%.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 실업급여 받을 수 있는지 AI로 점검해보세요</strong></p>\n<p style="margin:0;font-size:0.95em">이직 사유와 피보험 기간을 입력하면 수급 가능성을 확인할 수 있습니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">실업급여 받을 수 있는지 AI로 점검하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용센터 안내 절차를 참고하면 다음 흐름으로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 이직 전 서류 준비</strong> (이직 전) — 배우자 발령장 사본 또는 재직증명서(근무지 변경 내용 포함) 수령. 이사 예정 계획서 또는 임대차 계약서 준비.</li>\n<li><strong>2단계 — 이직확인서 확인</strong> (이직일 전후) — 회사에 이직확인서 이직 사유를 "거주이전 필요" 또는 "배우자 발령"으로 기재 요청. 개인사정 기재 시 불인정 위험 있음.</li>\n<li><strong>3단계 — 수급자격 신청</strong> (이직일로부터 14일 이내 권장) — 거주지 관할 고용센터 방문 또는 워크넷(work.go.kr) 온라인 신청. 14일 이후에도 신청 가능하나 그 기간은 수급 기간에서 제외됩니다.</li>\n<li><strong>4단계 — 구직 활동 계획 제출</strong> — 수급자격 인정 후 취업희망카드 제출. 이후 2~4주 간격으로 실업인정일에 구직활동 보고.</li>\n<li><strong>5단계 — 구직급여 수령</strong> — 인정 후 피보험기간에 따라 120~270일 분 지급. 1일 지급액 = 이직 전 평균임금의 60%.</li>\n</ol>',
       },
       {
         title: '이직확인서에 "개인사정"이라고 기재됐을 때 대응 방법',
@@ -345,7 +345,7 @@ export const spokesBatch47WageUnemp: SpokePage[] = [
           '<strong>가능한 한 구직활동을 해야 합니다.</strong> 실업인정일마다 구직활동 내용(구직 지원서 제출, 취업 상담 등)을 보고해야 급여가 지급됩니다. 미이행 시 해당 기간 급여가 지급되지 않을 수 있습니다.',
       },
     ],
-    cta: { text: '실업급여 받을 수 있는지 AI로 점검하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '자진퇴사 실업급여 인정 요건', href: '/guide/unemployment/voluntary-quit-unemployment-eligibility' },
       { label: '실업급여 신청부터 수령까지 전체 절차', href: '/guide/unemployment/application-to-payment-full-procedure' },

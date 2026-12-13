@@ -309,7 +309,7 @@ export const spokesBatch26_1to8: SpokePage[] = [
       },
       {
         title: '임금삭감 자진퇴사 인정 판례 — 46% 이상 하락',
-        content: '<p><strong style="color:#1e3a5f">서울행법 2014구합2270 사건에서 법원은 부서이동으로 실질 임금이 46% 이상 하락하게 되는 경우 정당한 이직 사유로 인정했습니다.</strong></p>\n<p>서울행정법원 2014구합2270 사건(서울행정법원, 2014.07.03 선고)에서 법원은 인바운드 상담원으로 입사한 근로자가 멀티부서로 이동을 지시받자 퇴사한 사안에서, 해당 부서이동으로 인해 실적급의 지급구조상 월 평균 임금이 46% 이상 하락하게 되는 점 등을 고려하면 고용보험법 시행규칙에서 정한 정당한 이직 사유에 해당한다고 판시했습니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">내 임금삭감 상황이 정당한 이직 사유로 인정될지 AI가 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+        content: '<p><strong style="color:#1e3a5f">서울행법 2014구합2270 사건에서 법원은 부서이동으로 실질 임금이 46% 이상 하락하게 되는 경우 정당한 이직 사유로 인정했습니다.</strong></p>\n<p>서울행정법원 2014구합2270 사건(서울행정법원, 2014.07.03 선고)에서 법원은 인바운드 상담원으로 입사한 근로자가 멀티부서로 이동을 지시받자 퇴사한 사안에서, 해당 부서이동으로 인해 실적급의 지급구조상 월 평균 임금이 46% 이상 하락하게 되는 점 등을 고려하면 고용보험법 시행규칙에서 정한 정당한 이직 사유에 해당한다고 판시했습니다.</p>',
       },
       {
         title: '임금삭감 자진퇴사 실업급여 신청 시 필요 자료',
@@ -341,7 +341,7 @@ export const spokesBatch26_1to8: SpokePage[] = [
         answer: '고용센터에 이직확인서 정정 신청을 하면 됩니다. 임금 삭감 증빙 자료를 함께 제출하면 고용센터에서 사실 확인 후 이직 사유를 정정 처리할 수 있습니다. 회사가 정정에 불응하면 고용센터가 직권으로 조사하여 처리합니다.',
       },
     ],
-    cta: { text: '임금삭감 자진퇴사 실업급여 인정 가능성 AI로 확인하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '홈', href: '/' },
       { label: '실업급여 가이드', href: '/guide/unemployment' },

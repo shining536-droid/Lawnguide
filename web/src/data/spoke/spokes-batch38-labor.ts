@@ -213,11 +213,13 @@ export const spokesBatch38Labor: SpokePage[] = [
         title: '친족근로자의 고용보험 가입 조건',
         content:
           '<p><strong style="color:#1e3a5f">사업주의 배우자·4촌 이내 친족은 원칙적으로 고용보험 당연가입 대상이 아니지만 특정 요건을 충족하면 임의가입이 가능합니다.</strong></p>\n<ul>\n<li><strong>당연가입 예외</strong> — 고용보험법 시행령 제2조: 사업주의 배우자·4촌 이내 친족은 당연가입 대상에서 제외됩니다.</li>\n<li><strong>임의가입 허용</strong> — 실제 고용관계와 임금 수령이 객관적으로 입증되면 임의 가입이 가능합니다.</li>\n<li><strong>가입 이력 조회</strong> — work.go.kr에서 "피보험자격 이력조회"로 본인의 가입 이력을 확인할 수 있습니다.</li>\n<li><strong>미가입 시 소급 신고</strong> — 실제 근로했는데 미가입이면 근로복지공단에 소급 가입 신청이 가능합니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 고용보험 가입 + 보험료 납부 이력이 있어야 실업급여 자격 심사의 출발선에 설 수 있습니다.</blockquote>',
+        links: [{ label: '가족 사업장에서 고용보험 가입 기록이 없다면?', href: '/guide/unemployment/unemployment-employer-no-insurance' }],
       },
       {
         title: '근로자성 입증 — 실질적 종속관계 요건',
         content:
-          '<p><strong style="color:#1e3a5f">가족 사업장에서는 근로자성 판단이 까다롭기 때문에 실질적 종속 관계를 객관적으로 입증해야 합니다.</strong></p>\n<ul>\n<li><strong>출퇴근 관리</strong> — 정해진 시간에 출근·퇴근한 기록이 있어야 합니다.</li>\n<li><strong>업무 지시</strong> — 사업주의 지시·감독 하에 일했음을 입증하는 업무 이메일·카톡·지시문.</li>\n<li><strong>급여 정기 지급</strong> — 매월 일정 금액이 본인 계좌로 이체된 내역. 현금 지급·부정기적 지급은 불리.</li>\n<li><strong>4대보험 가입</strong> — 국민연금·건강보험·고용보험·산재보험 전부 가입 상태.</li>\n<li><strong>업무 독립성 결여</strong> — 본인이 독립 자영업자가 아니라 지시 받아 일한 종속 노동자임.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 본인 상황의 근로자성 입증 가능성을 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">가족 사업장에서는 근로자성 판단이 까다롭기 때문에 실질적 종속 관계를 객관적으로 입증해야 합니다.</strong></p>\n<ul>\n<li><strong>출퇴근 관리</strong> — 정해진 시간에 출근·퇴근한 기록이 있어야 합니다.</li>\n<li><strong>업무 지시</strong> — 사업주의 지시·감독 하에 일했음을 입증하는 업무 이메일·카톡·지시문.</li>\n<li><strong>급여 정기 지급</strong> — 매월 일정 금액이 본인 계좌로 이체된 내역. 현금 지급·부정기적 지급은 불리.</li>\n<li><strong>4대보험 가입</strong> — 국민연금·건강보험·고용보험·산재보험 전부 가입 상태.</li>\n<li><strong>업무 독립성 결여</strong> — 본인이 독립 자영업자가 아니라 지시 받아 일한 종속 노동자임.</li>\n</ul>',
+        links: [{ label: '배우자의 사업장에서 실제로 일한 자료 모으기', href: '/guide/unemployment/unemployment-family-business-spouse-insured-status-recognition-track' }],
       },
       {
         title: '비자발적 퇴사 사유 입증',
@@ -266,10 +268,7 @@ export const spokesBatch38Labor: SpokePage[] = [
           '<strong>네, 결정 통지일로부터 90일 이내에 심사청구가 가능합니다.</strong> 고용보험심사관에게 서면으로 청구하며, 재심사는 고용보험심사위원회에서 진행됩니다.',
       },
     ],
-    cta: {
-      text: '가족 회사 실업급여 AI 점검',
-      link: '/chat?domain=unemployment',
-    },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 신청 전체 절차', href: '/guide/unemployment/application-to-payment-full-procedure' },
       { label: '이직확인서 발급 분쟁', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' },

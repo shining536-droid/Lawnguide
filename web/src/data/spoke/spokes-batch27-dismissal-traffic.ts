@@ -281,11 +281,13 @@ export const spokesBatch27DismissalTraffic: SpokePage[] = [
       },
       {
         title: '보상 청구 방법',
-        content: '<p><strong style="color:#1e3a5f">가장 유리한 방법을 선택하세요.</strong></p>\n<ol>\n<li><strong>상대방 보험회사에 청구</strong> — 상대방 과실이 큰 경우 상대방 보험에서 보상받습니다.</li>\n<li><strong>탑승 차량 보험에 청구</strong> — 탑승 차량의 대인배상에서 보상받을 수 있습니다.</li>\n<li><strong>양쪽 모두에 청구</strong> — 어느 쪽이든 전액 보상 가능하므로, 처리가 빠른 쪽에 먼저 청구하고 부족분을 다른 쪽에 청구합니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>동승자 보상 최적 경로, AI가 안내합니다</strong></p>\n<a href="/chat?domain=traffic-accident" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+        content: '<p><strong style="color:#1e3a5f">가장 유리한 방법을 선택하세요.</strong></p>\n<ol>\n<li><strong>상대방 보험회사에 청구</strong> — 상대방 과실이 큰 경우 상대방 보험에서 보상받습니다.</li>\n<li><strong>탑승 차량 보험에 청구</strong> — 탑승 차량의 대인배상에서 보상받을 수 있습니다.</li>\n<li><strong>양쪽 모두에 청구</strong> — 어느 쪽이든 전액 보상 가능하므로, 처리가 빠른 쪽에 먼저 청구하고 부족분을 다른 쪽에 청구합니다.</li>\n</ol>',
+        links: [{ label: '동승자가 보험사에 제출할 자료 확인하기', href: '/guide/traffic-accident/insurance-claim-required-docs' }],
       },
       {
         title: '동승자 과실이 인정되는 예외',
         content: '<p><strong style="color:#1e3a5f">다음 경우에는 동승자의 과실이 일부 인정되어 보상이 감액될 수 있습니다.</strong></p>\n<ul>\n<li>음주운전인 것을 알면서 자발적으로 탑승한 경우 (10~30% 과실)</li>\n<li>운전자에게 과속·난폭운전을 부추긴 경우</li>\n<li>안전벨트를 착용하지 않은 경우 (5~10% 과실)</li>\n</ul>',
+        links: [{ label: '안전벨트 착용 여부가 쟁점이라면?', href: '/guide/traffic-accident/traffic-accident-seatbelt-nonuse-fault' }],
       },
     ],
     cases: [{ title: '판례 — 동승자의 부진정연대 청구권', summary: '대법원은 교통사고에서 양쪽 운전자 모두에게 과실이 있는 경우, 동승자는 양쪽 모두에게 전액 손해배상을 청구할 수 있다고 판시합니다. 한쪽에서 배상을 받으면 다른 쪽의 채무는 그만큼 소멸합니다.', takeaway: '비슷한 상황이라면 과실이 적은 쪽이 아니라 보상이 빠르고 확실한 쪽에 먼저 청구하세요.' }],
@@ -295,7 +297,7 @@ export const spokesBatch27DismissalTraffic: SpokePage[] = [
       { question: '안전벨트를 안 맸으면 보상이 줄어드나요?', answer: '<p>안전벨트 미착용 시 5~10% 과실이 인정되어 보상이 감액될 수 있습니다.</p>' },
       { question: '동승자도 교통사고 합의금을 받을 수 있나요?', answer: '<p>네, 동승자도 치료비, 휴업손해, 위자료 등에 대해 합의금을 받을 수 있습니다.</p>' },
     ],
-    cta: { text: '교통사고 동승자 보상 가능 금액 AI로 확인하기', link: '/chat?domain=traffic-accident' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=traffic-accident', layout: 'split' },
     internalLinks: [{ label: '홈', href: '/' }, { label: '교통사고 가이드', href: '/guide/traffic-accident' }, { label: '교통사고 합의금', href: '/guide/traffic-accident/traffic-accident-settlement-mistakes' }, { label: '과실비율 분쟁', href: '/guide/traffic-accident/traffic-accident-fault-dispute-evidence' }, { label: '보험 합의 체크리스트', href: '/guide/traffic-accident/traffic-settlement-agreement-checklist' }],
   },
 ];

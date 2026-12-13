@@ -43,7 +43,7 @@ export const spokesBatch34Labor: SpokePage[] = [
       {
         title: '장애인 근로자에게 적용되는 3가지 수급 특례',
         content:
-          '<p><strong style="color:#1e3a5f">장애인 근로자는 수급 기간 연장, 개별연장급여, 직업능력개발훈련 확대 등 3가지 특례를 활용할 수 있습니다.</strong></p>\n<ol>\n<li><strong>소정급여일수 우대</strong> — 고용보험법 제50조에 따라 소정급여일수는 피보험기간과 연령에 따라 120~270일입니다. 장애인 근로자는 50세 이상 근로자와 같은 기준을 적용받습니다. 고용보험 공식 안내의 소정급여일수 표 기준으로 가입기간 1년 이상이면 일반 근로자보다 30일 더 길고, 1년 미만은 120일로 같습니다</li>\n<li><strong>개별연장급여 신청</strong> — 소정급여일수가 끝나도 재취업이 어려운 경우, 고용보험법 제52조에 따라 개별연장급여를 신청하면 최대 60일 추가 수급이 가능합니다. 장애인 근로자는 취업 곤란 사유 입증이 상대적으로 용이합니다</li>\n<li><strong>직업능력개발수당</strong> — 장애인 구직자가 직업능력개발훈련을 받으면 훈련연장급여(최대 2년)와 함께 훈련수당이 지급됩니다. 한국장애인고용공단에서 운영하는 직업훈련 과정 참여 시 추가 지원도 받을 수 있습니다</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 본인의 장애 유형별 수급 특례를 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">장애인 근로자는 수급 기간 연장, 개별연장급여, 직업능력개발훈련 확대 등 3가지 특례를 활용할 수 있습니다.</strong></p>\n<ol>\n<li><strong>소정급여일수 우대</strong> — 고용보험법 제50조에 따라 소정급여일수는 피보험기간과 연령에 따라 120~270일입니다. 장애인 근로자는 50세 이상 근로자와 같은 기준을 적용받습니다. 고용보험 공식 안내의 소정급여일수 표 기준으로 가입기간 1년 이상이면 일반 근로자보다 30일 더 길고, 1년 미만은 120일로 같습니다</li>\n<li><strong>개별연장급여 신청</strong> — 소정급여일수가 끝나도 재취업이 어려운 경우, 고용보험법 제52조에 따라 개별연장급여를 신청하면 최대 60일 추가 수급이 가능합니다. 장애인 근로자는 취업 곤란 사유 입증이 상대적으로 용이합니다</li>\n<li><strong>직업능력개발수당</strong> — 장애인 구직자가 직업능력개발훈련을 받으면 훈련연장급여(최대 2년)와 함께 훈련수당이 지급됩니다. 한국장애인고용공단에서 운영하는 직업훈련 과정 참여 시 추가 지원도 받을 수 있습니다</li>\n</ol>',
       },
       {
         title: '장애인 실업급여 신청 시 필요한 서류와 절차',
@@ -143,10 +143,7 @@ export const spokesBatch34Labor: SpokePage[] = [
           '<strong>장애인복지법상 등록 장애인에게 적용되는 특례가 원칙입니다.</strong> 산재 장해등급만으로는 고용보험법상 장애인 특례가 자동 적용되지 않습니다. 다만 산재 장해가 장애인복지법 기준에 해당하면 장애 등록 후 특례를 적용받을 수 있으므로, 장애 등록 절차를 병행하는 것이 유리합니다.',
       },
     ],
-    cta: {
-      text: '장애인 실업급여 특례, AI가 분석해드립니다',
-      link: '/chat?domain=unemployment',
-    },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 종합 가이드', href: '/guide/unemployment' },
       { label: '자발적 퇴사 실업급여 수급 조건', href: '/guide/unemployment/voluntary-quit-unemployment-eligibility' },

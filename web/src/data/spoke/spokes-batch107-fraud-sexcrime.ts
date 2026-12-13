@@ -301,7 +301,7 @@ export const spokesBatch107FraudSexCrime: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 신고 5단계',
         content:
-          '<p><strong>A. 경찰청·한국소비자원 안내 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 거래·결제 자료 보존 (즉시)</strong> — 매물 설명·정상 작동 고지 대화·계약서·대금 입금 내역 캡처 보존.</li>\n<li><strong>2단계 — 하자·은폐 입증 (즉시)</strong> — 정비·진단 결과로 중대한 결함·사고·수리 이력과 그 인식 정황을 확보.</li>\n<li><strong>3단계 — 해제·반환 요구 (병행)</strong> — 계약 해제와 매매대금 반환을 신속히 요구.</li>\n<li><strong>4단계 — 경찰 신고·상담 (1주)</strong> — 사이버범죄 신고 ECRM 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 환급·반환 (2개월 내)</strong> — 계약 해제·민사 반환·손해배상 청구를 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 사기 고소 전 준비자료, AI로 체크하기</strong></p>\n<p style="margin:0;font-size:0.95em">중고 기계 하자 은폐 매매 사기 대응 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰청·한국소비자원 안내 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 거래·결제 자료 보존 (즉시)</strong> — 매물 설명·정상 작동 고지 대화·계약서·대금 입금 내역 캡처 보존.</li>\n<li><strong>2단계 — 하자·은폐 입증 (즉시)</strong> — 정비·진단 결과로 중대한 결함·사고·수리 이력과 그 인식 정황을 확보.</li>\n<li><strong>3단계 — 해제·반환 요구 (병행)</strong> — 계약 해제와 매매대금 반환을 신속히 요구.</li>\n<li><strong>4단계 — 경찰 신고·상담 (1주)</strong> — 사이버범죄 신고 ECRM 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 환급·반환 (2개월 내)</strong> — 계약 해제·민사 반환·손해배상 청구를 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -349,7 +349,7 @@ export const spokesBatch107FraudSexCrime: SpokePage[] = [
           '<strong>계약 해제·민사 반환 청구로 회수를 검토할 수 있는 영역입니다.</strong> 환불 요청·거부 대화를 보관하세요.',
       },
     ],
-    cta: { text: '합의가 형량에 미치는 영향, AI로 확인하기', link: '/guide/fraud' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=fraud', layout: 'split' },
     internalLinks: [
       { label: 'fraud 도메인 허브', href: '/guide/fraud' },
       { label: '중고 농기계 미인도 추적', href: '/guide/fraud/fraud-used-tractor-farm-machinery-no-delivery-track' },
@@ -388,7 +388,7 @@ export const spokesBatch107FraudSexCrime: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 신고 5단계',
         content:
-          '<p><strong>A. 경찰청·한국소비자원 안내 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 거래·결제 자료 보존 (즉시)</strong> — 최초 견적서·상담 대화·계약서·계약금·추가금 청구 내역 캡처 보존.</li>\n<li><strong>2단계 — 허위 견적 입증 (즉시)</strong> — 처음 설명과 실제 적용 조건·추가금의 차이를 항목별로 대비해 확보.</li>\n<li><strong>3단계 — 해제·반환 요구 (병행)</strong> — 계약 해제와 계약금·부당 추가금 반환을 신속히 요구.</li>\n<li><strong>4단계 — 경찰 신고·상담 (1주)</strong> — 사이버범죄 신고 ECRM 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 환급·반환 (2개월 내)</strong> — 한국소비자원 피해구제·민사 반환·손해배상 청구를 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 사기 고소 전 준비자료, AI로 체크하기</strong></p>\n<p style="margin:0;font-size:0.95em">예식장 패키지 허위 견적 기망 사기 대응 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰청·한국소비자원 안내 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 거래·결제 자료 보존 (즉시)</strong> — 최초 견적서·상담 대화·계약서·계약금·추가금 청구 내역 캡처 보존.</li>\n<li><strong>2단계 — 허위 견적 입증 (즉시)</strong> — 처음 설명과 실제 적용 조건·추가금의 차이를 항목별로 대비해 확보.</li>\n<li><strong>3단계 — 해제·반환 요구 (병행)</strong> — 계약 해제와 계약금·부당 추가금 반환을 신속히 요구.</li>\n<li><strong>4단계 — 경찰 신고·상담 (1주)</strong> — 사이버범죄 신고 ECRM 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 환급·반환 (2개월 내)</strong> — 한국소비자원 피해구제·민사 반환·손해배상 청구를 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -436,7 +436,7 @@ export const spokesBatch107FraudSexCrime: SpokePage[] = [
           '<strong>소비자원 피해구제·민사 반환 청구로 회수를 검토할 수 있는 영역입니다.</strong> 한국소비자원 1372 상담을 검토하세요.',
       },
     ],
-    cta: { text: '합의가 형량에 미치는 영향, AI로 확인하기', link: '/guide/fraud' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=fraud', layout: 'split' },
     internalLinks: [
       { label: 'fraud 도메인 허브', href: '/guide/fraud' },
       { label: '예식장 선결제 취소 환불 거부 추적', href: '/guide/fraud/fraud-wedding-hall-prepaid-cancellation-no-refund-track' },
@@ -641,7 +641,7 @@ export const spokesBatch107FraudSexCrime: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 신고 5단계',
         content:
-          '<p><strong>A. 경찰청·성폭력 피해자 지원 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 현장 보존·즉시 알림 (즉시)</strong> — 가능하면 현장에서 업소 직원·일행에게 알리고 가해자 인상착의·위치를 기록.</li>\n<li><strong>2단계 — CCTV·객관 자료 확보 (즉시)</strong> — 클럽 내·외부 CCTV·입장 기록·동행자 진술 보존을 요청.</li>\n<li><strong>3단계 — 보호·심리 지원 (병행)</strong> — 해바라기센터·여성긴급전화 1366 상담·지원을 검토.</li>\n<li><strong>4단계 — 신고·조사 (1주)</strong> — 경찰 성폭력 신고·고소 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 형사 절차·피해 회복 (조사 단계)</strong> — 가해자 특정·진술·증거 정리와 피해 회복 절차를 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 신고 절차와 보호 제도, AI로 확인하기</strong></p>\n<p style="margin:0;font-size:0.95em">클럽 댄스플로어 기습 추행 신고 대응 트랙을 AI가 안내합니다.</p>\n<a href="/guide/sex-crime" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰청·성폭력 피해자 지원 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 현장 보존·즉시 알림 (즉시)</strong> — 가능하면 현장에서 업소 직원·일행에게 알리고 가해자 인상착의·위치를 기록.</li>\n<li><strong>2단계 — CCTV·객관 자료 확보 (즉시)</strong> — 클럽 내·외부 CCTV·입장 기록·동행자 진술 보존을 요청.</li>\n<li><strong>3단계 — 보호·심리 지원 (병행)</strong> — 해바라기센터·여성긴급전화 1366 상담·지원을 검토.</li>\n<li><strong>4단계 — 신고·조사 (1주)</strong> — 경찰 성폭력 신고·고소 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 형사 절차·피해 회복 (조사 단계)</strong> — 가해자 특정·진술·증거 정리와 피해 회복 절차를 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -689,7 +689,7 @@ export const spokesBatch107FraudSexCrime: SpokePage[] = [
           '<strong>해바라기센터·여성긴급전화 1366에서 상담·지원을 받을 수 있는 영역입니다.</strong> 신고 전 상담을 검토하세요.',
       },
     ],
-    cta: { text: '신고 절차와 보호 제도, AI로 확인하기', link: '/guide/sex-crime' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=sex-crime', layout: 'split' },
     internalLinks: [
       { label: 'sex-crime 도메인 허브', href: '/guide/sex-crime' },
       { label: '클럽 댄스플로어 낯선 사람 추행 추적', href: '/guide/sex-crime/sex-crime-club-dancefloor-stranger-groping-track' },

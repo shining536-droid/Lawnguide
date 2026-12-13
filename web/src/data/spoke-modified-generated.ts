@@ -14,7 +14,7 @@
 //   (검증된 항목에 한해) 사실 정정이 실제로 이루어진 페이지들이라 실질 수정일을 기록한다.
 //   대조군 20개는 내용을 바꾸지 않았으므로 여기에 넣지 않는다.
 export const SPOKE_MODIFIED: Record<string, string> = {
-  'outpatient-treatment-count-settlement-impact': '2026-09-16',
+  'outpatient-treatment-count-settlement-impact': '2026-12-13',
   'sale-contract-essential-clauses': '2026-09-16',
   'unemployment-internship-training-end': '2026-09-16',
   'unemployment-60-retirement-benefit': '2026-09-16',
@@ -83,7 +83,7 @@ export const SPOKE_MODIFIED: Record<string, string> = {
   'unemployment-repeat-claim-limit': '2026-11-30',
   'traffic-accident-rental-car-accident': '2026-11-30',
   'stalking-complaint-withdrawal-effect': '2026-11-30',
-  'traffic-accident-post-settlement-additional-claim': '2026-11-30',
+  'traffic-accident-post-settlement-additional-claim': '2026-12-13',
   // 2차 전역 법률정보 정정(2026-11-30): 법정형·조문 문장을 실제로 고친 스포크
   'defamation-online-comment-information-network-act': '2026-11-30',
   'defamation-deepfake-synthesis-accused-act-bifurcation-defense': '2026-11-30',
@@ -139,7 +139,7 @@ export const SPOKE_MODIFIED: Record<string, string> = {
   'wage-overseas-business-trip-allowance-recovery': '2026-11-30',
   'wage-meal-transport-suddenly-stopped': '2026-11-30',
   'wage-unpaid-one-year-statute-claim': '2026-11-30',
-  'wage-comp-time-substitute-overtime-illegal': '2026-11-30',
+  'wage-comp-time-substitute-overtime-illegal': '2026-12-13',
   'wage-late-payment-interest-claim': '2026-11-30',
   'retirement-five-year-service-claim-method': '2026-11-30',
   'wage-pogual-irregular-shift-time-illegal': '2026-11-30',
@@ -418,4 +418,5 @@ export const SPOKE_MODIFIED: Record<string, string> = {
   'dui-breath-test-refusal-track': '2026-12-01',
   'dui-breath-test-refusal-revocation-track': '2026-12-01',
   'domestic-violence-divorce-process': '2026-12-01',
+  'jeonse-broker-liability-failure': '2026-12-13',
 };

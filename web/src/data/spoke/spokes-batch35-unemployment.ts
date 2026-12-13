@@ -37,7 +37,7 @@ export const spokesBatch35Unemployment: SpokePage[] = [
       {
         title: '소득 유형별 수급 영향',
         content:
-          '<p><strong style="color:#1e3a5f">투자 소득이 실업급여 수급에 미치는 영향은 소득의 성격과 규모, 지속성에 따라 다르게 판단됩니다.</strong></p>\n<ul>\n<li><strong>단순 투자 수익</strong> — 주식·코인 매매로 단발성 수익이 발생한 경우, 이를 "취업" 또는 "사업활동"으로 보기 어렵기 때문에 수급 자체는 유지될 수 있습니다</li>\n<li><strong>반복적·전문적 매매</strong> — 매일 단타 매매를 하거나 전업 투자자 수준의 활동을 하면 "자영업" 또는 "취업 상태"로 판단될 수 있으며, 이 경우 수급이 중단됩니다</li>\n<li><strong>소득 규모</strong> — 1일 소득이 구직급여일액 이상이면 해당일의 급여가 감액 또는 부지급될 수 있습니다</li>\n<li><strong>신고 여부</strong> — 소득이 발생했는데 신고하지 않으면, 나중에 적발 시 부정수급으로 처리되어 지급받은 금액의 최대 5배를 추징당할 수 있습니다</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 투자 소득 유형에 따른 수급 영향을 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">투자 소득이 실업급여 수급에 미치는 영향은 소득의 성격과 규모, 지속성에 따라 다르게 판단됩니다.</strong></p>\n<ul>\n<li><strong>단순 투자 수익</strong> — 주식·코인 매매로 단발성 수익이 발생한 경우, 이를 "취업" 또는 "사업활동"으로 보기 어렵기 때문에 수급 자체는 유지될 수 있습니다</li>\n<li><strong>반복적·전문적 매매</strong> — 매일 단타 매매를 하거나 전업 투자자 수준의 활동을 하면 "자영업" 또는 "취업 상태"로 판단될 수 있으며, 이 경우 수급이 중단됩니다</li>\n<li><strong>소득 규모</strong> — 1일 소득이 구직급여일액 이상이면 해당일의 급여가 감액 또는 부지급될 수 있습니다</li>\n<li><strong>신고 여부</strong> — 소득이 발생했는데 신고하지 않으면, 나중에 적발 시 부정수급으로 처리되어 지급받은 금액의 최대 5배를 추징당할 수 있습니다</li>\n</ul>',
       },
       {
         title: '미신고 시 제재와 부정수급 판단',
@@ -81,10 +81,7 @@ export const spokesBatch35Unemployment: SpokePage[] = [
           '<strong>투자 손실은 소득이 아니므로 수급에 영향을 주지 않습니다.</strong> 다만 매매 활동 자체가 빈번하면 "전업 투자자"로 판단될 여지가 있으므로, 손실 여부와 관계없이 매매 빈도가 지나치게 높으면 고용센터에 사전 상담을 받아보세요.',
       },
     ],
-    cta: {
-      text: '실업급여 투자소득 영향 AI 분석',
-      link: '/chat?domain=unemployment',
-    },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 신청에서 수급까지 전체 절차', href: '/guide/unemployment/application-to-payment-full-procedure' },
       { label: '실업급여 부정수급 적발 시 대처 방법', href: '/guide/unemployment/unemployment-fraud-penalty-response' },

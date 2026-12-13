@@ -214,7 +214,7 @@ export const spokesBatch106FraudSexCrime: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 대응 5단계',
         content:
-          '<p><strong>A. 경찰청·한국소비자원 안내 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 거래·결제 자료 보존 (즉시)</strong> — 판매 글·선입금 요구·발송 약속 대화·대금 입금 내역 캡처 보존.</li>\n<li><strong>2단계 — 가짜 송장·잠적 입증 (즉시)</strong> — 조회 안 되는 송장·미배송·연락 두절을 시간순으로 확보.</li>\n<li><strong>3단계 — 지급정지 요청 (병행)</strong> — 송금 계좌 지급정지를 신속히 요청.</li>\n<li><strong>4단계 — 경찰 신고·상담 (1주)</strong> — 사이버범죄 신고 ECRM 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 환급·반환 (2개월 내)</strong> — 계좌 지급정지·민사 반환·손해배상 청구를 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 사기 고소 전 준비자료, AI로 체크하기</strong></p>\n<p style="margin:0;font-size:0.95em">명품 리셀 선입금 미배송 사기 대응 트랙을 AI가 안내합니다.</p>\n<a href="/guide/fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰청·한국소비자원 안내 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 거래·결제 자료 보존 (즉시)</strong> — 판매 글·선입금 요구·발송 약속 대화·대금 입금 내역 캡처 보존.</li>\n<li><strong>2단계 — 가짜 송장·잠적 입증 (즉시)</strong> — 조회 안 되는 송장·미배송·연락 두절을 시간순으로 확보.</li>\n<li><strong>3단계 — 지급정지 요청 (병행)</strong> — 송금 계좌 지급정지를 신속히 요청.</li>\n<li><strong>4단계 — 경찰 신고·상담 (1주)</strong> — 사이버범죄 신고 ECRM 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 환급·반환 (2개월 내)</strong> — 계좌 지급정지·민사 반환·손해배상 청구를 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -262,7 +262,7 @@ export const spokesBatch106FraudSexCrime: SpokePage[] = [
           '<strong>계좌 지급정지·민사 반환 청구로 회수를 검토할 수 있는 영역입니다.</strong> 송금 직후 신속 신고가 중요합니다.',
       },
     ],
-    cta: { text: '합의가 형량에 미치는 영향, AI로 확인하기', link: '/guide/fraud' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=fraud', layout: 'split' },
     internalLinks: [
       { label: 'fraud 도메인 허브', href: '/guide/fraud' },
       { label: '명품 리셀 가품 배송 환불', href: '/guide/fraud/fraud-luxury-resale-counterfeit-delivery-refund-track' },
@@ -388,7 +388,7 @@ export const spokesBatch106FraudSexCrime: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 대응 5단계',
         content:
-          '<p><strong>A. 경찰청·한국소비자원 안내 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 거래·결제 자료 보존 (즉시)</strong> — 전매 계약서·권리 설명 대화·매매대금 입금 내역 캡처 보존.</li>\n<li><strong>2단계 — 이중매매 입증 (즉시)</strong> — 선행 매매·계약자 명단·미이전 정황을 시간순으로 확보.</li>\n<li><strong>3단계 — 해제·반환 요구 (병행)</strong> — 계약 해제와 매매대금·프리미엄 반환을 신속히 요구.</li>\n<li><strong>4단계 — 경찰 신고·상담 (1주)</strong> — 사이버범죄 신고 ECRM 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 반환·환급 (2개월 내)</strong> — 계약 해제·민사 반환·손해배상 청구를 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 사기 고소 전 준비자료, AI로 체크하기</strong></p>\n<p style="margin:0;font-size:0.95em">분양권 전매 이중매매 기망 사기 대응 트랙을 AI가 안내합니다.</p>\n<a href="/guide/fraud" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰청·한국소비자원 안내 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 거래·결제 자료 보존 (즉시)</strong> — 전매 계약서·권리 설명 대화·매매대금 입금 내역 캡처 보존.</li>\n<li><strong>2단계 — 이중매매 입증 (즉시)</strong> — 선행 매매·계약자 명단·미이전 정황을 시간순으로 확보.</li>\n<li><strong>3단계 — 해제·반환 요구 (병행)</strong> — 계약 해제와 매매대금·프리미엄 반환을 신속히 요구.</li>\n<li><strong>4단계 — 경찰 신고·상담 (1주)</strong> — 사이버범죄 신고 ECRM 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 반환·환급 (2개월 내)</strong> — 계약 해제·민사 반환·손해배상 청구를 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -436,7 +436,7 @@ export const spokesBatch106FraudSexCrime: SpokePage[] = [
           '<strong>계약 해제·민사 반환 청구로 회수를 검토할 수 있는 영역입니다.</strong> 해제·반환 요구 대화를 보관하세요.',
       },
     ],
-    cta: { text: '합의가 형량에 미치는 영향, AI로 확인하기', link: '/guide/fraud' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=fraud', layout: 'split' },
     internalLinks: [
       { label: 'fraud 도메인 허브', href: '/guide/fraud' },
       { label: '분양권 이중매도 추적', href: '/guide/fraud/fraud-presale-right-double-sale-track' },
@@ -724,7 +724,7 @@ export const spokesBatch106FraudSexCrime: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 대응 5단계',
         content:
-          '<p><strong>A. 경찰청·성폭력 피해자 지원 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 경위·동선 자료 보존 (즉시)</strong> — 호출·배차·경로·결제 기록과 접촉 부위·방식 정황을 시간순으로 기록·보존.</li>\n<li><strong>2단계 — 객관 자료 확보 (즉시)</strong> — 택시 내·외부 CCTV·블랙박스·배차 기록·다른 승객 정황을 확보.</li>\n<li><strong>3단계 — 보호·심리 지원 (병행)</strong> — 해바라기센터·여성긴급전화 1366 상담·지원을 검토.</li>\n<li><strong>4단계 — 신고·조사 (1주)</strong> — 경찰 성폭력 신고·고소 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 형사 절차·피해 회복 (조사 단계)</strong> — 진술·증거 정리와 피해 회복 절차를 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 신고 절차와 보호 제도, AI로 확인하기</strong></p>\n<p style="margin:0;font-size:0.95em">콜택시 기사 추행 신고 대응 트랙을 AI가 안내합니다.</p>\n<a href="/guide/sex-crime" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 경찰청·성폭력 피해자 지원 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 경위·동선 자료 보존 (즉시)</strong> — 호출·배차·경로·결제 기록과 접촉 부위·방식 정황을 시간순으로 기록·보존.</li>\n<li><strong>2단계 — 객관 자료 확보 (즉시)</strong> — 택시 내·외부 CCTV·블랙박스·배차 기록·다른 승객 정황을 확보.</li>\n<li><strong>3단계 — 보호·심리 지원 (병행)</strong> — 해바라기센터·여성긴급전화 1366 상담·지원을 검토.</li>\n<li><strong>4단계 — 신고·조사 (1주)</strong> — 경찰 성폭력 신고·고소 접수, 대한법률구조공단 132 상담을 검토해볼 수 있습니다.</li>\n<li><strong>5단계 — 형사 절차·피해 회복 (조사 단계)</strong> — 진술·증거 정리와 피해 회복 절차를 검토.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -772,7 +772,7 @@ export const spokesBatch106FraudSexCrime: SpokePage[] = [
           '<strong>해바라기센터·여성긴급전화 1366에서 상담·지원을 받을 수 있는 영역입니다.</strong> 신고 전 상담을 검토하세요.',
       },
     ],
-    cta: { text: '신고 절차와 보호 제도, AI로 확인하기', link: '/guide/sex-crime' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=sex-crime', layout: 'split' },
     internalLinks: [
       { label: 'sex-crime 도메인 허브', href: '/guide/sex-crime' },
       { label: '택시 승객 운전기사 추행 신고', href: '/guide/sex-crime/sex-crime-taxi-passenger-driver-touch-report-track' },

@@ -652,7 +652,7 @@ export const spokesBatch43Nonlabor1: SpokePage[] = [
       {
         title: '보험처리 절차 — 자차 vs 대물',
         content:
-          '<p><strong style="color:#1e3a5f">내 차 자차보험, 상대 차 대물배상 경로 중 과실에 따라 선택.</strong></p>\n<ul>\n<li><strong>내 과실 100%</strong> — 자차보험으로 상대 차 수리 + 내 차 자기부담금 30만 원.</li>\n<li><strong>상대 과실 100%</strong> — 상대 대물배상으로 내 차 수리, 할증 없음.</li>\n<li><strong>쌍방 과실</strong> — 과실 비율만큼 상호 보상.</li>\n<li><strong>무보험 상대</strong> — 직접 손해배상 청구, 민사 소액심판.</li>\n<li><strong>자차 없을 때</strong> — 상대가 과실 있어야만 수리 가능.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 문콕 사고 보험·합의 선택지를 분석해드립니다.</p>\n<a href="/chat?domain=traffic-accident" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">내 차 자차보험, 상대 차 대물배상 경로 중 과실에 따라 선택.</strong></p>\n<ul>\n<li><strong>내 과실 100%</strong> — 자차보험으로 상대 차 수리 + 내 차 자기부담금 30만 원.</li>\n<li><strong>상대 과실 100%</strong> — 상대 대물배상으로 내 차 수리, 할증 없음.</li>\n<li><strong>쌍방 과실</strong> — 과실 비율만큼 상호 보상.</li>\n<li><strong>무보험 상대</strong> — 직접 손해배상 청구, 민사 소액심판.</li>\n<li><strong>자차 없을 때</strong> — 상대가 과실 있어야만 수리 가능.</li>\n</ul>',
       },
       {
         title: '직접합의 — 3가지 주의점',
@@ -752,10 +752,7 @@ export const spokesBatch43Nonlabor1: SpokePage[] = [
           '<strong>가해자 특정 못 하면 자차로 처리 후 할증 감수.</strong> 특정 시 상대 대물로.',
       },
     ],
-    cta: {
-      text: '교통사고 합의 전 체크리스트, AI로 정리하기',
-      link: '/chat?domain=traffic-accident',
-    },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=traffic-accident', layout: 'split' },
     internalLinks: [
       { label: '교통사고 종합 가이드', href: '/guide/traffic-accident' },
       { label: '뺑소니 사실과 다른 신고', href: '/guide/traffic-accident/traffic-accident-hit-and-run-falsely-accused' },

@@ -455,7 +455,7 @@ export const spokesBatch105Labor: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 구직급여 신청·정정 5단계',
         content:
-          '<p><strong>A. 고용센터 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 임금·수입 자료 보존 (즉시)</strong> — 근로계약서·고정급 내역·운송수입금·사납금 납입 내역·이직확인서 보존.</li>\n<li><strong>2단계 — 초과운송수입금 정리 (1주)</strong> — 사납금 공제 후 초과운송수입금이 근로의 대가로 지급된 임금인지 정리.</li>\n<li><strong>3단계 — 평균임금·급여일액 자료 (2주)</strong> — 초과운송수입금을 포함한 평균임금과 구직급여일액을 정리.</li>\n<li><strong>4단계 — 수급자격 신청·정정 (관할 고용센터)</strong> — 워크넷 구직등록 후 수급자격 인정 신청 및 평균임금 정정 검토.</li>\n<li><strong>5단계 — 이의·심사청구 (처분일 90일 이내)</strong> — 산정·과오급 처분에 대한 심사청구.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 실업급여 받을 수 있는지 AI로 점검하기</strong></p>\n<p style="margin:0;font-size:0.95em">택시 사납금 공제·초과운송수입금 평균임금·구직급여 기초 산정 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 점검하기 →</a>\n</div>',
+          '<p><strong>A. 고용센터 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 임금·수입 자료 보존 (즉시)</strong> — 근로계약서·고정급 내역·운송수입금·사납금 납입 내역·이직확인서 보존.</li>\n<li><strong>2단계 — 초과운송수입금 정리 (1주)</strong> — 사납금 공제 후 초과운송수입금이 근로의 대가로 지급된 임금인지 정리.</li>\n<li><strong>3단계 — 평균임금·급여일액 자료 (2주)</strong> — 초과운송수입금을 포함한 평균임금과 구직급여일액을 정리.</li>\n<li><strong>4단계 — 수급자격 신청·정정 (관할 고용센터)</strong> — 워크넷 구직등록 후 수급자격 인정 신청 및 평균임금 정정 검토.</li>\n<li><strong>5단계 — 이의·심사청구 (처분일 90일 이내)</strong> — 산정·과오급 처분에 대한 심사청구.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -503,7 +503,7 @@ export const spokesBatch105Labor: SpokePage[] = [
           '<strong>처분을 안 날부터 90일 이내 심사청구가 원칙인 영역입니다.</strong> 기한 도과 전 진행 검토.',
       },
     ],
-    cta: { text: '실업급여 받을 수 있는지 AI로 점검하기', link: '/guide/unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: 'unemployment 도메인 허브', href: '/guide/unemployment' },
       { label: '구직급여 기초 일급', href: '/guide/unemployment/unemployment-job-benefit-base-daily-wage-track' },
@@ -539,7 +539,7 @@ export const spokesBatch105Labor: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 구직급여 신청·정정 5단계',
         content:
-          '<p><strong>A. 고용센터 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 임금·산정 자료 보존 (즉시)</strong> — 근로계약서·급여명세·임금대장·이직확인서·기초일액 산정 내역 보존.</li>\n<li><strong>2단계 — 평균임금 산정 정리 (1주)</strong> — 평균임금 산정 규정들을 차례로 적용했는지, 산정이 곤란한 경우인지를 정리.</li>\n<li><strong>3단계 — 예외 적용·차액 자료 (2주)</strong> — 기준임금 등 예외 적용이 정당했는지와 구직급여 차액을 정리.</li>\n<li><strong>4단계 — 수급자격 신청·정정 (관할 고용센터)</strong> — 워크넷 구직등록 후 수급자격 인정 신청 및 기초일액 정정 검토.</li>\n<li><strong>5단계 — 이의·심사청구 (처분일 90일 이내)</strong> — 산정 처분에 대한 심사청구.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 실업급여 받을 수 있는지 AI로 점검하기</strong></p>\n<p style="margin:0;font-size:0.95em">기초일액 평균임금 원칙·예외 기준임금·구직급여 산정 정정 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 점검하기 →</a>\n</div>',
+          '<p><strong>A. 고용센터 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 임금·산정 자료 보존 (즉시)</strong> — 근로계약서·급여명세·임금대장·이직확인서·기초일액 산정 내역 보존.</li>\n<li><strong>2단계 — 평균임금 산정 정리 (1주)</strong> — 평균임금 산정 규정들을 차례로 적용했는지, 산정이 곤란한 경우인지를 정리.</li>\n<li><strong>3단계 — 예외 적용·차액 자료 (2주)</strong> — 기준임금 등 예외 적용이 정당했는지와 구직급여 차액을 정리.</li>\n<li><strong>4단계 — 수급자격 신청·정정 (관할 고용센터)</strong> — 워크넷 구직등록 후 수급자격 인정 신청 및 기초일액 정정 검토.</li>\n<li><strong>5단계 — 이의·심사청구 (처분일 90일 이내)</strong> — 산정 처분에 대한 심사청구.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -587,7 +587,7 @@ export const spokesBatch105Labor: SpokePage[] = [
           '<strong>처분을 안 날부터 90일 이내 심사청구가 원칙인 영역입니다.</strong> 기한 도과 전 진행 검토.',
       },
     ],
-    cta: { text: '실업급여 받을 수 있는지 AI로 점검하기', link: '/guide/unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: 'unemployment 도메인 허브', href: '/guide/unemployment' },
       { label: '구직급여 기초 일급', href: '/guide/unemployment/unemployment-job-benefit-base-daily-wage-track' },
@@ -790,7 +790,7 @@ export const spokesBatch105Labor: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 신청 5단계',
         content:
-          '<p><strong>A. 근로복지공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 발병·근무 자료 보존 (즉시)</strong> — 진단서·의무기록·사망진단서·근무시간 기록·교대 근무표·1차 재해 자료 보존.</li>\n<li><strong>2단계 — 과로·교대 근무 정리 (1주)</strong> — 주야간 교대제, 장시간 근로 등 객관적 과로 상태를 정리.</li>\n<li><strong>3단계 — 상당인과관계·2차 재해 자료 (2주)</strong> — 1차 재해의 업무상 재해성과 자연발생적 악화, 상당인과관계 의학적 소견을 정리.</li>\n<li><strong>4단계 — 유족·요양급여 신청 (근로복지공단)</strong> — 유족급여·장의비 또는 요양급여 신청서·진단서 제출 및 업무상 재해 인정 신청.</li>\n<li><strong>5단계 — 이의·심사청구 (부지급 시 90일 이내)</strong> — 부지급·불승인 처분에 대한 심사·재심사청구.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 산재 요양급여 신청 순서, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">과로 교대근무 발병·상당인과관계·2차 재해·유족급여 신청 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=industrial-accident" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 근로복지공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 발병·근무 자료 보존 (즉시)</strong> — 진단서·의무기록·사망진단서·근무시간 기록·교대 근무표·1차 재해 자료 보존.</li>\n<li><strong>2단계 — 과로·교대 근무 정리 (1주)</strong> — 주야간 교대제, 장시간 근로 등 객관적 과로 상태를 정리.</li>\n<li><strong>3단계 — 상당인과관계·2차 재해 자료 (2주)</strong> — 1차 재해의 업무상 재해성과 자연발생적 악화, 상당인과관계 의학적 소견을 정리.</li>\n<li><strong>4단계 — 유족·요양급여 신청 (근로복지공단)</strong> — 유족급여·장의비 또는 요양급여 신청서·진단서 제출 및 업무상 재해 인정 신청.</li>\n<li><strong>5단계 — 이의·심사청구 (부지급 시 90일 이내)</strong> — 부지급·불승인 처분에 대한 심사·재심사청구.</li>\n</ol>',
       },
       {
         title: '📋 준비서류 체크리스트 — 6가지',
@@ -838,7 +838,7 @@ export const spokesBatch105Labor: SpokePage[] = [
           '<strong>처분을 안 날부터 90일 이내 심사청구가 원칙인 영역입니다.</strong> 기한 도과 전 진행 검토.',
       },
     ],
-    cta: { text: '산재 요양급여 신청 순서, AI로 정리하기', link: '/guide/industrial-accident' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=industrial-accident', layout: 'split' },
     internalLinks: [
       { label: 'industrial-accident 도메인 허브', href: '/guide/industrial-accident' },
       { label: '통근 경로 일탈 사례', href: '/guide/industrial-accident/industrial-accident-commute-route-deviation-cases' },

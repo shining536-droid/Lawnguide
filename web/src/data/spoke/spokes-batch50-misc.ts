@@ -283,7 +283,7 @@ export const spokesBatch50Misc: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 노부모 가정폭력 보호 5단계',
         content:
-          '<p><strong style="color:#1e3a5f">경찰청·노인보호전문기관 안내 절차 기준으로 보면, 다음 흐름으로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 112 신고 또는 노인학대 신고전화 1577-1389 (즉시)</strong> — 위급 시 112, 그렇지 않은 학대 의심은 1577-1389 노인보호전문기관. 신고 의무자 외 일반 시민도 신고 가능.</li>\n<li><strong>2단계 — 경찰 응급조치 + 의료기관 진단 (즉시)</strong> — 출동 경찰관이 가정폭력처벌법 제5조 응급조치(폭력행위 제지·분리·피해자 의사에 따른 보호시설 인도). 가능하면 동시에 의료기관 방문, 상해진단서 발급.</li>\n<li><strong>3단계 — 임시조치 신청 (검사 청구 → 법원 결정, 1~2주)</strong> — 사법경찰관 신청 → 검사 청구 → 법원이 가정폭력처벌법 제29조 임시조치 결정. 퇴거·격리·접근금지·통신금지·시설위탁 단계적 가능. 위반 시 별도 처벌(같은 법 제63조).</li>\n<li><strong>4단계 — 학대피해노인 보호시설 이송 검토 (필요 시)</strong> — 노인보호전문기관·시·군·구청과 협의해 학대피해노인 전용쉼터·요양시설 위탁. 본인 동의 또는 후견인 동의가 원칙.</li>\n<li><strong>5단계 — 형사 송치·기소 + 보호처분 (3~6개월)</strong> — 경찰 송치 → 검찰이 형사 기소 또는 가정보호사건 송치(법원). 가정보호사건은 보호처분(상담 위탁·사회봉사·수강명령·치료위탁 등) 결정 가능.</li>\n</ol>\n<p><strong>준비서류 핵심</strong></p>\n<ul>\n<li>피해자 진술서 (시간 순 학대 정황)</li>\n<li>상해진단서·치료기록·신체 사진</li>\n<li>가해자·피해자 가족관계증명서</li>\n<li>주거지 CCTV·녹음·메시지·이웃 진술</li>\n<li>임시조치 신청 양식 (경찰서 비치)</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 폭행 증거 수집 순서, AI로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">노부모 가정폭력 임시조치·보호시설 이송 절차를 AI가 사례별로 안내해드립니다.</p>\n<a href="/chat?domain=assault" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">경찰청·노인보호전문기관 안내 절차 기준으로 보면, 다음 흐름으로 검토할 수 있습니다.</strong></p>\n<ol>\n<li><strong>1단계 — 112 신고 또는 노인학대 신고전화 1577-1389 (즉시)</strong> — 위급 시 112, 그렇지 않은 학대 의심은 1577-1389 노인보호전문기관. 신고 의무자 외 일반 시민도 신고 가능.</li>\n<li><strong>2단계 — 경찰 응급조치 + 의료기관 진단 (즉시)</strong> — 출동 경찰관이 가정폭력처벌법 제5조 응급조치(폭력행위 제지·분리·피해자 의사에 따른 보호시설 인도). 가능하면 동시에 의료기관 방문, 상해진단서 발급.</li>\n<li><strong>3단계 — 임시조치 신청 (검사 청구 → 법원 결정, 1~2주)</strong> — 사법경찰관 신청 → 검사 청구 → 법원이 가정폭력처벌법 제29조 임시조치 결정. 퇴거·격리·접근금지·통신금지·시설위탁 단계적 가능. 위반 시 별도 처벌(같은 법 제63조).</li>\n<li><strong>4단계 — 학대피해노인 보호시설 이송 검토 (필요 시)</strong> — 노인보호전문기관·시·군·구청과 협의해 학대피해노인 전용쉼터·요양시설 위탁. 본인 동의 또는 후견인 동의가 원칙.</li>\n<li><strong>5단계 — 형사 송치·기소 + 보호처분 (3~6개월)</strong> — 경찰 송치 → 검찰이 형사 기소 또는 가정보호사건 송치(법원). 가정보호사건은 보호처분(상담 위탁·사회봉사·수강명령·치료위탁 등) 결정 가능.</li>\n</ol>\n<p><strong>준비서류 핵심</strong></p>\n<ul>\n<li>피해자 진술서 (시간 순 학대 정황)</li>\n<li>상해진단서·치료기록·신체 사진</li>\n<li>가해자·피해자 가족관계증명서</li>\n<li>주거지 CCTV·녹음·메시지·이웃 진술</li>\n<li>임시조치 신청 양식 (경찰서 비치)</li>\n</ul>',
       },
       {
         title: '준비서류 체크리스트 — 학대 입증과 보호 자원 연결',
@@ -331,7 +331,7 @@ export const spokesBatch50Misc: SpokePage[] = [
           '<strong>임시조치(접근금지·격리)와 보호시설 이송, 신변보호 조치를 동시에 검토할 수 있습니다.</strong> 경찰서 여성·청소년·노인 전담 부서에서 신변보호 신청을 함께 진행해보세요.',
       },
     ],
-    cta: { text: '폭행 증거 수집 순서, AI로 정리하기', link: '/guide/assault' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=assault', layout: 'split' },
     internalLinks: [
       { label: '폭행 사건 즉시 증거 수집', href: '/guide/assault/assault-evidence-collection' },
       { label: '폭행 진단서 CCTV 증거 우열 다툼', href: '/guide/assault/assault-medical-certificate-vs-cctv-evidence-priority' },

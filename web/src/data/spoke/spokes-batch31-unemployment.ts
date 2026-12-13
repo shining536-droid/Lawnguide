@@ -538,7 +538,7 @@ export const spokesBatch31Unemployment: SpokePage[] = [
       {
         title: '인턴 종료 후 실업급여 수급 조건 체크리스트',
         content:
-          '<p><strong style="color:#1e3a5f">아래 4가지 조건을 모두 충족하면 인턴 종료 후에도 실업급여를 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>☑ 고용보험 가입</strong> — 인턴 기간 동안 고용보험에 가입되어 있어야 합니다.</li>\n<li><strong>☑ 피보험기간 180일 이상</strong> — 이직일 이전 18개월 중 피보험기간이 180일 이상이어야 합니다. 인턴 기간만으로 180일이 안 되면 이전 직장의 피보험기간과 합산합니다.</li>\n<li><strong>☑ 비자발적 이직</strong> — 인턴 계약 만료, 정규직 전환 거부, 수습 해지 등은 비자발적 이직에 해당할 소지가 있습니다.</li>\n<li><strong>☑ 근로의 의사와 능력</strong> — 재취업 의사가 있고 근로 능력이 있어야 합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>인턴·수습 종료 실업급여 수급 가능 여부, AI가 즉시 판단합니다</strong></p>\n<p style="margin:0;font-size:0.95em">인턴 근무기간과 계약 형태를 입력하면 수급 자격을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">아래 4가지 조건을 모두 충족하면 인턴 종료 후에도 실업급여를 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>☑ 고용보험 가입</strong> — 인턴 기간 동안 고용보험에 가입되어 있어야 합니다.</li>\n<li><strong>☑ 피보험기간 180일 이상</strong> — 이직일 이전 18개월 중 피보험기간이 180일 이상이어야 합니다. 인턴 기간만으로 180일이 안 되면 이전 직장의 피보험기간과 합산합니다.</li>\n<li><strong>☑ 비자발적 이직</strong> — 인턴 계약 만료, 정규직 전환 거부, 수습 해지 등은 비자발적 이직에 해당할 소지가 있습니다.</li>\n<li><strong>☑ 근로의 의사와 능력</strong> — 재취업 의사가 있고 근로 능력이 있어야 합니다.</li>\n</ul>',
       },
       {
         title: '인턴이 실업급여를 못 받는 경우와 대처법',
@@ -625,7 +625,7 @@ export const spokesBatch31Unemployment: SpokePage[] = [
           '<p>인턴 종료 후 실업급여를 수급하다가 같은 회사에 재입사하면, 재취업 시점부터 실업급여가 중단됩니다. 재입사 전에 실업급여를 신청·수급하는 것은 문제없습니다.</p>',
       },
     ],
-    cta: { text: '인턴 종료 실업급여 수급 자격 AI로 확인하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 수급 요건 총정리', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '계약만료 실업급여', href: '/guide/unemployment/contract-expiry-unemployment-benefit' },
@@ -661,7 +661,7 @@ export const spokesBatch31Unemployment: SpokePage[] = [
       {
         title: '징계해고 후 실업급여 신청 절차',
         content:
-          '<p><strong style="color:#1e3a5f">징계해고도 해고이므로 비자발적 이직에 해당할 소지가 있습니다. 이직확인서를 요청하고 고용센터에 신청하세요.</strong></p>\n<ol>\n<li><strong>이직확인서 발급 요청</strong> — 사업주에게 이직확인서를 요청합니다. 징계해고도 이직확인서 발급 의무가 있습니다.</li>\n<li><strong>이직 사유 확인</strong> — 이직확인서의 이직 사유 코드가 "징계해고"로 기재되어 있는지 확인합니다. 사업주가 "중대한 귀책사유"로 기재할 수 있으니 주의하세요.</li>\n<li><strong>고용센터 수급자격 심사</strong> — 고용센터에서 징계해고 사유가 중대한 귀책사유에 해당하는지를 심사합니다. 해당하지 않으면 수급자격이 인정될 수 있습니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>징계해고 실업급여 수급 가능 여부, AI가 즉시 판단합니다</strong></p>\n<p style="margin:0;font-size:0.95em">징계 사유와 해고 경위를 입력하면 중대한 귀책사유 해당 여부를 무료로 분석하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">징계해고도 해고이므로 비자발적 이직에 해당할 소지가 있습니다. 이직확인서를 요청하고 고용센터에 신청하세요.</strong></p>\n<ol>\n<li><strong>이직확인서 발급 요청</strong> — 사업주에게 이직확인서를 요청합니다. 징계해고도 이직확인서 발급 의무가 있습니다.</li>\n<li><strong>이직 사유 확인</strong> — 이직확인서의 이직 사유 코드가 "징계해고"로 기재되어 있는지 확인합니다. 사업주가 "중대한 귀책사유"로 기재할 수 있으니 주의하세요.</li>\n<li><strong>고용센터 수급자격 심사</strong> — 고용센터에서 징계해고 사유가 중대한 귀책사유에 해당하는지를 심사합니다. 해당하지 않으면 수급자격이 인정될 수 있습니다.</li>\n</ol>',
       },
       {
         title: '부당해고 구제신청과 실업급여 병행 가능 여부',
@@ -705,7 +705,7 @@ export const spokesBatch31Unemployment: SpokePage[] = [
           '<p>고용센터의 수급자격 불인정 처분에 대해 90일 이내에 고용보험심사위원회에 심사청구를 할 수 있습니다. 심사 결과에 불복하면 행정소송도 가능합니다.</p>',
       },
     ],
-    cta: { text: '징계해고 실업급여 수급 가능 여부 AI로 확인하기', link: '/chat?domain=unemployment' },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 수급 요건 총정리', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '실업급여 거부 시 불복 방법', href: '/guide/unemployment/unemployment-appeal-rejection' },

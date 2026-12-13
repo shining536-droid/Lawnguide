@@ -40,12 +40,14 @@ export const spokesBatch37Labor: SpokePage[] = [
       {
         title: '유급일 산정 방식 — 주휴일·연차·공휴일도 포함',
         content:
-          '<p><strong style="color:#1e3a5f">피보험단위기간은 실제 출근일이 아니라 유급 처리된 모든 날을 합산합니다.</strong></p>\n<ul>\n<li><strong>주 5일 근무자의 유급일</strong> — 주 5일 출근자도 주휴일(보통 일요일)이 유급으로 처리되므로 주 6일이 피보험단위기간으로 인정될 수 있습니다.</li>\n<li><strong>연차·공가 포함</strong> — 연차휴가·공가·출산휴가 등 유급으로 처리된 모든 날이 포함됩니다.</li>\n<li><strong>환산 기준</strong> — 주 5일 근무자는 약 30주(7개월)면 180일이 차며, 단시간 근로자는 주 소정근로시간 비례로 계산됩니다.</li>\n<li><strong>제외되는 날</strong> — 무급 휴직, 무급 결근, 주 15시간 미만 단시간 근로일은 제외되거나 감액 계산됩니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 본인의 180일 요건 충족 여부를 유급일 기준으로 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">피보험단위기간은 실제 출근일이 아니라 유급 처리된 모든 날을 합산합니다.</strong></p>\n<ul>\n<li><strong>주 5일 근무자의 유급일</strong> — 주 5일 출근자도 주휴일(보통 일요일)이 유급으로 처리되므로 주 6일이 피보험단위기간으로 인정될 수 있습니다.</li>\n<li><strong>연차·공가 포함</strong> — 연차휴가·공가·출산휴가 등 유급으로 처리된 모든 날이 포함됩니다.</li>\n<li><strong>환산 기준</strong> — 주 5일 근무자는 약 30주(7개월)면 180일이 차며, 단시간 근로자는 주 소정근로시간 비례로 계산됩니다.</li>\n<li><strong>제외되는 날</strong> — 무급 휴직, 무급 결근, 주 15시간 미만 단시간 근로일은 제외되거나 감액 계산됩니다.</li>\n</ul>',
+        links: [{ label: '급여명세서와 이직확인서의 일수가 다르다면?', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' }],
       },
       {
         title: '여러 회사 근무 이력 합산 규칙',
         content:
           '<p><strong style="color:#1e3a5f">한 회사에서 180일을 채우지 못했다면 이전 직장 근무일과 합산해 수급 자격을 인정받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>합산 원칙</strong> — 직전 수급자격 인정 이후 새로 발생한 피보험 기간이 대상입니다. 이전에 실업급여를 받았다면 그 이전 이력은 합산에서 제외됩니다.</li>\n<li><strong>고용보험 가입 필수</strong> — 각 사업장에서 고용보험이 정상 가입되어 있어야 합니다. 미가입 기간은 소급 신고를 통해 인정받아야 합니다.</li>\n<li><strong>공백 기간 영향 없음</strong> — 직장 사이의 공백 기간 자체는 합산에 영향을 주지 않습니다. 다만 18개월 역산 범위를 벗어나면 합산이 안 됩니다.</li>\n<li><strong>단시간 근로자 합산</strong> — 주 15시간 미만 근로자도 2024년 개정으로 일부 합산 가능하지만, 총 피보험 기간이 24개월 이상이어야 합니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 이전 직장이 4대보험 미가입이었다면 근로복지공단(1588-0075)에 소급 신고를 요청해 피보험 기간을 회복하세요.</blockquote>',
+        links: [{ label: '이전 회사에서 이직확인서를 보내지 않을 때', href: '/guide/unemployment/employer-wont-send-employment-verification' }],
       },
       {
         title: '180일이 안 채워질 때의 대안',
@@ -145,10 +147,7 @@ export const spokesBatch37Labor: SpokePage[] = [
           '<strong>고용보험 홈페이지(work.go.kr)의 "피보험자격 이력조회"에서 직접 확인할 수 있습니다.</strong> 공동인증서 또는 간편인증으로 로그인 후 본인의 전체 피보험 이력과 누적 피보험단위기간을 조회할 수 있습니다.',
       },
     ],
-    cta: {
-      text: '실업급여 180일 요건 AI 점검',
-      link: '/chat?domain=unemployment',
-    },
+    cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [
       { label: '실업급여 신청 전체 절차 가이드', href: '/guide/unemployment' },
       { label: '이직확인서 발급 분쟁 해결', href: '/guide/unemployment/unemployment-separation-confirmation-dispute' },

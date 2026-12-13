@@ -8,6 +8,7 @@ import { loadProcedureForDomain } from '@/lib/procedure-data';
 import SpokeProcedureBlock from '@/components/SpokeProcedureBlock';
 import { inSameCluster, hasProcedure } from '@/lib/cluster';
 import CtaButton from '@/components/CtaButton';
+import GuideAction from '@/components/GuideAction';
 import ScrollDepthTracker from '@/components/ScrollDepthTracker';
 
 interface PageProps {
@@ -47,10 +48,12 @@ export default function GuideSpokePage({ params }: PageProps) {
   if (!isValidDomain(params.domain)) notFound();
   const page = getSpokePage(params.domain, params.slug);
   if (!page) notFound();
+  const split = page.cta.layout === 'split';
   const domainMeta = getDomainMeta(params.domain);
   const sameDomain = getSpokePagesByDomain(params.domain).filter((p) => p.slug !== params.slug);
   const crossDomain = SPOKE_PAGES.filter(
     (p) => p.domain !== params.domain && inSameCluster(params.domain, p.domain)
+      && !(split && params.domain === 'traffic-accident' && p.domain === 'drug-crime')
   );
   const siblings = [...sameDomain, ...crossDomain];
 
@@ -137,7 +140,7 @@ export default function GuideSpokePage({ params }: PageProps) {
 
   return (
     <main className="min-h-screen bg-gray-50">
-      <ScrollDepthTracker pageSlug={page.slug} pageDomain={page.domain} />
+      <ScrollDepthTracker pageSlug={page.slug} pageDomain={page.domain} trackGuideLinks={split} />
       {/* JSON-LD Structured Data */}
       <script
         type="application/ld+json"
@@ -201,7 +204,7 @@ export default function GuideSpokePage({ params }: PageProps) {
                 dangerouslySetInnerHTML={{ __html: section.content }}
               />
               {section.links && section.links.length > 0 && (
-                <div className="mt-5 pt-4 border-t border-gray-100">
+                <div data-guide-zone={split ? 'context' : undefined} className="mt-5 pt-4 border-t border-gray-100">
                   <p className="text-xs font-semibold text-gray-500 mb-3 tracking-wide">관련 가이드</p>
                   <ul className="grid gap-2 sm:grid-cols-2">
                     {section.links.map((lnk, j) => (
@@ -228,7 +231,9 @@ export default function GuideSpokePage({ params }: PageProps) {
             </section>
 
             {/* Mid CTA - after 2nd section (index 1) */}
-            {i === 1 && (
+            {i === 1 && (split ? (
+              <GuideAction page={page} position="mid" />
+            ) : (
               <section className="bg-blue-50 border border-blue-200 rounded-xl p-5 mt-10 text-center">
                 <p className="text-gray-800 font-medium mb-2">
                   <strong style={{ color: '#D97706' }}>3분 AI 진단</strong>으로{' '}
@@ -250,7 +255,7 @@ export default function GuideSpokePage({ params }: PageProps) {
                   AI 무료 상담 시작 →
                 </CtaButton>
               </section>
-            )}
+            ))}
           </div>
         ))}
 
@@ -356,6 +361,9 @@ export default function GuideSpokePage({ params }: PageProps) {
         </section>
 
         {/* CTA */}
+        {split ? (
+          <GuideAction page={page} position="bottom" />
+        ) : (
         <section className="bg-gradient-to-r from-blue-600 to-blue-700 rounded-xl p-6 text-center">
           <p className="text-white text-lg font-semibold mb-2">
             <strong style={{ color: '#D97706' }}>3분 AI 진단</strong>으로{' '}
@@ -377,6 +385,7 @@ export default function GuideSpokePage({ params }: PageProps) {
             AI 무료 상담 시작 →
           </CtaButton>
         </section>
+        )}
 
         {/* Related Spoke Pages - Smart Recommendations
             ─ 같은 도메인 3개 + 같은 클러스터 cross-domain 2개 = 5개 추천
@@ -416,7 +425,7 @@ export default function GuideSpokePage({ params }: PageProps) {
 
           return (
             <section className="bg-white rounded-xl p-6 shadow-sm">
-              <h2 className="text-lg font-semibold text-gray-900 mb-3">📌 이 글을 읽은 분이 함께 본 글</h2>
+              <h2 className="text-lg font-semibold text-gray-900 mb-3">{split ? '함께 읽으면 좋은 글' : '📌 이 글을 읽은 분이 함께 본 글'}</h2>
               {sameDomainTop3.length > 0 && (
                 <ul className="space-y-3">
                   {sameDomainTop3.map((s) => (
@@ -482,7 +491,7 @@ export default function GuideSpokePage({ params }: PageProps) {
         })()}
 
         {/* Internal Links */}
-        <nav className="border-t border-gray-200 pt-6">
+        <nav data-guide-zone={split ? 'footer' : undefined} className="border-t border-gray-200 pt-6">
           <h3 className="text-sm font-semibold text-gray-500 mb-3">관련 페이지</h3>
           <ul className="flex flex-wrap gap-3">
             {page.internalLinks.map((link, i) => (

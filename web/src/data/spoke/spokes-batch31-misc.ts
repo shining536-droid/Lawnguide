@@ -485,65 +485,63 @@ export const spokesBatch31Misc: SpokePage[] = [
     perspective: 'victim',
     meta: {
       title: '전세 중개사 확인의무 위반 손해배상 청구법 | 로앤가이드',
-      description:
-        '중개사의 부실 확인으로 전세 피해를 입었다면, 손해배상 청구 요건과 절차를 지금 확인하세요.',
+      description: '중개사의 부실 확인으로 전세 피해를 입었다면, 손해배상 청구 요건과 절차를 지금 확인하세요.',
     },
-    intro:
-      '<p>중개사를 믿고 전세 계약을 했는데, 알고 보니 선순위 근저당이 보증금보다 많았습니다. 다가구주택이라 다른 세입자의 보증금까지 합치면 건물 가격을 넘어섰습니다. 중개사는 "깡통이 아니다"라고 했는데 사실과 달랐습니다. 중개사의 부실한 확인·설명 때문에 피해를 입은 임차인은 손해배상을 청구할 수 있습니다.</p>',
+    intro: '<p>중개사가 선순위 근저당과 다른 임차인의 보증금을 알려줬더라도 <strong>집의 가치에 비춰 보증금을 회수하기 어려운 사정을 제대로 설명했는지</strong>가 문제가 될 수 있습니다. 주택의 종류와 계약 당시 확인할 수 있었던 자료, 실제 손해를 구분해 살펴보세요.</p>',
     sections: [
       {
-        title: '개업공인중개사의 확인·설명 의무 범위',
-        content:
-          '<p><strong style="color:#1e3a5f">중개사는 단순히 등기부 내용을 전달하는 것으로 끝나지 않고, 권리관계를 적극적으로 조사·확인해야 합니다.</strong></p>\n<ul>\n<li><strong>등기부 확인</strong> — 근저당권, 가압류, 전세권 등 등기부상 권리관계를 확인하고 설명해야 합니다.</li>\n<li><strong>선순위 임대차 확인</strong> — 다가구주택의 경우 다른 세입자의 보증금 총액, 임대차 시기를 임대인에게 자료를 요구하여 확인해야 합니다.</li>\n<li><strong>자료 미제공 시 대응</strong> — 임대인이 자료 제공을 거부하더라도, 건물 규모와 세대수, 인근 시세로 선순위 보증금 규모를 추산하여 임차인에게 설명해야 합니다.</li>\n<li><strong>중개대상물 확인·설명서</strong> — 확인 결과를 서면으로 작성하여 교부할 의무가 있습니다(공인중개사법 제25조).</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: "선순위 다수 있음을 구두로 설명했다"는 정도로는 의무를 다한 것이 아닙니다. 구체적인 금액 추산까지 해야 합니다.</blockquote>',
+        title: '계약 당시 받은 설명을 숫자별로 대조하세요',
+        content: '<p>등기사항증명서의 근저당권 채권최고액, 앞선 세입자의 보증금, 중개사가 제시한 시세를 각각 적으세요. 채권최고액은 실제 남은 대출금과 다를 수 있고 시세도 실제 경매 낙찰가와 다를 수 있습니다. 단순 합산만으로 배당액을 확정하기는 어렵습니다.</p>',
+        links: [
+          { label: '선순위 보증금을 실제보다 적게 안내받았다면?', href: '/guide/jeonse-fraud/jeonse-fraud-broker-senior-deposit-misinfo-liability-track' },
+        ],
       },
       {
-        title: '중개사 손해배상 청구 요건과 방법',
-        content:
-          '<p><strong style="color:#1e3a5f">중개사의 의무 위반이 인정되면 공인중개사법 제30조에 따라 배상을 청구합니다.</strong></p>\n<ul>\n<li><strong>배상 의무자</strong> — 개업공인중개사 본인과 중개사무소가 가입한 공제(보증보험)에서 배상받을 수 있습니다.</li>\n<li><strong>공제 한도</strong> — 개인 중개사무소의 경우 보증금액이 1억원인 경우가 많습니다. 법인은 더 높을 수 있습니다.</li>\n<li><strong>청구 절차</strong> — 내용증명으로 손해배상을 청구하고, 합의가 안 되면 소송을 제기합니다. 공제기관(한국공인중개사협회 공제기금)에 직접 청구도 가능합니다.</li>\n<li><strong>인과관계 입증</strong> — "선순위 채권 현황을 알았다면 계약하지 않았을 것"이라는 점을 입증해야 합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>중개사 의무 위반 배상 가능성, AI가 분석합니다</strong></p>\n<p style="margin:0;font-size:0.95em">중개사의 설명 내용과 실제 권리관계를 입력하면 손해배상 가능성을 무료로 확인하세요.</p>\n<a href="/chat?domain=jeonse" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+        title: '집의 종류와 시세를 설명한 근거를 확인하세요',
+        content: '<p>건축물대장과 등기사항증명서에서 계약 목적물과 등기 단위를 확인하세요. 한 건물의 여러 방을 임대한 다중주택 사건이라면 중개사가 언제 어떤 거래 사례를 기준으로 건물 가치를 설명했는지, 확인하지 못한 정보와 회수 위험도 알렸는지가 중요합니다.</p><p>계약 뒤 집값이 하락한 경우와 계약 당시부터 확인 가능한 위험을 설명하지 않은 경우를 구분하세요.</p>',
       },
       {
-        title: '증거 확보와 소송 전 준비',
-        content:
-          '<p><strong style="color:#1e3a5f">중개사의 의무 위반을 입증하려면 계약 당시의 서류와 기록이 핵심입니다.</strong></p>\n<ul>\n<li><strong>중개대상물 확인·설명서</strong> — 계약 시 교부받은 원본을 보관하세요. 선순위 임대차에 대한 기재 내용이 핵심 증거입니다.</li>\n<li><strong>계약 당시 등기부등본</strong> — 계약일 기준 등기부를 발급받아 보관합니다. 근저당 설정 현황을 확인할 수 있습니다.</li>\n<li><strong>문자·카톡 기록</strong> — 중개사와 나눈 대화에서 "안전하다", "깡통 아니다" 등의 발언이 있으면 캡처해 두세요.</li>\n<li><strong>피해액 산정 자료</strong> — 보증금 중 미회수 금액, 이사비용, 정신적 손해 등을 정리합니다.</li>\n<li><strong>감정 자료</strong> — 건물의 시가감정 결과가 있으면 "보증금 회수 불가능"을 입증하기 쉽습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">주의: 중개대상물 확인·설명서를 분실한 경우, 중개사무소에 사본 교부를 요청하거나 관할 시·군·구청에서 보관 자료를 확인할 수 있습니다.</blockquote>',
+        title: '중개사의 설명과 손해가 어떻게 이어졌나요?',
+        content: '<p>공인중개사법 제30조에 따른 손해배상을 검토하려면 중개 과정에서 어떤 잘못이 있었는지, 그 때문에 어떤 재산상 손해가 발생했는지 정리해야 합니다. 집주인이 보증금을 돌려주지 않았다는 사실만으로 중개사가 전액을 부담하는 것은 아닙니다.</p>',
+        links: [
+          { label: '경매에 넘어간 집의 배당 순위 확인하기', href: '/guide/jeonse/jeonse-auction-deposit-priority' },
+        ],
+      },
+      {
+        title: '계약 전과 손해 발생 후의 자료를 나눠 모으세요',
+        content: '<p><strong>계약 당시</strong>의 매물 광고, 문자, 확인·설명서, 계약서와 당시 등기 자료를 한 묶음으로 보관하세요. 설명을 정확히 들었다면 계약금이나 보증금을 어떻게 달리 정했을지도 메모하세요.</p><p><strong>계약 이후</strong>에는 반환 요청 내역, 경매 통지와 배당표, 실제로 돌려받은 금액을 정리하세요. 공제증서가 있으면 보장 기간과 청구처도 확인하세요.</p>',
       },
     ],
     cases: [
       {
-        title: '판례 — 다가구주택 중개 시 중개사의 임차인 보호 의무',
-        summary:
-          '대법원 2024다283668 사건(대법원, 2025.12.04 선고)에서 법원은 다가구주택 임대차를 중개하는 개업공인중개사는 임대인이 자료 제공을 거부하더라도 건물 규모, 세대수, 인근 시세 등으로 선순위 임대차보증금이 얼마나 있을 수 있는지 조사·확인하여 임차인에게 설명해야 하며, 이를 위반하면 공인중개사법 제30조에 따른 배상책임이 있다고 판시했습니다.',
-        takeaway:
-          '중개사가 "임대인이 자료를 안 줘서 확인이 안 된다"는 식으로 책임을 회피할 수 없습니다. 추산이라도 해서 위험성을 알려야 의무를 다한 것입니다.',
+        title: '대법원 2026. 12. 3. 선고 2026다206767 · 파기환송',
+        summary: '다중주택 일부를 임차한 사건입니다. 중개사가 선순위 권리 금액을 설명했더라도 집의 시세와 비교해 위험을 제대로 설명했는지가 쟁점이 됐습니다. 대법원은 중개사의 주의의무 위반을 인정하지 않은 원심을 다시 심리하도록 했습니다.',
+        takeaway: '이 판결로 배상액이 확정된 것은 아닙니다. 주택 구조와 당시 중개사가 파악할 수 있었던 정보를 확인하세요.',
       },
     ],
     faq: [
       {
-        question: '중개사가 폐업했으면 배상을 못 받나요?',
-        answer:
-          '<p>중개사 개인이 폐업해도 공제기금(보증보험)에 직접 청구할 수 있습니다. 한국공인중개사협회 공제기금이나 해당 보험사에 보상 신청을 하세요.</p>',
+        question: '중개대상물 확인·설명서에 서명하면 책임을 물을 수 없나요?',
+        answer: '서명은 중요한 자료입니다. 실제 기재 내용과 말로 들은 내용이 일치하는지, 확인하지 못한 위험을 구체적으로 설명했는지도 살펴보세요.',
       },
       {
-        question: '중개사와 임대인 모두에게 배상을 청구할 수 있나요?',
-        answer:
-          '<p>네, 임대인에게는 보증금 반환 청구를, 중개사에게는 의무 위반에 따른 손해배상을 각각 청구할 수 있습니다. 다만 이중으로 배상받을 수는 없고, 총 손해액 한도 내에서 받게 됩니다.</p>',
+        question: '현재 시세가 떨어졌다는 사실만으로 충분한가요?',
+        answer: '계약 당시 중개사가 알 수 있었던 사정이 핵심입니다. 당시의 거래 사례와 중개사가 시세를 설명한 자료를 찾아보세요.',
       },
       {
-        question: '중개대상물 확인·설명서에 서명했으면 책임이 없는 건가요?',
-        answer:
-          '<p>설명서에 서명했더라도 중개사가 실질적인 확인·설명 의무를 다하지 않았으면 책임이 있습니다. 서명은 교부 사실을 확인하는 것이지 내용의 정확성까지 임차인이 보증하는 것이 아닙니다.</p>',
+        question: '다가구주택이나 다세대주택도 같은 결론인가요?',
+        answer: '다중주택에 관한 사례를 그대로 적용하기 어렵습니다. 등기가 세대별로 나뉘는지, 어떤 권리가 어디에 설정돼 있는지부터 확인하세요.',
       },
       {
-        question: '공제금 한도를 초과하는 피해는 어떻게 하나요?',
-        answer:
-          '<p>공제금 한도를 초과하는 부분은 중개사 개인의 재산에서 배상받아야 합니다. 소송을 통해 판결을 받은 뒤 중개사의 재산에 강제집행을 할 수 있습니다.</p>',
-      },
-      {
-        question: '손해배상 소송의 시효는 얼마인가요?',
-        answer:
-          '<p>불법행위에 기한 손해배상은 피해 사실을 안 날로부터 3년, 불법행위일로부터 10년입니다. 전세 피해를 알게 된 시점부터 3년 이내에 청구해야 합니다.</p>',
+        question: '중개사무소가 폐업했다면 무엇을 확인하나요?',
+        answer: '계약 당시 교부받은 공제증서나 보증보험 자료를 찾아 가입 기간과 보상 범위, 사고 접수 절차를 해당 기관에 문의하세요.',
       },
     ],
-    cta: { text: '중개사 의무 위반 손해배상 가능성 AI로 확인하기', link: '/chat?domain=jeonse' },
+    cta: {
+      text: 'AI로 무료 진단 시작하기',
+      link: '/chat?domain=jeonse',
+      layout: 'split',
+    },
     internalLinks: [
       { label: '보증금 미반환 임차권등기 후 이사', href: '/guide/jeonse/jeonse-deposit-not-returned-move-out-procedure' },
       { label: '전세보증보험 청구', href: '/guide/jeonse/jeonse-insurance-claim-checklist' },
@@ -551,5 +549,20 @@ export const spokesBatch31Misc: SpokePage[] = [
       { label: '전세 경매 배당 우선순위', href: '/guide/jeonse/jeonse-auction-deposit-priority' },
       { label: '전세 보증금 우선변제', href: '/guide/jeonse/jeonse-deposit-priority-competing' },
     ],
+    sources: [
+      {
+        label: '대법원 2026년 12월 3일 중요판결 요지 · 2026다206767',
+        url: 'https://jifi.scourt.go.kr/portal/news/NewsViewAction.work?gubun=4&pageIndex=1&searchOption=&searchWord=&seqnum=11434&type=5',
+      },
+      {
+        label: '공인중개사법 제25조 · 중개대상물의 확인·설명',
+        url: 'https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031157327',
+      },
+      {
+        label: '공인중개사법 제30조 · 손해배상책임의 보장',
+        url: 'https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032085067',
+      },
+    ],
+    reviewedAt: '2026-12-13',
   },
 ];
