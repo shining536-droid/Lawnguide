@@ -124,7 +124,7 @@ export const jeonsePages: SpokePage[] = [
       {
         title: '전입신고를 안 했다면 지금이라도 확인해보세요',
         content:
-          '<p><strong style="color:#1e3a5f">전입신고가 대항력의 핵심 요건입니다</strong></p>\n<p>주택임대차보호법 제3조에 따르면, 세입자가 집에 실제로 들어가 살고(주택 인도) 전입신고까지 마쳐야 "대항력"이 생깁니다.</p>\n<p>대항력은 집이 팔리거나 경매에 넘어갈 때 새 주인에게 "나 여기 세입자예요, 보증금 돌려주세요"라고 말할 수 있는 권리입니다. 전입신고를 하지 않으면 아무리 오래 살고 있어도 이 권리가 생기지 않습니다.</p>\n<p><strong>대법원 96다7236</strong> 판결에서도 전입신고 다음 날부터 대항력이 발생한다는 점이 확인되었습니다. 다만 기존 임대인에 대한 계약상 보증금 반환 청구는 대항력과 별개로 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비: 임대차계약서, 등기부등본(현재 권리 관계 확인용)</blockquote>',
+          '<p><strong style="color:#1e3a5f">전입신고가 대항력의 핵심 요건입니다</strong></p>\n<p>주택임대차보호법 제3조에 따르면, 세입자가 집에 실제로 들어가 살고(주택 인도) 전입신고까지 마쳐야 "대항력"이 생깁니다.</p>\n<p>대항력은 집이 팔리거나 경매에 넘어갈 때 새 주인에게 "나 여기 세입자예요, 보증금 돌려주세요"라고 말할 수 있는 권리입니다. 전입신고를 하지 않으면 아무리 오래 살고 있어도 이 권리가 생기지 않습니다.</p>\n<p>주택임대차보호법 제3조에 따라 개인 임차인은 주택 인도와 주민등록을 모두 마친 다음 날부터 제3자에게 임차권을 주장할 수 있는 것이 원칙입니다. 다만 기존 임대인에 대한 계약상 보증금 반환 청구는 대항력과 별개로 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비: 임대차계약서, 등기부등본(현재 권리 관계 확인용)</blockquote>',
       },
       {
         title: '전입신고 없이도 보증금을 지킬 수 있는 경우가 있습니다',
@@ -230,7 +230,7 @@ export const jeonsePages: SpokePage[] = [
       {
         title: '등기부등본부터 떼보세요 — 집주인이 바뀌었을 수도 있습니다',
         content:
-          '<p><strong style="color:#1e3a5f">등기부등본으로 현재 소유자를 확인하세요</strong></p>\n<p>연락이 안 되는 이유가 단순한 잠수가 아니라 건물을 팔고 떠난 것일 수 있습니다. <strong>대법원 인터넷등기소</strong>(iros.go.kr)에서 건물등기부등본을 발급받으면 현재 소유자 정보를 확인할 수 있습니다.</p>\n<p>갑구에 소유자의 성명과 주소가 기재되어 있고, 소유권이 다른 사람에게 넘어갔는지도 바로 알 수 있습니다. 대법원 98다49753 판결에 따르면 소유권이 이전되면 새 소유자가 임대인 지위를 승계합니다.</p>\n<p>계약 당시 중개사에게도 최근 연락처를 문의해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비: 건물 주소, 대법원 인터넷등기소(iros.go.kr) 접속</blockquote>',
+          '<p><strong style="color:#1e3a5f">등기부등본으로 현재 소유자를 확인하세요</strong></p>\n<p>연락이 안 되는 이유가 단순한 잠수가 아니라 건물을 팔고 떠난 것일 수 있습니다. <strong>대법원 인터넷등기소</strong>(iros.go.kr)에서 건물등기부등본을 발급받으면 현재 소유자 정보를 확인할 수 있습니다.</p>\n<p>갑구에 소유자의 성명과 주소가 기재되어 있고, 소유권이 다른 사람에게 넘어갔는지도 바로 알 수 있습니다. 새 소유자에게 임차권을 주장할 수 있는지 보려면 주택을 인도받고 전입신고를 마친 시점과 소유권 이전 시점을 비교하세요.</p>\n<p>계약 당시 중개사에게도 최근 연락처를 문의해보세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비: 건물 주소, 대법원 인터넷등기소(iros.go.kr) 접속</blockquote>',
       },
       {
         title: '반송되더라도 내용증명은 보내두세요 — 나중에 핵심 증거가 됩니다',

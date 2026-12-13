@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { SPOKE_PAGES, type SpokePage } from '@/data/spoke-pages';
 import evidence from '@/data/guide-evidence.json';
-import { checkedEvidence } from '../guide-evidence';
+import { checkedEvidence, remainingCases } from '../guide-evidence';
 
 const pages = new Map<string, SpokePage>(SPOKE_PAGES.map(p => [`/guide/${p.domain}/${p.slug}`, p] as const));
 
@@ -27,6 +27,16 @@ describe('법령과 판결 출처 검토', () => {
     expect(checkedEvidence(changed)).toBeUndefined();
     expect(checkedEvidence({ ...page, cases: [...page.cases, ...changed.cases] })).toBeUndefined();
     expect(checkedEvidence({ ...page, cases: [] })).toBeUndefined();
+  });
+
+  it('부분 정정에서는 검토한 카드만 바꾸고 순서가 달라지면 적용하지 않는다', () => {
+    for (const [path, entry] of Object.entries(evidence)) {
+      if (!('keepIndex' in entry)) continue;
+      const page = pages.get(path)!;
+      expect(remainingCases(page)).toEqual([page.cases[1]]);
+      const changed = { ...page, cases: [...page.cases].reverse() };
+      expect(remainingCases(changed)).toEqual(changed.cases);
+    }
   });
 
   it('시말서 사건에서 대법원이 파기한 원심의 결론을 구분한다', () => {

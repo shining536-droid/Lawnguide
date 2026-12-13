@@ -1,4 +1,4 @@
-import { checkedEvidence, reviewedText } from '@/lib/guide-evidence';
+import { checkedEvidence, remainingCases, reviewedText } from '@/lib/guide-evidence';
 import { discovery, applyCitationReview } from '@/lib/guide-series';
 import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
@@ -54,6 +54,7 @@ export default function GuideSpokePage({ params }: PageProps) {
   const page = applyCitationReview(reviewedText(source));
   const { links, answer } = discovery(`/guide/${params.domain}/${params.slug}`);
   const evidence = checkedEvidence(page);
+  const otherCases = remainingCases(page, evidence);
   const split = page.cta.layout === 'split';
   const domainMeta = getDomainMeta(params.domain);
   const { sameDomainTop, crossDomainTop2, sameDomainRest } = recommendGuides(
@@ -315,11 +316,11 @@ export default function GuideSpokePage({ params }: PageProps) {
               href={evidence.url} target="_blank" rel="noopener noreferrer">{evidence.label} ↗</a>
           </section>
         )}
-        {!evidence && page.cases.length > 0 && (
+        {otherCases.length > 0 && (
           <section className="bg-white rounded-xl p-6 shadow-sm">
             <h2 className="text-lg font-semibold text-gray-900 mb-4">관련 판례 참고</h2>
             <div className="space-y-4">
-              {page.cases.map((c, i) => (
+              {otherCases.map((c, i) => (
                 <div key={i} className="border-l-4 border-blue-300 pl-4">
                   <p className="font-medium text-gray-800 text-sm">{c.title}</p>
                   <p className="text-gray-600 mt-1 text-sm leading-relaxed">{c.summary}</p>

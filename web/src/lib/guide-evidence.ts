@@ -32,3 +32,12 @@ export function reviewedText(page: SpokePage): SpokePage {
   }
   return page;
 }
+
+// 여러 사례 중 일부만 검토한 경우, 제목과 순서가 일치한 뒤에만 나머지를 표시한다.
+export function remainingCases(page: SpokePage, review = checkedEvidence(page)) {
+  if (!review) return page.cases;
+  if ('keepIndex' in review && typeof review.keepIndex === 'number') {
+    return page.cases.filter((_, index) => index === review.keepIndex);
+  }
+  return [];
+}
