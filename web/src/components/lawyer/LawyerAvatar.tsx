@@ -18,7 +18,7 @@ export default function LawyerAvatar({
       alt={`${name} 사진`}
       width={size === 'lg' ? 128 : 56}
       height={size === 'lg' ? 128 : 56}
-      className={`${box} shrink-0 rounded-2xl border border-brand-line object-cover`}
+      className={`${box} shrink-0 rounded-2xl border border-brand-line bg-slate-50 object-cover object-top`}
     />
   );
 }

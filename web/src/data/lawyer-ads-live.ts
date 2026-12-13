@@ -1,10 +1,11 @@
 import type { LawyerAd } from './lawyer-ads';
 
-// 공개 항목만 포함한다. 사진·자기소개는 생략하고 기간 종료 시 목록에서 제거한다.
+// 공개 항목만 포함한다. 승인된 사진만 사용하고 자기소개는 생략하며 기간 종료 시 목록에서 제거한다.
 // 노출 여부는 브라우저에서 게재 기간을 다시 검사한다.
 export const LAWYER_ADS_LIVE: LawyerAd[] = [
   {
     id: 'lw-0001',
+    photo: '/lawyers/lw-0001.webp',
     intakeNo: 1,
     name: '전우석',
     title: '대표변호사',
@@ -30,6 +31,7 @@ export const LAWYER_ADS_LIVE: LawyerAd[] = [
   },
   {
     id: 'lw-0002',
+    photo: '/lawyers/lw-0002.webp',
     intakeNo: 2,
     name: '김성호',
     title: '대표변호사',
@@ -47,6 +49,7 @@ export const LAWYER_ADS_LIVE: LawyerAd[] = [
   },
   {
     id: 'lw-0003',
+    photo: '/lawyers/lw-0003.webp',
     intakeNo: 3,
     name: '남권율',
     title: '대표변호사',
