@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getDomainMeta } from '@/lib/domains';
+import { groupPath, questionGroups } from '@/lib/guide-questions';
 import { articles, topics, rulings, hubUrl, rulingUrl, type Topic, type Ruling } from '@/lib/guide-series';
 import ScrollDepthTracker from './ScrollDepthTracker';
 import CtaButton from './CtaButton';
@@ -11,7 +12,8 @@ const origin = 'https://www.lawnguide.co.kr';
 
 export function TopicDirectory({domain}: {domain: string}) {
   const matches = topics.filter(t => t.domain === domain);
-  if (!matches.length) return null;
+  const extra = questionGroups.filter(g => g.domain === domain);
+  if (!matches.length && !extra.length) return null;
   return (
     <nav className={box + ' mb-8'} aria-label="세부 주제">
       <h2 className={heading}>내 상황에 맞는 주제 찾기</h2>
@@ -19,6 +21,10 @@ export function TopicDirectory({domain}: {domain: string}) {
         {matches.map(t => <Link href={hubUrl(t)} key={t.key} className="rounded-xl bg-blue-50 px-4 py-4 hover:bg-blue-100">
           <span className="font-bold text-blue-800">{t.name} →</span>
           <span className="mt-1 block text-sm leading-6 text-slate-700">{t.question}</span>
+        </Link>)}
+        {extra.map(g => <Link href={groupPath(g)} key={g.key} className="rounded-xl bg-blue-50 px-4 py-4 hover:bg-blue-100">
+          <span className="font-bold text-blue-800">{g.title} →</span>
+          <span className="mt-1 block text-sm leading-6 text-slate-700">{g.lead}</span>
         </Link>)}
       </div>
     </nav>
