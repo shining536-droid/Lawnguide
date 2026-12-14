@@ -22,7 +22,7 @@ export default function ScrollDepthTracker({ pageSlug, pageDomain, trackGuideLin
     // 정적 링크를 유지한다. 입력값, 검색어, URL 쿼리, 링크 문구는 보내지 않는다.
     const handleLink = (event: MouseEvent) => {
       const anchor = event.target instanceof Element ? event.target.closest('a') : null;
-      const target = anchor?.getAttribute('href')?.match(/^\/guide\/([a-z0-9-]+)\/((?:(?:topics|cases)\/)?[a-z0-9-]+)$/);
+      const target = anchor?.getAttribute('href')?.match(/^\/guide\/([a-z0-9-]+)\/((?:(?:topics|cases|questions)\/)?[a-z0-9-]+)$/);
       if (!target || !anchor?.closest('main')) return;
       const zone = anchor.closest('[data-guide-zone]')?.getAttribute('data-guide-zone');
       window.gtag?.('event', 'guide_related_click', {

@@ -1,4 +1,5 @@
 import { topics, rulings, hubUrl, rulingUrl } from '@/lib/guide-series';
+import { groupPath, questionDate, questionGroups, questionPages, questionPath } from '@/lib/guide-questions';
 import decemberCases from '@/data/guide-series/cases-20261214.json';
 import { MetadataRoute } from 'next';
 import { DOMAINS } from '@/lib/domains';
@@ -22,7 +23,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const guide: MetadataRoute.Sitemap = DOMAINS.map((d) => ({
     url: `${baseUrl}/guide/${d.id}`,
-    lastModified: DOMAIN_LASTMOD[d.id] ?? SITE_LASTMOD,
+    lastModified: questionGroups.some(g => g.domain === d.id)
+      ? [DOMAIN_LASTMOD[d.id] ?? SITE_LASTMOD, questionDate].sort()[1]
+      : DOMAIN_LASTMOD[d.id] ?? SITE_LASTMOD,
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -47,5 +50,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: 'monthly' as const,
     priority: 0.8,
   }));
-  return [...home, ...guide, ...spoke, ...seriesPages];
+  const questions = [
+    ...questionGroups.map(groupPath),
+    ...questionPages.map(({group, question}) => questionPath(group, question)),
+  ].map(path => ({
+    url: baseUrl + path,
+    lastModified: questionDate,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }));
+  return [...home, ...guide, ...spoke, ...seriesPages, ...questions];
 }
