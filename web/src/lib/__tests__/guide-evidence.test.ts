@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { SPOKE_PAGES, type SpokePage } from '@/data/spoke-pages';
+import decemberRevisions from '@/data/reviewed-dec14.json';
+import { rulings, rulingUrl } from '../guide-series';
 import evidence from '@/data/guide-evidence.json';
 import { checkedEvidence, remainingCases, reviewedText } from '../guide-evidence';
 
@@ -93,4 +95,42 @@ it.each([
   expect(page.faq.length).toBeGreaterThanOrEqual(5);
   expect(page.sources?.length).toBeGreaterThan(0);
   expect(page.sections.some(s => s.content.includes('href="' + page.cta.link + '"'))).toBe(true);
+});
+
+describe('12월 14일 인용 정정과 검색어 보강', () => {
+  const revisions = Object.keys(decemberRevisions);
+  const caseUrls = new Set(rulings.map(rulingUrl));
+
+  it('기존 주소 20개에만 적용하고 원문이 바뀌면 검토본을 덮어쓰지 않는다', () => {
+    expect(revisions).toHaveLength(20);
+    for (const href of revisions) {
+      const original = pages.get(href)!;
+      const page = reviewedText(original);
+      expect(page, href).not.toBe(original);
+      expect(page.reviewedAt).toBe('2026-12-14');
+      expect(page.internalLinks).toEqual(original.internalLinks);
+      expect(checkedEvidence(page)).toBeDefined();
+      expect(remainingCases(page)).toHaveLength(0);
+      expect(page.sources?.length).toBeGreaterThan(0);
+      expect(page.sections.length).toBeGreaterThanOrEqual(3);
+      expect(page.faq.length).toBeGreaterThanOrEqual(2);
+      expect(page.cta.link).toMatch(/^\/(chat\?domain=|diagnosis\/)/);
+      for (const section of page.sections) {
+        for (const link of section.links ?? []) expect(caseUrls.has(link.href)).toBe(true);
+      }
+      const changed = { ...original, cases: [] };
+      expect(reviewedText(changed)).toBe(changed);
+    }
+  });
+
+  it('검색 질문 8개에는 새 제목과 후속 질문, 관련 판례에 대한 연결을 둔다', () => {
+    const answers = revisions.filter(href => 'keyword' in decemberRevisions[href as keyof typeof decemberRevisions]);
+    expect(answers).toHaveLength(8);
+    for (const href of answers) {
+      const page = reviewedText(pages.get(href)!);
+      expect(page.keyword.endsWith('?')).toBe(true);
+      expect(page.faq.length).toBeGreaterThanOrEqual(5);
+      expect(page.sections.some(s => s.links?.some(link => caseUrls.has(link.href)))).toBe(true);
+    }
+  });
 });

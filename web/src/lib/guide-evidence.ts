@@ -1,3 +1,4 @@
+import decemberRevisions from '@/data/reviewed-dec14.json';
 import articleRevisions from '@/data/reviewed-six.json';
 import wageRevisions from '@/data/reviewed-wages.json';
 import type { SpokePage } from '@/data/spoke-pages';
@@ -20,7 +21,7 @@ export function checkedEvidence(page: SpokePage) {
   return [title, summary, takeaway].some(text => text.includes(original)) ? reviewed : undefined;
 }
 
-const revisions = new Map(Object.entries(articleRevisions));
+const revisions = new Map<string, Partial<SpokePage>>(Object.entries({ ...articleRevisions, ...decemberRevisions }));
 const wages = new Map(Object.entries(wageRevisions));
 
 export function reviewedText(page: SpokePage): SpokePage {

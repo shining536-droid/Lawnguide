@@ -172,6 +172,9 @@ def load_allow(p):
 def default_files():
     g = lambda p, r=False: sorted(glob.glob(os.path.join(ROOT, p), recursive=r))
     files = g('web/src/data/spoke/*.ts') + [os.path.join(ROOT, 'web/src/data/rich-hub-guides.ts'), os.path.join(ROOT, 'web/src/data/procedure-data-generated.ts')]
+    # 정정 본문과 판례 해설도 실제 가이드에 표시되는 법률정보다.
+    files += g('web/src/data/guide-evidence.json') + g('web/src/data/reviewed-*.json')
+    files += g('web/src/data/guide-series/*.json')
     files += g('domains/**/*.json', True)
     files += g('kb/*/legal_facts_current.json') + g('kb/*/amounts_current.json')
     files += g('web/src/components/*.tsx') + g('web/src/app/**/*.tsx', True)
