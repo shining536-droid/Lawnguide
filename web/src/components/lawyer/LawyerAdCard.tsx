@@ -69,7 +69,7 @@ export default function LawyerAdCard({
         ))}
       </ul>
 
-      {ad.intro?.trim() && <p className="lawyer-intro line-clamp-3">{ad.intro}</p>}
+      {ad.intro?.trim() && <p className="lawyer-intro">{ad.intro}</p>}
 
       <div className="lawyer-actions">
         <Link href={profileHref} className="btn-primary" aria-label={ad.name + ' 프로필 보기'}>

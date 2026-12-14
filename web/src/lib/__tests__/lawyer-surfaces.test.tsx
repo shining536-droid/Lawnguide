@@ -101,6 +101,31 @@ describe('광고 목록 및 공통 카드', () => {
 });
 
 describe('광고 프로필', () => {
+  it('카드에는 짧은 소개를, 상세에는 본문 문단과 서명을 한 번씩 표시한다', () => {
+    const ad = {
+      ...fixtures[0], intro: '카드 소개입니다.', description: ['첫 문단입니다.', '다음 문단입니다.'],
+      signature: { motto: '맺음말입니다.', byline: '예시 사무소 대표변호사' },
+      career: ['법무법인(유) 예시 (예시 담당 업무)'],
+    };
+    for (const placement of ['home', 'category', 'result'] as const) {
+      const { unmount } = render(<LawyerAdList placement={placement} candidates={[ad]} />);
+      expect(screen.getByText(ad.intro)).toBeTruthy();
+      expect(screen.queryByText(ad.description[0])).toBeNull();
+      expect(screen.queryByText(ad.signature.motto)).toBeNull();
+      unmount();
+    }
+    const { rerender } = render(<LawyerProfile ad={ad} />);
+    expect(screen.queryByText(ad.intro)).toBeNull();
+    const section = within(screen.getByRole('region', { name: '소개' }));
+    for (const line of [...ad.description, ad.signature.motto, ad.signature.byline]) {
+      expect(section.getByText(line)).toBeTruthy();
+    }
+    expect(screen.getByRole('region', { name: '주요 경력' }).querySelector('li')?.textContent).toBe(ad.career[0]);
+    rerender(<LawyerProfile ad={{ ...ad, description: [] }} />);
+    expect(screen.getByText(ad.intro)).toBeTruthy();
+    expect(screen.queryByText(ad.signature.motto)).toBeNull();
+  });
+
   it('사진과 소개가 없어도 홈·목록·결과 카드에서 이름, 등록 분야와 연락 버튼을 표시한다', () => {
     const ad = { ...fixtures[0], photo: undefined, intro: undefined, description: undefined };
     for (const placement of ['home', 'category', 'result'] as const) {

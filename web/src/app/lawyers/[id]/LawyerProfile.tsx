@@ -11,6 +11,18 @@ import LawyerAvatar from '@/components/lawyer/LawyerAvatar';
 import LawyerContactButtons from '@/components/lawyer/LawyerContactButtons';
 import { AdBadge, FixtureBadge } from '@/components/ui/Primitives';
 
+/** 경력 끝의 괄호 설명은 한 줄에 들어갈 때 묶어서 줄을 바꾼다. */
+function CareerText({ text }: { text: string }) {
+  const split = text.lastIndexOf(' (');
+  if (split < 0 || !text.endsWith(')')) return <span>{text}</span>;
+  return (
+    <span>
+      {text.slice(0, split)}{' '}
+      <span className="inline-block max-w-full align-top">{text.slice(split + 1)}</span>
+    </span>
+  );
+}
+
 /**
  * 사진, 한 줄 소개, 상세 소개는 각각 선택 사항이다. 제공되지 않은 항목은 공간도 남기지 않는다.
  * 학력·경력·주소·연락처는 소개글 유무와 무관하게 표시한다.
@@ -81,7 +93,7 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
               ))}
             </ul>
 
-            {ad.intro?.trim() && (
+            {description.length === 0 && ad.intro?.trim() && (
               <p className="mt-5 break-keep text-[17px] font-semibold leading-relaxed text-brand-ink" data-profile-intro>
                 {ad.intro}
               </p>
@@ -104,13 +116,19 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
               {description.length > 0 && (
                 <section className="mt-6 border-t border-brand-line pt-5" aria-labelledby="profile-description">
                   <h2 id="profile-description" className="text-lg font-bold text-brand-ink">소개</h2>
-                  <div className="mt-2 space-y-3">
+                  <div className="mt-3 space-y-4 text-pretty">
                     {description.map((p, i) => (
                       <p key={i} className="break-keep text-[16px] leading-relaxed text-brand-text">
                         {p}
                       </p>
                     ))}
                   </div>
+                  {ad.signature && (
+                    <footer className="profile-signature">
+                      <strong>{ad.signature.motto}</strong>
+                      <span>{ad.signature.byline}</span>
+                    </footer>
+                  )}
                 </section>
               )}
 
@@ -124,7 +142,7 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
                         {career.map((c, i) => (
                           <li key={i} className="flex gap-2 break-keep text-[15px] leading-relaxed text-brand-text">
                             <span aria-hidden="true" className="mt-[0.7em] h-1.5 w-1.5 shrink-0 rounded-full bg-brand-primary/60" />
-                            <span>{c}</span>
+                            <CareerText text={c} />
                           </li>
                         ))}
                       </ul>

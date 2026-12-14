@@ -47,7 +47,12 @@
   font-weight: 600;
   line-height: 1.35;
 }
-.lawyer-card .lawyer-intro { font-size: .975rem; color: #354863; line-height: 1.65; }
+.lawyer-card .lawyer-intro {
+  font-size: .95rem;
+  color: #354863;
+  line-height: 1.7;
+  text-wrap: balance;
+}
 .lawyer-actions { margin-top: auto; padding-top: .3rem; }
 .lawyer-actions .btn-primary, .lawyer-empty .btn-primary {
   min-height: 46px;
