@@ -22,7 +22,7 @@ export const LAWYER_ADS_LIVE: LawyerAd[] = [
       '서울특별시 강남구 테헤란로82길 15, 12층(대치동, 디아이타워) — 주사무소',
       '서울특별시 구로구 시흥대로 557, 3층(구로동, 신영빌딩) — 분사무소',
     ],
-    fields: ['sex-crime', 'drug-crime', 'dui'],
+    fields: ['traffic-accident', 'fraud', 'sex-crime'],
     contacts: { phone: '02-6952-7659', website: 'https://haebanglaw.com/' },
     status: 'active',
     verified: true,
