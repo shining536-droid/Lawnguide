@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { articles, topics, rulings, shortAnswers, discovery, hubUrl, rulingUrl, applyCitationReview } from '../guide-series';
+import decemberCases from '@/data/guide-series/cases-20261214.json';
 import additions from '@/data/guide-series/part-3.json';
 import corrections from '@/data/guide-series/citations.json';
 import { SPOKE_PAGES } from '@/data/spoke-pages';
@@ -55,13 +56,13 @@ describe('주제별 안내와 판결 해설', () => {
     }
   });
 
-  it('후속 해설은 각 세부 주제와 일대일로 연결하고 질문과 추천도 같은 주제 안에 둔다', () => {
+  it('3차 해설은 각 세부 주제와 일대일로 연결하고 질문과 추천도 같은 주제 안에 둔다', () => {
     expect(additions.groups).toHaveLength(20);
     expect(additions.answers).toHaveLength(50);
     expect(additions.cases).toHaveLength(20);
     expect(new Set(topics.map(t => t.key)).size).toBe(topics.length);
     for (const t of additions.groups) {
-      const selected = rulings.filter(r => r.topic === t.key);
+      const selected = additions.cases.filter(r => r.topic === t.key);
       expect(selected).toHaveLength(1);
       expect(selected[0].links.every(u => articles.get(u)?.topic.key === t.key)).toBe(true);
       for (const section of t.sections) {
@@ -75,6 +76,21 @@ describe('주제별 안내와 판결 해설', () => {
     }
     for (const r of additions.cases) {
       expect(r.kind).toBe(/[스으]/.test(r.number) ? '결정' : '판결');
+    }
+  });
+
+  it('12월 14일 판례 30편은 서로 다른 사건을 다루고 각각 같은 주제의 글 두 편을 연결한다', () => {
+    expect(decemberCases).toHaveLength(30);
+    expect(rulings).toEqual(expect.arrayContaining(decemberCases));
+    for (const field of ['number', 'key', 'title'] as const) {
+      expect(new Set(rulings.map(r => r[field])).size).toBe(rulings.length);
+    }
+    for (const r of decemberCases) {
+      expect(r.kind).toBe(/[마그스]/.test(r.number) ? '결정' : '판결');
+      expect(r.date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(r.title.endsWith('?')).toBe(true);
+      expect(r.links.every(u => articles.get(u)?.topic.key === r.topic)).toBe(true);
+      expect(r.answer.length).toBeGreaterThan(45);
     }
   });
 

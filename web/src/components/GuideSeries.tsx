@@ -47,6 +47,11 @@ export function SeriesPage({topic, ruling}: {topic: Topic; ruling?: Ruling}) {
     ],
   };
   const related = rulings.filter(r => r.topic === topic.key && r !== ruling);
+  const hasOrder = related.some(r => 'kind' in r && r.kind === '결정');
+  const hasJudgment = related.some(r => !('kind' in r) || r.kind !== '결정');
+  const relatedHeading = hasOrder && hasJudgment
+    ? '관련 판례 해설'
+    : hasOrder ? '결정문으로 읽는 사례' : '판결문으로 읽는 사례';
   const cta = {pageDomain:domain,pageSlug:slug};
   return <article className="min-h-screen bg-slate-50 pb-24 text-slate-800">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(json).replace(/</g,'\\u003c') }} />
@@ -83,7 +88,7 @@ export function SeriesPage({topic, ruling}: {topic: Topic; ruling?: Ruling}) {
         <h2 className={heading}><span className="mr-3 text-sm text-teal-700">0{i+1}</span>{s.label}</h2>
         <ul className="mt-3 divide-y divide-slate-100">{s.links.map(l => <li key={l.href}><Link href={l.href} className={row}>{l.title}<span aria-hidden>→</span></Link></li>)}</ul>
       </section>)}
-      {related.length>0 && <section className={box}><h2 className={heading}>{related.some(r => 'kind' in r && r.kind === '결정') ? '결정문으로 읽는 사례' : '판결문으로 읽는 사례'}</h2>
+      {related.length>0 && <section className={box}><h2 className={heading}>{relatedHeading}</h2>
         {related.map(r => <Link key={r.key} href={rulingUrl(r)} className={row}>{r.title}<span aria-hidden>→</span></Link>)}
       </section>}
       <aside className="rounded-2xl bg-blue-50 p-5 sm:p-7">

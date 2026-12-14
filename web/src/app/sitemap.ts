@@ -1,4 +1,5 @@
 import { topics, rulings, hubUrl, rulingUrl } from '@/lib/guide-series';
+import decemberCases from '@/data/guide-series/cases-20261214.json';
 import { MetadataRoute } from 'next';
 import { DOMAINS } from '@/lib/domains';
 import { SPOKE_PAGES } from '@/data/spoke-pages';
@@ -34,9 +35,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  // 새 해설과 그 목록을 확장한 주제 페이지에만 이번 검토일을 반영한다.
+  const updatedTopics = new Set(decemberCases.map(r => r.topic));
+  const reviewedPaths = new Set([
+    ...decemberCases.map(rulingUrl),
+    ...topics.filter(t => updatedTopics.has(t.key)).map(hubUrl),
+  ]);
   const seriesPages = [...topics.map(hubUrl), ...rulings.map(rulingUrl)].map(path => ({
     url: baseUrl + path,
-    lastModified: '2026-12-13',
+    lastModified: reviewedPaths.has(path) ? '2026-12-14' : '2026-12-13',
     changeFrequency: 'monthly' as const,
     priority: 0.8,
   }));

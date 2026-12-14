@@ -1,4 +1,5 @@
 import type { SpokePage } from '@/data/spoke-pages';
+import decemberCases from '@/data/guide-series/cases-20261214.json';
 import reviews from '@/data/guide-series/citations.json';
 import partThree from '@/data/guide-series/part-3.json';
 import partTwo from '@/data/guide-series/part-2.json';
@@ -6,7 +7,7 @@ import partOne from '@/data/guide-series/part-1.json';
 
 export const series = [partOne, partTwo, partThree];
 export const topics = series.flatMap((p) => p.groups);
-export const rulings = series.flatMap((p) => p.cases);
+export const rulings = [...series.flatMap((p) => p.cases), ...decemberCases];
 export const shortAnswers = series.flatMap((p) => p.answers);
 export type Topic = typeof topics[number];
 export type Ruling = typeof rulings[number];
