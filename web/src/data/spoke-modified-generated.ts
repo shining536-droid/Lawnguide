@@ -710,4 +710,10 @@ export const SPOKE_MODIFIED: Record<string, string> = {
   'divorce-after-spouse-death-property-claim': '2026-12-13',
   'divorce-debt-division-standard-criteria': '2026-12-13',
   'child-support-enforcement-order-apply': '2026-12-13',
+  'unemployment-wage-cut-10percent-quit': '2026-12-14',
+  'dismissal-priority-rehire-after-layoff-discrimination-track': '2026-12-14',
+  'traffic-accident-truck-cargo-unload-injury-track': '2026-12-14',
+  'inheritance-family-dispute-mediation': '2026-12-14',
+  'wage-piece-rate-pay-minimum-wage-floor-track': '2026-12-14',
+  'fraud-airbnb-fake-listing-deposit-track': '2026-12-14',
 };

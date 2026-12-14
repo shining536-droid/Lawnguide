@@ -1688,5 +1688,50 @@
     "summary": "대법원은 소유자가 아니어도 적법한 임대권한이 있는 매수인에게서 주택을 임차해 매매계약이 해제되기 전에 대항요건을 갖춘 임차인은 새 소유자에게 임차권을 주장할 수 있다고 보았습니다.",
     "note": "임대인에게 주택을 임대할 권한이 있었는지부터 확인하세요. 매매계약과 인도 경위, 입주일과 전입신고일, 매매계약 해제일을 함께 대조하세요.",
     "keepIndex": 1
+  },
+  "/guide/unemployment/unemployment-wage-cut-10percent-quit": {
+    "original": "2022두58193",
+    "label": "고용보험법 시행규칙 제101조 제2항 및 별표 2",
+    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=160133181&gubun=#page=1",
+    "summary": "",
+    "note": "근로계약서와 급여명세서를 놓고 임금 항목별로 변경일과 차액을 적으세요. 조건이 바뀐 경우와 약속된 금액을 받지 못한 경우는 적용 사유가 다릅니다."
+  },
+  "/guide/dismissal/dismissal-priority-rehire-after-layoff-discrimination-track": {
+    "original": "2020다267491",
+    "label": "대법원 2020. 11. 26. 선고 2016다13437 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=214339",
+    "summary": "복지시설이 생활재활교사를 다시 뽑은 사건에서 대법원은 같은 업무를 맡길 사람을 채용하면서 정리해고된 근로자에게 고용 의사를 묻지 않았다면 특별한 사정이 없는 한 우선 재고용 의무를 위반한 것으로 봤습니다.",
+    "note": "해고 통지서와 채용 공고를 날짜순으로 놓으세요. 실제 담당 업무와 재고용 의사를 확인할 수 있는 연락 내용을 함께 보관하세요."
+  },
+  "/guide/traffic-accident/traffic-accident-truck-cargo-unload-injury-track": {
+    "original": "2017다289538",
+    "label": "대법원 2009. 4. 9. 선고 2008다93629 판결",
+    "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=138506",
+    "summary": "리프트로 적재함을 올린 뒤 건설기계를 내리던 중 운전자의 조작 실수로 작업자가 추락했습니다. 대법원은 이 사고가 차량의 운행으로 발생했다고 판단했습니다.",
+    "note": "엔진과 리프트의 작동 상태, 적재함의 움직임, 추락 직전 조작을 시간순으로 기록하세요. 차량 장치가 사고에 어떤 영향을 주었는지 확인할 자료입니다."
+  },
+  "/guide/inheritance/inheritance-family-dispute-mediation": {
+    "original": [
+      "대법원 2016다249190 — 상속재산분할과 특별수익 고려",
+      "대법원 2013다61381 — 유류분반환청구 기산점"
+    ],
+    "label": "민법 제1013조",
+    "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1017484913",
+    "summary": "",
+    "note": "재산 목록 옆에 동의하는 가격과 이견이 있는 항목을 표시하세요. 한 사람이 집을 보유할 경우 정산금을 언제 지급할 수 있는지도 확인하세요."
+  },
+  "/guide/wage/wage-piece-rate-pay-minimum-wage-floor-track": {
+    "original": "2018다287287",
+    "label": "최저임금법 시행령 제5조",
+    "url": "https://www.law.go.kr/법령/최저임금법시행령/제5조",
+    "summary": "",
+    "note": "단가표와 건별 완료 기록에 작업 시작과 종료 시각을 붙이세요. 같은 기간의 임금명세서와 대조하면 누락된 건수나 시간이 드러납니다."
+  },
+  "/guide/fraud/fraud-airbnb-fake-listing-deposit-track": {
+    "original": "2018도7172",
+    "label": "형법 제347조",
+    "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032072203",
+    "summary": "",
+    "note": "숙소를 제공할 수 있다는 설명과 실제 결제 사이의 순서가 보이도록 대화와 송금 기록을 정리하세요. 환불 접수 내역도 따로 남겨두세요."
   }
 }

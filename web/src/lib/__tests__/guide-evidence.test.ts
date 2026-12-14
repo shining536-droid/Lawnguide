@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { SPOKE_PAGES, type SpokePage } from '@/data/spoke-pages';
 import evidence from '@/data/guide-evidence.json';
-import { checkedEvidence, remainingCases } from '../guide-evidence';
+import { checkedEvidence, remainingCases, reviewedText } from '../guide-evidence';
 
 const pages = new Map<string, SpokePage>(SPOKE_PAGES.map(p => [`/guide/${p.domain}/${p.slug}`, p] as const));
 
@@ -43,4 +43,54 @@ describe('법령과 판결 출처 검토', () => {
     const entry = Object.values(evidence).find(e => e.label.includes('94누13053'));
     expect(entry?.summary).toContain('원심판결을 파기');
   });
+});
+
+it.each([
+  [
+    "/guide/unemployment/unemployment-wage-cut-10percent-quit",
+    "2022두58193",
+    "고용보험법 시행규칙 제101조 제2항 및 별표 2"
+  ],
+  [
+    "/guide/dismissal/dismissal-priority-rehire-after-layoff-discrimination-track",
+    "2020다267491",
+    "대법원 2020. 11. 26. 선고 2016다13437 판결"
+  ],
+  [
+    "/guide/traffic-accident/traffic-accident-truck-cargo-unload-injury-track",
+    "2017다289538",
+    "대법원 2009. 4. 9. 선고 2008다93629 판결"
+  ],
+  [
+    "/guide/inheritance/inheritance-family-dispute-mediation",
+    "2013다61381",
+    "민법 제1013조"
+  ],
+  [
+    "/guide/wage/wage-piece-rate-pay-minimum-wage-floor-track",
+    "2018다287287",
+    "최저임금법 시행령 제5조"
+  ],
+  [
+    "/guide/fraud/fraud-airbnb-fake-listing-deposit-track",
+    "2018도7172",
+    "형법 제347조"
+  ]
+])('정정한 본문과 근거를 함께 유지한다 %s', (href, oldNumber, label) => {
+  const original = pages.get(href)!;
+  const page = reviewedText(original);
+  const changed = { ...original, cases: [] };
+  expect(reviewedText(changed)).toBe(changed);
+  expect(page.cta).toEqual(original.cta);
+  expect(page.internalLinks).toEqual(original.internalLinks);
+  expect(page.meta.title).toBe(original.meta.title);
+  expect(page.reviewedAt).toBe('2026-12-14');
+  expect(checkedEvidence(page)?.label).toBe(label);
+  expect(remainingCases(page)).toHaveLength(0);
+  const visible = JSON.stringify({ ...page, cases: remainingCases(page) });
+  expect(visible).not.toContain(oldNumber);
+  expect(visible).not.toMatch(/2016다249190|제101조의2/);
+  expect(page.faq.length).toBeGreaterThanOrEqual(5);
+  expect(page.sources?.length).toBeGreaterThan(0);
+  expect(page.sections.some(s => s.content.includes('href="' + page.cta.link + '"'))).toBe(true);
 });

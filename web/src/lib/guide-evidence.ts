@@ -1,3 +1,4 @@
+import articleRevisions from '@/data/reviewed-six.json';
 import wageRevisions from '@/data/reviewed-wages.json';
 import type { SpokePage } from '@/data/spoke-pages';
 import evidence from '@/data/guide-evidence.json';
@@ -19,10 +20,13 @@ export function checkedEvidence(page: SpokePage) {
   return [title, summary, takeaway].some(text => text.includes(original)) ? reviewed : undefined;
 }
 
+const revisions = new Map(Object.entries(articleRevisions));
 const wages = new Map(Object.entries(wageRevisions));
 
 export function reviewedText(page: SpokePage): SpokePage {
   const href = `/guide/${page.domain}/${page.slug}`;
+  const revision = revisions.get(href);
+  if (revision && checkedEvidence(page)) return { ...page, ...revision };
   const wage = wages.get(href);
   if (wage) return { ...page, ...wage };
   if (href === '/guide/unemployment/unemployment-maternity-voluntary-quit' && page.sections[1]?.content.includes('2018두47264')) {
