@@ -199,40 +199,7 @@ export function isValidDomain(domain: string): boolean {
   return DOMAINS.some((d) => d.id === domain);
 }
 
-// Resolve which result type matches given answers
-export function resolveResult(
-  branches: BranchesFile,
-  answers: Record<string, string | boolean>
-): string | null {
-  for (const typeId of branches.resolution_order) {
-    const branchType = branches.types.find((t) => t.id === typeId);
-    if (!branchType) continue;
-
-    let match = true;
-    for (const [field, expected] of Object.entries(branchType.conditions)) {
-      const actual = answers[field];
-      if (actual === undefined) {
-        match = false;
-        break;
-      }
-      if (Array.isArray(expected)) {
-        if (!expected.includes(String(actual))) {
-          match = false;
-          break;
-        }
-      } else {
-        if (String(actual) !== String(expected)) {
-          match = false;
-          break;
-        }
-      }
-    }
-    if (match) return typeId;
-  }
-  // Fallback: return last type
-  const lastType = branches.types[branches.types.length - 1];
-  return lastType?.id ?? null;
-}
+export { resolveResult } from './diagnosis-routing';
 
 // Generate a URL-safe slug from a topic name
 // Keep the original topic text as-is; Next.js handles encoding in URLs

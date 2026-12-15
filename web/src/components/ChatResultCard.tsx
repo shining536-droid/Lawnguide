@@ -46,6 +46,8 @@ interface ChatResultCardProps {
    * FIELD_LABELS 에 없다. ChatBot 이 subtypesData 기반으로 만들어 넘긴다.
    */
   answerLabels?: Record<string, string>;
+  /** 대화형에서는 사실 질문의 답변과 보유 자료 선택을 섞지 않는다. */
+  selectedEvidence?: string[];
   domainName: string;
   /** 도메인 키 (예: fraud, dismissal). GA4 guide_domain 파라미터용. 없으면 domainName 사용 */
   domainKey?: string;
@@ -310,11 +312,11 @@ function ProcedureDeadlinesSection({ deadlines, sourceUrls }: { deadlines: { lab
 }
 
 /* ─── Main Component ─── */
-export default function ChatResultCard({ result, answers, answerLabels, domainName, domainKey, procedure, onRestart }: ChatResultCardProps) {
+export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, domainName, domainKey, procedure, onRestart }: ChatResultCardProps) {
   // Connect diagnosis answers to document checklist
   // Parse user's existing docs/evidence from answers
   const userExistingDocs = new Set<string>();
-  for (const [, val] of Object.entries(answers)) {
+  for (const val of Object.values(selectedEvidence ? {} : answers)) {
     if (typeof val === 'string' && val.includes(',')) {
       val.split(',').forEach((v) => userExistingDocs.add(v.trim()));
     }
@@ -414,7 +416,13 @@ export default function ChatResultCard({ result, answers, answerLabels, domainNa
   /* ─── 상담 준비 리포트용 파생값 (AI 호출 없음, answers/result 만 사용) ───
      FIELD_LABELS 에 없는 key 는 buildFacts 가 버리므로 영문 field 명이 노출되지 않는다. */
   const facts = buildFacts(answers, answerLabels);
-  const evidenceBuckets = splitEvidence(allDocs, answers);
+  const evidenceBuckets = selectedEvidence
+    ? {
+        ready: allDocs.filter(doc => doc.status === 'has').map(doc => doc.label),
+        todo: allDocs.filter(doc => doc.status !== 'has').map(doc => doc.label),
+        unsure: selectedEvidence.filter(item => !allDocs.some(doc => doc.label.replace(/\s/g, '') === item.replace(/\s/g, ''))),
+      }
+    : splitEvidence(allDocs, answers);
 
   const { caution, do_not, important } = result.actions;
   const hasCaution = (caution?.length ?? 0) + (do_not?.length ?? 0) + (important?.length ?? 0) > 0;

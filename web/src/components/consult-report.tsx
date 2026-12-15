@@ -49,7 +49,7 @@ export function buildFacts(
   if (!answers) return [];
   const out: Fact[] = [];
   for (const [key, raw] of Object.entries(answers)) {
-    const label = FIELD_LABELS[key] ?? extraLabels?.[key];
+    const label = extraLabels?.[key] ?? FIELD_LABELS[key];
     if (!label) continue;
     if (isBlank(raw)) continue;
     const value = String(raw)

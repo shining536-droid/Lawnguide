@@ -4,6 +4,7 @@ import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import ProgressBar from './ProgressBar';
 import ResultCard from './ResultCard';
+import { resolveStepResult } from '@/lib/diagnosis-routing';
 import type { Question, BranchesFile, ResultsFile } from '@/lib/domains';
 
 interface DiagnosisFlowProps {
@@ -22,39 +23,6 @@ const REDIRECTS: Record<string, { message: string; link: string; linkText: strin
     linkText: '상가건물 임대차 준비사항 확인하기',
   },
 };
-
-function resolveResultClient(
-  branches: BranchesFile,
-  answers: Record<string, string>
-): string | null {
-  for (const typeId of branches.resolution_order) {
-    const branchType = branches.types.find((t) => t.id === typeId);
-    if (!branchType) continue;
-
-    let match = true;
-    for (const [field, expected] of Object.entries(branchType.conditions)) {
-      const actual = answers[field];
-      if (actual === undefined) {
-        match = false;
-        break;
-      }
-      if (Array.isArray(expected)) {
-        if (!expected.includes(actual)) {
-          match = false;
-          break;
-        }
-      } else {
-        if (actual !== String(expected)) {
-          match = false;
-          break;
-        }
-      }
-    }
-    if (match) return typeId;
-  }
-  const lastType = branches.types[branches.types.length - 1];
-  return lastType?.id ?? null;
-}
 
 function ShareButtons() {
   const [copied, setCopied] = useState(false);
@@ -157,8 +125,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
   // 결과 상태로 전환됐을 때의 결과 엔트리 — 화면에 렌더되는 것과 같은 계산을 재사용한다.
   const finishedResult = useMemo(() => {
     if (!finished) return null;
-    const typeId = resolveResultClient(branches, answers);
-    return results.results.find((r) => r.type_id === typeId) ?? results.results[0] ?? null;
+    return resolveStepResult(branches, results, answers);
   }, [finished, branches, answers, results]);
 
   // situation_complete — flow 가 실제로 결과 상태에 도달했을 때 1회.
@@ -167,12 +134,13 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
   useEffect(() => {
     if (!finished || !finishedResult || completeFired.current) return;
     completeFired.current = true;
-    trackDiagnosis('situation_complete', {
+    // 안전 안내를 본 이용자를 구분할 수 없도록 이혼 경로 전체에 같은 완료 항목을 보낸다.
+    trackDiagnosis('situation_complete', domain === 'divorce' ? {} : {
       result_type_id: finishedResult.type_id,
       // risk_level 은 경로에 따라 안내 문장이 들어올 수 있어 ChatResultCard 와 동일한 화이트리스트로 좁힌다.
       risk_level: ['높음', '보통', '낮음'].includes(finishedResult.risk_level) ? finishedResult.risk_level : 'other',
     });
-  }, [finished, finishedResult, trackDiagnosis]);
+  }, [finished, finishedResult, trackDiagnosis, domain]);
 
   // Calculate effective total: exclude branched questions not on the user's path
   const effectiveTotal = useMemo(() => {
@@ -296,6 +264,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     setAnswers(q1Skip?.answers ?? {});
     setCurrentIndex(q1Skip?.startIndex ?? 0);
     setHistory([q1Skip?.startIndex ?? 0]);
+    setMultiSelectState({});
     setFinished(false);
     setRedirect(null);
   }, [q1Skip]);
@@ -324,8 +293,31 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     );
   }
 
-  if (finished) {
-    const result = finishedResult ?? results.results[0];
+  if (finished && finishedResult) {
+    const result = finishedResult;
+    // 안전 안내를 요청한 경우 다른 답변이나 자료 준비를 요구하지 않는다.
+    if (domain === 'divorce' && result.type_id === 'TYPE_VIOLENCE') {
+      return (
+        <div className="diagnosis-result space-y-5">
+          <section role="alert" className="rounded-xl border-2 border-red-300 bg-white p-5 shadow-sm">
+            <h2 className="text-xl font-bold text-red-800">지금은 안전이 먼저예요</h2>
+            <p className="mt-3 leading-relaxed">당장 위험하다면 가능한 한 안전한 곳으로 이동하고 112에 신고하세요. 질문을 더 진행할 필요는 없어요.</p>
+            <a href="tel:112" className="mt-4 block rounded-xl bg-red-700 px-5 py-3 text-center font-bold text-white">112 긴급 신고</a>
+            <p className="mt-5 leading-relaxed">여성긴급전화 1366은 24시간 상담을 제공하고 필요한 보호 시설을 안내해요.</p>
+            <a href="tel:1366" className="mt-3 block rounded-xl border border-primary-600 px-5 py-3 text-center font-bold text-primary-700">1366 상담 전화</a>
+            <p className="mt-4 text-sm text-gray-600">전화하면 기기에 통화 기록이 남을 수 있어요.</p>
+          </section>
+          <button type="button" className="btn-secondary" onClick={handleRestart}>처음부터 다시 정리하기</button>
+        </div>
+      );
+    }
+    // 청구 유형과 금액에 맞는 기존 결과를 보존하고 자료 부족만 별도로 알린다.
+    // 응답 보류를 포함한 안전 확인 답변은 일반 화면과 인쇄물에 담지 않는다.
+    const visibleAnswers = { ...answers };
+    if (domain === 'divorce') delete visibleAnswers.domestic_violence;
+    const evidenceHelp = domain === 'small-claims' && answers.evidence_level === '부족' && result.type_id !== 'TYPE_NO_EVIDENCE'
+      ? results.results.find(r => r.type_id === 'TYPE_NO_EVIDENCE')?.first_action
+      : undefined;
 
     return (
       <div className="diagnosis-result">
@@ -343,7 +335,15 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
             </button>
           </div>
         </div>
-        <ResultCard result={result} answers={answers} domain={domain} domainName={domainName} />
+        {evidenceHelp && (
+          <section className="mb-5 rounded-xl border border-amber-200 bg-amber-50 p-5">
+            <h3 className="font-bold text-amber-900">자료가 부족할 때 먼저 확인할 내용</h3>
+            <ul className="mt-2 list-disc space-y-1 pl-5">
+              {evidenceHelp.items.map(item => <li key={item}>{item}</li>)}
+            </ul>
+          </section>
+        )}
+        <ResultCard result={result} answers={visibleAnswers} domain={domain} domainName={domainName} />
       </div>
     );
   }
