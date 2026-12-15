@@ -1,6 +1,7 @@
 {
   "fraud": {
-    "perspectives": ["피해를 입었습니다", "혐의를 받고 있습니다", "사실과 다르게 신고되었다고 생각합니다"],
+    "perspectives": ["victim", "offender", "falsely_accused"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다", "offender": "혐의를 받고 있습니다", "falsely_accused": "사실과 다르게 신고되었다고 생각합니다"},
     "subtypes": {
       "victim": [
         { "id": "online-trade", "label": "중고거래/온라인거래 사기", "legalBasis": "형법 제347조(사기죄), 전자상거래법" },
@@ -109,7 +110,8 @@
   },
 
   "assault": {
-    "perspectives": ["피해를 입었습니다", "혐의를 받고 있습니다", "사실과 다르게 신고되었다고 생각합니다"],
+    "perspectives": ["victim", "offender", "falsely_accused"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다", "offender": "혐의를 받고 있습니다", "falsely_accused": "사실과 다르게 신고되었다고 생각합니다"},
     "subtypes": {
       "victim": [
         { "id": "unilateral", "label": "일방적 폭행", "legalBasis": "형법 제260조제1항(폭행죄), 형법 제257조(상해죄)" },
@@ -222,7 +224,8 @@
   },
 
   "sex-crime": {
-    "perspectives": ["피해를 입었습니다", "혐의를 받고 있습니다", "사실과 다르게 신고되었다고 생각합니다"],
+    "perspectives": ["victim", "offender", "falsely_accused"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다", "offender": "혐의를 받고 있습니다", "falsely_accused": "사실과 다르게 신고되었다고 생각합니다"},
     "subtypes": {
       "victim": [
         { "id": "rape", "label": "성폭행(강간)", "legalBasis": "형법 제297조(강간), 성폭력범죄의 처벌 등에 관한 특례법" },
@@ -398,7 +401,8 @@
   },
 
   "divorce": {
-    "perspectives": ["이혼을 원합니다", "이혼을 요구받고 있습니다", "사실과 다른 주장을 받고 있습니다"],
+    "perspectives": ["victim", "offender", "falsely_accused"],
+    "perspectiveLabels": {"victim": "이혼을 원합니다", "offender": "이혼을 요구받고 있습니다", "falsely_accused": "사실과 다른 주장을 받고 있습니다"},
     "subtypes": {
       "victim": [
         { "id": "infidelity", "label": "배우자 외도", "legalBasis": "민법 제840조제1호(배우자의 부정한 행위)" },
@@ -511,7 +515,8 @@
   },
 
   "dui": {
-    "perspectives": ["혐의를 받고 있습니다", "사실과 다르게 신고되었다고 생각합니다"],
+    "perspectives": ["offender", "falsely_accused"],
+    "perspectiveLabels": {"offender": "혐의를 받고 있습니다", "falsely_accused": "사실과 다르게 신고되었다고 생각합니다"},
     "subtypes": {
       "offender": [
         { "id": "simple-dui", "label": "단순 음주운전", "legalBasis": "도로교통법 제148조의2제3항(음주운전 처벌)" },
@@ -824,7 +829,8 @@
   },
 
   "stalking": {
-    "perspectives": ["피해를 입었습니다", "혐의를 받고 있습니다", "사실과 다르게 신고되었다고 생각합니다"],
+    "perspectives": ["victim", "offender", "falsely_accused"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다", "offender": "혐의를 받고 있습니다", "falsely_accused": "사실과 다르게 신고되었다고 생각합니다"},
     "subtypes": {
       "victim": [
         { "id": "ex-partner", "label": "전 연인 접근", "legalBasis": "스토킹범죄의 처벌 등에 관한 법률 제18조제1항" },
@@ -954,7 +960,8 @@
   },
 
   "defamation": {
-    "perspectives": ["피해를 입었습니다", "혐의를 받고 있습니다", "사실과 다르게 신고되었다고 생각합니다"],
+    "perspectives": ["victim", "offender", "falsely_accused"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다", "offender": "혐의를 받고 있습니다", "falsely_accused": "사실과 다르게 신고되었다고 생각합니다"},
     "subtypes": {
       "victim": [
         { "id": "online-comment", "label": "온라인 악플", "legalBasis": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제70조, 형법 제307조(명예훼손)" },
@@ -1066,7 +1073,8 @@
   },
 
   "drug-crime": {
-    "perspectives": ["혐의를 받고 있습니다", "사실과 다르게 신고되었다고 생각합니다"],
+    "perspectives": ["offender", "falsely_accused"],
+    "perspectiveLabels": {"offender": "혐의를 받고 있습니다", "falsely_accused": "사실과 다르게 신고되었다고 생각합니다"},
     "subtypes": {
       "offender": [
         { "id": "use", "label": "투약 혐의", "legalBasis": "마약류 관리에 관한 법률 제58조, 제59조, 제60조, 제61조" },
@@ -1145,7 +1153,8 @@
   },
 
   "digital-sex-crime": {
-    "perspectives": ["피해를 입었습니다", "혐의를 받고 있습니다"],
+    "perspectives": ["victim", "offender"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다", "offender": "혐의를 받고 있습니다"},
     "subtypes": {
       "victim": [
         { "id": "illegal-filming", "label": "불법촬영 피해", "legalBasis": "성폭력범죄의 처벌 등에 관한 특례법 제14조(카메라등이용촬영)" },
@@ -1236,7 +1245,8 @@
   },
 
   "school-violence": {
-    "perspectives": ["피해를 입었습니다 (학부모)", "혐의를 받고 있습니다 (학부모)"],
+    "perspectives": ["victim", "offender"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다 (학부모)", "offender": "혐의를 받고 있습니다 (학부모)"},
     "subtypes": {
       "victim": [
         { "id": "physical", "label": "물리적 폭력", "legalBasis": "학교폭력예방 및 대책에 관한 법률 제2조제1호, 형법 제260조(폭행)" },
@@ -1331,7 +1341,8 @@
   },
 
   "child-sex-crime": {
-    "perspectives": ["피해를 입었습니다 (보호자)"],
+    "perspectives": ["victim"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다 (보호자)"},
     "subtypes": {
       "victim": [
         { "id": "adult-perpetrator", "label": "성인에 의한 성폭력", "legalBasis": "아동·청소년의 성보호에 관한 법률 제7조(아동·청소년에 대한 강간·강제추행 등)" },
@@ -1381,7 +1392,8 @@
   },
 
   "prostitution": {
-    "perspectives": ["혐의를 받고 있습니다", "피해 지원을 받고 싶습니다"],
+    "perspectives": ["offender", "victim"],
+    "perspectiveLabels": {"offender": "혐의를 받고 있습니다", "victim": "피해 지원을 받고 싶습니다"},
     "perspectiveLabels": {
       "offender": "혐의를 받고 있습니다",
       "victim": "피해 지원을 받고 싶습니다"
@@ -1463,7 +1475,8 @@
   },
 
   "child-support": {
-    "perspectives": ["피해를 입었습니다 (청구자)"],
+    "perspectives": ["victim"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다 (청구자)"},
     "subtypes": {
       "victim": [
         { "id": "non-payment", "label": "양육비 미지급", "legalBasis": "민법 제837조(양육에 관한 사항의 결정 등), 양육비 이행확보 및 지원에 관한 법률 제14조" },
@@ -1513,7 +1526,8 @@
   },
 
   "sexual-harassment": {
-    "perspectives": ["피해를 입었습니다", "사실과 다르게 신고되었다고 생각합니다"],
+    "perspectives": ["victim", "falsely_accused"],
+    "perspectiveLabels": {"victim": "피해를 입었습니다", "falsely_accused": "사실과 다르게 신고되었다고 생각합니다"},
     "subtypes": {
       "victim": [
         { "id": "boss", "label": "직장 상사에 의한 성희롱", "legalBasis": "남녀고용평등과 일·가정 양립지원에 관한 법률 제12조(직장 내 성희롱의 금지), 국가인권위원회법 제2조제3호" },

@@ -2,7 +2,7 @@
   "_draft": true,
   "domain": "divorce",
   "version": "2026-03-14",
-  "totalQuestions": 15,
+  "totalQuestions": 16,
   "questions": [
     {
       "id": "Q001",
@@ -15,7 +15,22 @@
         { "value": "respondent", "label": "이혼을 요구받고 있습니다" },
         { "value": "false_claim", "label": "사실과 다른 주장을 받고 있습니다 (허위 가정폭력 등)" }
       ],
-      "next": { "petitioner": "Q002", "respondent": "Q002", "false_claim": "Q002" }
+      "next": { "petitioner": "Q_SAFE", "respondent": "Q_SAFE", "false_claim": "Q_SAFE" }
+    },
+    {
+      "id": "Q_SAFE",
+      "field": "domestic_violence",
+      "stage": "안전 확인",
+      "text": "가정폭력 때문에 본인이나 가족의 안전이 걱정되시나요?",
+      "description": "지금 위험하다면 질문에 답하지 않고 바로 112에 신고하세요. 여성긴급전화 1366에서 24시간 상담을 받을 수 있어요.",
+      "type": "enum",
+      "options": [
+        { "value": "있음", "label": "네, 안전을 위한 안내가 필요합니다" },
+        { "value": "없음", "label": "아니요" },
+        { "value": "모름", "label": "잘 모르겠어요" },
+        { "value": "보류", "label": "답변하지 않고 계속할게요" }
+      ],
+      "next": { "있음": "RESULT", "없음": "Q002", "모름": "Q002", "보류": "Q002" }
     },
     {
       "id": "Q002",

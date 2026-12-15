@@ -4,6 +4,7 @@ import { useState, useCallback, useMemo, useEffect, useRef, type ReactNode } fro
 import type { Question, BranchesFile, ResultsFile, ResultEntry, DomainMeta } from '@/lib/domains-client';
 import { DOMAINS } from '@/lib/domains-client';
 import ChatResultCard from './ChatResultCard';
+import { UNDECIDED, labelsFor, neutralDocs, prepareSummary, resolveFactChecks, resolveStepResult, type FactCheck } from '@/lib/diagnosis-routing';
 
 /* ─────────────── Types ─────────────── */
 
@@ -23,7 +24,9 @@ interface SubtypeResultData {
   legalBasis?: string;
   requiredDocs: string[];
   userEvidence: string[];
-  factAnswers: Record<string, string>;
+  labels: Record<string, string>;
+  preparatorySteps: string[];
+  incomplete: boolean;
   perspectiveLabel: string;
   subtypeLabel: string;
 }
@@ -37,13 +40,6 @@ interface SubtypeItem {
   legalBasis?: string;
 }
 
-interface FactCheckItem {
-  id: string;
-  question: string;
-  why?: string;
-  options: string[];
-}
-
 interface ResultTemplateItem {
   summary: string;
   legalBasis?: string;
@@ -55,7 +51,7 @@ interface SubtypeData {
   perspectives: string[];
   perspectiveLabels?: Record<string, string>;
   subtypes: Record<string, SubtypeItem[]>;
-  factChecks: Record<string, FactCheckItem[]>;
+  factChecks: Record<string, FactCheck[]>;
   evidenceChecklist: {
     common: string[];
     domain_specific: string[] | Record<string, string[]>;
@@ -331,102 +327,6 @@ const DOMAIN_JUDGMENT_FACTORS: Record<string, string[]> = {
   ],
 };
 
-/* ─────────────── Perspective mapping helpers ─────────────── */
-
-/** Resolve factChecks array: try "perspective:subtype" key first, fallback to "perspective" */
-function resolveFactChecks(
-  sData: SubtypeData,
-  perspectiveKey: string,
-  subtypeId: string | null,
-): FactCheckItem[] {
-  if (subtypeId) {
-    const compositeKey = `${perspectiveKey}:${subtypeId}`;
-    if (sData.factChecks?.[compositeKey]) {
-      return sData.factChecks[compositeKey];
-    }
-  }
-  return sData.factChecks?.[perspectiveKey] ?? sData.factChecks?.['victim'] ?? [];
-}
-
-/** Map English factCheck IDs to Korean labels by looking up the question text */
-function factCheckIdToKorean(
-  id: string,
-  domain: string | null,
-  perspectiveKey: string | null,
-  subtypesData: Record<string, SubtypeData>,
-  subtypeId?: string | null,
-): string {
-  if (!domain || !perspectiveKey) return id;
-  const sData = subtypesData[domain];
-  if (!sData) return id;
-  const checks = resolveFactChecks(sData, perspectiveKey, subtypeId ?? null);
-  const found = checks.find((c: FactCheckItem) => c.id === id);
-  if (found) {
-    // Extract short label from question text (first noun phrase)
-    const q = found.question;
-    // Remove "~인가요?", "~하셨나요?" etc. and take first part
-    const short = q.replace(/[?？]/g, '').replace(/은$|는$|이$|가$/, '');
-    return short.length > 15 ? short.substring(0, 15) + '…' : short;
-  }
-  // Fallback common mappings
-  const fallback: Record<string, string> = {
-    amount: '피해 금액',
-    'transaction-method': '거래 방식',
-    'contact-status': '상대방 연락',
-    'police-report': '경찰 신고 여부',
-    'time-elapsed': '피해 발생 시점',
-    'investigation-stage': '수사 단계',
-    'victim-contact': '피해자 연락',
-    repayment: '변제 가능성',
-    'injury-level': '부상 정도',
-    'hospital-visit': '병원 진료',
-    'cctv-available': 'CCTV 유무',
-    'witnesses': '목격자 유무',
-    'bac-level': '혈중알코올농도',
-    'accident-occurred': '사고 여부',
-    'prior-record': '전력 여부',
-    'marriage-duration': '결혼 기간',
-    'children': '미성년 자녀',
-    'joint-assets': '공동 재산',
-    'spouse-consent': '배우자 동의',
-    'evidence-available': '증거 보유',
-    'measurement-method': '측정 방법',
-    'time-after-drinking': '음주 후 시간',
-    'contract-status': '계약 상태',
-    'deposit-amount': '보증금 규모',
-    'employment-period': '근무 기간',
-    'company-size': '회사 규모',
-    'wage-amount': '체불 금액',
-    'injury-severity': '부상 정도',
-    'noise-duration': '소음 기간',
-    'dashcam': '블랙박스',
-    'insurance': '보험 가입',
-    'fault-dispute': '과실 다툼',
-  };
-  return fallback[id] ?? id;
-}
-
-const PERSPECTIVE_LABEL_TO_KEY: Record<string, string> = {
-  '피해를 입었습니다': 'victim',
-  '혐의를 받고 있습니다': 'offender',
-  '사실과 다르게 신고되었다고 생각합니다': 'falsely_accused',
-  '이혼을 원합니다': 'victim',
-  '이혼을 요구받고 있습니다': 'offender',
-  '사실과 다른 주장을 받고 있습니다 (허위 가정폭력 등)': 'falsely_accused',
-};
-
-function perspectiveLabelToKey(label: string, subtypeData?: SubtypeData): string {
-  // If the subtypeData has perspectiveLabels, reverse lookup
-  if (subtypeData?.perspectiveLabels) {
-    for (const [key, val] of Object.entries(subtypeData.perspectiveLabels)) {
-      if (val === label) return key;
-    }
-  }
-  // Check if the label itself is already a key (e.g. "victim", "offender")
-  if (subtypeData?.subtypes[label]) return label;
-  return PERSPECTIVE_LABEL_TO_KEY[label] ?? 'victim';
-}
-
 function getSubtypeId(item: SubtypeItem): string {
   return item.id ?? item.value ?? item.label;
 }
@@ -444,32 +344,6 @@ let _msgId = 0;
 function nextId(): string {
   _msgId += 1;
   return `msg-${_msgId}-${Date.now()}`;
-}
-
-/* ─────────────── resolveResultClient ─────────────── */
-
-function resolveResultClient(
-  branches: BranchesFile,
-  answers: Record<string, string>,
-): string | null {
-  for (const typeId of branches.resolution_order) {
-    const branchType = branches.types.find((t) => t.id === typeId);
-    if (!branchType) continue;
-
-    let match = true;
-    for (const [field, expected] of Object.entries(branchType.conditions)) {
-      const actual = answers[field];
-      if (actual === undefined) { match = false; break; }
-      if (Array.isArray(expected)) {
-        if (!expected.includes(actual)) { match = false; break; }
-      } else {
-        if (actual !== String(expected)) { match = false; break; }
-      }
-    }
-    if (match) return typeId;
-  }
-  const lastType = branches.types[branches.types.length - 1];
-  return lastType?.id ?? null;
 }
 
 /* ─────────────── Helper: resolve next question id ─────────────── */
@@ -589,77 +463,32 @@ function getPerspectiveCTAButton(perspectiveKey: string | null): string {
  *
  * 톤 안전장치: 모든 fabricated 텍스트는 가능형·준비 안내형. 판단형 금지.
  */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 function buildSubtypeResultEntry(
   subtypeResult: SubtypeResultData,
   domain: string | null,
-  perspectiveKey: string | null,
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-): any {
+): ResultEntry {
   const reqDocs = subtypeResult.requiredDocs ?? [];
   const userEv = subtypeResult.userEvidence ?? [];
 
   // first_action.items: top 3 required docs as 보관/확보 안내
   const firstActionItems = reqDocs.slice(0, 3).map((doc) =>
-    evidenceMatches(userEv, doc) ? `${doc} 보관 상태를 확인해보세요` : `${doc}을(를) 확보해보세요`,
+    evidenceMatches(userEv, doc) ? `${doc} 보관 상태를 확인해 보세요` : `준비할 수 있는지 확인해 보세요 — ${doc}`,
   );
 
-  // checklist: required docs with status from evidence match
-  const checklistPriority = reqDocs.map((doc) => ({
+  const checklistPriority: ResultEntry['checklist_priority'] = reqDocs.map((doc) => ({
     label: doc,
     status: evidenceMatches(userEv, doc) ? 'has' : 'need',
     note: '',
   }));
 
-  // timeline: 관점별 4단계 generic
-  const timelineByPerspective: Record<string, { label: string; desc: string; active?: boolean }[]> = {
-    offender: [
-      { label: '쟁점 정리', desc: '사실관계 시간순 정리', active: true },
-      { label: '진술 준비', desc: '진술서·답변서 검토' },
-      { label: '조사 대응', desc: '경찰·검찰 조사 응대' },
-      { label: '결과 확인', desc: '처분·합의 검토' },
-    ],
-    falsely_accused: [
-      { label: '정상 거래 입증', desc: '자료 시간순 정리', active: true },
-      { label: '자료 정리', desc: '메시지·이체 내역 보존' },
-      { label: '조사 대응', desc: '관련자 진술 확보' },
-      { label: '결과 확인', desc: '오해 해소·처분 확인' },
-    ],
-    victim: [
-      { label: '증거 확보', desc: '캡처·영수증·녹음 보존', active: true },
-      { label: '신고·접수', desc: '경찰·기관 신고' },
-      { label: '조사', desc: '진술·자료 제출' },
-      { label: '결과 확인', desc: '처분·구제·환급' },
-    ],
-  };
-  const timeline = timelineByPerspective[perspectiveKey ?? 'victim'] ?? timelineByPerspective.victim;
-
-  // 주의할 점 (caution) 관점별 3개 generic
-  const cautionByPerspective: Record<string, string[]> = {
-    offender: [
-      '초기 진술이 사건 방향을 좌우할 수 있어 신중하게 정리하는 것이 좋습니다',
-      '관련 자료는 가능한 한 보존해두는 것이 도움이 됩니다',
-      '합의 시기와 조건은 변호사 상담 후 결정하는 것이 좋습니다',
-    ],
-    falsely_accused: [
-      '정상 거래의 시간순 흐름을 정리해두는 것이 좋습니다',
-      '관련자 진술이나 메시지를 가능한 한 보존해두는 것이 도움이 됩니다',
-      '신고 내용에 대한 답변서는 검토 후 작성하는 것이 좋습니다',
-    ],
-    victim: [
-      '증거가 삭제·변조되기 전에 가능한 한 캡처해두는 것이 좋습니다',
-      '시한이 짧은 신고·구제 절차가 있을 수 있어 빠른 확인이 도움이 됩니다',
-      '합의 결정은 자료 검토 후 진행하는 것이 좋습니다',
-    ],
-  };
-  const cautionItems = cautionByPerspective[perspectiveKey ?? 'victim'] ?? cautionByPerspective.victim;
+  // 절차는 ChatResultCard에서 해당 분야의 절차 자료가 있을 때만 안내한다.
+  const preparation = [...subtypeResult.preparatorySteps, ...firstActionItems].slice(0, 3);
 
   // 무료 상담 기관 — domain-specific + 132
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const publicConnections: any[] = [
+  const publicConnections: ResultEntry['connections']['public'] = [
     { name: '대한법률구조공단', phone: '132', note: '무료 법률상담 및 소송대리 지원' },
   ];
-  const dsAgency = DOMAIN_AGENCY_DATA[domain ?? ''];
+  const dsAgency = !subtypeResult.incomplete && DOMAIN_AGENCY_DATA[domain ?? ''];
   if (dsAgency) {
     publicConnections.push({
       name: dsAgency.name,
@@ -672,17 +501,17 @@ function buildSubtypeResultEntry(
     type_id: 'SUBTYPE',
     type_name: `${subtypeResult.perspectiveLabel} · ${subtypeResult.subtypeLabel}`,
     status_summary: subtypeResult.summary || '입력하신 내용은 상담 전 정리가 필요한 상황으로 보입니다.',
-    risk_level: '결과 확인이 필요한 상황입니다',
-    first_action: {
-      title: '🔥 지금 가장 먼저 할 일',
-      items: firstActionItems,
-    },
+    risk_level: subtypeResult.incomplete ? '추가 확인 필요' : '상담 준비용',
+    first_action: preparation.length ? {
+      title: '먼저 확인할 내용',
+      items: preparation,
+    } : undefined,
     key_checkpoints: [],
-    timeline_steps: timeline,
+    timeline_steps: [],
     actions: {
       today: [],
       this_week: [],
-      caution: cautionItems,
+      caution: [],
       do_not: [],
       important: [],
     },
@@ -700,31 +529,11 @@ function buildSubtypeResultEntry(
   };
 }
 
-/* ─────────────── Evidence Fuzzy Matching ─────────────── */
-
-/** Check if user evidence fuzzy-matches a required doc */
+/** 겹치는 단어만으로 다른 증빙까지 보유했다고 간주하지 않는다. */
 function evidenceMatches(userEvidence: string[], requiredDoc: string): boolean {
-  // Exact match
-  if (userEvidence.includes(requiredDoc)) return true;
-  // Fuzzy match: check if any user evidence keyword overlaps with required doc
-  const docLower = requiredDoc.replace(/\s/g, '');
-  for (const ev of userEvidence) {
-    const evLower = ev.replace(/\s/g, '');
-    // Check partial inclusion both ways
-    if (docLower.includes(evLower) || evLower.includes(docLower)) return true;
-    // Check keyword overlap (split by common delimiters)
-    const docWords = requiredDoc.split(/[/·,\s]+/).filter(w => w.length > 1);
-    const evWords = ev.split(/[/·,\s]+/).filter(w => w.length > 1);
-    for (const dw of docWords) {
-      for (const ew of evWords) {
-        if (dw.includes(ew) || ew.includes(dw)) return true;
-      }
-    }
-  }
-  return false;
+  const norm = (label: string) => label.replace(/\s/g, '');
+  return userEvidence.some(doc => norm(doc) === norm(requiredDoc));
 }
-
-/* ─────────────── Subtype Doc Checklist (Interactive) ─────────────── */
 
 function SubtypeDocChecklist({ requiredDocs, userEvidence }: { requiredDocs: string[]; userEvidence: string[] }) {
   const [checked, setChecked] = useState<Record<number, boolean>>(() => {
@@ -893,18 +702,27 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     });
   }, [messages, isTyping]);
 
+  // 재시작 직전에 예약된 질문/결과가 다음 상담에 섞이지 않게 한다.
+  const conversation = useRef(0);
+  const later = useCallback((callback: () => void, delay: number) => {
+    const current = conversation.current;
+    window.setTimeout(() => {
+      if (conversation.current === current) callback();
+    }, delay);
+  }, []);
+
   /* ── Add message with typing delay ── */
   const addBotMessage = useCallback(
     (msg: Omit<ChatMessage, 'id'>, callback?: () => void) => {
       setIsTyping(true);
       const delay = typingDelay();
-      setTimeout(() => {
+      later(() => {
         setIsTyping(false);
         setMessages((prev) => [...prev, { ...msg, id: nextId() }]);
         callback?.();
       }, delay);
     },
-    [],
+    [later],
   );
 
   const addMessageImmediate = useCallback((msg: Omit<ChatMessage, 'id'>) => {
@@ -950,7 +768,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
           const label = sData.perspectiveLabels?.[p] ?? p;
           return { value: p, label };
         });
-        perspOptions.push({ value: '_dont_know', label: '잘 모르겠어요' });
+        perspOptions.push({ value: UNDECIDED, label: '잘 모르겠어요' });
 
         addBotMessage(
           { type: 'bot', content: `${domainLabel} 관련 상황을 정리해드릴게요.` },
@@ -976,43 +794,28 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     (value: string) => {
       if (!selectedDomain || !currentSubtypeData) return;
 
-      let perspKey: string;
-      let perspLabel: string;
-      let showNote = false;
-
-      if (value === '_dont_know') {
-        // Use first perspective as default
-        perspKey = currentSubtypeData.perspectives[0];
-        perspLabel = currentSubtypeData.perspectiveLabels?.[perspKey] ?? perspKey;
-        showNote = true;
-        addMessageImmediate({ type: 'user', content: '잘 모르겠어요' });
-      } else {
-        perspKey = value;
-        // If perspectives contains full labels (subtypes.json style), map to key
-        if (!currentSubtypeData.subtypes[value]) {
-          perspKey = perspectiveLabelToKey(value, currentSubtypeData);
-        }
-        perspLabel = currentSubtypeData.perspectiveLabels?.[value] ?? value;
-        addMessageImmediate({ type: 'user', content: perspLabel });
-      }
-
+      // 화면에 표시한 문구와 무관하게 설정에 등록된 키만 사용한다.
+      const mapped = currentSubtypeData.perspectives.includes(value) && !!currentSubtypeData.subtypes[value]?.length;
+      const perspKey = mapped ? value : UNDECIDED;
+      const perspLabel = mapped ? currentSubtypeData.perspectiveLabels?.[value] ?? value : '입장 미정';
+      addMessageImmediate({ type: 'user', content: value === UNDECIDED ? '잘 모르겠어요' : currentSubtypeData.perspectiveLabels?.[value] ?? value });
       setSelectedPerspective(perspLabel);
       setSelectedPerspectiveKey(perspKey);
+      if (!mapped) {
+        setSelectedSubtype(UNDECIDED);
+        setSelectedSubtypeLabel('세부 유형 미정');
+        setFactCheckIndex(0);
+        setCurrentPhase('fact-check');
+        addBotMessage({ type: 'reflection', content: '입장을 정하지 않고 아는 내용만 확인할게요.' },
+          () => showFactCheckQuestion(UNDECIDED, 0, UNDECIDED));
+        return;
+      }
 
       // Reflection for perspective
       const domainRef = DOMAIN_REFLECTIONS[selectedDomain]?.[perspKey];
       const reflectionText = REFLECTIONS.perspective?.[perspLabel] ?? domainRef;
 
-      const afterReflection = () => {
-        if (showNote) {
-          addBotMessage(
-            { type: 'reflection', content: '정확한 관점을 모르셔도 기본 정보를 안내해드려요.' },
-            () => showSubtypeOptions(perspKey),
-          );
-        } else {
-          showSubtypeOptions(perspKey);
-        }
-      };
+      const afterReflection = () => showSubtypeOptions(perspKey);
 
       if (reflectionText) {
         addBotMessage({ type: 'reflection', content: reflectionText }, () => {
@@ -1035,14 +838,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     (perspKey: string) => {
       if (!currentSubtypeData) return;
       const subtypes = currentSubtypeData.subtypes[perspKey];
-      if (!subtypes || subtypes.length === 0) {
-        // Skip subtype, go to fact-check
-        setSelectedSubtype('other');
-        setSelectedSubtypeLabel('기타');
-        setCurrentPhase('fact-check');
-        showFactCheckQuestion(perspKey, 0, 'other');
-        return;
-      }
+      if (!subtypes?.length) return;
 
       setCurrentPhase('subtype');
       const options = subtypes.map((s) => ({
@@ -1067,44 +863,21 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       if (!selectedPerspectiveKey || !currentSubtypeData) return;
 
       const subtypes = currentSubtypeData.subtypes[selectedPerspectiveKey] ?? [];
-      let subtypeId: string;
-      let subtypeLabel: string;
-
-      if (value === '_dont_know') {
-        const first = subtypes[0];
-        subtypeId = first ? getSubtypeId(first) : 'other';
-        subtypeLabel = first?.label ?? '기타';
-        addMessageImmediate({ type: 'user', content: '잘 모르겠어요' });
-      } else {
-        subtypeId = value;
-        const found = subtypes.find((s) => getSubtypeId(s) === value);
-        subtypeLabel = found?.label ?? value;
-        addMessageImmediate({ type: 'user', content: subtypeLabel });
-
-        // Show legal basis if available
-        if (found) {
-          addBotMessage(
-            { type: 'reflection', content: `${found.label} 상황으로 이해했어요. 몇 가지 더 확인해볼게요.` },
-            () => {
-              setSelectedSubtype(subtypeId);
-              setSelectedSubtypeLabel(subtypeLabel);
-              setCurrentPhase('fact-check');
-              setFactCheckIndex(0);
-              showFactCheckQuestion(selectedPerspectiveKey, 0, subtypeId);
-            },
-          );
-          return;
-        }
-      }
-
+      const found = subtypes.find(s => getSubtypeId(s) === value);
+      const subtypeId = found ? getSubtypeId(found) : UNDECIDED;
+      addMessageImmediate({ type: 'user', content: found?.label ?? '잘 모르겠어요' });
       setSelectedSubtype(subtypeId);
-      setSelectedSubtypeLabel(subtypeLabel);
+      setSelectedSubtypeLabel(found?.label ?? '세부 유형 미정');
       setCurrentPhase('fact-check');
       setFactCheckIndex(0);
-      showFactCheckQuestion(selectedPerspectiveKey, 0, subtypeId);
+      const content = !found ? '유형을 정하지 않고 아는 내용만 확인할게요.'
+        : selectedDomain === 'divorce' && selectedPerspectiveKey === 'victim' && subtypeId === 'domestic-violence'
+          ? '지금 위험하다면 질문에 답하지 않고 바로 112에 신고하세요. 여성긴급전화 1366에서 24시간 상담을 받을 수 있어요.'
+          : found.label + ' 관련 내용을 확인할게요.';
+      addBotMessage({ type: 'reflection', content }, () => showFactCheckQuestion(selectedPerspectiveKey, 0, subtypeId));
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [selectedPerspectiveKey, currentSubtypeData, selectedSubtype, addMessageImmediate, addBotMessage],
+    [selectedDomain, selectedPerspectiveKey, currentSubtypeData, addMessageImmediate, addBotMessage],
   );
 
   /** Show a fact-check question.
@@ -1204,7 +977,8 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         domainItems = (ec.domain_specific as Record<string, string[]>)[perspKey] ?? [];
       }
 
-      const allItems = [...commonItems, ...domainItems];
+      const allItems = perspKey === UNDECIDED || selectedSubtype === UNDECIDED
+        ? neutralDocs : Array.from(new Set([...commonItems, ...domainItems]));
       const options = allItems.map((item) => ({ value: item, label: item }));
       options.push({ value: '_none', label: '없음' });
       options.push({ value: '_other', label: '기타' });
@@ -1213,17 +987,17 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
 
       addBotMessage({
         type: 'bot',
-        content: '현재 보유하고 계신 증거를 모두 선택해주세요.',
+        content: '현재 보유하고 계신 자료를 모두 선택해주세요.',
       }, () => {
         addBotMessage({
           type: 'multiselect',
-          content: '해당하는 증거를 모두 선택하고 "다음"을 눌러주세요.',
+          content: '해당하는 자료를 모두 선택하고 "다음"을 눌러주세요.',
           options,
         });
       });
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [currentSubtypeData, addBotMessage],
+    [currentSubtypeData, selectedSubtype, addBotMessage],
   );
 
   /** Handle evidence selection confirm */
@@ -1238,7 +1012,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
 
     addMessageImmediate({
       type: 'user',
-      content: hasNone ? '보유 증거 없음' : (userEvidence.length > 0 ? userEvidence.join(', ') : '보유 증거 없음'),
+      content: hasNone ? '보유 자료 없음' : [...userEvidence, ...(selected.includes('_other') ? ['기타 자료'] : [])].join(', ') || '자료 선택 보류',
     });
 
     setCurrentPhase('result');
@@ -1250,38 +1024,18 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     (userEvidence: string[]) => {
       if (!selectedDomain || !selectedPerspectiveKey || !selectedSubtype || !currentSubtypeData) return;
 
-      // Get result template
-      const templates = currentSubtypeData.resultTemplates?.[selectedPerspectiveKey];
-      const template = templates?.[selectedSubtype] ?? templates?.['other'];
-
-      const summary = template?.summary ?? '상황을 정리했습니다. 아래 결과를 확인해주세요.';
-      const legalBasis = template?.legalBasis;
-      const requiredDocs = template?.requiredDocs ?? [];
-
-      // Also try to resolve the legacy result
-      const data = allDomainData[selectedDomain];
-      let legacyResult: ResultEntry | undefined;
-      if (data) {
-        // Build minimal answers for legacy resolution
-        const legacyAnswers: Record<string, string> = { ...answers };
-        if (selectedPerspectiveKey === 'victim') legacyAnswers['perspective'] = '피해를 입었습니다';
-        else if (selectedPerspectiveKey === 'offender') legacyAnswers['perspective'] = '혐의를 받고 있습니다';
-        else if (selectedPerspectiveKey === 'falsely_accused') legacyAnswers['perspective'] = '사실과 다르게 신고되었다고 생각합니다';
-
-        try {
-          const typeId = resolveResultClient(data.branches, legacyAnswers);
-          legacyResult = data.results.results.find((r) => r.type_id === typeId) ?? data.results.results[0];
-        } catch {
-          legacyResult = data.results.results?.[0];
-        }
-      }
-
+      const checks = resolveFactChecks(currentSubtypeData, selectedPerspectiveKey, selectedSubtype);
+      const plan = prepareSummary(selectedDomain, selectedPerspectiveKey, selectedSubtype, checks, factAnswers);
+      // 분류 보류 시 특정 유형의 법적 판단이나 준비 서류를 붙이지 않는다.
+      const template = plan.incomplete ? undefined : currentSubtypeData.resultTemplates[selectedPerspectiveKey]?.[selectedSubtype];
       const subtypeResultData: SubtypeResultData = {
-        summary,
-        legalBasis,
-        requiredDocs,
+        summary: plan.summary,
+        legalBasis: template?.legalBasis,
+        requiredDocs: template?.requiredDocs ?? [],
         userEvidence,
-        factAnswers,
+        labels: labelsFor(checks),
+        preparatorySteps: plan.items,
+        incomplete: plan.incomplete || !template,
         perspectiveLabel: selectedPerspective ?? '',
         subtypeLabel: selectedSubtypeLabel ?? '',
       };
@@ -1293,14 +1047,13 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
             type: 'subtype-result',
             content: '',
             subtypeResult: subtypeResultData,
-            result: legacyResult,
-            answers: { ...answers, ...factAnswers },
+            answers: factAnswers,
           });
         },
       );
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [selectedDomain, selectedPerspectiveKey, selectedSubtype, selectedSubtypeLabel, selectedPerspective, currentSubtypeData, factAnswers, answers, allDomainData, addBotMessage, addMessageImmediate],
+    [selectedDomain, selectedPerspectiveKey, selectedSubtype, selectedSubtypeLabel, selectedPerspective, currentSubtypeData, factAnswers, addBotMessage, addMessageImmediate],
   );
 
   /* ══════════════════════════════════════════════════════
@@ -1386,8 +1139,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     (nextIdStr: string | undefined, newAnswers: Record<string, string>, newHistory: number[]) => {
       if (!nextIdStr || nextIdStr === 'RESULT') {
         if (!domainData) return;
-        const typeId = resolveResultClient(domainData.branches, newAnswers);
-        const result = domainData.results.results.find((r) => r.type_id === typeId) ?? domainData.results.results[0];
+        const result = resolveStepResult(domainData.branches, domainData.results, newAnswers);
 
         setCurrentPhase('result');
         addBotMessage({ type: 'bot', content: '결과가 준비됐어요! 아래에서 확인해주세요.' }, () => {
@@ -1404,8 +1156,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       const nextIndex = questions.findIndex((q) => q.id === nextIdStr);
       if (nextIndex < 0) {
         if (!domainData) return;
-        const typeId = resolveResultClient(domainData.branches, newAnswers);
-        const result = domainData.results.results.find((r) => r.type_id === typeId) ?? domainData.results.results[0];
+        const result = resolveStepResult(domainData.branches, domainData.results, newAnswers);
         setCurrentPhase('result');
         addBotMessage({ type: 'bot', content: '결과가 준비됐어요! 아래에서 확인해주세요.' }, () => {
           addMessageImmediate({ type: 'result', content: '', result, answers: newAnswers });
@@ -1516,9 +1267,9 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         type: 'bot',
         content: '안녕하세요! 법률 상황 정리를 도와드릴게요.',
       }, () => {
-        setTimeout(() => {
+        later(() => {
           setIsTyping(true);
-          setTimeout(() => {
+          later(() => {
             setIsTyping(false);
             const catOptions = CATEGORIES.map((c) => ({ value: c.label, label: c.label, icon: c.icon }));
             catOptions.push({ value: '_dont_know_category', label: '분야를 모르겠어요', icon: '🤔' });
@@ -1716,6 +1467,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
 
   /* ── Handle restart ── */
   const handleRestart = useCallback(() => {
+    conversation.current += 1;
     setRestarted(true);
     setMessages([]);
     setCurrentPhase('category');
@@ -1735,7 +1487,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     setEvidenceSelected({});
     setSelectedLifeCategory(null);
 
-    setTimeout(() => {
+    later(() => {
       addBotMessage({
         type: 'bot',
         content: '안녕하세요! 법률 상황 정리를 도와드릴게요.',
@@ -1749,7 +1501,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         });
       });
     }, 100);
-  }, [addBotMessage]);
+  }, [addBotMessage, later]);
 
   /* ── Handle option click (routes based on phase) ── */
   const handleOptionClick = useCallback(
@@ -1954,7 +1706,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       case 'result':
         return (
           <div key={msg.id} className="w-full">
-            {msg.result && <ChatResultCard result={msg.result} answers={msg.answers ?? {}} answerLabels={buildAnswerLabels(msg.answers)} domainName={domainMeta?.name ?? ''} domainKey={selectedDomain ?? undefined} procedure={selectedDomain ? procedureData?.[selectedDomain] : undefined} onRestart={handleRestart} />}
+            {msg.result && <ChatResultCard result={msg.result} answers={msg.answers ?? {}} domainName={domainMeta?.name ?? ''} domainKey={selectedDomain ?? undefined} procedure={selectedDomain && msg.result.type_id !== 'UNRESOLVED' ? procedureData?.[selectedDomain] : undefined} onRestart={handleRestart} />}
           </div>
         );
 
@@ -1965,12 +1717,13 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
                 두 분기 동기화 사고 방지 + 모든 도메인 동일 디자인 + procedure 자동 표시. */}
             {msg.subtypeResult && (
               <ChatResultCard
-                result={buildSubtypeResultEntry(msg.subtypeResult, selectedDomain, selectedPerspectiveKey)}
+                result={buildSubtypeResultEntry(msg.subtypeResult, selectedDomain)}
                 answers={msg.answers ?? {}}
-                answerLabels={buildAnswerLabels(msg.answers)}
+                answerLabels={msg.subtypeResult.labels}
+                selectedEvidence={msg.subtypeResult.userEvidence}
                 domainName={domainMeta?.name ?? ''}
                 domainKey={selectedDomain ?? undefined}
-                procedure={selectedDomain ? procedureData?.[selectedDomain] : undefined}
+                procedure={!msg.subtypeResult.incomplete && selectedDomain ? procedureData?.[selectedDomain] : undefined}
                 onRestart={handleRestart}
               />
             )}
@@ -1981,42 +1734,6 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         return null;
     }
   };
-
-  /* ── 상담 준버 리포트용 answers 라벨 맵 ──
-     multi-step(subtype) 흙름은 answers 키가 factCheck id(`fc-...`)다.
-     FIELD_LABELS 에 없어서 그대로는 "내가 입력한 사실관계" 에 한 줄도 안 나온다.
-     이미 클라이언트에 있는 subtypesData 로 id→한글 라벨 맵을 만들어 넘긴다(번들 증가 0). */
-  const buildAnswerLabels = useCallback(
-    (ans?: Record<string, string>): Record<string, string> => {
-      if (!ans || !selectedDomain) return {};
-      const sData = subtypesData?.[selectedDomain];
-      if (!sData?.factChecks) return {};
-      // perspective/subtype 상태에 의존하지 않고 해당 도메인의 factChecks 전체를 훑는다.
-      // (결과 렌더 시점에 상태가 초기화돼 있어도 라벨이 붙도록.)
-      const byId: Record<string, string> = {};
-      const walk = (node: unknown, depth: number): void => {
-        if (Array.isArray(node)) {
-          for (const fc of node as FactCheckItem[]) {
-            if (!fc?.id || byId[fc.id]) continue;
-            const q = String(fc.question ?? '').replace(/[?？]/g, '').trim();
-            if (q) byId[fc.id] = q.length > 20 ? q.slice(0, 20) + '…' : q;
-          }
-          return;
-        }
-        if (node && typeof node === 'object' && depth < 3) {
-          for (const child of Object.values(node as Record<string, unknown>)) walk(child, depth + 1);
-        }
-      };
-      walk(sData.factChecks, 0);
-
-      const out: Record<string, string> = {};
-      for (const key of Object.keys(ans)) {
-        if (byId[key]) out[key] = byId[key];
-      }
-      return out;
-    },
-    [selectedDomain, subtypesData],
-  );
 
   /* ── Determine if back button should show ── */
   const showBackButton =
