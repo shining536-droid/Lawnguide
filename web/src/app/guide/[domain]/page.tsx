@@ -353,6 +353,7 @@ export default function GuideHubPage({ params }: PageProps) {
   const rich = RICH_GUIDES[params.domain];
 
   if (rich) {
+    const linkToOverview = rich.topQuestions?.some(q => q.href === '#guide-overview');
     const faqJsonLd = {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -401,7 +402,7 @@ export default function GuideHubPage({ params }: PageProps) {
                 {rich.topQuestions.map((q, i) => (
                   <Link
                     key={i}
-                    href={`/guide/${params.domain}/${q.slug}`}
+                    href={q.href ?? `/guide/${params.domain}/${q.slug}`}
                     className="block rounded-lg bg-white px-4 py-3 text-sm font-medium text-gray-800 shadow-sm transition-colors hover:bg-primary-100 hover:text-primary-700"
                   >
                     {q.question} →
@@ -412,7 +413,10 @@ export default function GuideHubPage({ params }: PageProps) {
           )}
 
           {/* 1. Overview */}
-          <section className="mb-8 rounded-xl border border-gray-200 bg-white p-6 shadow-sm md:p-8">
+          <section
+            id={linkToOverview ? 'guide-overview' : undefined}
+            className={`mb-8 rounded-xl border border-gray-200 bg-white p-6 shadow-sm md:p-8${linkToOverview ? ' scroll-mt-20' : ''}`}
+          >
             <h2 className="mb-3 text-lg font-bold text-gray-900">개요</h2>
             <p className="text-sm leading-relaxed text-gray-700">{rich.overview}</p>
           </section>
@@ -505,7 +509,7 @@ export default function GuideHubPage({ params }: PageProps) {
                           {cat.spokes.map((s, si) => (
                             <Link
                               key={`cat-${ci}-${si}`}
-                              href={`/guide/${params.domain}/${s.slug}`}
+                              href={s.href ?? `/guide/${params.domain}/${s.slug}`}
                               className="rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm text-gray-700 transition-colors hover:border-primary-300 hover:text-primary-600"
                             >
                               {s.title} {'\u2192'}
