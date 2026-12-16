@@ -1,7 +1,7 @@
 {
   "_draft": true,
   "domain": "rehabilitation",
-  "version": "2026-03-17",
+  "version": "2026-12-16",
   "resolution_order": [
     "TYPE_SEIZURE",
     "TYPE_NO_INCOME",
@@ -11,7 +11,7 @@
     "TYPE_PT_OVERDUE",
     "TYPE_PT_PRESSURE",
     "TYPE_PT_REVIEW",
-    "TYPE_OK"
+    "TYPE_COLLECTION_REGULAR", "TYPE_COLLECTION_VARIABLE", "TYPE_BUDGET_REGULAR", "TYPE_BUDGET_VARIABLE"
   ],
   "types": [
     {
@@ -98,15 +98,84 @@
       "priority": 8
     },
     {
-      "id": "TYPE_OK",
-      "name": "기본 확인 안내",
-      "description": "기타 문제로 기본적인 확인 사항을 안내하는 유형",
+      "id": "TYPE_COLLECTION_REGULAR",
+      "name": "추심 기록과 정기 소득 확인",
+      "description": "추심 연락을 기록하고 법원에 중지·금지명령을 신청할 수 있는지 상담하세요.",
       "conditions": {
-        "problem_type": [
-          "기타"
+        "problem_type": "기타",
+        "creditor_pressure": "추심중",
+        "income_status": "정기소득있음",
+        "debt_scale": [
+          "10억원이하",
+          "모름"
+        ],
+        "secured_debt": [
+          "없음",
+          "15억원이하",
+          "모름"
         ]
       },
       "priority": 9
+    },
+    {
+      "id": "TYPE_COLLECTION_VARIABLE",
+      "name": "추심 기록과 불규칙 소득 확인",
+      "description": "추심 연락을 기록하고 법원에 중지·금지명령을 신청할 수 있는지 상담하세요.",
+      "conditions": {
+        "problem_type": "기타",
+        "creditor_pressure": "추심중",
+        "income_status": "불규칙소득",
+        "debt_scale": [
+          "10억원이하",
+          "모름"
+        ],
+        "secured_debt": [
+          "없음",
+          "15억원이하",
+          "모름"
+        ]
+      },
+      "priority": 10
+    },
+    {
+      "id": "TYPE_BUDGET_REGULAR",
+      "name": "월별 지출과 정기 소득 확인",
+      "description": "매달 남는 소득과 채무 내역을 정리해 개인회생과 채무조정 절차를 비교하세요.",
+      "conditions": {
+        "problem_type": "기타",
+        "creditor_pressure": "아직없음",
+        "income_status": "정기소득있음",
+        "debt_scale": [
+          "10억원이하",
+          "모름"
+        ],
+        "secured_debt": [
+          "없음",
+          "15억원이하",
+          "모름"
+        ]
+      },
+      "priority": 11
+    },
+    {
+      "id": "TYPE_BUDGET_VARIABLE",
+      "name": "월별 지출과 불규칙 소득 확인",
+      "description": "매달 남는 소득과 채무 내역을 정리해 개인회생과 채무조정 절차를 비교하세요.",
+      "conditions": {
+        "problem_type": "기타",
+        "creditor_pressure": "아직없음",
+        "income_status": "불규칙소득",
+        "debt_scale": [
+          "10억원이하",
+          "모름"
+        ],
+        "secured_debt": [
+          "없음",
+          "15억원이하",
+          "모름"
+        ]
+      },
+      "priority": 12
     }
   ]
 }

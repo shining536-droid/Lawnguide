@@ -27,7 +27,8 @@ function debtLimits(unsecured?: string, secured?: string) {
     return limits + ' 선택한 금액이 한도를 넘습니다. 담보로 보장되는 금액을 다시 계산하고 일반회생 등 다른 절차도 상담하세요.';
   }
   if (unsecured !== '10억원이하' || !['15억원이하', '없음'].includes(secured ?? '')) {
-    return limits + ' 확인되지 않은 잔액은 채권자별 부채증명서로 확인하세요.';
+    const missing = [unsecured !== '10억원이하' && '무담보', !['15억원이하', '없음'].includes(secured ?? '') && '담보부'].filter(Boolean);
+    return limits + ' 확인되지 않은 잔액은 ' + missing.join('·') + ' 채무의 부채증명서로 확인하세요.';
   }
   return limits + ' 두 금액은 한도 이내입니다. 소득과 지급불능 등 다른 요건도 따로 확인하세요.';
 }
@@ -161,6 +162,19 @@ export function chatGuidance(domain: string, role: string, subtype: string, fact
   }
 }
 
+function payReview(a: Facts) {
+  const current = a.progress_stage === '진정제기'
+    ? '이미 제출한 진정의 접수번호와 담당 근로감독관의 보완 요청을 먼저 확인하세요.'
+    : a.progress_stage === '법적절차'
+      ? '받은 법원 서류의 사건번호, 기일과 제출 기한을 먼저 확인하세요.'
+      : '';
+  const evidence = a.contract_type === '특수형태'
+    ? '계약 명칭만으로 근로자 여부를 정할 수 없습니다. 업무 지시 방식과 근무시간을 누가 정했는지 기록해 상담하세요.'
+    : a.evidence_status === '없음' ? '명세서가 없다면 근무표·업무 메시지와 입금 내역부터 복원해 1350에 문의하세요.'
+    : a.evidence_status === '일부있음' ? '자료가 빠진 달과 누락된 명세서 항목을 따로 표시하세요.' : '';
+  return [current, wages, evidence].filter(Boolean);
+}
+
 export function stepGuidance(domain: string, answers: Facts): string[] {
   const victim = answers.perspective === '피해';
   switch (domain) {
@@ -174,8 +188,13 @@ export function stepGuidance(domain: string, answers: Facts): string[] {
       ...(['압류중', '소송중'].includes(answers.creditor_pressure) ? [seizure] : []),
       debtLimits(answers.debt_scale, answers.secured_debt),
       ...(answers.income_status === '소득없음' ? [noIncome] : []),
+        ...(answers.problem_type === '기타' && answers.secured_debt === '15억원이하' && answers.debt_scale !== '10억원초과'
+          && ['추심중', '아직없음'].includes(answers.creditor_pressure) && answers.income_status !== '소득없음'
+          ? ['담보물 가치와 대출 잔액을 대조해 담보로 보장되지 않는 부분이 있는지 확인하세요.'] : []),
     ];
-    case 'wage': return [wages, ...([answers.problem_type, answers.wage_issue_type].includes('최저임금위반') ? [minimum] : []),
+    case 'wage':
+      if (answers.problem_type === '기타' && answers.wage_issue_type === '기타') return payReview(answers);
+      return [wages, ...([answers.problem_type, answers.wage_issue_type].includes('최저임금위반') ? [minimum] : []),
       ...(answers.evidence_status === '없음' ? ['업무 지시나 근무표, 입금 내역으로 근무 사실을 정리해 1350에 문의하세요.'] : [])];
     case 'fraud':
       if (victim && answers.fraud_type === '보이스피싱') {
@@ -188,7 +207,28 @@ export function stepGuidance(domain: string, answers: Facts): string[] {
     case 'assault':
       if (answers.assault_type === '협박') return [];
       return victim ? [treatment(['치료받음', '치료중'].includes(answers.medical_treatment)), assault] : [assault];
-    case 'inheritance': return answers.problem_type === '상속분쟁' ? [forcedShare] : [];
+    case 'inheritance': {
+      const actions = answers.problem_type === '상속분쟁' ? [forcedShare] : [];
+      if (answers.debt_status === '모름' || answers.problem_type === '기타') {
+        actions.push('사망 사실과 자신이 상속인이 된 사실을 모두 안 날을 기록하세요. 상속포기·한정승인은 원칙적으로 그날부터 3개월 이내에 가정법원에 신고합니다.');
+        if (['3~6개월', '6개월이상'].includes(answers.death_timing)) {
+          actions.push('사망 후 경과 기간만으로 기한이 지났다고 판단하지 마세요. 통지서와 수령일을 가지고 오늘 바로 132에 상담하세요.');
+        }
+      }
+      return actions;
+    }
+    case 'divorce': {
+      const actions = ['모름', '보류'].includes(answers.domestic_violence) ? [violence] : [];
+      if (answers.perspective === 'petitioner' && answers.spouse_agreement === '합의됨'
+        && answers.children === '없음' && answers.divorce_type !== '협의이혼') {
+        if (answers.property_status === '재산분할필요') {
+          actions.push('이혼 의사와 재산분할 합의는 별개입니다. 남은 재산·채무와 각자 원하는 분할 방법을 적으세요.');
+        } else if (answers.petition_filed === '신청함' || answers.progress_stage === '소송중') {
+          actions.push('이미 접수한 문서의 명칭과 진행 상황부터 확인하고 같은 신청을 중복하지 마세요.');
+        }
+      }
+      return actions;
+    }
     case 'real-estate-auction':
       if (answers.participant_role === '채권자' && ['낙찰후', '배당·명도'].includes(answers.auction_stage)) return [distribution];
       return [];

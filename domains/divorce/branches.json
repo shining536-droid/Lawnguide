@@ -1,8 +1,8 @@
 {
   "_draft": true,
   "domain": "divorce",
-  "version": "2026-03-14",
-  "resolution_order": ["TYPE_VIOLENCE", "TYPE_PETITIONER_CONTESTED", "TYPE_PETITIONER_CHILDREN", "TYPE_PETITIONER_AGREED", "TYPE_RESPONDENT", "TYPE_FALSE_CLAIM", "TYPE_OK"],
+  "version": "2026-12-16",
+  "resolution_order": ["TYPE_VIOLENCE", "TYPE_PETITIONER_CONTESTED", "TYPE_PETITIONER_CHILDREN", "TYPE_PETITIONER_AGREED", "TYPE_RESPONDENT", "TYPE_FALSE_CLAIM", "TYPE_AGREED_COURT", "TYPE_AGREED_MEDIATION", "TYPE_AGREED_OPTIONS"],
   "types": [
     {
       "id": "TYPE_VIOLENCE",
@@ -47,11 +47,55 @@
       "priority": 6
     },
     {
-      "id": "TYPE_OK",
-      "name": "기본 확인 안내",
-      "description": "기타 문제로 기본적인 확인 사항을 안내하는 유형",
-      "conditions": {},
+      "id": "TYPE_AGREED_COURT",
+      "name": "합의 범위와 재판 절차 확인",
+      "description": "이혼 의사가 같아도 재산 등 쟁점이 남았는지 확인하세요. 재판을 선택했다는 답만으로 소송이 필요한지 정할 수 없습니다.",
+      "conditions": {
+        "perspective": "petitioner",
+        "domestic_violence": [
+          "없음",
+          "모름",
+          "보류"
+        ],
+        "spouse_agreement": "합의됨",
+        "children": "없음",
+        "divorce_type": "재판이혼"
+      },
       "priority": 7
+    },
+    {
+      "id": "TYPE_AGREED_MEDIATION",
+      "name": "조정할 조건과 합의 문구 확인",
+      "description": "이혼 의사와 조정조서에 담을 구체적인 조건을 구분하세요.",
+      "conditions": {
+        "perspective": "petitioner",
+        "domestic_violence": [
+          "없음",
+          "모름",
+          "보류"
+        ],
+        "spouse_agreement": "합의됨",
+        "children": "없음",
+        "divorce_type": "조정이혼"
+      },
+      "priority": 8
+    },
+    {
+      "id": "TYPE_AGREED_OPTIONS",
+      "name": "협의이혼과 조정 절차 비교",
+      "description": "이혼 의사와 세부 조건의 합의 범위를 구분한 다음 필요한 절차를 선택하세요.",
+      "conditions": {
+        "perspective": "petitioner",
+        "domestic_violence": [
+          "없음",
+          "모름",
+          "보류"
+        ],
+        "spouse_agreement": "합의됨",
+        "children": "없음",
+        "divorce_type": "모름"
+      },
+      "priority": 9
     }
   ]
 }

@@ -58,4 +58,20 @@
 
 - 계약·갱신 시점에 따른 경과 규정, 산재 급여별 시효의 기산점과 중단 사유, 특수 고용형태별 수급 요건은 실제 사례와 서류를 바탕으로 추가 검토할 항목이다.
 - 공용 가이드와 별도 해설 기사 전체의 문구는 이번 무료진단 검토 범위에서 제외했다. 특히 실업급여 해설에서 ‘가입 기간’으로 단순화한 표현은 피보험 단위기간과 구분해 후속 점검할 필요가 있다.
-- 이전 13개 분야 중 임금 1개, 개인회생 20개, 상속 4개, 이혼 9개는 분류 결과가 기본 확인(`TYPE_OK`)이다. 총 34개로, 결과를 찾지 못한 미분류와 구분했다. 구체적인 답변에 따라 더 세분할 수 있는지 다음 점검 대상으로 남겼다.
+
+## 기본 안내 34개 분기 후속 검토
+
+같은 날 `fd7ad5f`를 기준으로 앞선 13개 분야에 남은 기본 확인 34건을 재현했다. 임금 1건, 개인회생 20건, 상속 4건, 이혼 9건을 아래 12개 결과로 나눴다. 결과마다 행동 목록과 준비 자료, 공공기관 연락처 및 법적 근거를 제공한다.
+
+| 분야 | 재현한 답변과 변경 사항 | 확인 근거 |
+| --- | --- | --- |
+| 임금 1건 | 두 질문 모두 기타일 때 월별 공제 후 금액과 입금액을 대조한다. 진정을 냈으면 접수번호와 보완 요청, 자료가 없으면 근무표·업무 지시 기록을 확인한다. | [근로기준법 제43조](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027161983) · [제48조](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1025590421) · [제49조](https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0049&lsiSeq=285279&urlMode=lsScJoRltInfoR) |
+| 개인회생 20건 | 채무액 조합 5개에 추심 여부와 소득 형태를 적용했다. 추심 기록과 중지·금지명령 검토, 생활비 정리, 정기·불규칙 소득의 증빙을 구분했다. 액수 미상은 한도 이내로 처리하지 않는다. | [채무자회생법 제579조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1028273655) · [제589조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028276157) · [제593조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028276163) |
+| 상속 4건 | 상속인 1명으로 응답한 경우에도 상속인 범위를 재확인한다. 빚과 유언의 존재가 각각 미확인인지에 따라 조회와 검인, 재산 이전 준비를 구분한다. 사망 사실과 자신이 상속인이 된 사실을 모두 알게 된 시점을 확인한다. | [민법 제1000조](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032404345) · [제1003조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026990683) · [제1019조](https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1026990709) · [제1026조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032404537) · [제1091조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031196011) · [대법원 2003다43681](https://www.law.go.kr/LSW/precInfoP.do?evtNo=2003%EB%8B%A443681&mode=0) |
+| 이혼 9건 | 이혼 의사에 합의했고 미성년 자녀가 없을 때 재판·조정·절차 미정으로 구분한다. 안전 문항에 모름 또는 보류를 고른 경우에는 위험을 단정하지 않고 조건부 안전 안내를 먼저 표시한다. | [민법 제836조](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026221191) · [제840조](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026990035) · [가사소송법 제50조](https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0050&lsiSeq=265309&urlMode=lsScJoRltInfoR) · [제59조](https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0059&lsiSeq=265309&urlMode=lsScJoRltInfoR) |
+
+### 합본 검사
+
+- 이전에 미분류였던 158건, 19개 분야의 일반 안내 56건, 위 34건을 다시 입력했다. 248건 모두 구체적인 결과와 두 가지 이상의 행동을 제공했다.
+- 전체 32개 분야에서 끝까지 답한 4,567개 분기에 미분류와 기본 안내가 남지 않았다. 문항 누락이나 결과 설정 오류에는 추가 확인 상태를 유지한다.
+- 대화형 277개 유형의 205,693개 답변 조합에서 빈 요약이나 빈 행동 목록이 없었다. 자동 테스트 528개와 TypeScript 검사가 통과했다.

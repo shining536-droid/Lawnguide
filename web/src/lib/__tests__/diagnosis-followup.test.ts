@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getBranches, getQuestions, getResults } from '@/lib/domains';
+import { DOMAINS, getBranches, getQuestions, getResults } from '@/lib/domains';
 import { resolveStepResult } from '@/lib/diagnosis-routing';
 import { chatGuidance } from '@/lib/diagnosis-guidance';
 import { loadChatProcedureData } from '@/lib/procedure-data';
@@ -52,12 +52,7 @@ describe('기존 미분류 분기의 회귀 검사', () => {
     expect(r.checklist_priority!.length).toBeGreaterThan(0);
   });
 
-  it.each([
-    'jeonse', 'jeonse-fraud', 'sangga', 'retirement', 'dismissal', 'small-claims',
-    'bankruptcy', 'child-support', 'neighbor-dispute', 'real-estate-sale',
-    'industrial-accident', 'industrial-accident1', 'industrial-accident2', 'unemployment',
-    'sexual-harassment', 'dui', 'traffic-accident', 'drug-crime', 'prostitution',
-  ])('%s 현재 문항을 끝까지 따라가면 모든 경로가 구체적 결과에 도달한다', d => {
+  it.each(DOMAINS.map(d => d.id))('%s 현재 문항을 끝까지 따라가면 모든 경로가 구체적 결과에 도달한다', d => {
     const { questions } = getQuestions(d);
     const b = getBranches(d), r = getResults(d);
     // 같은 다음 문항으로 이동하고 결과 조건에 쓰이지 않는 선택지만 대표값으로 묶는다.
@@ -81,6 +76,79 @@ describe('기존 미분류 분기의 회귀 검사', () => {
       }
     };
     walk(questions[0].id, {}, 0);
+  });
+});
+
+describe('기본 확인으로 끝나던 34개 분기', () => {
+  const rows: [string, Answers, string][] = [
+    ['wage', { problem_type: '기타', wage_issue_type: '기타' }, 'PAY_REVIEW'],
+  ];
+  for (const [debt_scale, secured_debt] of [
+    ['10억원이하', '없음'], ['10억원이하', '15억원이하'], ['10억원이하', '모름'],
+    ['모름', '없음'], ['모름', '15억원이하'],
+  ]) {
+    for (const creditor_pressure of ['추심중', '아직없음']) {
+      for (const income_status of ['정기소득있음', '불규칙소득']) {
+        rows.push(['rehabilitation', { problem_type: '기타', debt_scale, secured_debt, creditor_pressure, income_status },
+          (creditor_pressure === '추심중' ? 'COLLECTION_' : 'BUDGET_') + (income_status === '불규칙소득' ? 'VARIABLE' : 'REGULAR')]);
+      }
+    }
+  }
+  for (const debt_status of ['채무없음', '모름']) {
+    for (const has_will of ['없음', '모름']) {
+      rows.push(['inheritance', { problem_type: '기타', heir_count: '1명', debt_status, has_will, renunciation_interest: '아니요' },
+        (debt_status === '모름' ? 'ESTATE_DEBT' : 'ESTATE_HEIR') + (has_will === '모름' ? '_WILL' : '_RECORDS')]);
+    }
+  }
+  for (const domestic_violence of ['없음', '모름', '보류']) {
+    for (const [divorce_type, kind] of Object.entries({ 재판이혼: 'COURT', 조정이혼: 'MEDIATION', 모름: 'OPTIONS' })) {
+      rows.push(['divorce', { perspective: 'petitioner', domestic_violence, divorce_type, spouse_agreement: '합의됨', children: '없음' }, 'AGREED_' + kind]);
+    }
+  }
+  it('중복되지 않는 기존 34개 조합을 검사한다', () => {
+    expect(new Set(rows.map(r => JSON.stringify(r.slice(0, 2)))).size).toBe(34);
+  });
+  it.each(rows)('%s %j → %s', (domain, a, kind) => {
+    const r = resolve(domain, a);
+    expect(r.type_id).toBe('TYPE_' + kind);
+    const items = r.first_action!.items;
+    expect(items.length).toBeGreaterThanOrEqual(2);
+    expect(r.checklist_priority!.length).toBeGreaterThanOrEqual(2);
+    expect(r.legal_basis.length).toBeGreaterThan(0);
+    expect(r.connections.public.some(x => x.phone)).toBe(true);
+    const text = items.join(' ');
+    if (domain === 'wage') expect(text).toMatch(/지급일.*3년.*공제.*입금액/);
+    if (domain === 'rehabilitation') {
+      expect(text.includes('추심 연락')).toBe(a.creditor_pressure === '추심중');
+      expect(text.includes('반복해 받을')).toBe(a.income_status === '불규칙소득');
+      expect(text.includes('한도 이내')).toBe(!Object.values(a).includes('모름'));
+      if (a.debt_scale === '모름') expect(text).toContain('무담보 채무의 부채증명서');
+      if (a.secured_debt === '모름') expect(text).toContain('담보부 채무의 부채증명서');
+    }
+    if (domain === 'inheritance') {
+      expect(text).toMatch(/상속인이 된 사실.*3개월/);
+      expect(text.includes('미확인으로')).toBe(a.debt_status === '모름');
+      expect(text.includes('검인')).toBe(a.has_will === '모름');
+    }
+    if (domain === 'divorce') {
+      if (a.domestic_violence !== '없음') expect(items[0]).toMatch(/112.*1366/);
+      expect(text).toContain(a.divorce_type === '재판이혼' ? '조정을 먼저' : a.divorce_type === '조정이혼' ? '조정조서' : '이혼신고');
+    }
+  });
+  it.each(['wage', 'rehabilitation', 'inheritance', 'divorce'])('%s 답변이 없으면 구체적인 결과를 추측하지 않는다', d => {
+    expect(resolve(d, {}).type_id).toBe('UNRESOLVED');
+  });
+  it('기한 경과가 의심돼도 상속포기 불가로 단정하지 않고 유언 확인을 유지한다', () => {
+    expect(actions('inheritance', { problem_type:'기타', heir_count:'1명', has_will:'모름', debt_status:'모름',
+      death_timing:'6개월이상', renunciation_interest:'아니요' })).toMatch(/132.*미확인.*검인/);
+  });
+  it('이혼 안전과 재산분할이 겹쳐도 조정 안내가 남는다', () => {
+    expect(actions('divorce', { perspective:'petitioner', domestic_violence:'보류', children:'없음', spouse_agreement:'합의됨',
+      divorce_type:'조정이혼', property_status:'재산분할필요' })).toMatch(/112.*재산분할.*조정조서/);
+  });
+  it('진정 후 증빙이 없는 경우 요청 확인과 자료 복원을 함께 안내한다', () => {
+    expect(actions('wage', { problem_type:'기타', wage_issue_type:'기타', progress_stage:'진정제기', evidence_status:'없음' }))
+      .toMatch(/접수번호.*복원.*입금액/);
   });
 });
 

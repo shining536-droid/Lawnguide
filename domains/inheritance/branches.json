@@ -1,8 +1,8 @@
 {
   "_draft": true,
   "domain": "inheritance",
-  "version": "2026-03-17",
-  "resolution_order": ["TYPE_PT_PROCEDURE", "TYPE_PT_DEBT", "TYPE_PT_DISPUTE", "TYPE_PT_WILL", "TYPE_DEBT", "TYPE_RENUNCIATION", "TYPE_WILL_DISPUTE", "TYPE_DIVISION", "TYPE_OK"],
+  "version": "2026-12-16",
+  "resolution_order": ["TYPE_PT_PROCEDURE", "TYPE_PT_DEBT", "TYPE_PT_DISPUTE", "TYPE_PT_WILL", "TYPE_DEBT", "TYPE_RENUNCIATION", "TYPE_WILL_DISPUTE", "TYPE_DIVISION", "TYPE_ESTATE_DEBT_WILL", "TYPE_ESTATE_DEBT_RECORDS", "TYPE_ESTATE_HEIR_WILL", "TYPE_ESTATE_HEIR_RECORDS"],
   "types": [
     {
       "id": "TYPE_PT_PROCEDURE",
@@ -61,11 +61,56 @@
       "priority": 8
     },
     {
-      "id": "TYPE_OK",
-      "name": "기본 확인 안내",
-      "description": "기타 문제로 기본적인 확인 사항을 안내하는 유형",
-      "conditions": { "problem_type": ["기타"] },
+      "id": "TYPE_ESTATE_DEBT_WILL",
+      "name": "상속채무와 유언 확인",
+      "description": "빚의 규모가 확인되지 않았습니다. 재산 처분을 보류하고 상속 관련 기한부터 확인하세요.",
+      "conditions": {
+        "problem_type": "기타",
+        "heir_count": "1명",
+        "debt_status": "모름",
+        "has_will": "모름",
+        "renunciation_interest": "아니요"
+      },
       "priority": 9
+    },
+    {
+      "id": "TYPE_ESTATE_DEBT_RECORDS",
+      "name": "상속채무 조회와 기한 확인",
+      "description": "빚의 규모가 확인되지 않았습니다. 재산 처분을 보류하고 상속 관련 기한부터 확인하세요.",
+      "conditions": {
+        "problem_type": "기타",
+        "heir_count": "1명",
+        "debt_status": "모름",
+        "has_will": "없음",
+        "renunciation_interest": "아니요"
+      },
+      "priority": 10
+    },
+    {
+      "id": "TYPE_ESTATE_HEIR_WILL",
+      "name": "유언 존재와 검인 절차 확인",
+      "description": "다른 상속인이나 미확인 채무가 있는지 확인한 뒤 재산 이전 절차를 정하세요.",
+      "conditions": {
+        "problem_type": "기타",
+        "heir_count": "1명",
+        "debt_status": "채무없음",
+        "has_will": "모름",
+        "renunciation_interest": "아니요"
+      },
+      "priority": 11
+    },
+    {
+      "id": "TYPE_ESTATE_HEIR_RECORDS",
+      "name": "상속인 범위와 재산별 이전 절차 확인",
+      "description": "다른 상속인이나 미확인 채무가 있는지 확인한 뒤 재산 이전 절차를 정하세요.",
+      "conditions": {
+        "problem_type": "기타",
+        "heir_count": "1명",
+        "debt_status": "채무없음",
+        "has_will": "없음",
+        "renunciation_interest": "아니요"
+      },
+      "priority": 12
     }
   ]
 }
