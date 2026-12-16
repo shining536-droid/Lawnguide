@@ -6,7 +6,7 @@ import { DOMAINS } from '@/lib/domains-client';
 import DiagnosisSafety from './DiagnosisSafety';
 import type { ChatProcedure } from '@/lib/procedure-data';
 import ChatResultCard from './ChatResultCard';
-import { UNDECIDED, labelsFor, neutralDocs, prepareSummary, resolveFactChecks, resolveStepResult, type FactCheck } from '@/lib/diagnosis-routing';
+import { UNDECIDED, labelsFor, neutralDocs, nextStepId, prepareSummary, resolveFactChecks, resolveStepResult, type FactCheck } from '@/lib/diagnosis-routing';
 
 /* ─────────────── Types ─────────────── */
 
@@ -59,6 +59,7 @@ interface SubtypeData {
   factChecks: Record<string, FactCheck[]>;
   evidenceChecklist: {
     common: string[];
+    by_subtype?: Record<string, string[]>;
     domain_specific: string[] | Record<string, string[]>;
   };
   resultTemplates: Record<string, Record<string, ResultTemplateItem>>;
@@ -350,23 +351,6 @@ function nextId(): string {
   return `msg-${_msgId}-${Date.now()}`;
 }
 
-/* ─────────────── Helper: resolve next question id ─────────────── */
-
-function resolveNextId(
-  question: Question,
-  value: string,
-  currentAnswers: Record<string, string>,
-): string | undefined {
-  let nextIdVal = question.next[value] ?? question.next[String(value)];
-  if (nextIdVal === '_PERSPECTIVE' && question.next_perspective) {
-    const perspective = currentAnswers['perspective'];
-    if (perspective && question.next_perspective[perspective]) {
-      nextIdVal = question.next_perspective[perspective];
-    }
-  }
-  return nextIdVal;
-}
-
 /* ─────────────── Fact Comment Helper ─────────────── */
 
 function getFactComment(key: string, val: string): string | null {
@@ -485,7 +469,8 @@ function buildSubtypeResultEntry(
   }));
 
   // 절차는 ChatResultCard에서 해당 분야의 절차 자료가 있을 때만 안내한다.
-  const preparation = [...subtypeResult.preparatorySteps, ...firstActionItems].slice(0, 3);
+  const steps = Array.from(new Set(subtypeResult.preparatorySteps));
+  const preparation = [...steps, ...firstActionItems.slice(0, Math.max(0, 3 - steps.length))];
 
   // 무료 상담 기관 — domain-specific + 132
   const publicConnections: ResultEntry['connections']['public'] = [
@@ -513,7 +498,7 @@ function buildSubtypeResultEntry(
     key_checkpoints: [],
     timeline_steps: [],
     actions: {
-      today: subtypeResult.preparatorySteps.slice(3),
+      today: [],
       this_week: [],
       caution: [],
       do_not: [],
@@ -982,8 +967,9 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       }
 
       const required = currentSubtypeData.resultTemplates[perspKey]?.[selectedSubtype ?? '']?.requiredDocs ?? [];
+      const scoped = ec.by_subtype?.[perspKey + ':' + selectedSubtype];
       const allItems = perspKey === UNDECIDED || selectedSubtype === UNDECIDED
-        ? neutralDocs : Array.from(new Set([...commonItems, ...domainItems, ...required]));
+        ? neutralDocs : Array.from(new Set([...(scoped ?? [...commonItems, ...domainItems]), ...required]));
       const options = allItems.map((item) => ({ value: item, label: item }));
       options.push({ value: '_none', label: '없음' });
       options.push({ value: '_other', label: '기타' });
@@ -1193,7 +1179,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
 
       const fieldReflections = REFLECTIONS[currentQuestion.field];
       const reflection = fieldReflections?.[value];
-      const nid = resolveNextId(currentQuestion, value, newAnswers);
+      const nid = nextStepId(currentQuestion, value, newAnswers);
 
       if (reflection) {
         addBotMessage({ type: 'reflection', content: reflection }, () => {
@@ -1246,15 +1232,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     setAnswers(newAnswers);
     setMultiSelectState({});
 
-    const next = currentQuestion.next;
-    let nid = next?.['_next'] ?? (next ? Object.values(next)[0] : undefined);
-    if (nid === '_PERSPECTIVE' && currentQuestion.next_perspective) {
-      const perspective = newAnswers['perspective'];
-      if (perspective && currentQuestion.next_perspective[perspective]) {
-        nid = currentQuestion.next_perspective[perspective];
-      }
-    }
-
+    const nid = nextStepId(currentQuestion, value, newAnswers);
     advanceToNext(nid, newAnswers, history);
   }, [currentQuestion, multiSelectState, answers, history, addMessageImmediate, advanceToNext]);
 

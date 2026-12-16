@@ -1,5 +1,13 @@
 import { chatGuidance, stepGuidance, safetyNotice, procedureIds, needsDivorceSafety } from './diagnosis-guidance';
-import type { BranchesFile, ResultEntry, ResultsFile } from './domains-client';
+import type { BranchesFile, Question, ResultEntry, ResultsFile } from './domains-client';
+
+/** 지금 고른 응답과 앞선 답변이 함께 맞을 때만 조건부 이동을 우선한다. */
+export function nextStepId(q: Question, value: string, answers: Record<string, string>) {
+  const rule = q.next_if?.find(r => r.on === value && r.values.includes(answers[r.field]));
+  if (rule) return rule.target;
+  const next = q.type === 'multiselect' ? q.next._next ?? Object.values(q.next)[0] : q.next[value];
+  return next === '_PERSPECTIVE' ? q.next_perspective?.[answers.perspective] : next;
+}
 
 /** 결과 순서와 조건을 명시적으로 따른다. 일치하지 않으면 임의의 유형을 선택하지 않는다. */
 export function resolveResult(branches: BranchesFile, answers: Record<string, string | boolean>): string | null {
@@ -28,7 +36,8 @@ export function resolveStepResult(
       ...matched,
       first_action: {
         title: '먼저 확인할 내용', ...matched.first_action,
-        items: Array.from(new Set([...items, ...(matched.first_action?.items ?? [])])).slice(0, 4),
+        // 복합 상황에서 답변별 주의사항과 해당 유형의 첫 행동을 모두 유지한다.
+        items: Array.from(new Set([...items, ...(matched.first_action?.items ?? [])])).slice(0, Math.max(4, items.length + 1)),
       },
     };
   }
@@ -141,7 +150,8 @@ export function prepareSummary(
     const notice = safetyNotice(domain, role === 'victim', subtype);
     if (notice) items.unshift(notice.text + (notice.support ? ' 긴급 신고 112 · 상담 1366' : ''));
   }
-  const procedureId = incomplete ? undefined : procedureIds[[domain, role, subtype].join(':')];
+  const missingTitle = domain === 'child-support' && confirmed['agreement-type'] !== '법원 판결/조정';
+  const procedureId = incomplete || missingTitle ? undefined : procedureIds[[domain, role, subtype].join(':')];
   const consultationTopic = domain === 'divorce' && needsDivorceSafety(subtype, confirmed)
     ? 'divorceSafety'
     : incomplete || ['offender', 'falsely_accused', 'landlord', 'employer'].includes(role) ? 'COMMON' : domain;

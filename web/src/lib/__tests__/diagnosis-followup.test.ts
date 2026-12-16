@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { DOMAINS, getBranches, getQuestions, getResults } from '@/lib/domains';
-import { resolveStepResult } from '@/lib/diagnosis-routing';
+import { nextStepId, resolveStepResult } from '@/lib/diagnosis-routing';
 import { chatGuidance } from '@/lib/diagnosis-guidance';
 import { loadChatProcedureData } from '@/lib/procedure-data';
 
@@ -57,6 +57,7 @@ describe('기존 미분류 분기의 회귀 검사', () => {
     const b = getBranches(d), r = getResults(d);
     // 같은 다음 문항으로 이동하고 결과 조건에 쓰이지 않는 선택지만 대표값으로 묶는다.
     const fields = new Set(['perspective', ...b.types.flatMap(t => [t.conditions, ...(t.alternative_conditions ?? [])].flatMap(Object.keys))]);
+    for (const q of questions) for (const rule of q.next_if ?? []) fields.add(rule.field);
     const walk = (id: string, a: Answers, depth: number) => {
       if (id === 'RESULT') {
         expect(resolveStepResult(b, r, a).type_id).not.toMatch(/TYPE_OK|UNRESOLVED/);
@@ -67,8 +68,8 @@ describe('기존 미분류 분기의 회귀 검사', () => {
       const unique = new Set<string>();
       for (const o of q.options) {
         const v = String(o.value);
-        const target = q.type === 'multiselect' ? q.next._next ?? Object.values(q.next)[0] : q.next[v];
-        const next = target === '_PERSPECTIVE' ? q.next_perspective![a.perspective] : target;
+        const next = nextStepId(q, v, a);
+        if (!next) throw Error('연결되지 않은 응답 ' + id + ' ' + v);
         const key = next + '|' + (fields.has(q.field) ? v : '');
         if (unique.has(key)) continue;
         unique.add(key);

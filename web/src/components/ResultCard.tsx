@@ -1,6 +1,5 @@
 'use client';
 
-import { useState } from 'react';
 import type { ResultEntry, DocumentItem, KeyCheckpoint, TimelineStep, FirstAction } from '@/lib/domains';
 
 interface ResultCardProps {
@@ -13,7 +12,7 @@ interface ResultCardProps {
 }
 
 import {
-  splitEvidence,
+  useEvidenceChecklist,
   EvidenceSplit,
   LawyerQuestions,
   ReportSaveBanner,
@@ -80,10 +79,6 @@ function renderTemplate(template: string, answers: Record<string, string>, resul
   return template.replace(/\{(\w+)\}/g, (_, field) => {
     return vars[field] || TEMPLATE_FALLBACKS[field] || '';
   });
-}
-
-function isDocumentItemArray(docs: string[] | DocumentItem[]): docs is DocumentItem[] {
-  return docs.length > 0 && typeof docs[0] === 'object';
 }
 
 // [A] Safety Warning
@@ -310,43 +305,35 @@ function PrepMemo({ answers }: { answers: Record<string, string> }) {
 
 // [I] Priority-split Checklist
 function PriorityChecklist({
-  priority,
-  optional,
-  documents,
-  answers,
+  priority = [],
+  optional = [],
+  fallback,
+  checkedDocs,
+  toggleDoc,
 }: {
   priority?: DocumentItem[];
   optional?: DocumentItem[];
-  documents?: string[] | DocumentItem[];
-  answers?: Record<string, string>;
+  fallback: DocumentItem[];
+  checkedDocs: boolean[];
+  toggleDoc: (index: number) => void;
 }) {
-  const existingDocs = answers?.existing_docs?.split(',') ?? [];
-  const [checked, setChecked] = useState<Record<string, boolean>>({});
-
-  const toggleCheck = (key: string) => {
-    setChecked((prev) => ({ ...prev, [key]: !prev[key] }));
-  };
-
-  // Use priority/optional if available, otherwise fall back to documents
-  const hasPrioritySplit = (priority && priority.length > 0) || (optional && optional.length > 0);
-
-  const renderDocItem = (doc: DocumentItem, i: number, prefix = '') => {
-    const key = `${prefix}${i}`;
-    const autoHas = doc.status === 'has' || existingDocs.includes(doc.label);
-    const isChecked = checked[key] || autoHas;
+  const renderDocItem = (doc: DocumentItem, i: number) => {
+    const isChecked = checkedDocs[i];
     return (
-      <div
+      <button
+        type="button"
         key={i}
-        className="cursor-pointer rounded-lg bg-gray-50 px-4 py-3.5"
-        onClick={() => !autoHas && toggleCheck(key)}
+        aria-pressed={isChecked}
+        className="block w-full cursor-pointer rounded-lg bg-gray-50 px-4 py-3.5 text-left"
+        onClick={() => toggleDoc(i)}
       >
-        <p className={`text-base font-semibold ${isChecked ? 'text-gray-500' : 'text-gray-800'}`}>
+        <span className={`block text-base font-semibold ${isChecked ? 'text-gray-500' : 'text-gray-800'}`}>
           {doc.label}
-        </p>
+        </span>
         {doc.note && (
-          <p className="mt-1 text-sm leading-relaxed text-gray-500">{doc.note}</p>
+          <span className="mt-1 block text-sm leading-relaxed text-gray-500">{doc.note}</span>
         )}
-        <p className={`mt-1.5 flex items-center gap-1.5 text-sm font-medium ${isChecked ? 'text-green-600' : 'text-orange-600'}`}>
+        <span className={`mt-1.5 flex items-center gap-1.5 text-sm font-medium ${isChecked ? 'text-green-600' : 'text-orange-600'}`}>
           <span
             className={`inline-flex items-center justify-center rounded border-2 ${isChecked ? 'border-green-500 bg-green-500 text-white' : 'border-gray-300 bg-white'}`}
             style={{ width: '22px', height: '22px', fontSize: '14px' }}
@@ -354,12 +341,12 @@ function PriorityChecklist({
             {isChecked ? '\u2713' : ''}
           </span>
           {isChecked ? '준비 완료' : '준비 필요'}
-        </p>
-      </div>
+        </span>
+      </button>
     );
   };
 
-  if (hasPrioritySplit) {
+  if (priority.length || optional.length) {
     return (
       <section id="checklist" className="rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
         <h3 className="mb-4 text-xl font-bold text-navy-700 md:text-2xl">상담 전 체크리스트</h3>
@@ -369,7 +356,7 @@ function PriorityChecklist({
               <span className="flex h-5 w-5 items-center justify-center rounded bg-red-100 text-xs">!</span>
               반드시 준비
             </h4>
-            <div className="space-y-2.5">{priority.map((doc, i) => renderDocItem(doc, i, 'p'))}</div>
+            <div className="space-y-2.5">{priority.map(renderDocItem)}</div>
           </div>
         )}
         {optional && optional.length > 0 && (
@@ -378,53 +365,18 @@ function PriorityChecklist({
               <span className="flex h-5 w-5 items-center justify-center rounded bg-gray-100 text-xs">+</span>
               있으면 좋은 것
             </h4>
-            <div className="space-y-2.5">{optional.map((doc, i) => renderDocItem(doc, i, 'o'))}</div>
+            <div className="space-y-2.5">{optional.map((doc, i) => renderDocItem(doc, priority.length + i))}</div>
           </div>
         )}
       </section>
     );
   }
 
-  // Fallback: use legacy documents field
-  if (!documents || documents.length === 0) return null;
-
-  if (isDocumentItemArray(documents)) {
-    return (
-      <section id="checklist" className="rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
-        <h3 className="mb-4 text-xl font-bold text-navy-700 md:text-2xl">상담 전 체크리스트</h3>
-        <div className="space-y-2.5">{documents.map((doc, i) => renderDocItem(doc, i, 'd'))}</div>
-      </section>
-    );
-  }
-
+  if (!fallback.length) return null;
   return (
     <section id="checklist" className="rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
       <h3 className="mb-4 text-xl font-bold text-navy-700 md:text-2xl">상담 전 체크리스트</h3>
-      <div className="space-y-2.5">
-        {documents.map((doc, i) => {
-          const key = `s${i}`;
-          const autoHas = existingDocs.includes(doc);
-          const isChecked = checked[key] || autoHas;
-          return (
-            <div
-              key={i}
-              className="cursor-pointer rounded-lg bg-gray-50 px-4 py-3.5"
-              onClick={() => !autoHas && toggleCheck(key)}
-            >
-              <p className={`text-base font-semibold ${isChecked ? 'text-gray-500' : 'text-gray-800'}`}>{doc}</p>
-              <p className={`mt-1.5 flex items-center gap-1.5 text-sm font-medium ${isChecked ? 'text-green-600' : 'text-orange-600'}`}>
-                <span
-                  className={`inline-flex items-center justify-center rounded border-2 ${isChecked ? 'border-green-500 bg-green-500 text-white' : 'border-gray-300 bg-white'}`}
-                  style={{ width: '22px', height: '22px', fontSize: '14px' }}
-                >
-                  {isChecked ? '\u2713' : ''}
-                </span>
-                {isChecked ? '준비 완료' : '준비 필요'}
-              </p>
-            </div>
-          );
-        })}
-      </div>
+      <div className="space-y-2.5">{fallback.map(renderDocItem)}</div>
     </section>
   );
 }
@@ -536,7 +488,12 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
     ...(result.checklist_priority ?? []),
     ...(result.checklist_optional ?? []),
   ];
-  const evidenceBuckets = splitEvidence(reportDocs, answers);
+  const fallback = (result.documents ?? []).map((doc): DocumentItem =>
+    typeof doc === 'string' ? { label: doc, status: 'need' } : doc,
+  );
+  const { checkedDocs, toggleDoc, evidenceBuckets } = useEvidenceChecklist(
+    reportDocs.length ? reportDocs : fallback, answers?.existing_docs?.split(',') ?? [],
+  );
   const isOk = result.type_id === 'TYPE_OK';
 
   const scrollTo = (target: string) => {
@@ -617,8 +574,9 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       <PriorityChecklist
         priority={result.checklist_priority}
         optional={result.checklist_optional}
-        documents={result.documents}
-        answers={answers}
+        fallback={fallback}
+        checkedDocs={checkedDocs}
+        toggleDoc={toggleDoc}
       />
 
       {/* Caution Items */}

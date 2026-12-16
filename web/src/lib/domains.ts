@@ -64,6 +64,7 @@ export interface Question {
   next: Record<string, string>;
   description?: string;
   next_perspective?: Record<string, string>;
+  next_if?: { field: string; values: string[]; on: string; target: string }[];
 }
 
 export interface DocumentItem {

@@ -1,7 +1,7 @@
 {
   "_draft": true,
   "domain": "industrial-accident2",
-  "version": "2026-03-08",
+  "version": "2026-12-16",
   "totalQuestions": 10,
   "questions": [
     {
@@ -134,6 +134,9 @@
         { "value": "승인", "label": "승인되었습니다" },
         { "value": "불승인", "label": "불승인(거부)되었습니다" }
       ],
+      "next_if": [
+        { "field": "benefit_type", "values": ["요양급여", "휴업급여", "유족급여", "간병급여", "재활"], "on": "승인", "target": "Q009" }
+      ],
       "next": {
         "미신청": "RESULT",
         "심사중": "RESULT",
@@ -173,6 +176,9 @@
       "options": [
         { "value": "불복검토", "label": "예, 불복을 검토하고 있습니다" },
         { "value": "아니요", "label": "아니요 또는 아직 결정 전입니다" }
+      ],
+      "next_if": [
+        { "field": "benefit_type", "values": ["유족급여", "간병급여"], "on": "아니요", "target": "RESULT" }
       ],
       "next": {
         "불복검토": "RESULT",

@@ -15,6 +15,11 @@ const recording = '영상이나 사진을 새로 내려받거나 복제하지 �
 const phishing = '돈을 보냈다면 금액과 관계없이 즉시 112와 금융회사에 연락해 지급정지를 요청하세요. 의심되는 기기 대신 안전한 전화기를 이용하세요.';
 const assault = '단순폭행은 1심 판결 선고 전 명시한 처벌불원 의사가 중요합니다. 합의만으로 처벌이 면제되지는 않으며 상해·특수폭행에는 같은 규칙이 적용되지 않습니다.';
 const forcedShare = '유류분 반환청구는 상속개시와 반환 대상 증여 또는 유증 사실을 모두 안 때부터 1년, 상속개시부터 10년의 시효를 함께 확인하세요.';
+const succession = '사망 사실과 자신이 상속인이 된 사실을 모두 안 날을 기록하세요. 상속포기·한정승인은 원칙적으로 그날부터 3개월 이내에 가정법원에 신고합니다.';
+const excessDebt = '재산 처분을 보류하세요. 중대한 과실 없이 기간 내 채무 초과를 몰랐다가 단순승인한 경우, 채무 초과를 안 날부터 3개월 내 특별한정승인이 가능한지 즉시 상담하세요.';
+const taxReturn = '상속세 신고 대상이라면 원칙적으로 상속개시일이 속하는 달의 말일부터 6개월 이내입니다. 국외 주소 등 예외는 세무서에 확인하세요.';
+const parenting = '미성년 자녀의 생활과 안전을 먼저 확인하고 양육자·양육비·면접교섭에 관해 합의된 점과 남은 쟁점을 나누어 적으세요.';
+const pupil = '위험이 계속되면 안전한 곳에서 112에 신고하고 학교에 분리·보호조치와 상담 지원을 요청하세요.';
 const distribution = '배당기일과 배당표를 확인하세요. 이의가 있으면 기일 전 상담하고, 이의 진술 후 필요한 소 제기와 배당기일부터 1주 이내 집행법원 증명서류 제출 요건을 확인하세요.';
 const payment = '법원의 대금지급기한 통지서를 확인하세요. 원칙적으로 매각허가결정 확정일부터 1개월 안의 날로 법원이 정합니다.';
 
@@ -61,7 +66,7 @@ export function chatGuidance(domain: string, role: string, subtype: string, fact
   switch (domain) {
     case 'school-violence': {
       const stage = facts['committee-stage'];
-      if (stage === '결과 통보됨') return [schoolAppeal, '통지서와 봉투, 전자 통지 내역을 가지고 불복 가능 여부를 상담하세요.'];
+      if (stage === '결과 통보됨') return [...(victim ? [pupil] : []), schoolAppeal, '통지서와 봉투, 전자 통지 내역을 가지고 불복 가능 여부를 상담하세요.'];
       const school = victim
         ? facts['school-report'] === '학교 신고 완료' ? '학교에 접수 내역과 분리·보호조치 진행 상황을 확인하세요.' : '학교에 피해 사실을 알리고 분리·보호가 필요한지 상담하세요.'
         : stage === '신고 접수됨' ? '학교에 신고 내용과 의견 제출 일정을 문의하고 자녀의 설명과 확인된 사실을 나눠 적으세요.' : '심의 일정과 의견서 제출 기한을 확인하고 자녀의 설명과 관련 자료를 정리하세요.';
@@ -118,8 +123,9 @@ export function chatGuidance(domain: string, role: string, subtype: string, fact
           ...(missing ? ['추가 자료를 구하려고 위험을 감수하지 마세요. 자료 없이도 상담을 요청할 수 있습니다.'] : [])];
       }
       if (role === 'falsely_accused') return [missing ? '상대방의 주장과 다른 사실을 날짜순으로 적고 확인 가능한 자료를 상담하세요.' : '상대방 주장과 다른 부분을 표시하고 적법하게 확보한 자료와 법원 서류를 대조하세요.'];
-      if (consent === '동의함') return ['양쪽 모두 동의하는지 확인하고 가정법원에 협의이혼 의사확인 절차와 필요한 서류를 문의하세요.'];
-      return [consent === '반대함' ? '이혼에 이견이 있으므로 조정이나 재판 절차에 필요한 자료를 상담하세요.' : '합의된 사항과 이견을 나누고 법원 서류가 있다면 답변 기한을 확인하세요.'];
+      const care = facts.children && facts.children !== '없음' ? [parenting] : [];
+      if (consent === '동의함') return [...care, '양쪽 모두 동의하는지 확인하고 가정법원에 협의이혼 의사확인 절차와 필요한 서류를 문의하세요.'];
+      return [...care, consent === '반대함' ? '이혼에 이견이 있으므로 조정이나 재판 절차에 필요한 자료를 상담하세요.' : '합의된 사항과 이견을 나누고 법원 서류가 있다면 답변 기한을 확인하세요.'];
     }
     case 'child-sex-crime':
       return [childSafety, recording, reported ? receipt : '해바라기센터에 아동 진료와 심리 지원을 문의하세요.',
@@ -139,9 +145,10 @@ export function chatGuidance(domain: string, role: string, subtype: string, fact
         : [facts['police-report'] === '출석요구 받음' ? '출석요구서에서 조사 일시와 혐의를 확인하고 변호인과 상의하세요.' : investigation(facts),
           ...(facts.cctv === '있음' ? [camera] : []), subtype === 'self-defense' ? '공격과 대응의 순서, 당시 위험과 대응을 멈춘 시점을 구분해 적으세요.' : contact, assault];
     case 'inheritance': {
-      const deadline = '상속포기·한정승인은 원칙적으로 상속개시가 있음을 안 날부터 3개월 내 가정법원에 신고합니다. 사망일과 본인이 상속인임을 안 날을 구분하세요.';
-      const steps = subtype === 'forced-share' ? [forcedShare] : [deadline];
-      if (facts['fc-i-h3'] === '빚이 더 많음') steps.push('재산 처분을 보류하고 즉시 상담하세요. 기간이 지났다면 특별한정승인 요건도 확인하세요.');
+      const steps = [succession];
+      if (facts['fc-i-h3'] === '빚이 더 많음') steps.push(excessDebt);
+      if (subtype === 'forced-share') steps.push(forcedShare);
+      if (subtype === 'inheritance-tax') steps.push(taxReturn);
       if (facts['fc-i-h4'] === '예' || subtype === 'property-dispute') steps.push('가족관계증명서, 유언장과 생전 증여 자료를 준비하세요.');
       return steps;
     }
@@ -178,8 +185,10 @@ function payReview(a: Facts) {
 export function stepGuidance(domain: string, answers: Facts): string[] {
   const victim = answers.perspective === '피해';
   switch (domain) {
-    case 'school-violence': return answers.progress_stage === '결과통보'
-      ? [schoolAppeal] : [];
+    case 'school-violence': return [
+      ...(victim && answers.severity === '심각' ? [pupil] : []),
+      ...(answers.progress_stage === '결과통보' ? [schoolAppeal] : []),
+    ];
     case 'sex-crime':
       return answers.crime_subtype === '강제추행'
         ? [...(victim && answers.urgency === '긴급' ? ['안전한 곳에서 즉시 112에 신고하고 필요한 진료를 받으세요.'] : []), indecentAssault] : [];
@@ -204,21 +213,33 @@ export function stepGuidance(domain: string, answers: Facts): string[] {
     case 'child-sex-crime': return victim ? [childSafety, recording] : [recording];
     case 'digital-sex-crime': return [recording, ...(victim ? ['1366에 삭제 지원과 재유포 모니터링을 문의하세요.'] : [])];
     case 'stalking': return victim ? [stalking, ...(answers.protection_order === '있음' ? ['기존 보호조치의 기간과 내용을 확인하고 위반 시 112에 알리세요.'] : [])] : [];
-    case 'assault':
-      if (answers.assault_type === '협박') return [];
-      return victim ? [treatment(['치료받음', '치료중'].includes(answers.medical_treatment)), assault] : [assault];
+    case 'assault': {
+      const emergency = victim && answers.injury_level === '중상'
+        ? ['응급상황이면 즉시 119에 구조를 요청하고, 위협이 계속되면 안전한 곳에서 112에 신고하세요.'] : [];
+      if (answers.assault_type === '협박') return emergency;
+      return victim ? [...emergency, treatment(['치료받음', '치료중'].includes(answers.medical_treatment)), assault] : [assault];
+    }
     case 'inheritance': {
-      const actions = answers.problem_type === '상속분쟁' ? [forcedShare] : [];
-      if (answers.debt_status === '모름' || answers.problem_type === '기타') {
-        actions.push('사망 사실과 자신이 상속인이 된 사실을 모두 안 날을 기록하세요. 상속포기·한정승인은 원칙적으로 그날부터 3개월 이내에 가정법원에 신고합니다.');
+      const actions: string[] = [];
+      if (answers.debt_status !== '채무없음' || ['기타', '채무상속'].includes(answers.problem_type)
+        || ['한정승인검토', '상속포기검토'].includes(answers.renunciation_interest)) {
+        actions.push(succession);
+        if (answers.debt_status === '채무있음') actions.push(excessDebt);
         if (['3~6개월', '6개월이상'].includes(answers.death_timing)) {
           actions.push('사망 후 경과 기간만으로 기한이 지났다고 판단하지 마세요. 통지서와 수령일을 가지고 오늘 바로 132에 상담하세요.');
         }
       }
+      if (answers.problem_type === '상속분쟁') actions.push(forcedShare);
+      if (answers.problem_type === '상속절차') actions.push(taxReturn);
       return actions;
     }
     case 'divorce': {
+      if (answers.domestic_violence === '있음') return [];
       const actions = ['모름', '보류'].includes(answers.domestic_violence) ? [violence] : [];
+      if (answers.children === '있음') {
+        actions.push(parenting);
+        if (answers.progress_stage === '소송중') actions.push('법원 기일과 제출 기한을 확인하고, 양육비나 자녀 보호가 급하면 가정법원에 양육에 관한 사전처분을 문의하세요.');
+      }
       if (answers.perspective === 'petitioner' && answers.spouse_agreement === '합의됨'
         && answers.children === '없음' && answers.divorce_type !== '협의이혼') {
         if (answers.property_status === '재산분할필요') {
