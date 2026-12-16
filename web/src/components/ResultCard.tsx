@@ -115,6 +115,8 @@ function FirstActionBox({ firstAction, onScrollTo }: { firstAction: FirstAction;
           {firstAction.buttons.map((btn, i) => (
             <button
               key={i}
+              type="button"
+              aria-controls={btn.target}
               onClick={() => onScrollTo?.(btn.target)}
               className="rounded-lg bg-primary-600 px-4 py-2 text-sm font-semibold text-white hover:bg-primary-700 transition-colors"
             >
@@ -348,13 +350,13 @@ function PriorityChecklist({
 
   if (priority.length || optional.length) {
     return (
-      <section id="checklist" className="rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
+      <section id="checklist" tabIndex={-1} className="scroll-mt-24 rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
         <h3 className="mb-4 text-xl font-bold text-navy-700 md:text-2xl">상담 전 체크리스트</h3>
         {priority && priority.length > 0 && (
           <div className="mb-4">
             <h4 className="mb-2 flex items-center gap-2 text-base font-semibold text-red-700">
               <span className="flex h-5 w-5 items-center justify-center rounded bg-red-100 text-xs">!</span>
-              반드시 준비
+              먼저 확인할 자료
             </h4>
             <div className="space-y-2.5">{priority.map(renderDocItem)}</div>
           </div>
@@ -374,7 +376,7 @@ function PriorityChecklist({
 
   if (!fallback.length) return null;
   return (
-    <section id="checklist" className="rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
+    <section id="checklist" tabIndex={-1} className="scroll-mt-24 rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
       <h3 className="mb-4 text-xl font-bold text-navy-700 md:text-2xl">상담 전 체크리스트</h3>
       <div className="space-y-2.5">{fallback.map(renderDocItem)}</div>
     </section>
@@ -384,7 +386,7 @@ function PriorityChecklist({
 // [J] Free Help Institutions
 function PublicConnections({ connections }: { connections: { name: string; phone?: string; url?: string; note?: string }[] }) {
   return (
-    <section id="institutions" className="rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
+    <section id="institutions" tabIndex={-1} className="scroll-mt-24 rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm">
       <h3 className="mb-4 text-xl font-bold text-navy-700 md:text-2xl">무료로 도움받을 수 있는 곳</h3>
       <div className="space-y-2">
         {connections.map((conn, i) => (
@@ -503,9 +505,31 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
   );
   const isOk = result.type_id === 'TYPE_OK';
 
+  // 같은 행동은 가장 먼저 나오는 곳에 남긴다. 기한이나 예외가 한 글자라도 다르면 보존한다.
+  const shown = new Set<string>();
+  const unique = (items: string[] = []) => items.filter(item => {
+    const key = item.trim().replace(/\s+/g, ' ').replace(/\.$/, '');
+    if (!key || shown.has(key)) return false;
+    shown.add(key);
+    return true;
+  });
+  const first = result.first_action;
+  const firstItems = unique(first?.items);
+  const today = unique(actions?.today);
+  const thisWeek = unique(actions?.this_week);
+  const buttons = [
+    { target: 'checklist', label: '체크리스트 보기', available: reportDocs.length || fallback.length },
+    { target: 'institutions', label: '무료 상담 기관', available: result.connections?.public?.length },
+  ].filter(btn => btn.available).map(({ target, label }) =>
+    first?.buttons?.find(btn => btn.target === target) ?? { target, label }
+  );
+
   const scrollTo = (target: string) => {
     const el = document.getElementById(target);
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (!el) return;
+    el.focus({ preventScroll: true });
+    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ behavior: reduced ? 'instant' : 'smooth', block: 'start' });
   };
 
   // TYPE_OK: compact view
@@ -544,7 +568,7 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       {result.safety_warning && <SafetyWarning message={result.safety_warning} />}
 
       {/* [B] First Action Box */}
-      {result.first_action && <FirstActionBox firstAction={result.first_action} onScrollTo={scrollTo} />}
+      {first && <FirstActionBox firstAction={{ ...first, items: firstItems, buttons }} onScrollTo={scrollTo} />}
 
       {/* [C] Status Summary */}
       <StatusSummary result={result} answers={answers} />
@@ -558,10 +582,10 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       )}
 
       {/* [E] Today's Items */}
-      {actions?.today && actions.today.length > 0 && <TodayItems items={actions.today} />}
+      {today.length > 0 && <TodayItems items={today} />}
 
       {/* [F] This Week's Items */}
-      {actions?.this_week && actions.this_week.length > 0 && <ThisWeekItems items={actions.this_week} />}
+      {thisWeek.length > 0 && <ThisWeekItems items={thisWeek} />}
 
       {/* 이 분야 변호사 광고 — 핵심 안내(지금 할 일) 바로 다음, 상세 절차 앞 (2026-12-11) */}
       <section className="report-hide rounded-xl border border-gray-200 bg-white p-4 shadow-sm empty:hidden md:p-8">

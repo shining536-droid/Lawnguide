@@ -34,17 +34,19 @@ function checkReport(domain: string, answers: Answers, result: ResultEntry) {
       }
       if (agency.url) {
         expect(new URL(agency.url).protocol, key).toBe('https:');
-        expect(contacts.querySelector(`a[href="${agency.url}"]`)?.rel, key).toContain('noreferrer');
+        expect(contacts.querySelector<HTMLAnchorElement>(`a[href="${agency.url}"]`)?.rel, key).toContain('noreferrer');
       }
     }
-    for (const { target, label } of result.first_action?.buttons ?? []) {
+    expect(root.querySelectorAll('button[aria-controls]').length, context).toBe(2);
+    for (const target of ['checklist', 'institutions']) {
       const section = root.querySelector<HTMLElement>('#' + target);
       expect(section, context).toBeTruthy();
       section!.scrollIntoView = vi.fn();
-      const button = Array.from(root.querySelectorAll('button')).find(el => el.textContent?.startsWith(label));
+      const button = root.querySelector(`button[aria-controls="${target}"]`);
       expect(button, context).toBeTruthy();
       fireEvent.click(button!);
       expect(section!.scrollIntoView, context).toHaveBeenCalledOnce();
+      expect(document.activeElement, context).toBe(section);
     }
   } finally {
     view.unmount();

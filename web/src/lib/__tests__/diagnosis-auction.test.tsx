@@ -26,6 +26,25 @@ const scenarios = [
 ] as const;
 
 describe('부동산 경매 결과별 자료와 이동 버튼', () => {
+  it('반복 안내는 처음에만 표시하고 기한이 다른 안내는 유지한다', () => {
+    const result = resolveStepResult(branches, results, { participant_role: '채권자' });
+    const task = '배당표를 확인하세요';
+    const extra = '배당기일 전에 배당표를 확인하세요.';
+    const { container } = render(<ResultCard result={{
+      ...result, first_action: { title: '먼저 확인할 내용', items: [task] },
+      actions: { today: [task + '.'], this_week: [task, extra] },
+    }} />);
+    expect(within(container).getAllByText(/^배당표를 확인하세요\.?$/)).toHaveLength(1);
+    expect(within(container).getByText(extra)).toBeTruthy();
+    expect(container.textContent).not.toContain('오늘 확인할 사항');
+  });
+
+  it('준비 목록과 기관이 없는 예비 결과에는 이동 버튼이 없다', () => {
+    const result = resolveStepResult(branches, results, {});
+    const { container } = render(<ResultCard result={result} />);
+    expect(container.querySelector('button[aria-controls]')).toBeNull();
+  });
+
   it.each(scenarios)('%s 자료 준비와 기관 안내가 실제 화면에 연결된다', (type, participant_role, problem_type, auction_stage, label, guidance) => {
     const answers = {
       participant_role, problem_type, auction_stage,
