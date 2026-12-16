@@ -78,9 +78,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "법원 가사소송 안내",
-            "phone": null,
-            "note": "상속포기·한정승인 심판 신청 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "가사 절차와 신청 서식 확인"
           }
         ],
         "professional": [
@@ -182,9 +182,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "법원 가사소송 안내",
-            "phone": null,
-            "note": "상속포기·한정승인 심판 신청 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "가사 절차와 신청 서식 확인"
           }
         ],
         "professional": [
@@ -290,9 +290,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "법원 가사소송 안내",
-            "phone": null,
-            "note": "유언 검인 및 상속 관련 심판 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "가사 절차와 신청 서식 확인"
           }
         ],
         "professional": [
@@ -394,9 +394,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "법원 가사소송 안내",
-            "phone": null,
-            "note": "상속재산 분할 조정 및 심판 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "가사 절차와 신청 서식 확인"
           }
         ],
         "professional": [
@@ -486,9 +486,9 @@
       "connections": {
         "public": [
           {
-            "name": "정부24(안심상속 원스톱)",
-            "phone": null,
-            "note": "피상속인의 재산·채무 일괄 조회 서비스"
+            "name": "정부24 안심상속 원스톱",
+            "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17400000001",
+            "note": "사망자 재산조회 통합처리 신청"
           },
           {
             "name": "대한법률구조공단",
@@ -496,9 +496,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "법원",
-            "phone": null,
-            "note": "상속등기 및 관련 절차 안내"
+            "name": "대한민국 법원 인터넷등기소",
+            "url": "https://www.iros.go.kr/",
+            "note": "부동산 등기 절차와 서식 확인"
           }
         ],
         "professional": [
@@ -584,9 +584,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "법원",
-            "phone": null,
-            "note": "상속포기·한정승인 심판 신청 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "가사 절차와 신청 서식 확인"
           }
         ],
         "professional": [
@@ -683,9 +683,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "대한법률구조재단",
-            "phone": null,
-            "note": "법률 구조 및 상담 지원"
+            "name": "대한변협 법률구조재단",
+            "url": "https://www.legalaid.or.kr/",
+            "note": "법률구조 대상과 신청 방법 확인"
           }
         ],
         "professional": [
@@ -846,9 +846,9 @@
             "note": "무료 법률상담"
           },
           {
-            "name": "법원 가사소송 안내",
-            "phone": null,
-            "note": "상속 관련 절차 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "가사 절차와 신청 서식 확인"
           }
         ],
         "professional": [
@@ -906,9 +906,9 @@
             "note": "무료 법률상담"
           },
           {
-            "name": "법원 가사소송 안내",
-            "phone": null,
-            "note": "상속 관련 절차 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "가사 절차와 신청 서식 확인"
           }
         ],
         "professional": [
@@ -970,9 +970,9 @@
             "note": "무료 법률상담"
           },
           {
-            "name": "법원 가사소송 안내",
-            "phone": null,
-            "note": "상속 관련 절차 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "가사 절차와 신청 서식 확인"
           }
         ],
         "professional": [
@@ -1030,9 +1030,9 @@
             "note": "무료 법률상담"
           },
           {
-            "name": "법원 가사소송 안내",
-            "phone": null,
-            "note": "상속 관련 절차 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "가사 절차와 신청 서식 확인"
           }
         ],
         "professional": [

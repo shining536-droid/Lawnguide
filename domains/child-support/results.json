@@ -489,9 +489,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "가정법원",
-            "phone": null,
-            "note": "양육비 청구 조정·심판 안내"
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
+            "note": "양육비 청구 절차와 서식 확인"
           }
         ],
         "professional": [

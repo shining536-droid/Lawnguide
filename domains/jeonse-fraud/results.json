@@ -711,9 +711,9 @@
             "note": "무료 법률상담 및 소송 지원"
           },
           {
-            "name": "대한법원 나의사건검색",
-            "url": "https://www.scourt.go.kr",
-            "note": "경매 사건 진행 상황 확인"
+            "name": "대한민국 법원 나의 사건검색",
+            "url": "https://www.scourt.go.kr/portal/information/events/search/search.jsp",
+            "note": "사건번호로 진행 상황 확인"
           }
         ],
         "professional": [
@@ -821,8 +821,9 @@
             "note": "긴급 임대주택 신청"
           },
           {
-            "name": "주거복지센터",
-            "note": "주거급여 상담 및 신청 안내"
+            "name": "마이홈 주거급여 안내",
+            "url": "https://www.myhome.go.kr/hws/portal/cont/selectHousingBenefitView.do",
+            "note": "주거급여 지원 대상과 신청 방법 확인"
           }
         ],
         "professional": [

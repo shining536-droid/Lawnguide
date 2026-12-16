@@ -79,13 +79,13 @@
           },
           {
             "name": "한국공인중개사협회",
-            "phone": null,
-            "note": "중개 과정 하자 고지 관련 상담"
+            "url": "https://www.kar.or.kr/",
+            "note": "중개사고 관련 공제제도 확인"
           },
           {
-            "name": "국토교통부 실거래가 공개",
-            "phone": null,
-            "note": "실거래가 확인 및 거래 정보 조회"
+            "name": "국토교통부 실거래가 공개시스템",
+            "url": "https://rt.molit.go.kr/",
+            "note": "지역과 거래 시점별 실거래가 확인"
           }
         ],
         "professional": [
@@ -185,13 +185,13 @@
           },
           {
             "name": "한국공인중개사협회",
-            "phone": null,
-            "note": "중개 관련 분쟁 상담 및 조정"
+            "url": "https://www.kar.or.kr/",
+            "note": "중개사고 관련 공제제도 확인"
           },
           {
-            "name": "국토교통부 실거래가 공개",
-            "phone": null,
-            "note": "실거래가 확인 및 거래 정보 조회"
+            "name": "국토교통부 실거래가 공개시스템",
+            "url": "https://rt.molit.go.kr/",
+            "note": "지역과 거래 시점별 실거래가 확인"
           }
         ],
         "professional": [
@@ -291,13 +291,13 @@
           },
           {
             "name": "한국공인중개사협회",
-            "phone": null,
-            "note": "공인중개사 관련 분쟁 상담 및 신고"
+            "url": "https://www.kar.or.kr/",
+            "note": "중개사고 관련 공제제도 확인"
           },
           {
-            "name": "국토교통부 실거래가 공개",
-            "phone": null,
-            "note": "실거래가 확인 및 거래 정보 조회"
+            "name": "국토교통부 실거래가 공개시스템",
+            "url": "https://rt.molit.go.kr/",
+            "note": "지역과 거래 시점별 실거래가 확인"
           }
         ],
         "professional": [
@@ -397,13 +397,13 @@
           },
           {
             "name": "한국공인중개사협회",
-            "phone": null,
-            "note": "중개 관련 분쟁 상담"
+            "url": "https://www.kar.or.kr/",
+            "note": "중개사고 관련 공제제도 확인"
           },
           {
-            "name": "국토교통부 실거래가 공개",
-            "phone": null,
-            "note": "실거래가 확인 및 거래 정보 조회"
+            "name": "국토교통부 실거래가 공개시스템",
+            "url": "https://rt.molit.go.kr/",
+            "note": "지역과 거래 시점별 실거래가 확인"
           }
         ],
         "professional": [
@@ -502,8 +502,8 @@
           },
           {
             "name": "한국공인중개사협회",
-            "phone": null,
-            "note": "중개 관련 분쟁 상담"
+            "url": "https://www.kar.or.kr/",
+            "note": "중개사고 관련 공제제도 확인"
           }
         ],
         "professional": [
@@ -758,8 +758,8 @@
         "public": [
           {
             "name": "한국공인중개사협회",
-            "phone": null,
-            "note": "공인중개사 관련 분쟁 상담 및 조정"
+            "url": "https://www.kar.or.kr/",
+            "note": "중개사고 관련 공제제도 확인"
           },
           {
             "name": "대한법률구조공단",
@@ -930,14 +930,14 @@
       "connections": {
         "public": [
           {
-            "name": "국세상담센터",
-            "phone": "126",
-            "note": "세금 관련 상담"
+            "name": "위택스",
+            "url": "https://www.wetax.go.kr/",
+            "note": "취득세 등 지방세 신고·납부 안내"
           },
           {
-            "name": "세무사회",
-            "phone": null,
-            "note": "세무사 상담"
+            "name": "국세상담센터",
+            "phone": "126",
+            "note": "양도소득세 등 국세 상담"
           }
         ],
         "professional": [
@@ -976,13 +976,13 @@
           },
           {
             "name": "한국공인중개사협회",
-            "phone": null,
-            "note": "부동산 중개 관련 상담"
+            "url": "https://www.kar.or.kr/",
+            "note": "중개사고 관련 공제제도 확인"
           },
           {
-            "name": "국토교통부 실거래가 공개",
-            "phone": null,
-            "note": "실거래가 확인 및 거래 정보 조회"
+            "name": "국토교통부 실거래가 공개시스템",
+            "url": "https://rt.molit.go.kr/",
+            "note": "지역과 거래 시점별 실거래가 확인"
           }
         ],
         "professional": [

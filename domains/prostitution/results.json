@@ -120,9 +120,9 @@
             "note": "성매매 피해 긴급 상담 및 보호시설 연계"
           },
           {
-            "name": "성매매피해상담소",
-            "phone": null,
-            "note": "지역 성매매피해상담소 연결 (여성가족부 홈페이지 참고)"
+            "name": "한국여성인권진흥원",
+            "url": "https://www.stop.or.kr/home/kor/M386500684/support/network/index.do",
+            "note": "지역별 성매매피해 상담소 연락처 찾기"
           },
           {
             "name": "경찰",
@@ -278,9 +278,9 @@
             "note": "성매매 피해 긴급 상담 및 보호시설 연계"
           },
           {
-            "name": "성매매피해상담소",
-            "phone": null,
-            "note": "지역 성매매피해상담소 연결 (여성가족부 홈페이지 참고)"
+            "name": "한국여성인권진흥원",
+            "url": "https://www.stop.or.kr/home/kor/M386500684/support/network/index.do",
+            "note": "지역별 성매매피해 상담소 연락처 찾기"
           },
           {
             "name": "대한법률구조공단",
@@ -430,9 +430,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "대한변호사협회",
+            "name": "대한변협 법률구조재단",
             "phone": "02-3476-6515",
-            "note": "법률 상담 및 변호사 연결"
+            "note": "법률구조 신청 문의"
           }
         ],
         "professional": [
@@ -574,9 +574,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "국선변호인 안내",
-            "phone": null,
-            "note": "구속 시 국선변호인 선임 가능 (법원 안내)"
+            "name": "법원 국선변호인 안내",
+            "url": "https://jifi.scourt.go.kr/foreigner/ko/html/proceedings/criminal/introduction_counsel.html",
+            "note": "국선변호인 선정 요건과 신청 방법 확인"
           }
         ],
         "professional": [
@@ -779,9 +779,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "성매매피해상담소",
-            "phone": null,
-            "note": "지역 성매매피해상담소 연결 (여성가족부 홈페이지 참고)"
+            "name": "한국여성인권진흥원",
+            "url": "https://www.stop.or.kr/home/kor/M386500684/support/network/index.do",
+            "note": "지역별 성매매피해 상담소 연락처 찾기"
           }
         ],
         "professional": [

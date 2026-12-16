@@ -184,9 +184,9 @@
             "note": "무료 법률상담 및 소송 지원"
           },
           {
-            "name": "대한법원 나의사건검색",
-            "url": "https://www.scourt.go.kr",
-            "note": "경매 사건 진행 상황 확인"
+            "name": "대한민국 법원 나의 사건검색",
+            "url": "https://www.scourt.go.kr/portal/information/events/search/search.jsp",
+            "note": "사건번호로 진행 상황 확인"
           },
           {
             "name": "주택도시보증공사(HUG)",
@@ -551,7 +551,7 @@
       ],
       "documents": [],
       "connections": {
-        "public": [{"name": "대한법률구조공단", "phone": "132", "note": "무료 법률상담 및 소송 지원"}, {"name": "법원 전화번호부", "url": "https://www.scourt.go.kr", "note": "임차권등기명령·지급명령 신청 안내"}],
+        "public": [{"name": "대한법률구조공단", "phone": "132", "note": "무료 법률상담 및 소송 지원"}, { "name": "대한민국 법원", "url": "https://www.scourt.go.kr/", "note": "전국 법원 정보에서 관할 법원과 연락처 확인" }],
         "professional": [
           {
             "type": "변호사",

@@ -50,7 +50,7 @@
         ],
         "this_week": [
           "관할 법원을 확인해보세요 (상대방 주소지 관할 법원)",
-          "대한법원 전자소송(efiling.scourt.go.kr)에서 지급명령 신청을 할 수 있습니다",
+          "대한민국 법원 전자소송포털(ecfs.scourt.go.kr)에서 지급명령 신청을 할 수 있습니다",
           "인지대와 송달료를 준비해보세요 (소송보다 저렴합니다)"
         ],
         "caution": [
@@ -86,8 +86,8 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "대한법원 전자소송",
-            "url": "efiling.scourt.go.kr",
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
             "note": "지급명령 및 소액사건 온라인 신청"
           }
         ],
@@ -158,7 +158,7 @@
         ],
         "this_week": [
           "관할 법원에 소장을 접수할 수 있습니다 (소액사건은 1회 변론으로 판결 가능)",
-          "대한법원 전자소송(efiling.scourt.go.kr)에서 온라인으로 소장을 접수할 수 있습니다",
+          "대한민국 법원 전자소송포털(ecfs.scourt.go.kr)에서 온라인으로 소장을 접수할 수 있습니다",
           "대한법률구조공단(132)에서 소장 작성 지원을 받아볼 수 있습니다"
         ],
         "caution": [
@@ -194,8 +194,8 @@
             "note": "무료 법률상담 및 소장 작성 지원"
           },
           {
-            "name": "대한법원 전자소송",
-            "url": "efiling.scourt.go.kr",
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
             "note": "소장 온라인 접수 및 사건 조회"
           }
         ],
@@ -300,8 +300,8 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "대한법원 전자소송",
-            "url": "efiling.scourt.go.kr",
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
             "note": "소장 온라인 접수 및 사건 조회"
           }
         ],
@@ -405,8 +405,8 @@
             "note": "무료 법률상담 및 증거 확보 방안 안내"
           },
           {
-            "name": "대한법원 전자소송",
-            "url": "efiling.scourt.go.kr",
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
             "note": "소송 절차 안내 및 서식 제공"
           }
         ],
@@ -498,9 +498,9 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "대한법률구조재단",
-            "phone": null,
-            "note": "법률구조 지원"
+            "name": "대한변협 법률구조재단",
+            "url": "https://www.legalaid.or.kr/",
+            "note": "법률구조 대상과 신청 방법 확인"
           }
         ],
         "professional": [
@@ -790,8 +790,8 @@
             "note": "무료 법률상담 및 소송대리 지원"
           },
           {
-            "name": "대한법원 전자소송",
-            "url": "efiling.scourt.go.kr",
+            "name": "대한민국 법원 전자소송포털",
+            "url": "https://ecfs.scourt.go.kr/",
             "note": "소송 절차 안내 및 서식 제공"
           }
         ],
