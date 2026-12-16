@@ -134,6 +134,16 @@ function finish() {
   return node.textContent!;
 }
 
+it('대화 진입과 첫 답변을 구분하고 다음 선택과 리렌더는 시작 수에 더하지 않는다', () => {
+  start('fraud');
+  expect(track.mock.calls.filter(c => c[1] === 'chat_first_answer')).toHaveLength(0);
+  choose('피해를 입었습니다');
+  choose('중고거래/온라인거래 사기');
+  expect(track.mock.calls.filter(c => c[1] === 'chat_first_answer')).toEqual([
+    ['event', 'chat_first_answer', { guide_domain: 'fraud', entry_surface: 'chat_route' }],
+  ]);
+});
+
 describe('상담 준비 자료의 보유 여부', () => {
   const prepared = () => screen.getByText(/이미 준비된 자료/).parentElement!.textContent!;
 

@@ -3,6 +3,7 @@
 import { useState, useCallback, useMemo, useEffect, useRef, type ReactNode } from 'react';
 import type { Question, BranchesFile, ResultsFile, ResultEntry, DomainMeta } from '@/lib/domains-client';
 import { DOMAINS } from '@/lib/domains-client';
+import { trackEvent, trackGuideStart } from '@/lib/measurement-page';
 import DiagnosisSafety from './DiagnosisSafety';
 import type { ChatProcedure } from '@/lib/procedure-data';
 import ChatResultCard from './ChatResultCard';
@@ -637,6 +638,13 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [currentPhase, setCurrentPhase] = useState<Phase>('category');
   const [selectedDomain, setSelectedDomain] = useState<string | null>(null);
+  const started = useRef(false);
+  const startOnce = useCallback(() => {
+    if (started.current || !selectedDomain || !DOMAINS.some(d => d.id === selectedDomain)) return;
+    started.current = true;
+    trackEvent('chat_first_answer', { guide_domain: selectedDomain, entry_surface: 'chat_route' });
+    trackGuideStart(selectedDomain);
+  }, [selectedDomain]);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [history, setHistory] = useState<number[]>([]);
@@ -782,6 +790,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
   const handlePerspectiveSelect = useCallback(
     (value: string) => {
       if (!selectedDomain || !currentSubtypeData) return;
+      startOnce();
 
       // 화면에 표시한 문구와 무관하게 설정에 등록된 키만 사용한다.
       const mapped = currentSubtypeData.perspectives.includes(value) && !!currentSubtypeData.subtypes[value]?.length;
@@ -819,7 +828,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       }
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [selectedDomain, currentSubtypeData, addMessageImmediate, addBotMessage],
+    [selectedDomain, currentSubtypeData, addMessageImmediate, addBotMessage, startOnce],
   );
 
   /** Show subtype options */
@@ -1170,6 +1179,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
   const handleAnswerSelect = useCallback(
     (value: string) => {
       if (!currentQuestion) return;
+      startOnce();
 
       const selectedOption = currentQuestion.options.find((o) => String(o.value) === value);
       addMessageImmediate({ type: 'user', content: selectedOption?.label ?? value });
@@ -1211,12 +1221,13 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         }
       }
     },
-    [currentQuestion, answers, history, domainMeta, selectedDomain, addMessageImmediate, addBotMessage, advanceToNext],
+    [currentQuestion, answers, history, domainMeta, selectedDomain, addMessageImmediate, addBotMessage, advanceToNext, startOnce],
   );
 
   /* ── Handle multiselect confirm (legacy) ── */
   const handleMultiSelectConfirm = useCallback(() => {
     if (!currentQuestion) return;
+    startOnce();
 
     const selected = Object.entries(multiSelectState)
       .filter(([, v]) => v)
@@ -1234,7 +1245,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
 
     const nid = nextStepId(currentQuestion, value, newAnswers);
     advanceToNext(nid, newAnswers, history);
-  }, [currentQuestion, multiSelectState, answers, history, addMessageImmediate, advanceToNext]);
+  }, [currentQuestion, multiSelectState, answers, history, addMessageImmediate, advanceToNext, startOnce]);
 
   /* ══════════════════════════════════════════════════════
      CATEGORY / DOMAIN / LIFE-LANGUAGE SELECTION
@@ -1453,6 +1464,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
 
   /* ── Handle restart ── */
   const handleRestart = useCallback(() => {
+    started.current = false;
     conversation.current += 1;
     setRestarted(true);
     setMessages([]);

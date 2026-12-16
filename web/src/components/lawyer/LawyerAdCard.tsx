@@ -4,7 +4,8 @@ import { useRef } from 'react';
 import Link from 'next/link';
 import type { LawyerAd } from '@/data/lawyer-ads';
 import { fieldLabel } from '@/lib/lawyer-ads';
-import { useAdImpression, type AdPlacement } from '@/lib/lawyer-ad-analytics';
+import { trackProfileClick, useAdImpression } from '@/lib/lawyer-ad-analytics';
+import type { CardPlacement } from '@/lib/measurement-page';
 import { AdBadge, Chip, FixtureBadge } from '@/components/ui/Primitives';
 import LawyerAvatar from './LawyerAvatar';
 import LawyerContactButtons from './LawyerContactButtons';
@@ -23,7 +24,7 @@ export default function LawyerAdCard({
   headingLevel = 'h3',
 }: {
   ad: LawyerAd;
-  placement: AdPlacement;
+  placement: CardPlacement;
   /** 목록 안 표시 순서(1부터). 노출 이벤트 position */
   position: number;
   /** 공개 목록의 분야 slug. 결과 화면은 전달하지 않는다 */
@@ -34,6 +35,11 @@ export default function LawyerAdCard({
   useAdImpression(ref, { lawyerId: ad.id, placement, position, category });
   const Heading = headingLevel;
   const profileHref = `/lawyers/${ad.id}`;
+  const profileClick = (event: React.MouseEvent<HTMLAnchorElement>) => {
+    if (event.button !== 0 && event.button !== 1) return;
+    const sameTab = event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
+    trackProfileClick({ lawyer_id: ad.id, placement, position, category }, sameTab);
+  };
 
   return (
     <article
@@ -48,7 +54,7 @@ export default function LawyerAdCard({
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5">
             <Heading className="break-keep text-[17px] font-bold leading-snug text-brand-ink">
-              <Link href={profileHref} className="hover:text-brand-accent focus-visible:outline-none focus-visible:underline">
+              <Link href={profileHref} onClick={profileClick} onAuxClick={profileClick} className="hover:text-brand-accent focus-visible:outline-none focus-visible:underline">
                 {ad.name}
               </Link>
             </Heading>
@@ -61,18 +67,20 @@ export default function LawyerAdCard({
         </div>
       </div>
 
-      <ul className="lawyer-tags" aria-label="등록 분야">
-        {ad.fields.slice(0, 3).map((f) => (
-          <li key={f}>
-            <Chip>{fieldLabel(f)}</Chip>
-          </li>
-        ))}
-      </ul>
+      {placement !== 'guide' && (
+        <ul className="lawyer-tags" aria-label="등록 분야">
+          {ad.fields.slice(0, 3).map((f) => (
+            <li key={f}>
+              <Chip>{fieldLabel(f)}</Chip>
+            </li>
+          ))}
+        </ul>
+      )}
 
-      {ad.intro?.trim() && <p className="lawyer-intro">{ad.intro}</p>}
+      {placement !== 'guide' && ad.intro?.trim() && <p className="lawyer-intro">{ad.intro}</p>}
 
       <div className="lawyer-actions">
-        <Link href={profileHref} className="btn-primary" aria-label={ad.name + ' 프로필 보기'}>
+        <Link href={profileHref} onClick={profileClick} onAuxClick={profileClick} className="btn-primary" aria-label={ad.name + ' 프로필 보기'}>
           프로필 보기
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M4 12h16m-6-6 6 6-6 6" />

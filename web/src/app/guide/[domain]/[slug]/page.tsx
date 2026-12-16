@@ -11,6 +11,8 @@ import SpokeProcedureBlock from '@/components/SpokeProcedureBlock';
 import { recommendGuides } from '@/lib/guide-recommendations';
 import CtaButton from '@/components/CtaButton';
 import GuideAction from '@/components/GuideAction';
+import GuideArticleTracker from '@/components/GuideArticleTracker';
+import GuideLawyerAds from '@/components/lawyer/GuideLawyerAds';
 import ScrollDepthTracker from '@/components/ScrollDepthTracker';
 
 interface PageProps {
@@ -144,6 +146,7 @@ export default function GuideSpokePage({ params }: PageProps) {
 
   return (
     <main className="min-h-screen bg-gray-50">
+      <GuideArticleTracker domain={page.domain} slug={page.slug} />
       <ScrollDepthTracker pageSlug={page.slug} pageDomain={page.domain} trackGuideLinks={split || links.length > 0} />
       {/* JSON-LD Structured Data */}
       <script
@@ -412,6 +415,8 @@ export default function GuideSpokePage({ params }: PageProps) {
           </CtaButton>
         </section>
         )}
+
+        <GuideLawyerAds domain={page.domain} />
 
         {(sameDomainTop.length > 0 || crossDomainTop2.length > 0) && (
           <section className="bg-white rounded-xl p-6 shadow-sm">

@@ -3,8 +3,8 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import type { LawyerAd } from '@/data/lawyer-ads';
-import type { AdPlacement } from '@/lib/lawyer-ad-analytics';
-import { fieldLabel } from '@/lib/lawyer-ads';
+import type { CardPlacement } from '@/lib/measurement-page';
+import { fieldLabel, getLawyerAdCandidates } from '@/lib/lawyer-ads';
 import { AdBadge } from '@/components/ui/Primitives';
 import LawyerAdCard from './LawyerAdCard';
 import { useOrderedAds } from './useOrderedAds';
@@ -17,6 +17,20 @@ const GRID: Record<AdColumns, string> = {
   2: 'grid-cols-1 md:grid-cols-2',
   3: 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3',
 };
+
+/** 방문 순서와 6인 상한은 다른 지면과 동일하게 적용한 뒤 분야로 거른다. */
+export function GuideAdList({ field }: { field: string }) {
+  return (
+    <LawyerAdList
+      className="guide-lawyer-ads print:hidden"
+      candidates={getLawyerAdCandidates()}
+      placement="guide"
+      field={field}
+      title={fieldLabel(field) + ' 분야 변호사'}
+      description="원하는 사무소에 직접 연락할 수 있어요."
+    />
+  );
+}
 
 /**
  * 광고 목록 블록(홈·분야별·결과 공용).
@@ -41,7 +55,7 @@ export default function LawyerAdList({
   id,
 }: {
   candidates: LawyerAd[];
-  placement: AdPlacement;
+  placement: CardPlacement;
   /** 분야 slug 로 필터. 없으면 전체 */
   field?: string | null;
   /** GA4 category 매개변수 전송 여부. 결과 화면은 false(이용자 진단 분류 비전송) */
@@ -61,6 +75,8 @@ export default function LawyerAdList({
   id?: string;
 }) {
   const ordered = useOrderedAds(candidates, field);
+  // 개별 글에서는 게재 시각이 확인되기 전 제목과 빈 카드를 노출하지 않는다.
+  if (placement === 'guide' && ordered === null) return null;
   const serverCount = field ? candidates.filter((c) => c.fields.includes(field)).length : candidates.length;
 
   // 서버·클라이언트 동일 판단: 후보 자체가 없으면 hide 모드에선 아무것도 그리지 않는다.
@@ -82,7 +98,7 @@ export default function LawyerAdList({
         </div>
       )}
 
-      {placement === 'category' && !title && (
+      {(placement === 'category' || placement === 'directory') && !title && (
         <p className="lawyer-count" role="status">
           {field ? fieldLabel(field) + ' 분야' : '전체 분야'}
           {ordered && <span>{ordered.length}명</span>}
@@ -96,7 +112,7 @@ export default function LawyerAdList({
           <EmptyNotice field={field} guideHref={emptyGuideHref} />
         )
       ) : (
-        <ul className={`grid gap-3 md:gap-4 ${GRID[columns]}`} role="list">
+        <ul className={`grid gap-3 md:gap-4 ${GRID[placement === 'guide' && ordered.length === 1 ? 1 : columns]}`} role="list">
           {ordered.map((ad, i) => (
             <li key={ad.id} className="lawyer-card-slot min-w-0">
               <LawyerAdCard ad={ad} placement={placement} position={i + 1} category={category} headingLevel={headingLevel === 'h2' ? 'h3' : 'h4'} />

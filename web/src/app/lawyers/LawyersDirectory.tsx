@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useId, useRef, useState } from 'react';
 import { useVisibleAds } from '@/components/lawyer/useAdPeriod';
+import { measurementPage } from '@/lib/measurement-page';
 import type { LawyerAd } from '@/data/lawyer-ads';
 import { fieldLabel, fieldsOf, isKnownField } from '@/lib/lawyer-ads';
 import LawyerAdList from '@/components/lawyer/LawyerAdList';
@@ -14,6 +15,7 @@ export default function LawyersDirectory({ candidates }: { candidates: LawyerAd[
   const params = useSearchParams();
   const raw = params.get('field');
   const field = raw && isKnownField(raw) ? raw : null;
+  useEffect(() => { measurementPage(); }, [field]);
   const visible = useVisibleAds(candidates);
   const fields = fieldsOf(visible);
   const [expanded, setExpanded] = useState(false);
@@ -86,7 +88,7 @@ export default function LawyersDirectory({ candidates }: { candidates: LawyerAd[
         <LawyerAdList
           className="mt-6"
           candidates={visible}
-          placement="category"
+          placement="directory"
           field={field}
           columns={2}
           emptyMode="notice"
