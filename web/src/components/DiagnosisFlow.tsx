@@ -1,5 +1,7 @@
 'use client';
 
+import DiagnosisSafety from './DiagnosisSafety';
+
 import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import ProgressBar from './ProgressBar';
@@ -358,6 +360,10 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
         stage={currentQuestion.stage}
       />
 
+      {domain !== 'divorce' && (
+        <DiagnosisSafety domain={domain} victim={answers.perspective === '피해'}
+          subtype={answers.fraud_type === '보이스피싱' ? 'voice-phishing' : undefined} />
+      )}
       <div className="diagnosis-question rounded-xl border border-gray-200 bg-white p-6 shadow-sm md:p-8">
         <h2 className="mb-2 text-xl font-bold leading-tight text-gray-900 md:text-2xl">{currentQuestion.text}</h2>
         {currentQuestion.description && (

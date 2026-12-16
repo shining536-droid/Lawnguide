@@ -33,6 +33,7 @@ export interface BranchType {
   name: string;
   description: string;
   conditions: Record<string, string | string[] | boolean>;
+  alternative_conditions?: Record<string, string | string[] | boolean>[];
   priority: number;
 }
 

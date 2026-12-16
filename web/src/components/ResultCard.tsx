@@ -639,7 +639,7 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
 
       {/* 변호사에게 물어볼 질문 */}
       <section className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm md:p-8">
-        <LawyerQuestions domainKey={domain} />
+        <LawyerQuestions domainKey={['혐의', '사실과다름', '임대인'].includes(answers?.perspective ?? '') ? 'COMMON' : domain} />
       </section>
 
       {/* 리포트 저장 (하단) */}

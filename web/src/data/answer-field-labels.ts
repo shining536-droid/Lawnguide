@@ -88,8 +88,8 @@ export const FIELD_LABELS: Record<string, string> = {
   prior_consultation: '사전 상담',
   creditor_pressure: '채권추심 상태',
   family_status: '부양가족',
-  secured_debt: '담보채무 여부',
-  debt_scale: '채무 규모',
+  secured_debt: '담보부 채무액',
+  debt_scale: '무담보 채무액',
   // bankruptcy
   debt_amount: '총 채무',
   asset_status: '재산 상태',

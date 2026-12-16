@@ -101,10 +101,10 @@
       "description": "해당하는 것을 모두 선택해주세요. 없으면 선택하지 않고 넘어가도 됩니다.",
       "type": "multiselect",
       "options": [
-        { "value": "화면캡처", "label": "화면캡처(스크린샷)" },
+        { "value": "게시시각", "label": "게시 시각 기록" },
         { "value": "URL기록", "label": "URL 기록" },
         { "value": "대화내역", "label": "대화내역(메신저/DM 등)" },
-        { "value": "영상파일", "label": "영상/이미지 파일" },
+        { "value": "계정정보", "label": "게시 계정 정보" },
         { "value": "신고접수증", "label": "신고접수증" },
         { "value": "진단서", "label": "진단서(정신건강 등)" }
       ],
@@ -119,7 +119,7 @@
       "text": "증거 보존 상태를 확인해주세요",
       "type": "enum",
       "options": [
-        { "value": "보존됨", "label": "캡처 등으로 보존해두었습니다" },
+        { "value": "보존됨", "label": "게시 주소 등 단서를 기록했습니다" },
         { "value": "일부보존", "label": "일부만 보존되어 있습니다" },
         { "value": "미보존", "label": "아직 보존하지 못했습니다" },
         { "value": "삭제됨", "label": "이미 삭제되어 확인이 어렵습니다" }
@@ -184,8 +184,8 @@
       "id": "Q_V11",
       "field": "evidence_captured",
       "stage": "증거확인",
-      "text": "캡처·URL 등 증거를 확보하셨나요?",
-      "description": "촬영물 화면 캡처, URL 기록, 게시자 정보 등",
+      "text": "게시 주소나 계정 등 단서를 기록했나요?",
+      "description": "촬영물을 복제하거나 전송하지 말고 URL·게시 시각·계정만 적어 두세요.",
       "type": "enum",
       "options": [
         { "value": "확보함", "label": "증거를 확보했습니다" },

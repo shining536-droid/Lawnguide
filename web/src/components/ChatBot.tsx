@@ -3,6 +3,8 @@
 import { useState, useCallback, useMemo, useEffect, useRef, type ReactNode } from 'react';
 import type { Question, BranchesFile, ResultsFile, ResultEntry, DomainMeta } from '@/lib/domains-client';
 import { DOMAINS } from '@/lib/domains-client';
+import DiagnosisSafety from './DiagnosisSafety';
+import type { ChatProcedure } from '@/lib/procedure-data';
 import ChatResultCard from './ChatResultCard';
 import { UNDECIDED, labelsFor, neutralDocs, prepareSummary, resolveFactChecks, resolveStepResult, type FactCheck } from '@/lib/diagnosis-routing';
 
@@ -26,6 +28,9 @@ interface SubtypeResultData {
   userEvidence: string[];
   labels: Record<string, string>;
   preparatorySteps: string[];
+  procedureId?: string;
+  consultationTopic: string;
+  role: string;
   incomplete: boolean;
   perspectiveLabel: string;
   subtypeLabel: string;
@@ -66,8 +71,7 @@ interface ChatBotProps {
     results: ResultsFile;
   }>;
   subtypesData: Record<string, SubtypeData>;
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  procedureData?: Record<string, any>;
+  procedureData?: Record<string, ChatProcedure>;
   initialDomain?: string;
   /** 진입 히어로(서버 컴포넌트). 결과 화면에서는 숨겨 모바일 상단을 간소화한다 */
   hero?: ReactNode;
@@ -403,8 +407,8 @@ const DOMAIN_AGENCY_DATA: Record<string, { name: string; desc: string; phone: st
   wage: { name: '고용노동부', desc: '임금체불 신고 및 근로감독', phone: '1350' },
   dismissal: { name: '고용노동부', desc: '부당해고 구제 신청', phone: '1350' },
   retirement: { name: '고용노동부', desc: '퇴직금 체불 신고', phone: '1350' },
-  fraud: { name: '경찰청 사이버수사국', desc: '사이버사기·보이스피싱 신고', phone: '182' },
-  defamation: { name: '경찰청 사이버수사국', desc: '명예훼손·모욕 신고', phone: '182' },
+  fraud: { name: '경찰청', desc: '보이스피싱 등 긴급 신고', phone: '112' },
+  defamation: { name: '경찰민원콜센터', desc: '신고·고소 절차 문의', phone: '182' },
   'drug-crime': { name: '경찰청', desc: '마약 신고 및 상담', phone: '112' },
   dui: { name: '경찰청', desc: '음주운전 관련 안내', phone: '112' },
   assault: { name: '경찰청', desc: '폭행 사건 신고 및 상담', phone: '112' },
@@ -418,7 +422,7 @@ const DOMAIN_AGENCY_DATA: Record<string, { name: string; desc: string; phone: st
   stalking: { name: '여성긴급전화', desc: '스토킹 피해 상담', phone: '1366' },
   'sex-crime': { name: '여성긴급전화', desc: '성폭력 피해 상담', phone: '1366' },
   'digital-sex-crime': { name: '디지털성범죄피해자지원센터', desc: '영상 삭제 지원 및 상담', phone: '02-735-8994' },
-  'child-sex-crime': { name: '아동보호전문기관', desc: '아동학대 신고 및 상담', phone: '112' },
+  'child-sex-crime': { name: '경찰청', desc: '아동학대 등 긴급 신고', phone: '112' },
   'neighbor-dispute': { name: '환경분쟁조정위원회', desc: '소음 분쟁 조정', phone: '02-2110-6565' },
   unemployment: { name: '고용센터', desc: '실업급여 신청 안내', phone: '1350' },
 };
@@ -488,7 +492,8 @@ function buildSubtypeResultEntry(
   const publicConnections: ResultEntry['connections']['public'] = [
     { name: '대한법률구조공단', phone: '132', note: '무료 법률상담 및 소송대리 지원' },
   ];
-  const dsAgency = !subtypeResult.incomplete && DOMAIN_AGENCY_DATA[domain ?? ''];
+  const dsAgency = !subtypeResult.incomplete && !['offender', 'falsely_accused', 'employer', 'landlord'].includes(subtypeResult.role)
+    && DOMAIN_AGENCY_DATA[domain ?? ''];
   if (dsAgency) {
     publicConnections.push({
       name: dsAgency.name,
@@ -509,7 +514,7 @@ function buildSubtypeResultEntry(
     key_checkpoints: [],
     timeline_steps: [],
     actions: {
-      today: [],
+      today: subtypeResult.preparatorySteps.slice(3),
       this_week: [],
       caution: [],
       do_not: [],
@@ -977,8 +982,9 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         domainItems = (ec.domain_specific as Record<string, string[]>)[perspKey] ?? [];
       }
 
+      const required = currentSubtypeData.resultTemplates[perspKey]?.[selectedSubtype ?? '']?.requiredDocs ?? [];
       const allItems = perspKey === UNDECIDED || selectedSubtype === UNDECIDED
-        ? neutralDocs : Array.from(new Set([...commonItems, ...domainItems]));
+        ? neutralDocs : Array.from(new Set([...commonItems, ...domainItems, ...required]));
       const options = allItems.map((item) => ({ value: item, label: item }));
       options.push({ value: '_none', label: '없음' });
       options.push({ value: '_other', label: '기타' });
@@ -1035,6 +1041,9 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         userEvidence,
         labels: labelsFor(checks),
         preparatorySteps: plan.items,
+        procedureId: template && plan.procedureId,
+        consultationTopic: plan.consultationTopic,
+        role: selectedPerspectiveKey,
         incomplete: plan.incomplete || !template,
         perspectiveLabel: selectedPerspective ?? '',
         subtypeLabel: selectedSubtypeLabel ?? '',
@@ -1706,7 +1715,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       case 'result':
         return (
           <div key={msg.id} className="w-full">
-            {msg.result && <ChatResultCard result={msg.result} answers={msg.answers ?? {}} domainName={domainMeta?.name ?? ''} domainKey={selectedDomain ?? undefined} procedure={selectedDomain && msg.result.type_id !== 'UNRESOLVED' ? procedureData?.[selectedDomain] : undefined} onRestart={handleRestart} />}
+            {msg.result && <ChatResultCard result={msg.result} answers={msg.answers ?? {}} domainName={domainMeta?.name ?? ''} domainKey={selectedDomain ?? undefined} onRestart={handleRestart} />}
           </div>
         );
 
@@ -1714,7 +1723,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         return (
           <div key={msg.id} className="w-full">
             {/* 통합: subtype-result 도 ChatResultCard 사용 (2026-04-26).
-                두 분기 동기화 사고 방지 + 모든 도메인 동일 디자인 + procedure 자동 표시. */}
+                두 분기 동기화 사고 방지 + 모든 도메인 동일 디자인 + 명시적으로 연결한 절차만 표시. */}
             {msg.subtypeResult && (
               <ChatResultCard
                 result={buildSubtypeResultEntry(msg.subtypeResult, selectedDomain)}
@@ -1723,7 +1732,9 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
                 selectedEvidence={msg.subtypeResult.userEvidence}
                 domainName={domainMeta?.name ?? ''}
                 domainKey={selectedDomain ?? undefined}
-                procedure={!msg.subtypeResult.incomplete && selectedDomain ? procedureData?.[selectedDomain] : undefined}
+                procedure={selectedDomain && msg.subtypeResult.procedureId ? procedureData?.[selectedDomain] : undefined}
+                procedureId={msg.subtypeResult.procedureId}
+                consultationTopic={msg.subtypeResult.consultationTopic}
                 onRestart={handleRestart}
               />
             )}
@@ -1769,6 +1780,8 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
           <p className="text-xs text-primary-700">변호사 만나기 전, AI가 빠르게 대응 전략을 세워드립니다.</p>
         </div>
       )}
+
+      {!isResultPhase && <DiagnosisSafety domain={selectedDomain} victim={selectedPerspectiveKey === 'victim'} subtype={selectedSubtype} />}
 
       {/* Messages area */}
       <div ref={scrollRef} className="chat-stream flex-1 overflow-y-auto px-4 py-6 space-y-4">

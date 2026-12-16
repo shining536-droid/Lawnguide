@@ -2,77 +2,91 @@
   "_draft": true,
   "domain": "real-estate-auction",
   "version": "2026-03-17",
-  "resolution_order": ["TYPE_TENANT", "TYPE_BUYER_RIGHTS", "TYPE_DISTRIBUTION", "TYPE_BIDDING", "TYPE_PT_BID", "TYPE_PT_RIGHTS", "TYPE_PT_AFTER", "TYPE_PT_TENANT", "TYPE_PT_DIST", "TYPE_OK"],
+  "resolution_order": ["TYPE_PT_TENANT", "TYPE_TENANT", "TYPE_DISTRIBUTION", "TYPE_CREDITOR", "TYPE_PT_DIST", "TYPE_OWNER", "TYPE_PT_AFTER", "TYPE_BUYER_RIGHTS", "TYPE_PT_RIGHTS", "TYPE_PT_BID", "TYPE_BIDDING", "TYPE_OK"],
   "types": [
+    {
+      "id": "TYPE_PT_TENANT",
+      "name": "임차인보호 문제유형",
+      "description": "임차인 보호 관련 문의",
+      "conditions": { "problem_type": "임차인보호", "participant_role": "임차인" },
+      "priority": 1
+    },
     {
       "id": "TYPE_TENANT",
       "name": "임차인 보호 확인 필요",
       "description": "경매 대상 부동산에 거주하며 보증금 보호가 필요한 상황",
       "conditions": { "participant_role": "임차인" },
-      "priority": 1
-    },
-    {
-      "id": "TYPE_BUYER_RIGHTS",
-      "name": "권리분석 검토 필요",
-      "description": "권리분석을 아직 하지 않아 확인이 필요한 상황",
-      "conditions": { "rights_analysis": "아직안함" },
       "priority": 2
     },
     {
       "id": "TYPE_DISTRIBUTION",
-      "name": "배당·명도 확인 필요",
-      "description": "배당 또는 명도 절차가 진행 중인 상황",
-      "conditions": { "auction_stage": "배당·명도" },
+      "name": "채권자의 배당표 확인",
+      "description": "배당기일 전에 채권계산서와 배당표 원안을 대조하고 이의가 있는 항목을 표시하세요.",
+      "conditions": { "participant_role": "채권자", "auction_stage": "배당·명도" },
       "priority": 3
     },
     {
-      "id": "TYPE_BIDDING",
-      "name": "입찰 준비 확인 필요",
-      "description": "매수를 희망하며 입찰을 준비하는 상황",
-      "conditions": { "participant_role": "매수희망" },
+      "id": "TYPE_CREDITOR",
+      "name": "채권자의 배당 절차 확인",
+      "description": "채권자의 배당 절차 확인",
+      "conditions": { "participant_role": "채권자" },
       "priority": 4
     },
     {
-      "id": "TYPE_PT_BID",
-      "name": "입찰준비 문제유형",
-      "description": "입찰 준비 관련 문의",
-      "conditions": { "problem_type": "입찰준비" },
+      "id": "TYPE_PT_DIST",
+      "name": "소유자의 배당 내역 확인",
+      "description": "배당표의 채권별 금액과 남은 채무, 잉여금이 있는지 확인하세요.",
+      "conditions": { "participant_role": "소유자", "auction_stage": "배당·명도" },
       "priority": 5
     },
     {
-      "id": "TYPE_PT_RIGHTS",
-      "name": "권리분석 문제유형",
-      "description": "권리분석 관련 문의",
-      "conditions": { "problem_type": "권리분석" },
+      "id": "TYPE_OWNER",
+      "name": "소유자의 경매 절차 확인",
+      "description": "소유자의 경매 절차 확인",
+      "conditions": { "participant_role": "소유자" },
       "priority": 6
     },
     {
       "id": "TYPE_PT_AFTER",
       "name": "낙찰후처리 문제유형",
       "description": "낙찰 후 처리 관련 문의",
-      "conditions": { "problem_type": "낙찰후처리" },
+      "conditions": { "participant_role": "매수인" },
       "priority": 7
     },
     {
-      "id": "TYPE_PT_TENANT",
-      "name": "임차인보호 문제유형",
-      "description": "임차인 보호 관련 문의",
-      "conditions": { "problem_type": "임차인보호" },
+      "id": "TYPE_BUYER_RIGHTS",
+      "name": "권리분석 검토 필요",
+      "description": "권리분석을 아직 하지 않아 확인이 필요한 상황",
+      "conditions": { "rights_analysis": "아직안함", "participant_role": "매수희망" },
       "priority": 8
     },
     {
-      "id": "TYPE_PT_DIST",
-      "name": "배당명도 문제유형",
-      "description": "배당 및 명도 관련 문의",
-      "conditions": { "problem_type": "배당명도" },
+      "id": "TYPE_PT_RIGHTS",
+      "name": "권리분석 문제유형",
+      "description": "권리분석 관련 문의",
+      "conditions": { "problem_type": "권리분석", "participant_role": "매수희망" },
       "priority": 9
+    },
+    {
+      "id": "TYPE_PT_BID",
+      "name": "입찰준비 문제유형",
+      "description": "입찰 준비 관련 문의",
+      "conditions": { "problem_type": "입찰준비", "participant_role": "매수희망" },
+      "priority": 10
+    },
+    {
+      "id": "TYPE_BIDDING",
+      "name": "입찰 준비 확인 필요",
+      "description": "매수를 희망하며 입찰을 준비하는 상황",
+      "conditions": { "participant_role": "매수희망" },
+      "priority": 11
     },
     {
       "id": "TYPE_OK",
       "name": "기본 확인",
       "description": "기타 경매 관련 문의",
       "conditions": { "problem_type": "기타" },
-      "priority": 10
+      "priority": 12
     }
   ]
 }

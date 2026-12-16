@@ -220,6 +220,11 @@ export const LAWYER_QUESTIONS: Record<string, string[]> = {
     '회사가 일부만 지급한 경우 어떻게 대응해야 하나요?',
     '소멸시효 3년이 지난 기간은 회수 방법이 없나요?',
   ],
+  divorceSafety: [
+    '상대방과 직접 만나지 않고 절차를 진행하려면 어떻게 해야 하나요?',
+    '거주지와 연락처를 보호하려면 어떤 신청이 필요한가요?',
+    '보호조치가 필요할 때 어디에 먼저 요청하면 되나요?',
+  ],
   divorce: [
     '협의이혼으로 가능한지, 재판이혼이 필요한지 봐야 하나요?',
     '재산분할에서 먼저 정리할 자료는 무엇인가요?',
@@ -265,7 +270,7 @@ export const LAWYER_QUESTIONS: Record<string, string[]> = {
 };
 
 export function getLawyerQuestions(domainKey?: string): string[] {
-  const own = domainKey ? LAWYER_QUESTIONS[domainKey] : undefined;
+  const own = domainKey && domainKey !== 'COMMON' ? LAWYER_QUESTIONS[domainKey] : undefined;
   // 도메인 전용 질문 + 공통 질문 중 비용·기간 1개를 붙여 상담 실무에 바로 쓰이게 한다.
   if (own) return [...own, LAWYER_QUESTIONS.COMMON[3]];
   return LAWYER_QUESTIONS.COMMON;

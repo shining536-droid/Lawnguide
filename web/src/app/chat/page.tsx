@@ -6,7 +6,7 @@ import ChatBot from '@/components/ChatBot';
 import ChatStartTracker from '@/components/ChatStartTracker';
 import ChatEntryHero from '@/components/ChatEntryHero';
 import { DOMAINS, getQuestions, getBranches, getResults } from '@/lib/domains';
-import { loadAllProcedureData } from '@/lib/procedure-data';
+import { loadChatProcedureData } from '@/lib/procedure-data';
 
 /* 첫 화면 예시 질문 — 클릭 시 해당 도메인으로 시작 (클릭 계측은 ExampleQuestions 가 담당) */
 const EXAMPLE_QUESTIONS = [
@@ -101,7 +101,7 @@ export default function ChatPage({ searchParams }: PageProps) {
 
   // Load 기관 절차(procedure) data for result-card augmentation.
   // 톤 안전장치: 단정형 금지, "검토해볼 수 있습니다" 톤 유지.
-  const procedureData = loadAllProcedureData();
+  const procedureData = loadChatProcedureData();
 
   // 히어로는 domain 유무와 무관하게 항상 렌더한다.
   // (이전 `showWelcome = !searchParams.domain` 은 블로그 CTA 유입자에게 신뢰요소를 전부 숨겼다.)
