@@ -1,14 +1,17 @@
+import { chatGuidance, stepGuidance, safetyNotice, procedureIds, needsDivorceSafety } from './diagnosis-guidance';
 import type { BranchesFile, ResultEntry, ResultsFile } from './domains-client';
 
 /** 결과 순서와 조건을 명시적으로 따른다. 일치하지 않으면 임의의 유형을 선택하지 않는다. */
 export function resolveResult(branches: BranchesFile, answers: Record<string, string | boolean>): string | null {
   for (const id of branches.resolution_order) {
     const branch = branches.types.find(t => t.id === id);
-    if (branch && Object.entries(branch.conditions).every(([field, expected]) => {
+    if (!branch) continue;
+    const alternatives = [branch.conditions, ...(branch.alternative_conditions ?? [])];
+    if (alternatives.some(conditions => Object.entries(conditions).every(([field, expected]) => {
       const value = answers[field];
       if (value === undefined) return false;
       return Array.isArray(expected) ? expected.includes(String(value)) : String(expected) === String(value);
-    })) return id;
+    }))) return id;
   }
   return null;
 }
@@ -18,7 +21,17 @@ export function resolveStepResult(
 ): ResultEntry {
   const id = resolveResult(branches, answers);
   const matched = id && results.results.find(result => result.type_id === id);
-  if (matched) return matched;
+  if (matched) {
+    const items = stepGuidance(branches.domain, answers);
+    if (!items.length) return matched;
+    return {
+      ...matched,
+      first_action: {
+        title: '먼저 확인할 내용', ...matched.first_action,
+        items: Array.from(new Set([...items, ...(matched.first_action?.items ?? [])])).slice(0, 4),
+      },
+    };
+  }
   return {
     type_id: 'UNRESOLVED', type_name: '추가 확인 필요',
     status_summary: '현재 답변으로는 세부 유형을 정하기 어려워요. 아래 답변을 확인하고 상황에 맞는 절차를 상담해 보세요.',
@@ -63,7 +76,7 @@ export function labelsFor(checks: FactCheck[]): Record<string, string> {
 }
 
 export function isKnown(value?: string): value is string {
-  return !!value && !['모름', '잘 모르겠어요', '선택 안 함', '해당없음'].includes(value.trim());
+  return !!value && !['모름', '모르겠음', '잘 모르겠어요', '선택 안 함', '해당없음'].includes(value.trim());
 }
 
 /** 답한 사실만 요약한다. 답변만으로 법적 결론이나 위험도를 추정하지 않는다. */
@@ -90,7 +103,7 @@ export function prepareSummary(
     const report = facts['police-report'];
     if (report === '신고 완료' || report === '사이버수사대 접수') {
       items.push('접수 일자와 접수번호, 담당 기관에서 받은 안내를 정리해 두세요.');
-    } else if (report === '아직 안 함') {
+    } else if (report === '아직 안 함' && subtype !== 'voice-phishing') {
       items.push('거래 날짜와 약속 내용, 실제로 받은 것을 순서대로 정리해 두세요.');
     }
     if (['연락 두절', '차단당함'].includes(facts['contact-status'])) {
@@ -111,5 +124,17 @@ export function prepareSummary(
     }
   }
   if (incomplete && !items.length) items.push('기억나는 사실과 아직 확인하지 못한 내용을 나눠 적어 두세요.');
-  return { summary: summary.join(' '), incomplete, items };
+  const confirmed = Object.fromEntries(known.map(c => [c.id, facts[c.id]]));
+  if (!incomplete) {
+    items.unshift(...chatGuidance(domain, role, subtype, confirmed));
+  } else {
+    // 세부 사실이 미정이어도 이미 선택한 위험 상황의 도움말은 결과에서 유지한다.
+    const notice = safetyNotice(domain, role === 'victim', subtype);
+    if (notice) items.unshift(notice.text + (notice.support ? ' 긴급 신고 112 · 상담 1366' : ''));
+  }
+  const procedureId = incomplete ? undefined : procedureIds[[domain, role, subtype].join(':')];
+  const consultationTopic = domain === 'divorce' && needsDivorceSafety(subtype, confirmed)
+    ? 'divorceSafety'
+    : incomplete || ['offender', 'falsely_accused', 'landlord', 'employer'].includes(role) ? 'COMMON' : domain;
+  return { summary: summary.join(' '), incomplete, items, procedureId, consultationTopic };
 }

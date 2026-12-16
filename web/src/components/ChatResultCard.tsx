@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useCallback, useEffect, useRef } from 'react';
+import type { ChatProcedure, ProcedureFlow } from '@/lib/procedure-data';
 import type { ResultEntry, DocumentItem } from '@/lib/domains-client';
 import {
   buildFacts,
@@ -22,22 +23,6 @@ import ResultLawyerAds from './lawyer/ResultLawyerAds';
  * "확인할 수 있습니다", "준비해두는 것이 좋습니다" 같은 가능형으로 표시.
  * 기관 절차는 법원 판결이 아닌 "준비 경로"임을 사용자가 인지하도록.
  */
-interface ProcedureFlow {
-  id: string;
-  name: string;
-  applies_to?: string;
-  steps: { step: number; title: string; description?: string; deadline?: string }[];
-}
-interface DomainProcedure {
-  domain: string;
-  primary_flow: ProcedureFlow | null;
-  all_flows: ProcedureFlow[];
-  agency_names: string[];
-  required_documents: { category: string; items: string[] }[];
-  key_deadlines: { label: string; value: string; source?: string }[];
-  source_urls: string[];
-}
-
 interface ChatResultCardProps {
   result: ResultEntry;
   answers: Record<string, string>;
@@ -51,7 +36,9 @@ interface ChatResultCardProps {
   domainName: string;
   /** 도메인 키 (예: fraud, dismissal). GA4 guide_domain 파라미터용. 없으면 domainName 사용 */
   domainKey?: string;
-  procedure?: DomainProcedure;
+  procedure?: ChatProcedure;
+  procedureId?: string;
+  consultationTopic?: string;
   onRestart?: () => void;
 }
 
@@ -129,9 +116,8 @@ function DocCheckbox({ doc, checked, onToggle }: { doc: DocumentItem; checked: b
 }
 
 /* ─── Procedure flow section (공식 절차 기준으로 보면) ─── */
-function ProcedureFlowSection({ flows, agencies }: { flows: ProcedureFlow[]; agencies: string[] }) {
+function ProcedureFlowSection({ primary, agencies }: { primary: ProcedureFlow; agencies: string[] }) {
   // 톤 안전장치: 가능형으로 안내
-  const primary = flows[0];
   if (!primary || !primary.steps?.length) return null;
   const agencyText = agencies.length > 0 ? agencies.slice(0, 2).join(' · ') : '공식 기관';
 
@@ -312,7 +298,8 @@ function ProcedureDeadlinesSection({ deadlines, sourceUrls }: { deadlines: { lab
 }
 
 /* ─── Main Component ─── */
-export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, domainName, domainKey, procedure, onRestart }: ChatResultCardProps) {
+export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, domainName, domainKey, procedure, procedureId, consultationTopic, onRestart }: ChatResultCardProps) {
+  const flow = procedureId ? procedure?.all_flows.find(item => item.id === procedureId) : undefined;
   // Connect diagnosis answers to document checklist
   // Parse user's existing docs/evidence from answers
   const userExistingDocs = new Set<string>();
@@ -588,18 +575,18 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
         )}
 
         {/* ═══ 3.5. 이렇게 진행됩니다 (procedure 데이터 — 기한은 단계 안에 통합) ═══ */}
-        {procedure && procedure.all_flows && procedure.all_flows.length > 0 && (
-          <ProcedureFlowSection flows={procedure.all_flows} agencies={procedure.agency_names} />
+        {procedure && flow && (
+          <ProcedureFlowSection primary={flow} agencies={procedure.agency_names} />
         )}
 
         {/* ═══ 3.6. 신청·상담 경로 (procedure 기관 정보, 기본 닫힘) ═══ */}
-        {procedure && procedure.agency_names && procedure.agency_names.length > 0 && (
+        {procedure && flow && procedure.agency_names && procedure.agency_names.length > 0 && (
           <ProcedureAgenciesSection agencies={procedure.agency_names} sourceUrls={procedure.source_urls} />
         )}
 
         {/* ═══ 3.7. 변호사에게 물어볼 질문 ═══
              우리가 판단을 내리는 섹션이 아니라 사용자가 상담에서 던질 질문 목록이다. */}
-        <LawyerQuestions domainKey={domainKey} />
+        <LawyerQuestions domainKey={consultationTopic ?? domainKey} />
 
         {/* ═══ 4. 주의할 점 ═══ */}
         {hasCaution && (

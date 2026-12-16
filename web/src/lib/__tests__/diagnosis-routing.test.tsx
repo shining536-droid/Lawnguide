@@ -3,9 +3,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { act, cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { PROCEDURE_DATA } from '@/data/procedure-data-generated';
 import ChatBot from '@/components/ChatBot';
 import DiagnosisFlow from '@/components/DiagnosisFlow';
 import { DOMAINS, getBranches, getQuestions, getResults, resolveResult } from '@/lib/domains';
+import { loadChatProcedureData } from '@/lib/procedure-data';
+import { procedureIds } from '@/lib/diagnosis-guidance';
 import { labelsFor, prepareSummary, resolveFactChecks, resolveStepResult, UNDECIDED } from '@/lib/diagnosis-routing';
 
 vi.mock('@/components/lawyer/ResultLawyerAds', () => ({ default: () => null }));
@@ -81,7 +84,7 @@ afterEach(() => {
 
 function runTimers() { act(() => { vi.runAllTimers(); }); }
 function start(domain: string) {
-  render(<StrictMode><ChatBot initialDomain={domain} subtypesData={configs}
+  render(<StrictMode><ChatBot initialDomain={domain} procedureData={PROCEDURE_DATA} subtypesData={configs}
     allDomainData={{ [domain]: inputs(domain) }} /></StrictMode>);
   runTimers();
 }
@@ -129,7 +132,7 @@ describe('대화형 실제 화면', () => {
     ['채무자입니다','파산 신청 준비','소득 없음','거의 없음','생활비/의료비','예'].forEach(choose);
     const report = finish();
     expect(report).toContain('파산 신청 준비');
-    expect(report).not.toMatch(/경찰·기관 신고|경찰·검찰 조사|정상 거래 입증/);
+    expect(report).not.toMatch(/경찰·기관 신고|경찰·검찰 조사|정상 거래 입증|지급명령 신청 절차/);
   });
 
   it.each([
@@ -220,5 +223,182 @@ describe('단계형 실제 화면', () => {
     }
     expect(!!screen.queryByText('자료가 부족할 때 먼저 확인할 내용')).toBe(level === '부족');
     expect(track.mock.calls.find(args => args[1] === 'situation_complete')?.[2].result_type_id).toBe('TYPE_PT_LOAN');
+  });
+});
+
+describe('운영 화면에서 재현한 13개 고위험 안내', () => {
+  it.each([
+    { domain: 'school-violence', form: 'chat', path: ["혐의를 받고 있습니다 (학부모)", "물리적 폭력 혐의", "폭행", "신고 접수됨", "인정함", "매우 걱정"],
+      forbidden: /17일.{0,6}행정심판/, required: [/90일/, /180일/] },
+    { domain: 'sex-crime', form: 'chat', path: ["피해를 입었습니다", "강제추행", "모르는 사람", "CCTV 확인", "진료 완료", "신고 완료"],
+      forbidden: /강제추행.{0,5}7년/, required: [/10년/] },
+    { domain: 'defamation', form: 'step', path: ["명예훼손·모욕 피해를 입었습니다", "게시글·댓글", "아직 신고·고소 전입니다", "며칠 전부터", "연락이 가능합니다", "다음", "구체적 사실 없이 모욕적 표현입니다", "소규모로 제한적입니다", "누구인지 알고 있습니다", "목격자가 있습니다", "증거를 확보했습니다", "신고 또는 고소를 했습니다"],
+      forbidden: /피해 사실을 안 날.{0,6}6개월/, required: [/범인|작성자.{0,10}특정/] },
+    { domain: 'rehabilitation', form: 'step', path: ["채무가 너무 많아 갚기 어렵습니다", "아직 아무 조치도 하지 않았습니다", "며칠 전부터", "연락 가능", "다음", "10억원 이하", "정기적인 소득이 있습니다", "15억원 이하", "카드·대출", "채권추심을 받고 있습니다"],
+      forbidden: /무담보.{0,7}\s5억/, required: [/15억/] },
+    { domain: 'wage', form: 'chat', path: ["근로자입니다", "월급 미지급", "예", "1개월 이내", "5인 미만", "급여명세서 있음"],
+      forbidden: /퇴직 후 3년 이내/, required: [/지급일|지급기일/] },
+    { domain: 'fraud', form: 'chat', path: ["피해를 입었습니다", "보이스피싱", "100만원 미만", "계좌이체", "연락 두절", "아직 안 함", "오늘~1주일 이내"],
+      forbidden: /(?!)/, required: [/지급정지/, /112/] },
+    { domain: 'divorce', form: 'chat', path: ["이혼을 원합니다", "가정폭력", "20년 이상", "3명 이상", "특별한 재산 없음", "대화 불가 상태", "없음"],
+      forbidden: /부부 공동 출석|협의이혼/, required: [/112/, /1366/] },
+    { domain: 'child-sex-crime', form: 'step', path: ["피해를 입었습니다", "아직 아무 조치도 하지 않은 상태입니다", "며칠 전부터", "누구인지 알고 있습니다", "다음", "13세 이상 ~ 18세 이하", "불법 촬영물 또는 아동·청소년성착취물 관련입니다", "이미 신고 또는 고소를 했습니다", "상담 기록이 있습니다", "신고를 했습니다"],
+      forbidden: /화면 캡처를 확보/, required: [/복제하지|저장하지|내려받지|다운로드하지/] },
+    { domain: 'digital-sex-crime', form: 'step', path: ["피해를 입었습니다", "딥페이크(합성물)", "문제를 인식한 단계입니다", "며칠 전부터", "연락이 가능합니다", "다음", "게시 주소 등 단서를 기록했습니다", "신고를 했습니다", "아직 퍼지지 않았습니다", "계속 퍼지고 있습니다", "증거를 확보했습니다"],
+      forbidden: /원본과 합성물 모두 캡처|합성된 허위영상물.{0,40}캡처/, required: [/게시 주소|URL|인터넷 주소/] },
+    { domain: 'stalking', form: 'chat', path: ["피해를 입었습니다", "따라다님/감시", "매일", "심각한 위협/공포", "경고한 적 없음", "아직 안 함", "아직 안 함"],
+      forbidden: /사이버범죄 신고 처리 4단계/, required: [/안전한 곳|안전한 장소/] },
+    { domain: 'assault', form: 'chat', path: ["피해를 입었습니다", "일방적 폭행", "외상 없음", "진료 완료", "있음", "있음", "아직 안 함"],
+      forbidden: /폭행은 처벌 면제/, required: [/처벌불원|처벌을 원하지/] },
+    { domain: 'inheritance', form: 'step', path: ["상속인 간 분쟁이 있습니다", "아직 아무 조치도 하지 않았습니다", "며칠 전부터", "연락 가능", "다음", "6개월 이상", "2~3명", "예, 유언장이 있습니다", "부동산", "채무가 없습니다", "아니요, 해당 없습니다"],
+      forbidden: /상속 개시를 안 날로부터 1년/, required: [/증여.{0,18}유증/] },
+    { domain: 'real-estate-auction', form: 'step', path: ["낙찰 후 절차를 진행 중입니다", "경매에서 낙찰이 이루어졌습니다", "며칠 전", "연락이 됩니다", "다음", "낙찰 후 단계", "아파트", "채권자 (채권 회수를 위한 경매입니다)"],
+      forbidden: /낙찰 후 1개월/, required: [/배당기일|배당표/] },
+  ])('$domain / $form', ({ domain, form, path, forbidden, required }) => {
+    if (form === 'chat') start(domain);
+    else render(<DiagnosisFlow {...inputs(domain)} domain={domain} domainName={domain} />);
+    path.forEach(choose);
+    const result = form === 'chat' ? finish() : document.querySelector('.diagnosis-result')!.textContent!;
+    expect(result).not.toMatch(forbidden);
+    for (const pattern of required) expect(result).toMatch(pattern);
+  });
+});
+
+function planFor(domain: string, role: string, subtype: string, facts: Record<string, string>) {
+  return prepareSummary(domain, role, subtype, resolveFactChecks(configs[domain], role, subtype), facts);
+}
+
+describe('한도와 이용자 입장에 따른 분기', () => {
+  it.each([
+    ['10억원 이하', '15억원 이하', 'TYPE_PT_DEBT', '한도 이내'],
+    ['10억원 이하', '없음', 'TYPE_PT_DEBT', '한도 이내'],
+    ['10억원 초과', '15억원 이하', 'TYPE_HIGH_DEBT', '한도를 넘습니다'],
+    ['10억원 이하', '15억원 초과', 'TYPE_HIGH_DEBT', '한도를 넘습니다'],
+    ['모름', '15억원 초과', 'TYPE_HIGH_DEBT', '한도를 넘습니다'],
+    ['10억원 이하', '모름', 'TYPE_PT_DEBT', '확인되지 않은 잔액'],
+    ['모름', '없음', 'TYPE_PT_DEBT', '확인되지 않은 잔액'],
+  ])('개인회생 무담보 %s, 담보부 %s', (a, b, type, expected) => {
+    const { branches, results } = inputs('rehabilitation');
+    const step = resolveStepResult(branches, results, {
+      problem_type: '채무과다', debt_scale: a.replace(/ /g, ''), secured_debt: b.replace(/ /g, ''),
+    });
+    const chat = planFor('rehabilitation', 'debtor', 'application-prep', { 'fc-rh-d1': a, 'secured-balance': b });
+    expect(step.type_id).toBe(type);
+    expect(step.first_action!.items[0]).toContain(expected);
+    expect(chat.items[0]).toEqual(step.first_action!.items[0]);
+  });
+
+  it('압류·무소득·한도 초과가 겹치면 세 가지를 모두 유지한다', () => {
+    const { branches, results } = inputs('rehabilitation');
+    const result = resolveStepResult(branches, results, {
+      creditor_pressure: '압류중', income_status: '소득없음', secured_debt: '15억원초과',
+    });
+    expect(result.type_id).toBe('TYPE_SEIZURE');
+    expect(result.first_action?.items.slice(0, 3)).toEqual([
+      expect.stringContaining('중지'), expect.stringContaining('한도를 넘습니다'), expect.stringContaining('소득'),
+    ]);
+  });
+
+  it.each([
+    ['채권자', 'TYPE_CREDITOR', '배당표'], ['매수인', 'TYPE_PT_AFTER', '매각허가결정 확정일'],
+    ['소유자', 'TYPE_OWNER', '개시결정'], ['임차인', 'TYPE_TENANT', '전입신고일'],
+  ])('경매 낙찰 후 %s', (participant_role, type, action) => {
+    const { branches, results } = inputs('real-estate-auction');
+    const result = resolveStepResult(branches, results, {
+      problem_type: '낙찰후처리', rights_analysis: '아직안함', auction_stage: '낙찰후', participant_role,
+    });
+    expect(result.type_id).toBe(type);
+    expect(result.first_action?.items.join(' ')).toContain(action);
+    if (participant_role !== '매수인') expect(JSON.stringify(result)).not.toMatch(/잔금 납부|대금지급기한/);
+  });
+
+  it.each([['채권자', 'TYPE_DISTRIBUTION'], ['소유자', 'TYPE_PT_DIST']])('배당 단계의 %s에게 명도나 잔금 납부를 안내하지 않는다', (participant_role, type) => {
+    const { branches, results } = inputs('real-estate-auction');
+    const result = resolveStepResult(branches, results, { auction_stage: '배당·명도', participant_role });
+    expect(result.type_id).toBe(type);
+    expect(JSON.stringify(result)).not.toMatch(/명도|인도명령|잔금/);
+  });
+
+  it('채권자에게 입찰 보증금 질문을 하지 않는다', () => {
+    start('real-estate-auction');
+    ['채권자입니다', '배당 이의', '배당기일 경과', '예'].forEach(choose);
+    const result = finish();
+    expect(result).toContain('이의 진술 여부');
+    expect(result).not.toMatch(/입찰 보증금|대금지급기한/);
+  });
+
+  it.each(['일부합의', '거부', '연락두절'])('이혼 의사가 %s일 때 협의이혼으로 확정하지 않는다', spouse_agreement => {
+    expect(resolveResult(getBranches('divorce'), {
+      perspective: 'petitioner', divorce_type: '협의이혼', spouse_agreement,
+    })).toBe('TYPE_PETITIONER_CONTESTED');
+  });
+});
+
+describe('긴급 안내, 후속 행동과 절차 선택', () => {
+  it.each(['이혼을 원합니다', '이혼을 요구받고 있습니다', '사실과 다른 주장을 받고 있습니다'])('이혼 %s 단계에서 바로 도움을 받을 수 있다', label => {
+    start('divorce');
+    choose(label);
+    const help = within(screen.getByRole('status'));
+    expect(help.getByRole('link', { name: '112 긴급 신고' }).getAttribute('href')).toBe('tel:112');
+    expect(help.getByRole('link', { name: '1366 상담 전화' }).getAttribute('href')).toBe('tel:1366');
+    choose('처음부터 다시 시작');
+    expect(screen.queryByRole('link', { name: '112 긴급 신고' })).toBeNull();
+  });
+
+  it('피싱 금액을 묻기 전에 지급정지 방법을 표시하고 모름만 선택해도 유지한다', () => {
+    start('fraud');
+    ['피해를 입었습니다', '보이스피싱'].forEach(choose);
+    expect(screen.getByRole('status').textContent).toContain('지급정지');
+    for (let i = 0; i < 5; i++) choose('잘 모르겠어요');
+    const report = finish();
+    expect(report).toContain('지급정지');
+    expect(report).toContain('추가 확인 필요');
+    expect(report).not.toMatch(/사이버범죄 신고 처리|계좌이체/);
+  });
+
+  it('피싱 신고 후에는 접수를 확인하고 물품 거래에는 지급정지를 일괄 권하지 않는다', () => {
+    const facts = { 'police-report': '신고 완료' };
+    expect(planFor('fraud', 'victim', 'voice-phishing', facts).items[0]).toContain('지급정지 접수 여부');
+    expect(planFor('fraud', 'victim', 'online-trade', facts).items.join()).not.toContain('지급정지');
+    const { branches, results } = inputs('fraud');
+    const high = { perspective: '피해', damage_amount: '5000만원이상' };
+    expect(resolveResult(branches, { ...high, fraud_type: '보이스피싱' })).toBe('TYPE_VICTIM_VOICE');
+    expect(JSON.stringify(resolveStepResult(branches, results, { ...high, fraud_type: '온라인사기' }))).not.toContain('지급정지');
+  });
+
+  it('보호조치 신청 여부만 바꾸면 후속 안내가 바뀐다', () => {
+    const next = (value: string) => planFor('stalking', 'victim', 'following', { 'protective-order': value }).items;
+    expect(next('신청 완료').join()).toContain('결정 여부');
+    expect(next('아직 안 함').join()).toContain('긴급응급조치');
+  });
+
+  it.each(['child-sex-crime', 'digital-sex-crime'])('%s 촬영물 수집을 권하지 않는다', d => {
+    const all = JSON.stringify([inputs(d), configs[d]]);
+    expect(all).not.toMatch(/캡처|영상물.사진 증거 보관|웹 아카이브|원본 사진 비교|관련 파일을 안전한 저장소/);
+  });
+
+  it('절차 목록의 첫 항목과 다른 권리금 절차를 고른다', () => {
+    const data = configs.sangga;
+    start('sangga');
+    choose(data.perspectiveLabels!.tenant);
+    choose('권리금 회수');
+    for (const check of resolveFactChecks(data, 'tenant', 'key-money-recovery')) choose(check.options[0]);
+    const report = finish();
+    expect(report).toContain('권리금 회수 방해 손해배상 절차');
+    expect(report).not.toContain('상가임대차 분쟁조정 신청 5단계');
+  });
+
+  it('허용한 절차 ID가 해당 입장과 세부 유형에 존재하며 미정인 경우에는 노출되지 않는다', () => {
+    const available = loadChatProcedureData();
+    expect(available.fraud).toBeUndefined();
+    expect(available.divorce).toBeUndefined();
+    for (const [key, expected] of Object.entries(procedureIds)) {
+      const [domain, role, subtype] = key.split(':');
+      expect(available[domain].all_flows.some(f => f.id === expected)).toBe(true);
+      expect(configs[domain].resultTemplates[role][subtype]).toBeDefined();
+      expect(planFor(domain, role, subtype, {}).procedureId).toBeUndefined();
+      const [first] = resolveFactChecks(configs[domain], role, subtype);
+      expect(planFor(domain, role, subtype, { [first.id]: first.options[0] }).procedureId).toBe(expected);
+    }
   });
 });

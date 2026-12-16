@@ -2,42 +2,42 @@
   "_draft": true,
   "domain": "fraud",
   "version": "2026-03-17",
-  "resolution_order": ["TYPE_VICTIM_URGENT", "TYPE_VICTIM_ONLINE", "TYPE_VICTIM_FACE", "TYPE_VICTIM_INVEST", "TYPE_VICTIM_VOICE", "TYPE_VICTIM_STANDARD", "TYPE_FALSELY_ACCUSED", "TYPE_SUSPECT", "TYPE_OK"],
+  "resolution_order": ["TYPE_VICTIM_VOICE", "TYPE_VICTIM_URGENT", "TYPE_VICTIM_ONLINE", "TYPE_VICTIM_FACE", "TYPE_VICTIM_INVEST", "TYPE_VICTIM_STANDARD", "TYPE_FALSELY_ACCUSED", "TYPE_SUSPECT", "TYPE_OK"],
   "types": [
     {
       "id": "TYPE_VICTIM_URGENT",
       "name": "고액 사기 피해 긴급 대응 필요",
       "description": "피해를 입은 경우이며 고액 피해로 즉각적인 조치가 필요한 상황",
       "conditions": { "perspective": "피해", "damage_amount": ["1000만원~5000만원", "5000만원이상"] },
-      "priority": 1
+      "priority": 2
     },
     {
       "id": "TYPE_VICTIM_ONLINE",
       "name": "온라인 사기 피해 대응 확인 필요",
       "description": "온라인 사기 피해를 입은 경우이며 대응 절차를 확인해야 하는 상황",
       "conditions": { "perspective": "피해", "fraud_type": "온라인사기" },
-      "priority": 2
+      "priority": 3
     },
     {
       "id": "TYPE_VICTIM_FACE",
       "name": "대면 사기 피해 대응 확인 필요",
       "description": "대면 사기 피해를 입은 경우이며 대응 절차를 확인해야 하는 상황",
       "conditions": { "perspective": "피해", "fraud_type": "대면사기" },
-      "priority": 3
+      "priority": 4
     },
     {
       "id": "TYPE_VICTIM_INVEST",
       "name": "투자 사기 피해 대응 확인 필요",
       "description": "투자 사기 피해를 입은 경우이며 대응 절차를 확인해야 하는 상황",
       "conditions": { "perspective": "피해", "fraud_type": "투자사기" },
-      "priority": 4
+      "priority": 5
     },
     {
       "id": "TYPE_VICTIM_VOICE",
       "name": "보이스피싱 피해 대응 확인 필요",
       "description": "보이스피싱 피해를 입은 경우이며 대응 절차를 확인해야 하는 상황",
       "conditions": { "perspective": "피해", "fraud_type": "보이스피싱" },
-      "priority": 5
+      "priority": 1
     },
     {
       "id": "TYPE_VICTIM_STANDARD",

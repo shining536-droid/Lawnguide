@@ -13,9 +13,9 @@
     },
     {
       "id": "TYPE_PETITIONER_CONTESTED",
-      "name": "재판이혼 검토 필요 (이혼 청구측)",
-      "description": "이혼을 원하지만 배우자가 거부하거나 연락이 두절되어 소송이 필요한 유형",
-      "conditions": { "perspective": "petitioner", "spouse_agreement": ["거부", "연락두절"] },
+      "name": "미합의 사항과 조정·재판 절차 검토",
+      "description": "이혼을 원하지만 전부 합의되지 않아 조정·재판 절차를 검토할 유형",
+      "conditions": { "perspective": "petitioner", "spouse_agreement": ["일부합의", "거부", "연락두절"] },
       "priority": 2
     },
     {
@@ -29,7 +29,7 @@
       "id": "TYPE_PETITIONER_AGREED",
       "name": "협의이혼 절차 확인 필요 (이혼 청구측)",
       "description": "이혼을 원하며 쌍방 합의에 의한 협의이혼을 진행할 수 있는 유형",
-      "conditions": { "perspective": "petitioner", "divorce_type": ["협의이혼"] },
+      "conditions": { "perspective": "petitioner", "divorce_type": ["협의이혼"], "spouse_agreement": ["합의됨"] },
       "priority": 4
     },
     {
