@@ -389,12 +389,19 @@ function PublicConnections({ connections }: { connections: { name: string; phone
       <div className="space-y-2">
         {connections.map((conn, i) => (
           <div key={i} className="rounded-lg bg-primary-50 px-4 py-3">
-            <div className="flex items-center justify-between">
-              <span className="text-lg font-semibold text-navy-700">{conn.name}</span>
-              <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="break-keep text-lg font-semibold text-navy-700">{conn.name}</span>
+              <div className="flex flex-wrap items-center gap-2">
                 {conn.phone && (
-                  <a href={`tel:${conn.phone}`} className="rounded-lg bg-primary-600 px-4 py-1.5 text-base font-medium text-white hover:bg-primary-700">
+                  <a href={`tel:${conn.phone}`} aria-label={`${conn.name} ${conn.phone} 전화하기`} className="rounded-lg bg-primary-600 px-4 py-1.5 text-base font-medium text-white hover:bg-primary-700">
                     {conn.phone}
+                  </a>
+                )}
+                {conn.url?.startsWith('https://') && (
+                  <a href={conn.url} target="_blank" rel="noopener noreferrer" aria-label={`${conn.name} 홈페이지 열기 (새 창)`}
+                    className="rounded-lg border border-primary-600 bg-white px-3 py-1.5 text-base font-medium text-primary-700 hover:bg-primary-50">
+                    <span className="report-hide">홈페이지 <span aria-hidden="true">↗</span></span>
+                    <span className="hidden break-all print:inline">{new URL(conn.url).hostname}</span>
                   </a>
                 )}
               </div>

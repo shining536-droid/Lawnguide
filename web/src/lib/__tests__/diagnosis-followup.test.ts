@@ -1,10 +1,56 @@
-import { describe, expect, it } from 'vitest';
+import { createElement } from 'react';
+import { fireEvent, render } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
+import ResultCard from '@/components/ResultCard';
+import type { ResultEntry } from '@/lib/domains';
 import { DOMAINS, getBranches, getQuestions, getResults } from '@/lib/domains';
 import { nextStepId, resolveStepResult } from '@/lib/diagnosis-routing';
 import { chatGuidance } from '@/lib/diagnosis-guidance';
 import { loadChatProcedureData } from '@/lib/procedure-data';
 
 type Answers = Record<string, string>;
+vi.mock('@/components/lawyer/ResultLawyerAds', () => ({ default: () => null }));
+
+// 도달 가능한 결과만 검사한다. 같은 유형에 속하는 분기는 문항 검사에서 계속 확인한다.
+function checkReport(domain: string, answers: Answers, result: ResultEntry) {
+  const view = render(createElement(ResultCard, { domain, answers, result }));
+  const root = view.container;
+  const context = domain + '/' + result.type_id;
+  try {
+    expect(result.legal_basis.length, context).toBeGreaterThan(0);
+    const checks = root.querySelectorAll<HTMLButtonElement>('#checklist button[aria-pressed]');
+    expect(checks.length, context).toBeGreaterThan(0);
+    const contacts = root.querySelector('#institutions')!;
+    expect(contacts, context).toBeTruthy();
+    const endpoints = result.connections.public.map(c => c.phone || c.url);
+    expect(endpoints.length, context).toBeGreaterThan(0);
+    expect(new Set(endpoints).size, context).toBe(endpoints.length);
+    for (const agency of result.connections.public) {
+      const key = context + ' ' + agency.name;
+      expect(agency.phone || agency.url, key).toBeTruthy();
+      if (agency.phone) {
+        expect(agency.phone, key).toMatch(/^\d[\d-]+$/);
+        expect(contacts.querySelector(`a[href="tel:${agency.phone}"]`), key).toBeTruthy();
+      }
+      if (agency.url) {
+        expect(new URL(agency.url).protocol, key).toBe('https:');
+        expect(contacts.querySelector(`a[href="${agency.url}"]`)?.rel, key).toContain('noreferrer');
+      }
+    }
+    for (const { target, label } of result.first_action?.buttons ?? []) {
+      const section = root.querySelector<HTMLElement>('#' + target);
+      expect(section, context).toBeTruthy();
+      section!.scrollIntoView = vi.fn();
+      const button = Array.from(root.querySelectorAll('button')).find(el => el.textContent?.startsWith(label));
+      expect(button, context).toBeTruthy();
+      fireEvent.click(button!);
+      expect(section!.scrollIntoView, context).toHaveBeenCalledOnce();
+    }
+  } finally {
+    view.unmount();
+    root.remove();
+  }
+}
 const resolve = (domain: string, a: Answers) => resolveStepResult(getBranches(domain), getResults(domain), a);
 const actions = (domain: string, a: Answers) => resolve(domain, a).first_action!.items.join(' ');
 const chat = (domain: string, role: string, subtype: string, a: Answers) =>
@@ -58,9 +104,15 @@ describe('기존 미분류 분기의 회귀 검사', () => {
     // 같은 다음 문항으로 이동하고 결과 조건에 쓰이지 않는 선택지만 대표값으로 묶는다.
     const fields = new Set(['perspective', ...b.types.flatMap(t => [t.conditions, ...(t.alternative_conditions ?? [])].flatMap(Object.keys))]);
     for (const q of questions) for (const rule of q.next_if ?? []) fields.add(rule.field);
+    const checked = new Set<string>();
     const walk = (id: string, a: Answers, depth: number) => {
       if (id === 'RESULT') {
-        expect(resolveStepResult(b, r, a).type_id).not.toMatch(/TYPE_OK|UNRESOLVED/);
+        const result = resolveStepResult(b, r, a);
+        expect(result.type_id).not.toMatch(/TYPE_OK|UNRESOLVED/);
+        if (!checked.has(result.type_id)) {
+          checkReport(d, a, result);
+          checked.add(result.type_id);
+        }
         return;
       }
       if (depth >= questions.length) throw Error('질문 순환 ' + id);

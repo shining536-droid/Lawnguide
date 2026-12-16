@@ -1002,9 +1002,9 @@
             "note": "법률구조 상담"
           },
           {
-            "name": "국선변호인 안내",
-            "phone": "132",
-            "note": "국선변호인 선정 관련 안내"
+            "name": "법원 국선변호인 안내",
+            "url": "https://jifi.scourt.go.kr/foreigner/ko/html/proceedings/criminal/introduction_counsel.html",
+            "note": "국선변호인 선정 요건과 신청 방법 확인"
           }
         ],
         "professional": [

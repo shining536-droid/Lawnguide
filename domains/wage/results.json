@@ -616,8 +616,8 @@
           },
           {
             "name": "최저임금위원회",
-            "phone": "",
-            "note": "최저임금 관련 정보 제공"
+            "url": "https://minimumwage.go.kr/activity/wage/result.do",
+            "note": "연도별 최저임금 확인"
           }
         ],
         "professional": [
