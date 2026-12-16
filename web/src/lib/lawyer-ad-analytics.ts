@@ -3,12 +3,14 @@
  *
  * 이벤트
  *   lawyer_ad_impression  카드 면적 50% 이상이 활성 탭 화면에 1초 연속 보일 때. 같은 페이지뷰의 (lawyer_id, placement) 당 1회
+ *   lawyer_profile_click  이름·프로필 링크의 모든 클릭
+ *   lawyer_viewable_profile_click  위 노출 이후 처음 누른 프로필 링크만 (위치별 클릭률의 분자)
  *   lawyer_profile_view   상세 프로필 화면이 실제로 열렸을 때 1회
  *   lawyer_contact_click  전화·카카오톡·홈페이지 링크를 활성화했을 때. 1클릭 = 1이벤트 (anchor onClick 만, 카드 레벨 핸들러 없음)
  *   lawyer_phone_copy     PC 번호 복사 버튼(전화 클릭과 별개 — 연락 집계에 합산하지 않는다)
  *
- * 매개변수(이벤트 범위 맞춤 측정기준 등록 대상): lawyer_id, placement, contact_type, position, category
- *   - category: 공개 목록의 분야 slug. 결과 화면에서는 이용자의 진단 분류를 보내지 않고 생략한다.
+ * 맞춤 측정기준: lawyer_id, placement, contact_type, guide_domain. position, category 원본도 유지.
+ *   - category: 공개 목록·가이드의 분야 slug. 결과 화면에서는 이용자의 진단 분류를 보내지 않고 생략한다.
  *   - seed·방문 식별자·노출 중복 방지 키·사건 설명·개인정보는 절대 보내지 않는다.
  *   - ad_data_source='fixture' 는 프리뷰 데이터로 생긴 이벤트를 운영 통계에서 걸러내기 위한 보조 값(fixture 모드에서만 붙는다).
  *
@@ -16,8 +18,9 @@
  */
 import { useEffect, useRef } from 'react';
 import { getLawyerAdsSource } from '@/data/lawyer-ads';
+import { measurementPage, resetMeasurementPageForTests, trackEvent, type CardPlacement } from './measurement-page';
 
-export type AdPlacement = 'home' | 'category' | 'result' | 'profile';
+export type AdPlacement = CardPlacement | 'profile';
 export type AdContactType = 'phone' | 'kakao' | 'website';
 
 export interface AdEventParams {
@@ -30,25 +33,28 @@ export interface AdEventParams {
 
 export const AD_EVENTS = {
   impression: 'lawyer_ad_impression',
+  profileClick: 'lawyer_profile_click',
+  viewableClick: 'lawyer_viewable_profile_click',
   profileView: 'lawyer_profile_view',
   contactClick: 'lawyer_contact_click',
   phoneCopy: 'lawyer_phone_copy',
 } as const;
-
-type GtagFn = (...args: unknown[]) => void;
-
-function getGtag(): GtagFn | null {
-  if (typeof window === 'undefined') return null;
-  const g = (window as unknown as { gtag?: unknown }).gtag;
-  return typeof g === 'function' ? (g as GtagFn) : null;
-}
 
 /** 허용된 키만 골라 전송(실수로 다른 값이 섞이지 않도록 화이트리스트) */
 function pick(params: AdEventParams): Record<string, string | number> {
   const out: Record<string, string | number> = { lawyer_id: params.lawyer_id, placement: params.placement };
   if (params.contact_type) out.contact_type = params.contact_type;
   if (typeof params.position === 'number') out.position = params.position;
-  if (params.category) out.category = params.category;
+  const from = params.placement === 'profile' ? measurementPage().arrival : undefined;
+  if (from?.kind === 'profile' && from.to === '/lawyers/' + params.lawyer_id) {
+    out.placement = 'profile_' + from.placement;
+    out.position = from.position;
+    if (from.category && from.placement !== 'result') out.guide_domain = from.category;
+  }
+  if (params.category && ['guide', 'category', 'directory'].includes(params.placement)) {
+    out.category = params.category;
+    out.guide_domain = params.category;
+  }
   if (getLawyerAdsSource() === 'fixture') out.ad_data_source = 'fixture';
   return out;
 }
@@ -59,28 +65,35 @@ function withDebug(params: Record<string, string | number>): Record<string, stri
 }
 
 export function sendAdEvent(name: (typeof AD_EVENTS)[keyof typeof AD_EVENTS], params: AdEventParams): boolean {
-  const gtag = getGtag();
-  if (!gtag) return false;
-  try {
-    gtag('event', name, withDebug(pick(params)));
-    return true;
-  } catch {
-    return false;
+  if (typeof window === 'undefined') return false;
+  return trackEvent(name, withDebug(pick(params)));
+}
+
+export function trackProfileClick(
+  params: AdEventParams & { placement: CardPlacement; position: number },
+  sameTab: boolean,
+) {
+  const page = measurementPage();
+  const { lawyer_id, placement, position, category } = params;
+  const key = placement + '|' + lawyer_id;
+  if (sameTab) {
+    page.outgoing = {
+      kind: 'profile', to: '/lawyers/' + lawyer_id, placement, position,
+      category: placement === 'result' ? undefined : category,
+    };
+  }
+  sendAdEvent(AD_EVENTS.profileClick, params);
+  if (page.impressions.has(key) && !page.profileClicks.has(key) && sendAdEvent(AD_EVENTS.viewableClick, params)) {
+    page.profileClicks.add(key);
   }
 }
 
-/* ─── 노출 중복 방지: 같은 페이지뷰(pathname 기준)의 lawyer_id+placement 1회 ─── */
-const seen = new Set<string>();
-let seenPath: string | null = null;
 type VisibilityHandler = (visible: boolean) => void;
 let observer: IntersectionObserver | null = null;
 
 /** 처음 보는 키면 true(기록), 이미 봤으면 false. pathname 이 바뀌면 집합을 비운다 */
 export function markImpressionOnce(lawyerId: string, placement: AdPlacement, pathname: string): boolean {
-  if (seenPath !== pathname) {
-    seen.clear();
-    seenPath = pathname;
-  }
+  const seen = measurementPage(pathname).impressions;
   const key = `${placement}|${lawyerId}`;
   if (seen.has(key)) return false;
   seen.add(key);
@@ -88,8 +101,7 @@ export function markImpressionOnce(lawyerId: string, placement: AdPlacement, pat
 }
 
 export function __resetImpressionsForTests(): void {
-  seen.clear();
-  seenPath = null;
+  resetMeasurementPageForTests();
   if (observer) observer.disconnect();
   observer = null;
 }
@@ -131,13 +143,14 @@ export interface UseAdImpressionOptions {
  */
 export function useAdImpression<T extends Element>(ref: React.RefObject<T>, opts: UseAdImpressionOptions): void {
   const { lawyerId, placement, position, category, enabled = true } = opts;
-  const firedRef = useRef(false);
-
   useEffect(() => {
     const el = ref.current;
     if (!enabled || !el) return;
     const obs = getObserver();
     if (!obs) return;
+    const page = measurementPage();
+    const key = placement + '|' + lawyerId;
+    if (page.impressions.has(key)) return;
 
     let timer: ReturnType<typeof setTimeout> | null = null;
     let visible = false;
@@ -149,18 +162,15 @@ export function useAdImpression<T extends Element>(ref: React.RefObject<T>, opts
       }
     };
     const tryStart = () => {
-      if (firedRef.current || timer) return;
+      if (page.impressions.has(key) || timer) return;
       if (!visible || document.visibilityState !== 'visible') return;
       timer = setTimeout(() => {
         timer = null;
-        if (firedRef.current) return;
-        if (!visible || document.visibilityState !== 'visible') return;
-        if (!markImpressionOnce(lawyerId, placement, window.location.pathname)) {
-          firedRef.current = true;
-          return;
+        if (!visible || document.visibilityState !== 'visible' || page !== measurementPage()) return;
+        if (!markImpressionOnce(lawyerId, placement, window.location.pathname)) return;
+        if (!sendAdEvent(AD_EVENTS.impression, { lawyer_id: lawyerId, placement, position, category })) {
+          page.impressions.delete(key);
         }
-        firedRef.current = true;
-        sendAdEvent(AD_EVENTS.impression, { lawyer_id: lawyerId, placement, position, category });
       }, IMPRESSION_DWELL_MS);
     };
 
@@ -192,8 +202,12 @@ export function useProfileView(lawyerId: string | null | undefined, enabled = tr
   const fired = useRef<string | null>(null);
   useEffect(() => {
     if (!enabled || !lawyerId) return;
-    if (fired.current === lawyerId) return;
-    fired.current = lawyerId;
-    sendAdEvent(AD_EVENTS.profileView, { lawyer_id: lawyerId, placement: 'profile' });
+    const view = () => {
+      if (document.visibilityState !== 'visible' || fired.current === lawyerId) return;
+      if (sendAdEvent(AD_EVENTS.profileView, { lawyer_id: lawyerId, placement: 'profile' })) fired.current = lawyerId;
+    };
+    view();
+    document.addEventListener('visibilitychange', view);
+    return () => document.removeEventListener('visibilitychange', view);
   }, [lawyerId, enabled]);
 }

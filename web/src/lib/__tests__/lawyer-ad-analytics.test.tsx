@@ -4,6 +4,7 @@ import { useRef } from 'react';
 import {
   AD_EVENTS,
   sendAdEvent,
+  trackProfileClick,
   markImpressionOnce,
   __resetImpressionsForTests,
   useAdImpression,
@@ -11,6 +12,7 @@ import {
 } from '../lawyer-ad-analytics';
 import LawyerContactButtons from '@/components/lawyer/LawyerContactButtons';
 import type { LawyerAd } from '@/data/lawyer-ads';
+import { measurementPage } from '../measurement-page';
 
 const ad: LawyerAd = {
   id: 'fx-t',
@@ -50,14 +52,14 @@ describe('sendAdEvent', () => {
     expect(spy).toHaveBeenCalledTimes(1);
     const [, name, params] = spy.mock.calls[0];
     expect(name).toBe('lawyer_ad_impression');
-    expect(Object.keys(params as object).sort()).toEqual(['category', 'lawyer_id', 'placement', 'position'].sort());
+    expect(params).toEqual({ category: 'fraud', guide_domain: 'fraud', lawyer_id: 'x', placement: 'category', position: 2 });
   });
 
   it('결과 화면은 category 를 보내지 않는다', () => {
     const spy = vi.fn();
     w.gtag = spy;
-    sendAdEvent(AD_EVENTS.impression, { lawyer_id: 'x', placement: 'result', position: 1 });
-    expect((spy.mock.calls[0][2] as Record<string, unknown>).category).toBeUndefined();
+    sendAdEvent(AD_EVENTS.impression, { lawyer_id: 'x', placement: 'result', position: 1, category: 'fraud' });
+    expect(spy.mock.calls[0][2]).toEqual({ lawyer_id: 'x', placement: 'result', position: 1 });
   });
 });
 
@@ -219,6 +221,52 @@ describe('useAdImpression — 50%·1초·탭 활성·페이지뷰당 1회', () =
     act(() => ioCallback!([{ target: el, isIntersecting: true, intersectionRatio: 1 }]));
     act(() => vi.advanceTimersByTime(IMPRESSION_DWELL_MS + 10));
     expect(spy).not.toHaveBeenCalled();
+  });
+
+  it('탭 전환 시 연속 1초를 다시 세며, 노출 전 클릭·반복 클릭은 클릭률에 더하지 않는다', () => {
+    const spy = vi.fn();
+    w.gtag = spy;
+    const props = { lawyer_id: 'a', placement: 'home', position: 1 } as const;
+    const { getByTestId } = render(<Card id="a" placement="home" />);
+    act(() => ioCallback!([{ target: getByTestId('a'), isIntersecting: true, intersectionRatio: 0.5 }]));
+    act(() => vi.advanceTimersByTime(750));
+    for (const value of ['hidden', 'visible']) {
+      Object.defineProperty(document, 'visibilityState', { value, configurable: true });
+      document.dispatchEvent(new Event('visibilitychange'));
+    }
+    act(() => vi.advanceTimersByTime(999));
+    trackProfileClick(props, false);
+    expect(spy.mock.calls.map(c => c[1])).toEqual([AD_EVENTS.profileClick]);
+    act(() => vi.advanceTimersByTime(1));
+    trackProfileClick(props, false);
+    trackProfileClick(props, false);
+    expect(spy.mock.calls.map(c => c[1])).toEqual([
+      AD_EVENTS.profileClick, AD_EVENTS.impression, AD_EVENTS.profileClick, AD_EVENTS.viewableClick, AD_EVENTS.profileClick,
+    ]);
+  });
+
+  it('계측이 꺼져 있던 노출은 나중에 클릭률 분자로만 집계하지 않는다', () => {
+    const { getByTestId } = render(<Card id="blocked" placement="home" />);
+    act(() => ioCallback!([{ target: getByTestId('blocked'), isIntersecting: true, intersectionRatio: 1 }]));
+    act(() => vi.advanceTimersByTime(1000));
+    const spy = vi.fn();
+    w.gtag = spy;
+    trackProfileClick({ lawyer_id: 'blocked', placement: 'home', position: 1 }, false);
+    expect(spy.mock.calls.map(c => c[1])).toEqual([AD_EVENTS.profileClick]);
+  });
+
+  it('광고 없는 경로를 경유해 돌아오면 다시 집계하고, 화면을 떠난 타이머는 무시한다', () => {
+    const spy = vi.fn();
+    w.gtag = spy;
+    for (let i = 0; i < 3; i++) {
+      const { getByTestId, unmount } = render(<Card id="a" placement="home" />);
+      act(() => ioCallback!([{ target: getByTestId('a'), isIntersecting: true, intersectionRatio: 1 }]));
+      if (i === 2) measurementPage('/guide');
+      act(() => vi.advanceTimersByTime(1000));
+      unmount();
+      measurementPage('/guide');
+    }
+    expect(spy).toHaveBeenCalledTimes(2);
   });
 
   it('같은 광고가 두 지면에 있으면 지면별로 각각 1회', () => {

@@ -7,6 +7,7 @@ import Link from 'next/link';
 import ProgressBar from './ProgressBar';
 import ResultCard from './ResultCard';
 import { nextStepId, resolveStepResult } from '@/lib/diagnosis-routing';
+import { trackEvent, trackGuideStart } from '@/lib/measurement-page';
 import type { Question, BranchesFile, ResultsFile } from '@/lib/domains';
 
 interface DiagnosisFlowProps {
@@ -105,8 +106,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
      PII 금지: 사용자의 선택 조합(answers)·자유입력·결과 문구는 보내지 않고, 앱이 정의한 카테고리 값만 보낸다. */
   const trackDiagnosis = useCallback(
     (eventName: 'situation_start' | 'situation_complete', params?: Record<string, string>) => {
-      if (typeof window === 'undefined' || typeof window.gtag !== 'function') return;
-      window.gtag('event', eventName, {
+      trackEvent(eventName, {
         guide_domain: domain,
         entry_surface: 'diagnosis_route',
         page_path: window.location.pathname,
@@ -122,7 +122,8 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     if (startFired.current) return;
     startFired.current = true;
     trackDiagnosis('situation_start');
-  }, [trackDiagnosis]);
+    trackGuideStart(domain);
+  }, [trackDiagnosis, domain]);
 
   // 결과 상태로 전환됐을 때의 결과 엔트리 — 화면에 렌더되는 것과 같은 계산을 재사용한다.
   const finishedResult = useMemo(() => {

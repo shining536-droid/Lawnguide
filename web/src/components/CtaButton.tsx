@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { trackEvent } from '@/lib/measurement-page';
 import { ReactNode } from 'react';
 
 declare global {
@@ -35,7 +36,7 @@ export default function CtaButton({
 }: CtaButtonProps) {
   const handleClick = () => {
     if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
-      window.gtag('event', 'cta_click', {
+      trackEvent('cta_click', {
         // 기존 파라미터 유지
         cta_type: ctaType,
         page_slug: pageSlug,

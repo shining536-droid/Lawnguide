@@ -87,6 +87,16 @@
 }
 .lawyer-card:focus-within { border-color: #abc7f3; }
 .lawyer-disclosure { line-height: 1.75; }
+.guide-lawyer-ads { padding-block: .25rem; }
+.guide-lawyer-ads .lawyer-card { scroll-margin-block: 5rem; }
+.guide-lawyer-ads .lawyer-identity { flex: 1; }
+.guide-lawyer-ads .lawyer-actions .btn-primary {
+  background: #edf4ff;
+  color: #124fb9;
+  border: 1px solid #cadaf6;
+}
+.guide-lawyer-ads .lawyer-actions .btn-primary:hover { background: #dfebff; }
+.guide-lawyer-ads .lawyer-disclosure { text-wrap: pretty; }
 .lawyer-empty { background: #fff; border: 1px dashed #bfd1eb; padding: 2rem 1rem; border-radius: 18px; }
 @container ad-slot (max-width: 25rem) {
   .lawyer-card { padding: 1.15rem; gap: .78rem; border-radius: 17px; }
