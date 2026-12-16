@@ -24,5 +24,5 @@ if (mode === 'preview' && PREVIEW_GA_ID === PROD_GA_ID) {
   process.exit(2);
 }
 console.log(`[build-env] ${mode}:`, JSON.stringify(ENVS[mode]));
-const r = spawnSync('npx', ['next', 'build'], { stdio: 'inherit', shell: true, env: { ...process.env, ...ENVS[mode] } });
+const r = spawnSync('npm', ['run', 'build'], { stdio: 'inherit', shell: true, env: { ...process.env, ...ENVS[mode] } });
 process.exit(r.status ?? 1);

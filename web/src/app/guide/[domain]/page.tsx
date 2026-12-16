@@ -353,6 +353,8 @@ export default function GuideHubPage({ params }: PageProps) {
   const rich = RICH_GUIDES[params.domain];
 
   if (rich) {
+    const articleHref = ({ domain = params.domain, slug }: { domain?: string; slug: string }) =>
+      `/guide/${domain}/${slug}`;
     const faqJsonLd = {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -401,7 +403,7 @@ export default function GuideHubPage({ params }: PageProps) {
                 {rich.topQuestions.map((q, i) => (
                   <Link
                     key={i}
-                    href={`/guide/${params.domain}/${q.slug}`}
+                    href={'anchor' in q ? `#${q.anchor}` : articleHref(q)}
                     className="block rounded-lg bg-white px-4 py-3 text-sm font-medium text-gray-800 shadow-sm transition-colors hover:bg-primary-100 hover:text-primary-700"
                   >
                     {q.question} →
@@ -444,7 +446,7 @@ export default function GuideHubPage({ params }: PageProps) {
             <h2 className="mb-4 text-lg font-bold text-gray-900">핵심 준비사항 5가지</h2>
             <div className="space-y-4">
               {rich.preparations.map((p, i) => (
-                <div key={i} className="flex gap-3">
+                <div key={i} id={p.id} className={p.id ? 'flex scroll-mt-24 gap-3' : 'flex gap-3'}>
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-100 text-xs font-bold text-primary-700">
                     {i + 1}
                   </span>
@@ -487,10 +489,10 @@ export default function GuideHubPage({ params }: PageProps) {
 
             if (rich.spokeCategories && rich.spokeCategories.length > 0) {
               // Categorized view
-              const categorizedSlugs = new Set(
-                rich.spokeCategories.flatMap(cat => cat.spokes.map(s => s.slug))
+              const categorizedPaths = new Set(
+                rich.spokeCategories.flatMap(cat => cat.spokes.map(articleHref))
               );
-              const extraSpokes = allSpokes.filter(s => !categorizedSlugs.has(s.slug));
+              const extraSpokes = allSpokes.filter(s => !categorizedPaths.has(articleHref(s)));
 
               return (
                 <section className="mb-8">
@@ -505,7 +507,7 @@ export default function GuideHubPage({ params }: PageProps) {
                           {cat.spokes.map((s, si) => (
                             <Link
                               key={`cat-${ci}-${si}`}
-                              href={`/guide/${params.domain}/${s.slug}`}
+                              href={articleHref(s)}
                               className="rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm text-gray-700 transition-colors hover:border-primary-300 hover:text-primary-600"
                             >
                               {s.title} {'\u2192'}
@@ -538,8 +540,8 @@ export default function GuideHubPage({ params }: PageProps) {
             }
 
             // Fallback: flat spokeLinks (existing behavior)
-            const manualSlugs = new Set(rich.spokeLinks.map((s) => s.slug));
-            const extraSpokes = allSpokes.filter((s) => !manualSlugs.has(s.slug));
+            const manualPaths = new Set(rich.spokeLinks.map(articleHref));
+            const extraSpokes = allSpokes.filter(s => !manualPaths.has(articleHref(s)));
             return (
               <section className="mb-8">
                 <h2 className="mb-4 text-lg font-bold text-gray-900">관련 글 더 보기</h2>
@@ -547,7 +549,7 @@ export default function GuideHubPage({ params }: PageProps) {
                   {rich.spokeLinks.map((s, i) => (
                     <Link
                       key={`manual-${i}`}
-                      href={`/guide/${params.domain}/${s.slug}`}
+                      href={articleHref(s)}
                       className="rounded-lg border border-gray-200 bg-white px-4 py-3 text-sm text-gray-700 transition-colors hover:border-primary-300 hover:text-primary-600"
                     >
                       {s.title} {'\u2192'}
