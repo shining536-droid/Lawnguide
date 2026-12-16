@@ -1,70 +1,102 @@
 {
   "_draft": true,
   "domain": "small-claims",
-  "version": "2026-03-17",
-  "resolution_order": ["TYPE_PT_LOAN", "TYPE_PT_SALE", "TYPE_PT_SERVICE", "TYPE_PT_DAMAGES", "TYPE_PAYMENT_ORDER", "TYPE_SMALL_SUIT", "TYPE_CIVIL_SUIT", "TYPE_NO_EVIDENCE", "TYPE_OK"],
+  "version": "2026-12-16",
+  "resolution_order": [
+    "TYPE_CIVIL_SUIT",
+    "TYPE_PT_LOAN",
+    "TYPE_PT_SALE",
+    "TYPE_PT_SERVICE",
+    "TYPE_PT_DAMAGES",
+    "TYPE_NO_EVIDENCE",
+    "TYPE_PAYMENT_ORDER",
+    "TYPE_SMALL_SUIT",
+    "TYPE_OK"
+  ],
   "types": [
-    {
-      "id": "TYPE_PAYMENT_ORDER",
-      "name": "지급명령 신청 검토 필요",
-      "description": "3,000만원 이하이고 사전 요구가 있어 지급명령 절차가 적합할 수 있는 유형",
-      "conditions": { "claim_amount": "3000만원이하", "prior_demand": ["내용증명발송", "구두요구"] },
-      "priority": 1
-    },
-    {
-      "id": "TYPE_SMALL_SUIT",
-      "name": "소액재판 절차 확인 필요",
-      "description": "3,000만원 이하의 소액사건으로 소액재판이 적합한 유형",
-      "conditions": { "claim_amount": "3000만원이하" },
-      "priority": 2
-    },
     {
       "id": "TYPE_CIVIL_SUIT",
       "name": "민사소송 절차 확인 필요",
       "description": "3,000만원 초과의 금전 청구로 일반 민사소송이 필요한 유형",
-      "conditions": { "claim_amount": "3000만원초과" },
-      "priority": 3
-    },
-    {
-      "id": "TYPE_NO_EVIDENCE",
-      "name": "증거 확보 검토 필요",
-      "description": "청구를 뒷받침할 증거가 부족한 상황",
-      "conditions": { "evidence_level": "부족" },
-      "priority": 4
+      "conditions": {
+        "claim_amount": "3000만원초과"
+      },
+      "priority": 1
     },
     {
       "id": "TYPE_PT_LOAN",
       "name": "대여금 청구 확인 필요",
       "description": "대여금(빌려준 돈) 관련 청구 상황",
-      "conditions": { "problem_type": "대여금" },
-      "priority": 5
+      "conditions": {
+        "problem_type": "대여금"
+      },
+      "priority": 2
     },
     {
       "id": "TYPE_PT_SALE",
       "name": "매매대금 청구 확인 필요",
       "description": "매매대금 미지급 관련 청구 상황",
-      "conditions": { "problem_type": "매매대금" },
-      "priority": 6
+      "conditions": {
+        "problem_type": "매매대금"
+      },
+      "priority": 3
     },
     {
       "id": "TYPE_PT_SERVICE",
       "name": "용역대금 청구 확인 필요",
       "description": "용역대금 미지급 관련 청구 상황",
-      "conditions": { "problem_type": "용역대금" },
-      "priority": 7
+      "conditions": {
+        "problem_type": "용역대금"
+      },
+      "priority": 4
     },
     {
       "id": "TYPE_PT_DAMAGES",
       "name": "손해배상 청구 확인 필요",
       "description": "손해배상 관련 청구 상황",
-      "conditions": { "problem_type": "손해배상" },
+      "conditions": {
+        "problem_type": "손해배상"
+      },
+      "priority": 5
+    },
+    {
+      "id": "TYPE_NO_EVIDENCE",
+      "name": "증거 확보 검토 필요",
+      "description": "청구를 뒷받침할 증거가 부족한 상황",
+      "conditions": {
+        "evidence_level": "부족"
+      },
+      "priority": 6
+    },
+    {
+      "id": "TYPE_PAYMENT_ORDER",
+      "name": "지급명령 신청 검토 필요",
+      "description": "3,000만원 이하이고 사전 요구가 있어 지급명령 절차가 적합할 수 있는 유형",
+      "conditions": {
+        "claim_amount": "3000만원이하",
+        "prior_demand": [
+          "내용증명발송",
+          "구두요구"
+        ]
+      },
+      "priority": 7
+    },
+    {
+      "id": "TYPE_SMALL_SUIT",
+      "name": "소액재판 절차 확인 필요",
+      "description": "3,000만원 이하의 소액사건으로 소액재판이 적합한 유형",
+      "conditions": {
+        "claim_amount": "3000만원이하"
+      },
       "priority": 8
     },
     {
       "id": "TYPE_OK",
       "name": "기본 확인",
       "description": "기타 금전 청구 관련 문의",
-      "conditions": { "problem_type": "기타" },
+      "conditions": {
+        "problem_type": "기타"
+      },
       "priority": 9
     }
   ]

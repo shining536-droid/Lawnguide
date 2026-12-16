@@ -1,42 +1,63 @@
 {
   "_draft": true,
   "domain": "drug-crime",
-  "version": "2026-03-17",
-  "resolution_order": ["TYPE_SUSPECT_DISTRIBUTION", "TYPE_SUSPECT_DETAINED", "TYPE_SUSPECT_USE", "TYPE_SUSPECT_POSSESS", "TYPE_SUSPECT", "TYPE_OK"],
+  "version": "2026-12-16",
+  "resolution_order": [
+    "TYPE_SUSPECT_DETAINED",
+    "TYPE_SUSPECT_DISTRIBUTION",
+    "TYPE_SUSPECT_USE",
+    "TYPE_SUSPECT_POSSESS",
+    "TYPE_SUSPECT",
+    "TYPE_OK"
+  ],
   "types": [
+    {
+      "id": "TYPE_SUSPECT_DETAINED",
+      "name": "구속 상태와 대응 절차",
+      "description": "구속된 시점과 기소 여부를 먼저 확인하세요.",
+      "conditions": {
+        "perspective": "혐의",
+        "detention_status": "구속"
+      },
+      "priority": 1
+    },
     {
       "id": "TYPE_SUSPECT_DISTRIBUTION",
       "name": "유통·밀수 혐의 확인 필요",
       "description": "마약 매매·유통·밀수 관련 혐의를 받고 있는 상황",
-      "conditions": { "perspective": "혐의", "drug_involvement": "유통" },
-      "priority": 1
-    },
-    {
-      "id": "TYPE_SUSPECT_DETAINED",
-      "name": "구속 상태 대응 확인 필요",
-      "description": "마약 관련 혐의로 구속 상태에 있는 상황",
-      "conditions": { "perspective": "혐의", "detention_status": "구속" },
+      "conditions": {
+        "perspective": "혐의",
+        "drug_involvement": "유통"
+      },
       "priority": 2
     },
     {
       "id": "TYPE_SUSPECT_USE",
       "name": "투약 혐의 대응 확인 필요",
       "description": "마약류 투약 혐의를 받고 있으며 대응을 준비해야 하는 상황",
-      "conditions": { "perspective": "혐의", "drug_involvement": "투약" },
+      "conditions": {
+        "perspective": "혐의",
+        "drug_involvement": "투약"
+      },
       "priority": 3
     },
     {
       "id": "TYPE_SUSPECT_POSSESS",
       "name": "소지 혐의 대응 확인 필요",
       "description": "마약류 소지 혐의를 받고 있으며 대응을 준비해야 하는 상황",
-      "conditions": { "perspective": "혐의", "drug_involvement": "소지" },
+      "conditions": {
+        "perspective": "혐의",
+        "drug_involvement": "소지"
+      },
       "priority": 4
     },
     {
       "id": "TYPE_SUSPECT",
       "name": "마약 혐의 대응 확인 필요",
       "description": "마약 관련 혐의를 받고 있으며 대응을 준비해야 하는 상황 (기타)",
-      "conditions": { "perspective": "혐의" },
+      "conditions": {
+        "perspective": "혐의"
+      },
       "priority": 5
     },
     {

@@ -110,6 +110,7 @@
       "field": "employer_report",
       "stage": "신고상태",
       "text": "사업주가 산재 신고를 했나요?",
+      "description": "사업주의 재해 신고와 근로자의 보험급여 신청은 별개입니다. 사업주 동의 없이도 신청할 수 있습니다.",
       "type": "enum",
       "options": [
         { "value": "사업주가신고함", "label": "예, 사업주가 산재 신고를 했습니다" },

@@ -1,3 +1,5 @@
+import { exploitation, followupChat, followupStep } from './diagnosis-followup';
+
 /** 두 화면이 함께 쓰는 주의사항. 조건이 확인된 경우에만 해당 절차를 설명한다. */
 const schoolAppeal = '결정통지서를 받으면 처분일과 처분을 안 날을 따로 적으세요. 취소심판은 원칙적으로 안 날부터 90일, 처분일부터 180일 안에 청구해야 합니다. 두 기한과 불복 고지, 예외를 즉시 확인하세요.';
 const indecentAssault = '형법상 강제추행의 공소시효는 원칙적으로 10년입니다. 범행일과 피해자의 당시 나이, 시효 연장·배제 특례를 따로 확인하세요.';
@@ -25,7 +27,8 @@ function debtLimits(unsecured?: string, secured?: string) {
     return limits + ' 선택한 금액이 한도를 넘습니다. 담보로 보장되는 금액을 다시 계산하고 일반회생 등 다른 절차도 상담하세요.';
   }
   if (unsecured !== '10억원이하' || !['15억원이하', '없음'].includes(secured ?? '')) {
-    return limits + ' 확인되지 않은 잔액은 채권자별 부채증명서로 확인하세요.';
+    const missing = [unsecured !== '10억원이하' && '무담보', !['15억원이하', '없음'].includes(secured ?? '') && '담보부'].filter(Boolean);
+    return limits + ' 확인되지 않은 잔액은 ' + missing.join('·') + ' 채무의 부채증명서로 확인하세요.';
   }
   return limits + ' 두 금액은 한도 이내입니다. 소득과 지급불능 등 다른 요건도 따로 확인하세요.';
 }
@@ -155,8 +158,21 @@ export function chatGuidance(domain: string, role: string, subtype: string, fact
       if (subtype === 'post-winning-eviction') return [facts.paid === '예' ? '대금 완납일을 확인하고 등기 촉탁 서류와 인도명령 신청 기한을 확인하세요.' : payment, '점유자의 권원과 인도명령 신청 요건을 확인하세요. 임의로 퇴거시키지 마세요.'];
       return [facts['fc-ra-b1'] === '예' ? '분석한 권리와 최신 매각물건명세서를 대조하세요.' : '입찰 전 등기사항증명서와 매각물건명세서로 인수할 권리를 확인하세요.',
         ...(facts['fc-ra-b2'] === '예' ? ['점유자의 전입일, 확정일자와 배당요구 여부를 확인하세요.'] : [])];
-    default: return [];
+    default: return followupChat(domain, role, subtype, facts);
   }
+}
+
+function payReview(a: Facts) {
+  const current = a.progress_stage === '진정제기'
+    ? '이미 제출한 진정의 접수번호와 담당 근로감독관의 보완 요청을 먼저 확인하세요.'
+    : a.progress_stage === '법적절차'
+      ? '받은 법원 서류의 사건번호, 기일과 제출 기한을 먼저 확인하세요.'
+      : '';
+  const evidence = a.contract_type === '특수형태'
+    ? '계약 명칭만으로 근로자 여부를 정할 수 없습니다. 업무 지시 방식과 근무시간을 누가 정했는지 기록해 상담하세요.'
+    : a.evidence_status === '없음' ? '명세서가 없다면 근무표·업무 메시지와 입금 내역부터 복원해 1350에 문의하세요.'
+    : a.evidence_status === '일부있음' ? '자료가 빠진 달과 누락된 명세서 항목을 따로 표시하세요.' : '';
+  return [current, wages, evidence].filter(Boolean);
 }
 
 export function stepGuidance(domain: string, answers: Facts): string[] {
@@ -172,8 +188,13 @@ export function stepGuidance(domain: string, answers: Facts): string[] {
       ...(['압류중', '소송중'].includes(answers.creditor_pressure) ? [seizure] : []),
       debtLimits(answers.debt_scale, answers.secured_debt),
       ...(answers.income_status === '소득없음' ? [noIncome] : []),
+        ...(answers.problem_type === '기타' && answers.secured_debt === '15억원이하' && answers.debt_scale !== '10억원초과'
+          && ['추심중', '아직없음'].includes(answers.creditor_pressure) && answers.income_status !== '소득없음'
+          ? ['담보물 가치와 대출 잔액을 대조해 담보로 보장되지 않는 부분이 있는지 확인하세요.'] : []),
     ];
-    case 'wage': return [wages, ...([answers.problem_type, answers.wage_issue_type].includes('최저임금위반') ? [minimum] : []),
+    case 'wage':
+      if (answers.problem_type === '기타' && answers.wage_issue_type === '기타') return payReview(answers);
+      return [wages, ...([answers.problem_type, answers.wage_issue_type].includes('최저임금위반') ? [minimum] : []),
       ...(answers.evidence_status === '없음' ? ['업무 지시나 근무표, 입금 내역으로 근무 사실을 정리해 1350에 문의하세요.'] : [])];
     case 'fraud':
       if (victim && answers.fraud_type === '보이스피싱') {
@@ -186,17 +207,39 @@ export function stepGuidance(domain: string, answers: Facts): string[] {
     case 'assault':
       if (answers.assault_type === '협박') return [];
       return victim ? [treatment(['치료받음', '치료중'].includes(answers.medical_treatment)), assault] : [assault];
-    case 'inheritance': return answers.problem_type === '상속분쟁' ? [forcedShare] : [];
+    case 'inheritance': {
+      const actions = answers.problem_type === '상속분쟁' ? [forcedShare] : [];
+      if (answers.debt_status === '모름' || answers.problem_type === '기타') {
+        actions.push('사망 사실과 자신이 상속인이 된 사실을 모두 안 날을 기록하세요. 상속포기·한정승인은 원칙적으로 그날부터 3개월 이내에 가정법원에 신고합니다.');
+        if (['3~6개월', '6개월이상'].includes(answers.death_timing)) {
+          actions.push('사망 후 경과 기간만으로 기한이 지났다고 판단하지 마세요. 통지서와 수령일을 가지고 오늘 바로 132에 상담하세요.');
+        }
+      }
+      return actions;
+    }
+    case 'divorce': {
+      const actions = ['모름', '보류'].includes(answers.domestic_violence) ? [violence] : [];
+      if (answers.perspective === 'petitioner' && answers.spouse_agreement === '합의됨'
+        && answers.children === '없음' && answers.divorce_type !== '협의이혼') {
+        if (answers.property_status === '재산분할필요') {
+          actions.push('이혼 의사와 재산분할 합의는 별개입니다. 남은 재산·채무와 각자 원하는 분할 방법을 적으세요.');
+        } else if (answers.petition_filed === '신청함' || answers.progress_stage === '소송중') {
+          actions.push('이미 접수한 문서의 명칭과 진행 상황부터 확인하고 같은 신청을 중복하지 마세요.');
+        }
+      }
+      return actions;
+    }
     case 'real-estate-auction':
       if (answers.participant_role === '채권자' && ['낙찰후', '배당·명도'].includes(answers.auction_stage)) return [distribution];
       return [];
-    default: return [];
+    default: return followupStep(domain, answers);
   }
 }
 
 export function safetyNotice(domain: string | null, victim: boolean, subtype?: string | null) {
   if (domain === 'divorce') return { text: '지금 안전한가요? 위험하면 답변을 멈추고 안전한 곳에서 도움을 요청하세요.', support: true };
   if (!victim) return;
+  if (domain === 'prostitution') return { text: exploitation, support: true };
   if (domain === 'fraud' && subtype === 'voice-phishing') return { text: phishing, support: false };
   if (domain === 'stalking') return { text: stalking, support: true };
   if (domain === 'child-sex-crime') return { text: childSafety + ' 의심 영상은 복제하거나 전송하지 마세요.', support: true };

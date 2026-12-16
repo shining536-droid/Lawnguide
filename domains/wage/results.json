@@ -1,7 +1,7 @@
 {
   "_draft": true,
   "domain": "wage",
-  "version": "2026-03-17",
+  "version": "2026-12-16",
   "results": [
     {
       "type_id": "TYPE_OVERDUE",
@@ -840,19 +840,46 @@
       "disclaimer": "이 내용은 준비 안내이며 법적 효력을 갖는 유권해석이 아닙니다."
     },
     {
-      "type_id": "TYPE_OK",
-      "type_name": "기본 확인",
-      "status_summary": "입력한 내용상 기본적인 사항을 확인해볼 필요가 있는 상황으로 보입니다.",
-      "risk_level": "기본 사항만 확인해보세요",
-      "view": "compact",
+      "type_id": "TYPE_PAY_REVIEW",
+      "type_name": "약정 임금과 실제 지급액 대조",
+      "status_summary": "급여 차이가 생긴 항목부터 찾아보세요. 공제 내역이나 근로시간에 따라 확인할 자료가 달라집니다.",
+      "risk_level": "확인이 필요한 사항입니다",
+      "view": "detailed",
+      "first_action": {
+        "title": "먼저 확인할 내용",
+        "items": [
+          "급여명세서의 기본급·수당·공제액을 적고 공제 후 금액과 실제 입금액을 월별로 비교하세요.",
+          "차이가 나는 달의 근무표와 약정한 임금 조건을 확인하고, 설명이 어려운 항목은 고용노동부 1350에 문의하세요."
+        ]
+      },
       "actions": {
-        "checklist": [
-          "근로계약서를 정리해보세요",
-          "급여명세서를 모아보세요",
-          "고용노동부(1350)에서 상담을 받아볼 수 있습니다"
+        "caution": [
+          "명세서가 없으면 지급 내역과 산정 근거를 요청하세요. 입금액 차이만으로 체불이 확정되지는 않습니다."
         ]
       },
       "documents": [],
+      "checklist_priority": [
+        {
+          "label": "급여명세서",
+          "status": "need"
+        },
+        {
+          "label": "통장거래내역",
+          "status": "need"
+        },
+        {
+          "label": "근로계약서",
+          "status": "need"
+        },
+        {
+          "label": "근무표 또는 업무 지시 기록",
+          "status": "need"
+        }
+      ],
+      "related_systems": [],
+      "legal_basis": [
+        "근로기준법 제2조, 제43조, 제48조, 제49조"
+      ],
       "connections": {
         "public": [
           {
@@ -884,9 +911,6 @@
           }
         ]
       },
-      "legal_basis": [
-        "「근로기준법」"
-      ],
       "disclaimer": "이 내용은 준비 안내이며 법적 효력을 갖는 유권해석이 아닙니다."
     }
   ]

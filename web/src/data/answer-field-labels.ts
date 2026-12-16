@@ -183,7 +183,7 @@ export const FIELD_LABELS: Record<string, string> = {
   special_situation: '특수 상황',
   // unemployment
   separation_reason_ue: '이직 사유',
-  employment_period: '고용보험 가입 기간',
+  employment_period: '피보험 단위기간',
   current_status: '현재 상태',
   registration_status: '구직등록',
   application_timing: '신청 시기',
