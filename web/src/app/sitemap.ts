@@ -9,6 +9,15 @@ import { spokeModifiedDate } from '@/lib/spoke-dates';
 
 const baseUrl = 'https://www.lawnguide.co.kr';
 
+// 2026-12-17 질문·관련 글 연결을 수정한 분야 목록에만 적용한다. 개별 글 발행일은 유지한다.
+const updatedGuideLinks = new Set([
+  'assault', 'bankruptcy', 'child-sex-crime', 'child-support', 'defamation',
+  'digital-sex-crime', 'dismissal', 'drug-crime', 'dui', 'industrial-accident1',
+  'industrial-accident2', 'jeonse', 'jeonse-fraud', 'neighbor-dispute', 'prostitution',
+  'real-estate-auction', 'real-estate-sale', 'rehabilitation', 'retirement', 'sangga',
+  'school-violence', 'sex-crime', 'sexual-harassment', 'small-claims', 'unemployment',
+]);
+
 // lastmod 정직화: build-time 일괄 날짜 대신 페이지별 실제 발행일(최초 커밋일)을 사용.
 // 데이터: web/src/data/sitemap-lastmod-generated.ts (재생성: node scripts/generate-sitemap-lastmod.mjs)
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -23,9 +32,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const guide: MetadataRoute.Sitemap = DOMAINS.map((d) => ({
     url: `${baseUrl}/guide/${d.id}`,
-    lastModified: questionGroups.some(g => g.domain === d.id)
-      ? [DOMAIN_LASTMOD[d.id] ?? SITE_LASTMOD, questionDate].sort()[1]
-      : DOMAIN_LASTMOD[d.id] ?? SITE_LASTMOD,
+    lastModified: [
+      DOMAIN_LASTMOD[d.id] ?? SITE_LASTMOD,
+      questionGroups.some(g => g.domain === d.id) ? questionDate : '',
+      updatedGuideLinks.has(d.id) ? '2026-12-17' : '',
+    ].sort().pop(),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
