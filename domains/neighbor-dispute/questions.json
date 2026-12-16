@@ -179,7 +179,7 @@
       "id": "Q006",
       "field": "dispute_type",
       "stage": "분쟁유형",
-      "text": "어떤 종류의 분쟁인가요?",
+      "text": "여러 문제가 겹쳤다면 지금 먼저 해결할 분쟁은 무엇인가요?",
       "type": "enum",
       "options": [
         {

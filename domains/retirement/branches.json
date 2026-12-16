@@ -39,12 +39,12 @@
       "priority": 5
     },
     {
-      "id": "TYPE_OK",
-      "name": "기본 확인 사항 안내",
-      "description": "큰 분쟁 없이 기본 사항만 확인하면 되는 상황",
+      "id": "TYPE_SERVICE_CHECK",
+      "name": "근무기간과 퇴직급여 제도를 먼저 구분하세요.",
+      "description": "근무기간과 퇴직급여 제도를 먼저 구분하세요.",
       "conditions": { "problem_type": "기타" },
       "priority": 99
     }
   ],
-  "resolution_order": ["TYPE_UNPAID", "TYPE_CLOSED", "TYPE_CALCULATION", "TYPE_INTERIM", "TYPE_PENSION", "TYPE_OK"]
+  "resolution_order": ["TYPE_UNPAID", "TYPE_CLOSED", "TYPE_CALCULATION", "TYPE_INTERIM", "TYPE_PENSION", "TYPE_SERVICE_CHECK"]
 }

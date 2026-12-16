@@ -58,6 +58,7 @@
       "name": "권리금 보호 확인 필요",
       "description": "권리금 회수가 어렵거나 임대인의 방해가 있는 상황 (problem_type 기반)",
       "conditions": { "problem_type": "권리금" },
+      "alternative_conditions": [{"problem_type": "기타", "issue_type": "권리금"}],
       "priority": 8
     },
     {
@@ -65,6 +66,7 @@
       "name": "계약해지 확인 필요",
       "description": "상가 임대차 계약 해지 관련 상황 (problem_type 기반)",
       "conditions": { "problem_type": "계약해지" },
+      "alternative_conditions": [{"problem_type": "기타", "issue_type": "계약해지"}],
       "priority": 9
     },
     {

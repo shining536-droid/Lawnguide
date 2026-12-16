@@ -65,6 +65,7 @@
       "name": "등기 확인 필요",
       "description": "부동산 등기 관련 상황",
       "conditions": { "problem_type": "등기" },
+      "alternative_conditions": [{"problem_type": "기타", "issue_type": "등기"}],
       "priority": 9
     },
     {
@@ -72,6 +73,7 @@
       "name": "세금 확인 필요",
       "description": "부동산 매매 세금 관련 상황",
       "conditions": { "problem_type": "세금" },
+      "alternative_conditions": [{"problem_type": "기타", "issue_type": "세금"}],
       "priority": 10
     },
     {

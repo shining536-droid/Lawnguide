@@ -387,7 +387,7 @@ function getFactComment(key: string, val: string): string | null {
     'prior-record': {
       '초범': '초범은 양형에서 유리하게 작용할 수 있습니다',
       '2회째': '재범 가중처벌이 적용될 수 있습니다',
-      '3회 이상': '가중처벌 대상이므로 즉시 변호사 상담이 필요합니다',
+      '3회 이상': '과거 판결 확정일과 이번 사건의 일자를 확인하세요',
     },
     'spouse-consent': {
       '반대함': '재판이혼 절차를 준비해야 할 수 있습니다',
@@ -405,7 +405,7 @@ function getFactComment(key: string, val: string): string | null {
 
 const DOMAIN_AGENCY_DATA: Record<string, { name: string; desc: string; phone: string }> = {
   wage: { name: '고용노동부', desc: '임금체불 신고 및 근로감독', phone: '1350' },
-  dismissal: { name: '고용노동부', desc: '부당해고 구제 신청', phone: '1350' },
+  dismissal: { name: '고용노동부', desc: '해고예고 및 관할 지방노동위원회 안내', phone: '1350' },
   retirement: { name: '고용노동부', desc: '퇴직금 체불 신고', phone: '1350' },
   fraud: { name: '경찰청', desc: '보이스피싱 등 긴급 신고', phone: '112' },
   defamation: { name: '경찰민원콜센터', desc: '신고·고소 절차 문의', phone: '182' },
@@ -416,14 +416,13 @@ const DOMAIN_AGENCY_DATA: Record<string, { name: string; desc: string; phone: st
   'industrial-accident1': { name: '근로복지공단', desc: '산재보험 급여 신청', phone: '1588-0075' },
   'industrial-accident2': { name: '근로복지공단', desc: '산재보험 급여 신청', phone: '1588-0075' },
   'jeonse-fraud': { name: '전세피해지원센터', desc: '전세사기 피해 상담 및 지원', phone: '1533-8119' },
-  jeonse: { name: '주택임대차분쟁조정위원회', desc: '보증금 분쟁 조정', phone: '1644-7788' },
+  'child-support': { name: '양육비이행관리원', desc: '양육비 이행 지원 상담', phone: '1644-6621' },
   'school-violence': { name: '학교폭력신고센터', desc: '학교폭력 상담 및 신고', phone: '117' },
   'sexual-harassment': { name: '고용노동부', desc: '직장 내 성희롱 신고', phone: '1350' },
   stalking: { name: '여성긴급전화', desc: '스토킹 피해 상담', phone: '1366' },
   'sex-crime': { name: '여성긴급전화', desc: '성폭력 피해 상담', phone: '1366' },
   'digital-sex-crime': { name: '디지털성범죄피해자지원센터', desc: '영상 삭제 지원 및 상담', phone: '02-735-8994' },
   'child-sex-crime': { name: '경찰청', desc: '아동학대 등 긴급 신고', phone: '112' },
-  'neighbor-dispute': { name: '환경분쟁조정위원회', desc: '소음 분쟁 조정', phone: '02-2110-6565' },
   unemployment: { name: '고용센터', desc: '실업급여 신청 안내', phone: '1350' },
 };
 

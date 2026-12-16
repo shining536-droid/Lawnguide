@@ -67,6 +67,33 @@ describe('실제 설정의 참조 무결성', () => {
     expect(labelsFor(checks)).not.toHaveProperty('amount');
     expect(labelsFor([{ id: 'amount', question: '다른 질문?', options: [] }])).toEqual({ amount: '다른 질문' });
   });
+
+  it.each(Object.keys(configs))('%s 대화형 답변 조합에 따라 다음 행동이 달라진다', domain => {
+    const config = configs[domain];
+    for (const role of config.perspectives) {
+      for (const sub of config.subtypes[role]) {
+        const id = sub.id ?? sub.value ?? sub.label;
+        const checks = resolveFactChecks(config, role, id);
+        const plans = new Set<string>();
+        const facts: Record<string, string> = {};
+        const visit = (index: number) => {
+          if (index === checks.length) {
+            const plan = prepareSummary(domain, role, id, checks, facts);
+            if (!plan.summary || !plan.items.length) throw new Error([domain, role, id, JSON.stringify(facts)].join(' '));
+            if (!plan.incomplete) plans.add(JSON.stringify(plan.items));
+            return;
+          }
+          const check = checks[index];
+          for (const answer of Array.from(new Set([...check.options, '잘 모르겠어요']))) {
+            facts[check.id] = answer === '잘 모르겠어요' ? '모름' : answer;
+            visit(index + 1);
+          }
+        };
+        visit(0);
+        expect(plans.size, role + ' / ' + id).toBeGreaterThan(1);
+      }
+    }
+  });
 });
 
 const track = vi.fn();
@@ -102,6 +129,13 @@ function finish() {
 }
 
 describe('대화형 실제 화면', () => {
+  it('상가 임차인에게 월세를 반영한 환산보증금을 묻는다', () => {
+    start('sangga');
+    choose('임차인 (세입자)입니다');
+    choose('권리금 회수');
+    expect(screen.getByText('월세를 반영한 환산보증금이 지역별 기준 이하인가요?')).toBeTruthy();
+  });
+
   it.each([
     ['school-violence','혐의를 받고 있습니다 (학부모)','물리적 폭력 혐의','물리적 폭력'],
     ['school-violence','피해를 입었습니다 (학부모)','물리적 폭력','물리적 폭력 혐의'],
@@ -135,6 +169,14 @@ describe('대화형 실제 화면', () => {
     expect(report).not.toMatch(/경찰·기관 신고|경찰·검찰 조사|정상 거래 입증|지급명령 신청 절차/);
   });
 
+  it('현금거래 신고 여부가 미정이면 접수 여부를 가정하지 않는다', () => {
+    start('fraud');
+    ['피해를 입었습니다', '중고거래/온라인거래 사기', '100만원 미만', '현금거래', '연락 가능', '잘 모르겠어요', '오늘~1주일 이내'].forEach(choose);
+    const report = finish();
+    expect(report).toContain('현금을 건넨 일시와 장소');
+    expect(report).not.toContain('접수 일자와 접수번호');
+  });
+
   it.each([
     ['100만원 미만','계좌이체','연락 가능','아직 안 함','오늘~1주일 이내','이체확인증','접수번호'],
     ['1000만원 이상','기타','차단당함','신고 완료','1년 이상','접수번호','이체확인증'],
@@ -164,18 +206,30 @@ describe('단계형 실제 화면', () => {
     ['industrial-accident', {"problem_type": "산재신청", "accident_type": "과로·스트레스", "injury_severity": "경상", "employer_report": "사업주가신고함", "time_since_accident": "1주이내", "employer_pressure": "없음"}],
     ['industrial-accident1', {"problem_type": "산재신청", "accident_type": "과로·스트레스", "injury_severity": "경상", "employer_report": "사업주가신고함", "time_since_accident": "1주이내", "employer_pressure": "없음"}],
     ['industrial-accident2', {"problem_type": "급여신청", "benefit_type": "요양급여", "claim_status": "미신청", "disability_grade": "8~10급", "objection_interest": "아니요", "return_to_work": "복귀예정"}],
-    ['unemployment', {"problem_type": "수급자격확인", "separation_reason_ue": "기타", "employment_period": "180일~1년", "application_timing": "퇴직후1개월이내", "age_group": "30세미만", "special_case": "해당없음"}],
-  ] as [string, Record<string, string>][])('%s 조건이 맞지 않을 때 마지막 결과나 초록색 확인 표시를 내지 않는다', (domain, answers) => {
+    ['unemployment', {"problem_type": "수급자격확인", "separation_reason_ue": "기타", "employment_period": "180일이상", "application_timing": "퇴직후1개월이내", "age_group": "30세미만", "special_case": "해당없음"}],
+  ] as [string, Record<string, string>][])('%s 기존 미분류 경로는 구체적인 행동을 제시하고 초록색 확인 표시를 내지 않는다', (domain, answers) => {
     const props = inputs(domain);
-    expect(resolveResult(props.branches, answers)).toBeNull();
-    expect(resolveStepResult(props.branches, props.results, answers).type_id).toBe('UNRESOLVED');
+    const result = resolveStepResult(props.branches, props.results, answers);
+    expect(result.type_id).not.toMatch(/UNRESOLVED|TYPE_OK/);
+    expect(result.first_action!.items.length).toBeGreaterThanOrEqual(2);
     render(<DiagnosisFlow {...props} domain={domain} domainName={domain} />);
     for (const q of props.questions) {
       const option = q.options.find(o => o.value === answers[q.field]) ?? q.options[0];
       choose(q.type === 'multiselect' ? '다음' : option.label);
+      if (q.next[String(option.value)] === 'RESULT') break;
     }
-    expect(screen.getByText('추가 확인 필요')).toBeTruthy();
+    expect(document.querySelector('.diagnosis-result')?.textContent).toContain(result.first_action!.items[0]);
+    if (domain === 'unemployment') {
+      expect(screen.getByText('피보험 단위기간')).toBeTruthy();
+      expect(screen.queryByText('고용보험 가입 기간')).toBeNull();
+    }
+    expect(screen.queryByText('추가 확인 필요')).toBeNull();
     expect(screen.queryByText('마무리 확인사항')).toBeNull();
+  });
+
+  it.each(['neighbor-dispute','industrial-accident','industrial-accident1','industrial-accident2','unemployment'])('%s 빈 답변은 여전히 분류하지 않는다', domain => {
+    const { branches, results } = inputs(domain);
+    expect(resolveStepResult(branches, results, {}).type_id).toBe('UNRESOLVED');
   });
 
   it('해당 결과 파일이 비어도 다른 유형을 선택하지 않는다', () => {

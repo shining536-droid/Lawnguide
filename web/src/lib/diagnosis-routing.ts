@@ -110,6 +110,15 @@ export function prepareSummary(
       items.push('마지막으로 연락한 시점과 남아 있는 대화 기록을 확인해 두세요.');
     }
     if (facts['transaction-method'] === '계좌이체') items.push('이체확인증에서 거래 일시와 금액을 확인해 두세요.');
+    // 신고 여부가 불확실하면 접수나 미신고를 전제하지 않고 확인 가능한 거래 기록을 안내한다.
+    if (!items.length && subtype !== 'voice-phishing') {
+      switch (facts['transaction-method']) {
+        case '현금거래': items.push('현금을 건넨 일시와 장소를 적고 영수증이나 당시 대화 기록을 찾아보세요.'); break;
+        case '카드결제': items.push('카드 승인 내역에서 가맹점 이름과 결제 일시, 금액을 확인하세요.'); break;
+        case '가상화폐': items.push('거래소 출금 내역과 전송 시각, 거래 ID를 보관하세요.'); break;
+        default: items.push('상대방이 약속한 내용과 실제로 일어난 일을 날짜순으로 적고 대화 원본을 보관하세요.');
+      }
+    }
   }
   if (known.length && (!summary.length || uncertain)) {
     const pending = checks.filter(c => !isKnown(facts[c.id]));

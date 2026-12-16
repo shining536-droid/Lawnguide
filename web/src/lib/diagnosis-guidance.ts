@@ -1,3 +1,5 @@
+import { exploitation, followupChat, followupStep } from './diagnosis-followup';
+
 /** 두 화면이 함께 쓰는 주의사항. 조건이 확인된 경우에만 해당 절차를 설명한다. */
 const schoolAppeal = '결정통지서를 받으면 처분일과 처분을 안 날을 따로 적으세요. 취소심판은 원칙적으로 안 날부터 90일, 처분일부터 180일 안에 청구해야 합니다. 두 기한과 불복 고지, 예외를 즉시 확인하세요.';
 const indecentAssault = '형법상 강제추행의 공소시효는 원칙적으로 10년입니다. 범행일과 피해자의 당시 나이, 시효 연장·배제 특례를 따로 확인하세요.';
@@ -155,7 +157,7 @@ export function chatGuidance(domain: string, role: string, subtype: string, fact
       if (subtype === 'post-winning-eviction') return [facts.paid === '예' ? '대금 완납일을 확인하고 등기 촉탁 서류와 인도명령 신청 기한을 확인하세요.' : payment, '점유자의 권원과 인도명령 신청 요건을 확인하세요. 임의로 퇴거시키지 마세요.'];
       return [facts['fc-ra-b1'] === '예' ? '분석한 권리와 최신 매각물건명세서를 대조하세요.' : '입찰 전 등기사항증명서와 매각물건명세서로 인수할 권리를 확인하세요.',
         ...(facts['fc-ra-b2'] === '예' ? ['점유자의 전입일, 확정일자와 배당요구 여부를 확인하세요.'] : [])];
-    default: return [];
+    default: return followupChat(domain, role, subtype, facts);
   }
 }
 
@@ -190,13 +192,14 @@ export function stepGuidance(domain: string, answers: Facts): string[] {
     case 'real-estate-auction':
       if (answers.participant_role === '채권자' && ['낙찰후', '배당·명도'].includes(answers.auction_stage)) return [distribution];
       return [];
-    default: return [];
+    default: return followupStep(domain, answers);
   }
 }
 
 export function safetyNotice(domain: string | null, victim: boolean, subtype?: string | null) {
   if (domain === 'divorce') return { text: '지금 안전한가요? 위험하면 답변을 멈추고 안전한 곳에서 도움을 요청하세요.', support: true };
   if (!victim) return;
+  if (domain === 'prostitution') return { text: exploitation, support: true };
   if (domain === 'fraud' && subtype === 'voice-phishing') return { text: phishing, support: false };
   if (domain === 'stalking') return { text: stalking, support: true };
   if (domain === 'child-sex-crime') return { text: childSafety + ' 의심 영상은 복제하거나 전송하지 마세요.', support: true };
