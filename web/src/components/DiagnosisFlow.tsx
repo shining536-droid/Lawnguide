@@ -6,7 +6,7 @@ import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import ProgressBar from './ProgressBar';
 import ResultCard from './ResultCard';
-import { resolveStepResult } from '@/lib/diagnosis-routing';
+import { nextStepId, resolveStepResult } from '@/lib/diagnosis-routing';
 import type { Question, BranchesFile, ResultsFile } from '@/lib/domains';
 
 interface DiagnosisFlowProps {
@@ -146,6 +146,23 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
 
   // Calculate effective total: exclude branched questions not on the user's path
   const effectiveTotal = useMemo(() => {
+    if (questions.some(q => q.next_if?.length)) {
+      // 앞선 선택으로 생략된 문항을 제외하고, 남아 있는 최장 경로만 센다.
+      const lengths = new Map<string, number>();
+      const remaining = (q: Question): number => {
+        const known = lengths.get(q.id);
+        if (known !== undefined) return known;
+        lengths.set(q.id, 0);
+        const length = 1 + Math.max(0, ...q.options.map(option => {
+          const id = nextStepId(q, String(option.value), answers);
+          const child = questions.find(item => item.id === id);
+          return child ? remaining(child) : 0;
+        }));
+        lengths.set(q.id, length);
+        return length;
+      };
+      return history.length - 1 + remaining(currentQuestion);
+    }
     const branchPrefixes = new Set<string>();
     for (const q of questions) {
       const match = q.id.match(/^Q_(V|A|F|P|R|C)/);
@@ -156,24 +173,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     const branchedQuestions = questions.filter((q) => /^Q_(V|A|F|P|R|C)\d/.test(q.id));
     const branchGroupSize = Math.floor(branchedQuestions.length / branchPrefixes.size);
     return questions.length - branchGroupSize * Math.max(0, branchPrefixes.size - 1) - (q1Skip ? 1 : 0);
-  }, [questions, q1Skip]);
-
-  const resolveNextId = useCallback(
-    (question: Question, value: string, currentAnswers: Record<string, string>): string | undefined => {
-      let nextId = question.next[value] ?? question.next[String(value)];
-
-      // Handle perspective-based routing
-      if (nextId === '_PERSPECTIVE' && question.next_perspective) {
-        const perspective = currentAnswers['perspective'];
-        if (perspective && question.next_perspective[perspective]) {
-          nextId = question.next_perspective[perspective];
-        }
-      }
-
-      return nextId;
-    },
-    []
-  );
+  }, [questions, q1Skip, answers, history.length, currentQuestion]);
 
   const advanceToNext = useCallback(
     (nextId: string | undefined) => {
@@ -204,10 +204,10 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
       const newAnswers = { ...answers, [currentQuestion.field]: value };
       setAnswers(newAnswers);
 
-      const nextId = resolveNextId(currentQuestion, value, newAnswers);
+      const nextId = nextStepId(currentQuestion, value, newAnswers);
       advanceToNext(nextId);
     },
-    [answers, currentQuestion, advanceToNext, resolveNextId, fireStartOnce]
+    [answers, currentQuestion, advanceToNext, fireStartOnce]
   );
 
   const handleMultiSelectConfirm = useCallback(() => {
@@ -221,18 +221,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     setAnswers(newAnswers);
     setMultiSelectState({});
 
-    const next = currentQuestion.next;
-    let nextId = next?.['_next'] ?? (next ? Object.values(next)[0] : undefined);
-
-    // Handle perspective routing for multiselect
-    if (nextId === '_PERSPECTIVE' && currentQuestion.next_perspective) {
-      const perspective = newAnswers['perspective'];
-      if (perspective && currentQuestion.next_perspective[perspective]) {
-        nextId = currentQuestion.next_perspective[perspective];
-      }
-    }
-
-    advanceToNext(nextId);
+    advanceToNext(nextStepId(currentQuestion, value, newAnswers));
   }, [answers, currentQuestion, multiSelectState, advanceToNext, fireStartOnce]);
 
   const handleBack = useCallback(() => {

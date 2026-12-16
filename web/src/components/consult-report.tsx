@@ -15,6 +15,7 @@
  *    (globals.css 의 @media print 규칙과 짝).
  */
 
+import { useState } from 'react';
 import { FIELD_LABELS } from '@/data/answer-field-labels';
 
 /* ─── answers → 사실관계 목록 ────────────────────────────────── */
@@ -115,51 +116,26 @@ export interface EvidenceBuckets {
   unsure: string[];
 }
 
-const EVIDENCE_WORD =
-  /서류|계약|명세|기록|내역|사진|영상|진단|증명|캡처|녹음|문자|메시지|카톡|통장|영수증|등기|확인서|진술|자료/;
+const docKey = (label: string) => label.replace(/\s/g, '');
 
-/**
- * 체크리스트를 3분류한다.
- *  ready  : status==='has' 또는 사용자가 보유 자료로 고른 값과 라벨이 겹치는 항목
- *  todo   : 보유로 볼 근거가 없는 항목
- *  unsure : 사용자가 언급했지만 체크리스트 항목과 매칭되지 않은 자료성 입력값
- *           → "아직 확인이 필요한 항목" 으로만 표시하고 보유 여부를 단정하지 않는다.
- */
-export function splitEvidence(
+/** 자료 선택에서만 초기 상태를 읽고, 요약·체크리스트·인쇄에 같은 상태를 쓴다. */
+export function useEvidenceChecklist(
   docs: { label: string; status?: string }[],
-  answers: Record<string, string> | undefined
-): EvidenceBuckets {
-  const mentioned = new Set<string>();
-  for (const v of Object.values(answers ?? {})) {
-    if (typeof v !== 'string') continue;
-    for (const part of v.split(',')) {
-      const t = part.trim();
-      if (t.length >= 2 && !isBlank(t)) mentioned.add(t);
-    }
-  }
-
-  const ready: string[] = [];
-  const todo: string[] = [];
-  const matched = new Set<string>();
-
-  for (const d of docs) {
-    let has = d.status === 'has';
-    if (!has) {
-      // Array.from: tsconfig target 이 es5 라 Set 직접 순회가 막혀 있다 (TS2802)
-      for (const m of Array.from(mentioned)) {
-        if (d.label.includes(m) || m.includes(d.label)) {
-          has = true;
-          matched.add(m);
-          break;
-        }
-      }
-    }
-    (has ? ready : todo).push(d.label);
-  }
-
-  const unsure = Array.from(mentioned).filter((m) => !matched.has(m) && EVIDENCE_WORD.test(m));
-
-  return { ready, todo, unsure };
+  selected: string[],
+) {
+  const [changes, setChanges] = useState<Record<number, boolean>>({});
+  const evidence = selected.filter(item => !isBlank(item));
+  const keys = new Set(evidence.map(docKey));
+  const checkedDocs = docs.map((doc, i) => changes[i] ?? (doc.status === 'has' || keys.has(docKey(doc.label))));
+  const toggleDoc = (index: number) => {
+    setChanges(prev => ({ ...prev, [index]: !(prev[index] ?? checkedDocs[index]) }));
+  };
+  const evidenceBuckets: EvidenceBuckets = {
+    ready: docs.filter((_, i) => checkedDocs[i]).map(doc => doc.label),
+    todo: docs.filter((_, i) => !checkedDocs[i]).map(doc => doc.label),
+    unsure: evidence.filter(item => !docs.some(doc => docKey(doc.label) === docKey(item))),
+  };
+  return { checkedDocs, toggleDoc, evidenceBuckets };
 }
 
 export function EvidenceSplit({ buckets }: { buckets: EvidenceBuckets }) {

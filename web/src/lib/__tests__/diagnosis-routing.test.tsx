@@ -6,6 +6,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { PROCEDURE_DATA } from '@/data/procedure-data-generated';
 import ChatBot from '@/components/ChatBot';
 import DiagnosisFlow from '@/components/DiagnosisFlow';
+import ResultCard from '@/components/ResultCard';
 import { DOMAINS, getBranches, getQuestions, getResults, resolveResult } from '@/lib/domains';
 import { loadChatProcedureData } from '@/lib/procedure-data';
 import { procedureIds } from '@/lib/diagnosis-guidance';
@@ -34,7 +35,12 @@ describe('실제 설정의 참조 무결성', () => {
     expect(ids.size).toBe(questions.length);
     expect(questions.length).toBe(getQuestions(domain).totalQuestions);
     for (const q of questions) {
-      const next = [...Object.values(q.next), ...Object.values(q.next_perspective ?? {})];
+      const next = [...Object.values(q.next), ...Object.values(q.next_perspective ?? {}), ...(q.next_if ?? []).map(r => r.target)];
+      for (const rule of q.next_if ?? []) {
+        const previous = questions.slice(0, questions.indexOf(q)).find(x => x.field === rule.field);
+        expect(q.options.some(o => String(o.value) === rule.on)).toBe(true);
+        for (const value of rule.values) expect(previous?.options.some(o => String(o.value) === value)).toBe(true);
+      }
       for (const n of next) {
         expect(ids.has(n) || ['RESULT', '_PERSPECTIVE', 'REDIRECT_SANGGA'].includes(n)).toBe(true);
       }
@@ -128,7 +134,77 @@ function finish() {
   return node.textContent!;
 }
 
+describe('상담 준비 자료의 보유 여부', () => {
+  const prepared = () => screen.getByText(/이미 준비된 자료/).parentElement!.textContent!;
+
+  it.each([
+    ['industrial-accident1', { injury_severity: '사망' }, '사망진단서'],
+    ['sangga', { problem_type: '권리금', premium_issue: '권리금문제있음' }, '권리금계약서'],
+    ['inheritance', { problem_type: '상속절차', estate_type: '부동산' }, '등기부등본'],
+  ] as const)('%s 사건 내용만으로 서류 보유를 추정하지 않는다', (domain, answers, doc) => {
+    const result = resolveStepResult(getBranches(domain), getResults(domain), answers);
+    render(<ResultCard domain={domain} result={result} answers={answers} />);
+    const button = screen.getByRole('button', { name: new RegExp(doc) });
+    expect(prepared()).toContain('아직 확인된 항목이 없습니다');
+    expect(button.getAttribute('aria-pressed')).toBe('false');
+    fireEvent.click(button);
+    expect(prepared()).toContain(doc);
+    expect(button.textContent).toContain('준비 완료');
+    fireEvent.click(button);
+    expect(prepared()).not.toContain(doc);
+  });
+
+  it('직접 고른 자료만 띄어쓰기를 무시하고 대조한다', () => {
+    const domain = 'inheritance';
+    const answers = { problem_type: '상속절차', existing_docs: '가족관계 증명서,등기부등본' };
+    const result = resolveStepResult(getBranches(domain), getResults(domain), answers);
+    render(<ResultCard domain={domain} result={result} answers={answers} />);
+    expect(prepared()).toContain('가족관계증명서');
+    expect(prepared()).not.toContain('부동산 등기부등본');
+    expect(screen.getByRole('button', { name: /가족관계증명서/ }).getAttribute('aria-pressed')).toBe('true');
+  });
+
+  it('대화형에서 자료 선택과 결과에서의 해제를 요약에도 반영한다', () => {
+    start('industrial-accident2');
+    ['근로자 또는 유족입니다', '유족급여', '불승인', '일부만 있음'].forEach(choose);
+    fireEvent.click(screen.getByRole('checkbox', { name: '유족급여 청구서' }));
+    choose('다음');
+    const button = screen.getByRole('button', { name: /유족급여 청구서/ });
+    expect(prepared()).toContain('유족급여 청구서');
+    fireEvent.click(button);
+    expect(prepared()).not.toContain('유족급여 청구서');
+    expect(button.textContent).toContain('필요');
+  });
+});
+
 describe('대화형 실제 화면', () => {
+  it.each([
+    ['industrial-accident1', '사망사고 (유족)', '아니오', '비협조적/방해', '장례비 지출 자료', '사업주가 협조하지 않아도'],
+    ['industrial-accident2', '유족급여', '불승인', '일부만 있음', '유족급여 청구서', '안 날부터 90일'],
+  ])('%s 유족에게 본인의 치료나 장해등급을 묻지 않는다', (domain, sub, first, second, document, expected) => {
+    start(domain);
+    ['근로자 또는 유족입니다', sub, first, second].forEach(choose);
+    expect(screen.getByRole('checkbox', { name: document })).toBeTruthy();
+    expect(screen.queryByRole('checkbox', { name: /장해등급|요양급여|재요양/ })).toBeNull();
+    const output = finish();
+    expect(output).toContain(expected);
+    expect(output).toContain('유족급여');
+  });
+
+  it('상속채무와 유류분 분쟁을 함께 고르면 네 번째 안내도 표시한다', () => {
+    start('inheritance');
+    ['상속인입니다', '유류분 청구', '6개월 이상', '예', '빚이 더 많음', '예'].forEach(choose);
+    const report = finish();
+    expect(report).toMatch(/3개월.*특별한정승인.*유류분.*10년.*생전 증여 자료/);
+  });
+
+  it('촬영물 유포와 신고가 겹치면 삭제 지원과 신고 후속 행동을 함께 보여준다', () => {
+    start('sex-crime');
+    ['피해를 입었습니다', '카메라등이용촬영', '촬영물 유포', '게시 주소와 시각 기록', '유포됨', '경찰 신고 완료'].forEach(choose);
+    const report = finish();
+    expect(report).toMatch(/복제.*1366에 삭제 지원.*접수번호/);
+  });
+
   it('상가 임차인에게 월세를 반영한 환산보증금을 묻는다', () => {
     start('sangga');
     choose('임차인 (세입자)입니다');
@@ -201,6 +277,20 @@ describe('대화형 실제 화면', () => {
 });
 
 describe('단계형 실제 화면', () => {
+  it('유족급여 승인 뒤 장해등급과 직장 복귀 질문을 생략하고 이의 여부는 확인한다', () => {
+    const domain = 'industrial-accident2';
+    const props = inputs(domain);
+    render(<DiagnosisFlow {...props} domain={domain} domainName="산재" />);
+    for (const q of props.questions.slice(0, 5)) choose(q.type === 'multiselect' ? '다음' : q.options[0].label);
+    choose('유족급여 (사망 시 유족 보상)');
+    choose('승인되었습니다');
+    expect(screen.getByRole('progressbar').getAttribute('aria-valuemax')).toBe('8');
+    choose('아니요 또는 아직 결정 전입니다');
+    const output = document.querySelector('.diagnosis-result')?.textContent;
+    expect(output).toContain('유족급여');
+    expect(output).not.toMatch(/장해 등급|직장 복귀 상황|직업재활/);
+  });
+
   it.each([
     ['neighbor-dispute', {"problem_type": "층간소음", "dispute_type": "반려동물", "severity": "경미", "property_damage": "없음", "physical_harm": "없음", "mediation_interest": "관심있음"}],
     ['industrial-accident', {"problem_type": "산재신청", "accident_type": "과로·스트레스", "injury_severity": "경상", "employer_report": "사업주가신고함", "time_since_accident": "1주이내", "employer_pressure": "없음"}],

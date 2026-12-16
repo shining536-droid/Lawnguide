@@ -1735,7 +1735,7 @@
     "domainLabel": "산업재해 I (사고/재해 유형)",
     "perspectives": ["victim"],
     "perspectiveLabels": {
-      "victim": "근로자입니다"
+      "victim": "근로자 또는 유족입니다"
     },
     "subtypes": {
       "victim": [
@@ -1747,6 +1747,18 @@
       ]
     },
     "factChecks": {
+      "victim:death-survivor": [
+        {
+          "id": "fc-ia1-v1",
+          "question": "근로복지공단에 유족급여나 장례비를 청구하셨나요?",
+          "options": ["예", "아니오", "잘 모르겠어요"]
+        },
+        {
+          "id": "fc-ia1-v2",
+          "question": "회사에서 재해 경위 확인에 협조하고 있나요?",
+          "options": ["협조적", "비협조적/방해", "잘 모르겠어요"]
+        }
+      ],
       "victim": [
         {
           "id": "fc-ia1-v1",
@@ -1769,6 +1781,9 @@
       ]
     },
     "evidenceChecklist": {
+      "by_subtype": {
+        "victim:death-survivor": ["재해경위서", "고인의 업무 내용과 근무 기록", "장례비 지출 자료"]
+      },
       "common": [
         "산재 요양급여 신청서",
         "진단서 (초진 소견서)",
@@ -1820,7 +1835,7 @@
     "domainLabel": "산업재해 II (급여/보상 유형)",
     "perspectives": ["victim"],
     "perspectiveLabels": {
-      "victim": "근로자입니다"
+      "victim": "근로자 또는 유족입니다"
     },
     "subtypes": {
       "victim": [
@@ -1833,6 +1848,18 @@
       ]
     },
     "factChecks": {
+      "victim:survivor-benefit": [
+        {
+          "id": "fc-ia2-v1",
+          "question": "유족급여 청구가 어느 단계인가요?",
+          "options": ["승인", "불승인", "미신청", "심사 중", "잘 모르겠어요"]
+        },
+        {
+          "id": "survivor-records",
+          "question": "고인과의 가족관계와 생계 유지 관계를 확인할 자료가 있나요?",
+          "options": ["있음", "일부만 있음", "없음", "잘 모르겠어요"]
+        }
+      ],
       "victim": [
         {
           "id": "fc-ia2-v1",
@@ -1855,6 +1882,9 @@
       ]
     },
     "evidenceChecklist": {
+      "by_subtype": {
+        "victim:survivor-benefit": ["재해 발생 경위 기록", "유족급여 결정통지서가 있으면 통지서와 수령 기록"]
+      },
       "common": [
         "산재 승인 통지서",
         "진단서 및 치료 기록",
@@ -1889,7 +1919,7 @@
           "requiredDocs": ["장해급여 청구서", "장해등급 판정서", "치료 종결 소견서", "임금 대장"]
         },
         "survivor-benefit": {
-          "summary": "유족급여를 청구하려고 하십니다. 산업재해보상보험법 제62조에 따라 근로자가 업무상 사유로 사망한 경우 유족에게 평균임금의 1,300일분(연금 선택 시 52~67%)이 지급됩니다.",
+          "summary": "유족보상연금 수급자격과 일시금 지급 요건을 확인하세요. 장례비 청구 요건은 별도로 확인합니다.",
           "legalBasis": "산업재해보상보험법 제62조 (유족급여), 제63조 (수급 자격), 제71조 (장례비)",
           "requiredDocs": ["유족급여 청구서", "사망진단서", "유족 관계 증빙 (가족관계증명서)", "임금 대장"]
         },

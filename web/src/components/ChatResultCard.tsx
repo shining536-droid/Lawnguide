@@ -1,11 +1,11 @@
 'use client';
 
-import { useState, useCallback, useEffect, useRef } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import type { ChatProcedure, ProcedureFlow } from '@/lib/procedure-data';
 import type { ResultEntry, DocumentItem } from '@/lib/domains-client';
 import {
   buildFacts,
-  splitEvidence,
+  useEvidenceChecklist,
   FactTimeline,
   LegalIssues,
   EvidenceSplit,
@@ -82,6 +82,8 @@ function SectionHeader({ icon, title }: { icon: React.ReactNode; title: string }
 function DocCheckbox({ doc, checked, onToggle }: { doc: DocumentItem; checked: boolean; onToggle: () => void }) {
   return (
     <button
+      type="button"
+      aria-pressed={checked}
       onClick={onToggle}
       className="w-full flex items-center justify-between bg-gray-50 hover:bg-gray-100 rounded-lg p-3 transition-colors text-left"
     >
@@ -102,10 +104,8 @@ function DocCheckbox({ doc, checked, onToggle }: { doc: DocumentItem; checked: b
         <span className={`text-sm ${checked ? 'text-gray-500 line-through' : 'text-gray-800'}`}>{doc.label}</span>
       </div>
       {!checked && (
-        <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${
-          doc.status === 'has' ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-700'
-        }`}>
-          {doc.status === 'has' ? '보유' : '필요'}
+        <span className="text-xs font-medium px-2 py-0.5 rounded-full bg-red-100 text-red-700">
+          필요
         </span>
       )}
       {checked && (
@@ -300,41 +300,14 @@ function ProcedureDeadlinesSection({ deadlines, sourceUrls }: { deadlines: { lab
 /* ─── Main Component ─── */
 export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, domainName, domainKey, procedure, procedureId, consultationTopic, onRestart }: ChatResultCardProps) {
   const flow = procedureId ? procedure?.all_flows.find(item => item.id === procedureId) : undefined;
-  // Connect diagnosis answers to document checklist
-  // Parse user's existing docs/evidence from answers
-  const userExistingDocs = new Set<string>();
-  for (const val of Object.values(selectedEvidence ? {} : answers)) {
-    if (typeof val === 'string' && val.includes(',')) {
-      val.split(',').forEach((v) => userExistingDocs.add(v.trim()));
-    }
-  }
-
   const allDocs = [
     ...(result.checklist_priority ?? []),
     ...(result.checklist_optional ?? []),
   ];
 
-  // Auto-check docs that match user's selected evidence/documents
-  const initialChecked: Record<number, boolean> = {};
-  allDocs.forEach((doc, i) => {
-    if (doc.status === 'has') {
-      initialChecked[i] = true;
-    } else {
-      // Check if any user answer mentions this doc
-      for (const keyword of Array.from(userExistingDocs)) {
-        if (keyword && doc.label.includes(keyword)) {
-          initialChecked[i] = true;
-          break;
-        }
-      }
-    }
-  });
-
-  const [checkedDocs, setCheckedDocs] = useState<Record<number, boolean>>(initialChecked);
-
-  const toggleDoc = useCallback((index: number) => {
-    setCheckedDocs((prev) => ({ ...prev, [index]: !prev[index] }));
-  }, []);
+  const { checkedDocs, toggleDoc, evidenceBuckets } = useEvidenceChecklist(
+    allDocs, selectedEvidence ?? answers.existing_docs?.split(',') ?? [],
+  );
 
   /* 2026-12-11: '전문가 상담 안내 보기' 베타 모달(expert_modal_view·expert_waitlist_click·cta_click[expert_match])은
      결과 하단 "{분야} 분야 변호사 · 광고" 목록(ResultLawyerAds)으로 대체됐다. 세 이벤트는 이 화면에서 더 이상 발생하지 않는다
@@ -403,14 +376,6 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
   /* ─── 상담 준비 리포트용 파생값 (AI 호출 없음, answers/result 만 사용) ───
      FIELD_LABELS 에 없는 key 는 buildFacts 가 버리므로 영문 field 명이 노출되지 않는다. */
   const facts = buildFacts(answers, answerLabels);
-  const evidenceBuckets = selectedEvidence
-    ? {
-        ready: allDocs.filter(doc => doc.status === 'has').map(doc => doc.label),
-        todo: allDocs.filter(doc => doc.status !== 'has').map(doc => doc.label),
-        unsure: selectedEvidence.filter(item => !allDocs.some(doc => doc.label.replace(/\s/g, '') === item.replace(/\s/g, ''))),
-      }
-    : splitEvidence(allDocs, answers);
-
   const { caution, do_not, important } = result.actions;
   const hasCaution = (caution?.length ?? 0) + (do_not?.length ?? 0) + (important?.length ?? 0) > 0;
 
@@ -564,11 +529,11 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
               <div className="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
                 <div
                   className="h-full bg-green-500 rounded-full transition-all duration-300"
-                  style={{ width: `${(Object.values(checkedDocs).filter(Boolean).length / allDocs.length) * 100}%` }}
+                  style={{ width: `${(checkedDocs.filter(Boolean).length / allDocs.length) * 100}%` }}
                 />
               </div>
               <span className="text-xs text-gray-500">
-                {Object.values(checkedDocs).filter(Boolean).length}/{allDocs.length}
+                {checkedDocs.filter(Boolean).length}/{allDocs.length}
               </span>
             </div>
           </div>
