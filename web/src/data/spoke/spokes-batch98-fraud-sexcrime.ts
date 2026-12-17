@@ -460,7 +460,7 @@ export const spokesBatch98FraudSexCrime: SpokePage[] = [
     type: '판단형',
     perspective: 'accused',
     meta: {
-      title: '차용금 변제지체 사기 무고 방어 — 5단계 편취 고의 점검 | 로앤가이드',
+      title: '사업 부진으로 빚을 못 갚으면 사기일까? — 차용 당시 변제 능력 | 로앤가이드',
       description:
         '돈을 갚을 생각으로 빌렸는데 변제가 늦었다는 이유로 사기 고소를 당했다면, 형법 제347조 차용금 사기의 변제의사·편취 고의 판단을 5단계 방어 트랙으로 점검해볼 수 있어요. 지금 확인하세요.',
     },
