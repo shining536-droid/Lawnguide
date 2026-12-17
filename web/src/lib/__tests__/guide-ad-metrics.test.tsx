@@ -3,6 +3,10 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import GuideArticleTracker from '@/components/GuideArticleTracker';
+import { SeriesPage } from '@/components/GuideSeries';
+import { QuestionGuide } from '@/components/QuestionGuide';
+import { topics, rulings, hubUrl, rulingUrl } from '../guide-series';
+import { questionGroups, groupPath, questionPath } from '../guide-questions';
 import GuideLawyerAds from '@/components/lawyer/GuideLawyerAds';
 import LawyerProfile from '@/app/lawyers/[id]/LawyerProfile';
 import { LAWYER_ADS_FIXTURES as fixtures } from '@/data/lawyer-ads-fixtures';
@@ -84,6 +88,38 @@ describe('분야 일치와 단계별 게재', () => {
     rerender(<GuideLawyerAds domain="wage" />);
     expect(screen.getByRole('article').dataset.lawyerId).toBe(fixtures[1].id);
     expect(screen.queryByText(ad.name)).toBeNull();
+  });
+});
+
+describe('주제·질문·판례의 가이드 광고', () => {
+  const ruling = rulings.find(r => r.domain === 'fraud')!;
+  const topic = topics.find(t => t.domain === ruling.domain && t.key === ruling.topic)!;
+  const group = questionGroups.find(g => g.domain === 'fraud')!;
+  const question = group.questions[0];
+
+  it.each([
+    { url: hubUrl(topic), page: <SeriesPage topic={topic} /> },
+    { url: rulingUrl(ruling), page: <SeriesPage topic={topic} ruling={ruling} /> },
+    { url: groupPath(group), page: <QuestionGuide group={group} /> },
+    { url: questionPath(group, question), page: <QuestionGuide group={group} question={question} /> },
+  ])('$url 에서 진단 버튼 다음에 같은 분야 광고만 한 번 표시한다', ({ url, page }) => {
+    path(url);
+    const { container, rerender } = render(page);
+    const cta = container.querySelector('[data-guide-zone] > aside')!;
+    expect(cta.querySelectorAll('a')).toHaveLength(2);
+    expect(container.querySelectorAll('.guide-lawyer-ads')).toHaveLength(1);
+    expect(cta.nextElementSibling?.matches('.guide-lawyer-ads')).toBe(true);
+    const cards = container.querySelectorAll('[data-lawyer-id]');
+    expect(Array.from(cards, c => c.getAttribute('data-lawyer-id'))).toEqual([ad.id]);
+    click(cards[0].querySelector('[data-contact="phone"]')!);
+    expect(track.mock.calls).toEqual([['event', 'lawyer_contact_click', {
+      placement: 'guide', lawyer_id: ad.id, position: 1, category: 'fraud', guide_domain: 'fraud', contact_type: 'phone',
+    }]]);
+
+    vi.mocked(registry.getLawyerAdCandidates).mockReturnValue([fixtures[1]]);
+    rerender(<StrictMode>{page}</StrictMode>);
+    expect(container.querySelector('.lawyer-ad-list, [data-lawyer-id]')).toBeNull();
+    expect(container.querySelectorAll('[data-guide-zone] > aside a')).toHaveLength(2);
   });
 });
 

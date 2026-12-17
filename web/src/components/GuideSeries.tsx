@@ -4,6 +4,7 @@ import { groupPath, questionGroups } from '@/lib/guide-questions';
 import { articles, topics, rulings, hubUrl, rulingUrl, type Topic, type Ruling } from '@/lib/guide-series';
 import ScrollDepthTracker from './ScrollDepthTracker';
 import CtaButton from './CtaButton';
+import GuideLawyerAds from './lawyer/GuideLawyerAds';
 
 const row = 'flex min-h-12 items-center justify-between gap-3 py-3 text-sm font-semibold leading-6 text-blue-800 hover:underline focus-visible:outline-blue-700 sm:text-base';
 const heading = 'text-xl font-bold tracking-tight text-slate-900';
@@ -105,6 +106,7 @@ export function SeriesPage({topic, ruling}: {topic: Topic; ruling?: Ruling}) {
           <CtaButton {...cta} href={'/diagnosis/'+domain} ctaType="mid_diagnosis" ctaLocation="guide_mid" className="rounded-xl border border-blue-200 bg-white px-5 py-3 font-semibold text-blue-800">단계별 질문으로 정리하기</CtaButton>
         </div>
       </aside>
+      <GuideLawyerAds domain={domain} />
       <nav className="flex flex-wrap justify-between gap-3 text-sm font-semibold text-slate-600"><Link className="py-3" href={'/guide/'+domain}>← {name} 전체 보기</Link><Link className="py-3" href="/">로앤가이드 홈 →</Link></nav>
     </div>
   </article>;
