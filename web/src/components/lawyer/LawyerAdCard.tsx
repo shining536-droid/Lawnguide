@@ -71,7 +71,7 @@ export default function LawyerAdCard({
         <ul className="lawyer-tags" aria-label="등록 분야">
           {ad.fields.slice(0, 3).map((f) => (
             <li key={f}>
-              <Chip>{fieldLabel(f)}</Chip>
+              <Chip>{fieldLabel(f, ad)}</Chip>
             </li>
           ))}
         </ul>

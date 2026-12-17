@@ -87,7 +87,7 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
               {ad.fields.slice(0, 3).map((f) => (
                 <li key={f}>
                   <Link href={`/lawyers?field=${f}`} className="chip hover:text-brand-accent">
-                    {fieldLabel(f)}
+                    {fieldLabel(f, ad)}
                   </Link>
                 </li>
               ))}
@@ -189,7 +189,7 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
           </Link>
           {ad.fields[0] && (
             <Link href={`/guide/${ad.fields[0]}`} className="btn-ghost">
-              {fieldLabel(ad.fields[0])} 가이드 보기
+              {fieldLabel(ad.fields[0], ad)} 가이드 보기
             </Link>
           )}
         </div>

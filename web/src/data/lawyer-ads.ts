@@ -52,6 +52,8 @@ export interface LawyerAd {
   address?: string[];
   /** 등록 분야 slug ≤3 (lib/domains-client DOMAINS id). 노출 분류에 사용 */
   fields: string[];
+  /** 변호사가 확인한 등록 분야 표기. 광고 연결과 필터에는 기존 분야 slug를 사용한다. */
+  fieldLabels?: Record<string, string>;
   contacts: LawyerAdContacts;
   status: LawyerAdStatus;
   /** 프로필 확인 완료 여부(운영자가 변호사와 사실 확인 후 true) */

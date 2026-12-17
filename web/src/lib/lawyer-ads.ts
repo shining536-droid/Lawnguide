@@ -12,8 +12,8 @@ export function isKnownField(slug: string): boolean {
   return DOMAIN_IDS.has(slug);
 }
 
-export function fieldLabel(slug: string): string {
-  return DOMAIN_NAME[slug] ?? slug;
+export function fieldLabel(slug: string, ad?: LawyerAd): string {
+  return ad?.fieldLabels?.[slug] ?? DOMAIN_NAME[slug] ?? slug;
 }
 
 /** 원본 레지스트리(소스 선택 반영). 검증 전·필터 전 */
@@ -49,6 +49,9 @@ export function validateLawyerAds(ads: LawyerAd[], opts?: { source?: 'live' | 'f
     if (ad.fields && ad.fields.length > LAWYER_AD_POLICY.maxFieldsPerLawyer)
       errors.push(`${tag} 분야 ${ad.fields.length}개 > 최대 ${LAWYER_AD_POLICY.maxFieldsPerLawyer}`);
     for (const f of ad.fields ?? []) if (!isKnownField(f)) errors.push(`${tag} 알 수 없는 분야 slug: ${f}`);
+    for (const [slug, label] of Object.entries(ad.fieldLabels ?? {})) {
+      if (!ad.fields?.includes(slug) || !label.trim()) errors.push(`${tag} 잘못된 등록 분야 표기: ${slug}`);
+    }
     if (opts?.source === 'live' && ad.isFixture) errors.push(`${tag} 실명 소스에 isFixture=true`);
     if (ad.intro && ad.intro.length > 160) errors.push(`${tag} 소개 ${ad.intro.length}자 > 160`);
     for (const [k, arr] of [['description', ad.description], ['career', ad.career], ['education', ad.education], ['address', ad.address]] as const) {
