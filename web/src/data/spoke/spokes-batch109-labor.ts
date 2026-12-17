@@ -440,7 +440,7 @@ export const spokesBatch109Labor: SpokePage[] = [
     type: '절차형',
     perspective: 'victim',
     meta: {
-      title: '계약만료 갱신거절 실업급여 — 5단계 수급자격 점검 | 로앤가이드',
+      title: '계약만료인데 자진퇴사로 신고됐다면? — 실업급여 이직사유 정정 | 로앤가이드',
       description:
         '계약이 끝나 갱신이 거절됐는데 실업급여가 걱정된다면 고용보험법과 정당한 이직 사유·이직사유 정정·수급자격·신청 절차까지 5단계 트랙을 지금 확인하세요.',
     },
@@ -450,12 +450,12 @@ export const spokesBatch109Labor: SpokePage[] = [
       {
         title: 'Q. 계약기간 만료 갱신거절 구직급여 수급 5단계 점검',
         content:
-          '<p><strong style="color:#1e3a5f">A. 실제 이직사유·정당한 사유 해당·수급자격 인정·이직사유 정정·신청·이의 5단계로 점검할 수 있습니다.</strong></p>\n<ul>\n<li><strong>① 실제 이직사유</strong> — 상실신고된 사유가 아니라 실제 이직사유가 계약만료·갱신거절인지(고용보험법).</li>\n<li><strong>② 정당한 사유 해당</strong> — 그 실제 이직사유가 수급자격이 제한되지 않는 정당한 사유에 해당하는지.</li>\n<li><strong>③ 수급자격 인정</strong> — 정당한 이직 사유로 구직급여 수급자격이 인정되는지.</li>\n<li><strong>④ 이직사유 정정</strong> — 실제와 다르게 신고된 이직사유의 정정·다툼이 필요한지.</li>\n<li><strong>⑤ 신청·이의 (처분일 90일 이내 심사청구)</strong> — 수급자격·반환·추가징수 처분에 대한 심사청구.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 신고·인정받은 이직사유가 실제와 다르더라도 실제 이직사유가 수급자격이 제한되지 않는 정당한 사유라면 부정수급으로 보기 어려운 영역. 실제 이직사유의 확인과 그 정당성, 이직사유 정정이 점검의 핵심인 트랙입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 실제 이직사유·정당한 사유 해당·수급자격 인정·이직사유 정정·신청·이의 5단계로 점검할 수 있습니다.</strong></p>\n<ul>\n<li><strong>① 실제 이직사유</strong> — 상실신고된 사유가 아니라 실제 이직사유가 계약만료·갱신거절인지(고용보험법).</li>\n<li><strong>② 정당한 사유 해당</strong> — 그 실제 이직사유가 수급자격이 제한되지 않는 정당한 사유에 해당하는지.</li>\n<li><strong>③ 수급자격 인정</strong> — 정당한 이직 사유로 구직급여 수급자격이 인정되는지.</li>\n<li><strong>④ 이직사유 정정</strong> — 실제와 다르게 신고된 이직사유의 정정·다툼이 필요한지.</li>\n<li><strong>⑤ 신청·이의 (처분이 있음을 안 날부터 90일 이내 심사청구)</strong> — 수급자격·반환·추가징수 처분에 대한 심사청구.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 신고·인정받은 이직사유가 실제와 다르더라도 실제 이직사유가 수급자격이 제한되지 않는 정당한 사유라면 부정수급으로 보기 어려운 영역. 실제 이직사유의 확인과 그 정당성, 이직사유 정정이 점검의 핵심인 트랙입니다.</blockquote>',
       },
       {
         title: '📌 이렇게 진행됩니다 — 구직급여 신청·정정 5단계',
         content:
-          '<p><strong>A. 고용센터 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 이직·계약 자료 보존 (즉시)</strong> — 근로계약서·계약만료·갱신거절 통지·이직확인서·고용보험 상실신고 내역 보존.</li>\n<li><strong>2단계 — 실제 이직사유 정리 (1주)</strong> — 계약만료·갱신거절이라는 실제 이직사유와 그 경위를 정리.</li>\n<li><strong>3단계 — 수급자격·정정 자료 (2주)</strong> — 실제 사유가 정당한 이직 사유에 해당하는지와 잘못 신고된 이직사유 정정 필요성을 정리.</li>\n<li><strong>4단계 — 수급자격 신청 (관할 고용센터)</strong> — 수급자격 인정 신청 및 이직사유 확인.</li>\n<li><strong>5단계 — 이의·심사청구 (처분일 90일 이내)</strong> — 불인정·반환·추가징수 처분에 대한 심사청구.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 실업급여 받을 수 있는지 AI로 점검하기</strong></p>\n<p style="margin:0;font-size:0.95em">계약만료 갱신거절·정당한 이직 사유·구직급여 신청 절차 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 점검하기 →</a>\n</div>',
+          '<p><strong>A. 고용센터 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 이직·계약 자료 보존 (즉시)</strong> — 근로계약서·계약만료·갱신거절 통지·이직확인서·고용보험 상실신고 내역 보존.</li>\n<li><strong>2단계 — 실제 이직사유 정리 (1주)</strong> — 계약만료·갱신거절이라는 실제 이직사유와 그 경위를 정리.</li>\n<li><strong>3단계 — 수급자격·정정 자료 (2주)</strong> — 실제 사유가 정당한 이직 사유에 해당하는지와 잘못 신고된 이직사유 정정 필요성을 정리.</li>\n<li><strong>4단계 — 수급자격 신청 (관할 고용센터)</strong> — 수급자격 인정 신청 및 이직사유 확인.</li>\n<li><strong>5단계 — 이의·심사청구 (처분이 있음을 안 날부터 90일 이내)</strong> — 불인정·반환·추가징수 처분에 대한 심사청구.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 실업급여 받을 수 있는지 AI로 점검하기</strong></p>\n<p style="margin:0;font-size:0.95em">계약만료 갱신거절·정당한 이직 사유·구직급여 신청 절차 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 점검하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -465,7 +465,7 @@ export const spokesBatch109Labor: SpokePage[] = [
       {
         title: '⚠️ 다툼 포인트 + 🏛️ 신청·상담 경로',
         content:
-          '<p><strong style="color:#1e3a5f">A. 자주 발생하는 다툼과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>실제 이직사유</strong> — 실제 이직사유가 계약만료·갱신거절인지.</li>\n<li><strong>정당한 사유 해당</strong> — 실제 사유가 수급자격이 제한되지 않는 정당한 사유인지.</li>\n<li><strong>수급자격 인정</strong> — 정당한 이직 사유로 수급자격이 인정되는지.</li>\n<li><strong>이직사유 정정</strong> — 실제와 다르게 신고된 이직사유의 정정이 필요한지.</li>\n<li><strong>불복 기한</strong> — 처분일 90일 심사청구 기한 도과 위험.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·신고 기관</strong></p>\n<ul>\n<li><strong>고용센터 1350 (구직급여 상담·수급자격 신청)</strong></li>\n<li><strong>대한법률구조공단 132</strong></li>\n<li><strong>고용노동부 1350 (피보험자격 확인)</strong></li>\n<li><strong>한국공인노무사회 02-3673-2266</strong></li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">A. 자주 발생하는 다툼과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>실제 이직사유</strong> — 실제 이직사유가 계약만료·갱신거절인지.</li>\n<li><strong>정당한 사유 해당</strong> — 실제 사유가 수급자격이 제한되지 않는 정당한 사유인지.</li>\n<li><strong>수급자격 인정</strong> — 정당한 이직 사유로 수급자격이 인정되는지.</li>\n<li><strong>이직사유 정정</strong> — 실제와 다르게 신고된 이직사유의 정정이 필요한지.</li>\n<li><strong>불복 기한</strong> — 처분이 있음을 안 날부터 90일 이내에 심사를 청구했는지 확인하세요.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·신고 기관</strong></p>\n<ul>\n<li><strong>고용센터 1350 (구직급여 상담·수급자격 신청)</strong></li>\n<li><strong>대한법률구조공단 132</strong></li>\n<li><strong>고용노동부 1350 (피보험자격 확인)</strong></li>\n<li><strong>한국공인노무사회 02-3673-2266</strong></li>\n</ul>',
       },
     ],
     cases: [
@@ -500,7 +500,7 @@ export const spokesBatch109Labor: SpokePage[] = [
       {
         question: '처분이 부당하면 다툴 기한이 있나요?',
         answer:
-          '<strong>처분을 안 날부터 90일 이내 심사청구가 원칙인 영역입니다.</strong> 기한 도과 전 진행 검토.',
+          '<strong>처분이 있음을 안 날부터 90일 이내에 심사를 청구해야 합니다.</strong> 심사 결정에 이의가 있으면 그 결정이 있음을 안 날부터 90일 이내에 재심사를 청구할 수 있습니다(고용보험법 제87조 제2항).',
       },
     ],
     cta: { text: '실업급여 받을 수 있는지 AI로 점검하기', link: '/chat?domain=unemployment' },

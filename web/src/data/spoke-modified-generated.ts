@@ -14,6 +14,8 @@
 //   (검증된 항목에 한해) 사실 정정이 실제로 이루어진 페이지들이라 실질 수정일을 기록한다.
 //   대조군 20개는 내용을 바꾸지 않았으므로 여기에 넣지 않는다.
 export const SPOKE_MODIFIED: Record<string, string> = {
+  'unemployment-contract-expiry-nonrenewal-just-cause-track': '2026-12-17',
+  'unemployment-contract-expiry-renewal-refusal-allowance-track': '2026-12-17',
   'unemployment-disabled-extension-special': '2026-12-14',
   'unemployment-seasonal-worker-eligibility': '2026-12-14',
   'unemployment-part-time-multiple-jobs': '2026-12-14',

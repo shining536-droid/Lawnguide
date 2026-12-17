@@ -186,7 +186,7 @@ export const spokesBatch103AssaultDuiJeonseFraud: SpokePage[] = [
     type: '판단형',
     perspective: 'victim',
     meta: {
-      title: '헬스장 기구 시비 폭행 상해 — 5단계 CCTV·상해 점검 | 로앤가이드',
+      title: '헬스장 폭행 — 덤벨로 직접 때리지 않아도 특수상해일까? | 로앤가이드',
       description:
         '헬스장 기구 시비 끝에 상대가 위험한 물건을 들고 밀치고 때려 다쳤는데 막막하다면 형법 제258조의2 특수상해와 CCTV·상해 5가지 트랙을 지금 확인하세요.',
     },

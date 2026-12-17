@@ -186,7 +186,7 @@ export const spokesBatch105AssaultDuiJeonseFraud: SpokePage[] = [
     type: '판단형',
     perspective: 'victim',
     meta: {
-      title: '헬스장 기구 시비 폭행 상해 — 5단계 CCTV·상해 점검 | 로앤가이드',
+      title: '헬스장 폭행 신고 — ‘제압했을 뿐’이라는 주장과 CCTV 증거 | 로앤가이드',
       description:
         '헬스장 기구 시비 끝에 밀치고 제압해 다쳤는데 위험해 보여 막았을 뿐이라며 책임을 미뤄 막막하다면 형법 제257조 상해와 CCTV·상해 5가지 트랙을 지금 확인하세요.',
     },

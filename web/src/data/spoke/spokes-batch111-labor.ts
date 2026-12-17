@@ -527,7 +527,7 @@ export const spokesBatch111Labor: SpokePage[] = [
     type: '절차형',
     perspective: 'victim',
     meta: {
-      title: '계약만료 갱신거절 실업급여 — 5단계 수급자격 점검 | 로앤가이드',
+      title: '계약만료 실업급여 — 회사와 근로자 중 누가 갱신을 거절했나요? | 로앤가이드',
       description:
         '계약이 끝나 일을 그만뒀는데 실업급여가 걱정된다면 고용보험법 제58조와 비자발적 이직·이직사유 확인·수급자격·신청 절차까지 5단계 트랙을 지금 확인하세요.',
     },
@@ -537,12 +537,12 @@ export const spokesBatch111Labor: SpokePage[] = [
       {
         title: 'Q. 계약만료 갱신거절 구직급여 5단계 점검',
         content:
-          '<p><strong style="color:#1e3a5f">A. 갱신거절 주체·비자발적 이직·이직사유 확인·산정 기준·신청·이의 5단계로 점검할 수 있습니다.</strong></p>\n<ul>\n<li><strong>① 갱신거절 주체</strong> — 회사가 갱신을 거절한 것인지, 근로자가 갱신을 거부한 것인지(고용보험법 제58조).</li>\n<li><strong>② 비자발적 이직</strong> — 계약만료·갱신거절이 본인 의사와 무관한 비자발적 이직에 해당하는지.</li>\n<li><strong>③ 이직사유 확인</strong> — 이직확인서의 이직사유가 실제 사정과 맞는지, 다르면 정정이 필요한지.</li>\n<li><strong>④ 산정 기준</strong> — 1일 소정근로시간·구직급여일액 등이 임금협정 등 자료에 맞게 정해졌는지(고용보험법 제40조).</li>\n<li><strong>⑤ 신청·이의 (처분일 90일 이내 심사청구)</strong> — 수급자격·산정 처분에 대한 심사청구.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 계약기간 만료로 인한 이직은 비자발적 이직으로서 정당한 이직 사유로 볼 여지가 크지만, 사용자가 갱신을 원했는데 근로자가 거부한 경우에는 자발적 이직으로 볼 수 있어 갱신거절의 주체와 이직사유 확인이 중요한 영역. 갱신거절 주체와 비자발적 이직 여부가 점검의 핵심인 트랙입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 갱신거절 주체·비자발적 이직·이직사유 확인·산정 기준·신청·이의 5단계로 점검할 수 있습니다.</strong></p>\n<ul>\n<li><strong>① 갱신거절 주체</strong> — 회사가 갱신을 거절한 것인지, 근로자가 갱신을 거부한 것인지(고용보험법 제58조).</li>\n<li><strong>② 비자발적 이직</strong> — 계약만료·갱신거절이 본인 의사와 무관한 비자발적 이직에 해당하는지.</li>\n<li><strong>③ 이직사유 확인</strong> — 이직확인서의 이직사유가 실제 사정과 맞는지, 다르면 정정이 필요한지.</li>\n<li><strong>④ 산정 기준</strong> — 근로계약서와 임금 자료를 바탕으로 1일 소정근로시간과 구직급여일액 산정에 쓰인 기초일액을 확인하세요(고용보험법 제45조·제46조).</li>\n<li><strong>⑤ 신청·이의 (처분이 있음을 안 날부터 90일 이내 심사청구)</strong> — 수급자격·산정 처분에 대한 심사청구.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 계약기간 만료로 인한 이직은 비자발적 이직으로서 정당한 이직 사유로 볼 여지가 크지만, 사용자가 갱신을 원했는데 근로자가 거부한 경우에는 자발적 이직으로 볼 수 있어 갱신거절의 주체와 이직사유 확인이 중요한 영역. 갱신거절 주체와 비자발적 이직 여부가 점검의 핵심인 트랙입니다.</blockquote>',
       },
       {
         title: '📌 이렇게 진행됩니다 — 구직급여 신청·이의 5단계',
         content:
-          '<p><strong>A. 고용센터 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 계약·이직 자료 보존 (즉시)</strong> — 기간제 근로계약서·급여명세·계약만료·갱신거절 통지·이직확인서·고용보험 상실신고 내역을 보존.</li>\n<li><strong>2단계 — 갱신거절 주체 정리 (1주)</strong> — 회사가 갱신을 거절한 것인지를 보여 주는 통지·면담·메시지 등을 시간순으로 정리.</li>\n<li><strong>3단계 — 이직사유·산정 자료 (2주)</strong> — 이직확인서 이직사유의 정확성과 1일 소정근로시간·구직급여일액 산정 기준을 정리.</li>\n<li><strong>4단계 — 수급자격 신청 (관할 고용센터)</strong> — 수급자격 인정 신청 및 이직사유 확인·정정 요청.</li>\n<li><strong>5단계 — 이의·심사청구 (처분일 90일 이내)</strong> — 불인정·산정 처분에 대한 심사청구.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 실업급여 받을 수 있는지 AI로 점검하기</strong></p>\n<p style="margin:0;font-size:0.95em">계약만료 갱신거절·비자발적 이직·구직급여 신청 절차 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 점검하기 →</a>\n</div>',
+          '<p><strong>A. 고용센터 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 계약·이직 자료 보존 (즉시)</strong> — 기간제 근로계약서·급여명세·계약만료·갱신거절 통지·이직확인서·고용보험 상실신고 내역을 보존.</li>\n<li><strong>2단계 — 갱신거절 주체 정리 (1주)</strong> — 회사가 갱신을 거절한 것인지를 보여 주는 통지·면담·메시지 등을 시간순으로 정리.</li>\n<li><strong>3단계 — 이직사유·산정 자료 (2주)</strong> — 이직확인서 이직사유의 정확성과 1일 소정근로시간·구직급여일액 산정 기준을 정리.</li>\n<li><strong>4단계 — 수급자격 신청 (관할 고용센터)</strong> — 수급자격 인정 신청 및 이직사유 확인·정정 요청.</li>\n<li><strong>5단계 — 이의·심사청구 (처분이 있음을 안 날부터 90일 이내)</strong> — 불인정·산정 처분에 대한 심사청구.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 실업급여 받을 수 있는지 AI로 점검하기</strong></p>\n<p style="margin:0;font-size:0.95em">계약만료 갱신거절·비자발적 이직·구직급여 신청 절차 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 점검하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
@@ -552,7 +552,7 @@ export const spokesBatch111Labor: SpokePage[] = [
       {
         title: '⚠️ 다툼 포인트 + 🏛️ 신청·상담 경로',
         content:
-          '<p><strong style="color:#1e3a5f">A. 자주 발생하는 다툼과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>갱신거절 주체</strong> — 회사가 갱신을 거절한 것인지, 근로자가 거부한 것인지.</li>\n<li><strong>비자발적 이직</strong> — 계약만료·갱신거절이 비자발적 이직에 해당하는지.</li>\n<li><strong>이직사유 확인</strong> — 이직확인서의 이직사유가 실제 사정과 맞는지.</li>\n<li><strong>산정 기준</strong> — 소정근로시간·구직급여일액이 자료에 맞게 산정됐는지.</li>\n<li><strong>불복 기한</strong> — 처분일 90일 심사청구 기한 도과 위험.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·신고 기관</strong></p>\n<ul>\n<li><strong>고용센터 1350 (구직급여 상담·수급자격 신청)</strong></li>\n<li><strong>대한법률구조공단 132</strong></li>\n<li><strong>고용노동부 1350 (피보험자격 확인)</strong></li>\n<li><strong>한국공인노무사회 02-3673-2266</strong></li>\n</ul>',
+          '<p><strong style="color:#1e3a5f">A. 자주 발생하는 다툼과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>갱신거절 주체</strong> — 회사가 갱신을 거절한 것인지, 근로자가 거부한 것인지.</li>\n<li><strong>비자발적 이직</strong> — 계약만료·갱신거절이 비자발적 이직에 해당하는지.</li>\n<li><strong>이직사유 확인</strong> — 이직확인서의 이직사유가 실제 사정과 맞는지.</li>\n<li><strong>산정 기준</strong> — 소정근로시간·구직급여일액이 자료에 맞게 산정됐는지.</li>\n<li><strong>불복 기한</strong> — 처분이 있음을 안 날부터 90일 이내에 심사를 청구했는지 확인하세요.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·신고 기관</strong></p>\n<ul>\n<li><strong>고용센터 1350 (구직급여 상담·수급자격 신청)</strong></li>\n<li><strong>대한법률구조공단 132</strong></li>\n<li><strong>고용노동부 1350 (피보험자격 확인)</strong></li>\n<li><strong>한국공인노무사회 02-3673-2266</strong></li>\n</ul>',
       },
     ],
     cases: [
@@ -587,7 +587,7 @@ export const spokesBatch111Labor: SpokePage[] = [
       {
         question: '처분이 부당하면 다툴 기한이 있나요?',
         answer:
-          '<strong>처분을 안 날부터 90일 이내 심사청구가 원칙인 영역입니다.</strong> 기한 도과 전 진행 검토.',
+          '<strong>처분이 있음을 안 날부터 90일 이내에 심사를 청구해야 합니다.</strong> 심사 결정에 이의가 있으면 그 결정이 있음을 안 날부터 90일 이내에 재심사를 청구할 수 있습니다(고용보험법 제87조 제2항).',
       },
     ],
     cta: { text: '실업급여 받을 수 있는지 AI로 점검하기', link: '/chat?domain=unemployment' },

@@ -460,7 +460,7 @@ export const spokesBatch94FraudSexCrime: SpokePage[] = [
     type: '판단형',
     perspective: 'accused',
     meta: {
-      title: '차용금 변제지체 사기 무고 방어 — 5단계 편취 고의 점검 | 로앤가이드',
+      title: '지인에게 빌린 돈, 일부 갚아도 사기일까? — 송금·대화 기록 정리 | 로앤가이드',
       description:
         '지인 차용금 변제지체를 사기로 고소당했다면, 형법 제347조 사기의 편취 고의 판단 기준과 채무불이행 구별을 5단계 방어 트랙으로 점검해볼 수 있어요. 지금 확인하세요.',
     },
