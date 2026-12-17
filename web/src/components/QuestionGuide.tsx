@@ -4,6 +4,7 @@ import { getDomainMeta } from '@/lib/domains';
 import { caseLinks, groupPath, questionDate, questionPath, type Group, type Question } from '@/lib/guide-questions';
 import CtaButton from './CtaButton';
 import ScrollDepthTracker from './ScrollDepthTracker';
+import GuideLawyerAds from './lawyer/GuideLawyerAds';
 
 const origin = 'https://www.lawnguide.co.kr';
 const panel = 'rounded-2xl border border-slate-200 bg-white p-5 sm:p-7';
@@ -107,6 +108,7 @@ export function QuestionGuide({group, question: q}: {group: Group; question?: Qu
           <CtaButton {...actions} href={'/diagnosis/'+domain} ctaType="mid_diagnosis" ctaLocation="guide_mid" className="rounded-xl border border-blue-200 bg-white px-5 py-3 font-semibold text-blue-800">단계별 질문으로 정리하기</CtaButton>
         </div>
       </aside>
+      <GuideLawyerAds domain={domain} />
     </div>
   </article>;
 }

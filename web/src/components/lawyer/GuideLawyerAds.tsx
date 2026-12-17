@@ -3,7 +3,7 @@ import { GuideAdList } from './LawyerAdList';
 
 const pilotFields = new Set(['traffic-accident', 'fraud']);
 
-/** 개별 가이드 전용. 기본은 전체 분야이며 pilot과 off로 노출 범위를 줄일 수 있다. */
+/** 개별 가이드·주제·질문·판례 공통. 기본은 전체 분야이며 pilot과 off로 노출 범위를 줄일 수 있다. */
 export default function GuideLawyerAds({ domain }: { domain: string }) {
   const mode = process.env.GUIDE_LAWYER_ADS ?? 'all';
   if (mode !== 'all' && !(mode === 'pilot' && pilotFields.has(domain))) return null;
