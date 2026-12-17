@@ -721,7 +721,7 @@
     "note": "회사가 복장 기준을 둔 목적과 구체적 업무, 안전이나 위생에 어떤 영향이 있었는지 확인하세요. 종교적 사유를 설명한 기록, 대체 복장 제안과 회사의 답변, 실제 해고 사유를 나누어 정리하세요."
   },
   "/guide/unemployment/unemployment-recurring-illness-extension-treatment-track": {
-    "original": "2018두63235",
+    "original": "고용보험법 제48조의 수급기간",
     "label": "고용보험법 제48조",
     "url": "https://www.law.go.kr/법령/고용보험법/제48조",
     "summary": "",
@@ -1125,7 +1125,7 @@
     "note": "피해금을 보낸 금융회사나 사기이용계좌를 관리하는 금융회사에 신속히 지급정지 등 피해구제를 요청하세요. 이체 일시와 계좌번호를 준비하고 신청 접수 내역을 보관하세요. 지급정지 후에도 환급액은 달라질 수 있습니다."
   },
   "/guide/unemployment/unemployment-family-business-eligibility": {
-    "original": "2023다54914",
+    "original": "대법원 2023두54914",
     "label": "대법원 2026. 1. 29. 선고 2023두54914 판결",
     "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616245",
     "summary": "대법원은 협동조합 조합원도 실제로 임금을 목적으로 종속된 관계에서 근로를 제공했는지를 종합해 근로기준법상 근로자인지 판단해야 한다고 보았습니다.",
@@ -1447,7 +1447,7 @@
     "note": "퇴직금을 받았다는 사실만으로 구직급여 수급 여부가 결정되지는 않습니다. 피보험 단위기간과 이직 사유, 일할 의사와 능력, 재취업을 위한 노력 등 구직급여 요건을 따로 확인하세요."
   },
   "/guide/unemployment/unemployment-benefit-rejection-appeal-procedure": {
-    "original": "2018두63235",
+    "original": "고용보험법 제87조의 심사와 재심사",
     "label": "고용보험법 제87조",
     "url": "https://www.law.go.kr/법령/고용보험법/제87조",
     "summary": "",
@@ -1475,9 +1475,9 @@
     "note": "배우자와 동거하기 위한 이사로 통상의 교통수단을 이용한 출퇴근이 왕복 3시간 이상 걸리게 됐는지 확인하세요. 발령일과 이사일, 출퇴근 시간표를 맞춰 보세요."
   },
   "/guide/unemployment/unemployment-disabled-family-care": {
-    "original": "2018두63235",
+    "original": "시행규칙 별표 2 제7호의 가족 간호",
     "label": "고용보험법 시행규칙 별표 2",
-    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=153968251&gubun=",
+    "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=160133181&gubun=",
     "summary": "",
     "note": "부모나 동거 친족의 질병·부상 등으로 본인이 30일 이상 간호해야 하고 회사 사정으로 휴가나 휴직이 허용되지 않았는지 살펴보세요. 장애 여부 외에 구체적인 돌봄 필요와 회사 답변을 확인하세요."
   },
@@ -1496,7 +1496,7 @@
     "note": "해외 이주 경위와 이직 이유를 구분하세요. 배우자와의 동거 등 불가피한 사유로 통근이 곤란해졌다면 거주지 이동 시점과 통근 여건을 준비하고 해외 체류 중 구직활동 인정 여부도 고용센터에 확인하세요."
   },
   "/guide/unemployment/unemployment-foreign-employer-quit-eligibility": {
-    "original": "2018두63235",
+    "original": "고용보험법 제17조에 따른 피보험자격 확인",
     "label": "고용보험법 제17조",
     "url": "https://www.law.go.kr/법령/고용보험법/제17조",
     "summary": "",
