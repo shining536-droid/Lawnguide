@@ -1,4 +1,5 @@
 import { SpokePage } from '../spoke-pages';
+import * as ui from '../unemployment-guidance';
 
 // batch45 labor 12개: dismissal 5 + wage 3 + unemployment 2 + retirement 2
 //
@@ -779,63 +780,29 @@ export const spokesBatch45Labor: SpokePage[] = [
         '장애가족·중증환자 돌봄 때문에 사직했다면 정당이직사유로 실업급여 수급자격을 받는 입증 포인트를 지금 확인하세요.',
     },
     intro:
-      '<p>"어머니가 뇌졸중으로 쓰러져서 24시간 돌봄이 필요한데 회사를 못 다니겠더라고요"라는 사연이 적지 않습니다. 가족 간병·돌봄을 위한 자진퇴사도 고용보험법 시행규칙 별표2 정당이직사유에 해당할 소지가 있습니다. 장애 등록증·진단서·돌봄 필요성 입증 셋이 갖춰지면 수급자격이 인정되고, 심사 단계에서 거부되어도 이의신청·심사청구로 회복 가능합니다.</p>',
+      '<p>장애가 있는 가족을 돌보기 위해 사직했다면 가족의 진단명과 별도로 본인이 간호해야 했던 기간과 회사의 휴가·휴직 답변을 준비하세요.</p>',
     sections: [
-      {
-        title: 'Q. 어떤 가족·어떤 상태가 돌봄 사유로 인정되나요?',
-        content:
-          '<p><strong style="color:#1e3a5f">A. 가족 범위와 의료적 필요성 두 축으로 판단됩니다.</strong></p>\n<ul>\n<li><strong>가족 범위</strong> — 직계존비속·배우자·형제자매(만 14세 미만 자녀·만 65세 이상 부모 등 우선).</li>\n<li><strong>의료적 필요</strong> — 30일 이상 입원·통원치료가 필요한 부상·질병·장애.</li>\n<li><strong>장애 등록</strong> — 중증 장애인등록증·요양등급 인정자료가 가장 강력.</li>\n<li><strong>대체인력 부재</strong> — 동거가족이 본인뿐이거나 다른 가족이 돌봄 불가능한 상황.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: "30일 이상 + 본인 직접 돌봄 필요"가 인정 핵심 요건입니다.</blockquote>',
-      },
-      {
-        title: 'Q. 어떤 자료가 입증력 강한가요?',
-        content:
-          '<p><strong style="color:#1e3a5f">A. "의학적 자료 + 가족관계 자료 + 돌봄 필요 자료" 3종 세트가 표준입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 진단서·소견서</strong> — 30일 이상 치료·돌봄 필요 명시된 의학 자료.</li>\n<li><strong>2단계 — 가족관계증명서</strong> — 가족 관계 + 동거 사실 입증.</li>\n<li><strong>3단계 — 장애·요양 등급</strong> — 장애인등록증·노인장기요양보험 등급 인정서.</li>\n<li><strong>4단계 — 사직 사유서</strong> — "본인이 아니면 돌볼 사람 없음" 구체 서술.</li>\n<li><strong>5단계 — 회사 이직확인서</strong> — "23번(가족 간병)"으로 기재되도록 요청.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 가족 돌봄 사유의 인정 가능성과 부족 자료를 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
-      },
-      {
-        title: 'Q. 회사가 휴직·휴가를 권유했는데 거부하고 사직하면?',
-        content:
-          '<p><strong style="color:#1e3a5f">A. 가족돌봄휴가·휴직 활용 가능성도 함께 검토되므로 사전 협의 기록이 중요합니다.</strong></p>\n<ul>\n<li><strong>가족돌봄휴직 신청 흔적</strong> — 회사에 신청 → 거부·기간 부족 답변 메일 보존.</li>\n<li><strong>휴직 한도</strong> — 가족돌봄휴직 연 최대 90일이라 그 이상 필요하면 사직이 합리적.</li>\n<li><strong>유사 사례 비교</strong> — 동료 중 휴직 후 복귀 사례와 본인 사정의 차이 정리.</li>\n<li><strong>실질 판단</strong> — 휴직만으로 해결 안 되는 장기·중증이라면 사직 정당성 인정.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 회사 인사팀에 휴직·재택 가능 여부를 먼저 문의한 메일이 있으면 "사직 외 대안 없음" 입증에 결정적입니다.</blockquote>',
-      },
-      {
-        title: 'Q. 거부되면 이의신청은 어떻게 하나요?',
-        content:
-          '<p><strong style="color:#1e3a5f">A. 거부 통지일부터 90일 이내에 심사청구로 다툴 수 있습니다.</strong></p>\n<ul>\n<li><strong>심사청구</strong> — 처분 90일 이내, 고용보험심사관이 1차 재심사.</li>\n<li><strong>재심사청구</strong> — 심사 결정 90일 이내, 고용보험심사위원회가 2차 심사.</li>\n<li><strong>행정소송</strong> — 재심사 결정 90일 이내, 행정법원에 소제기.</li>\n<li><strong>보강자료 추가</strong> — 단계별로 진단서·돌봄 일지·가족 진술서 보강 가능.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 90일 도과 시 다툼 자체가 막히므로 거부 통지 받자마자 일정을 거꾸로 계산하세요.</blockquote>',
-      },
+      { title: '장애가족 돌봄 퇴사에서 확인할 다섯 가지 상황', content: '<p>따로 사는 부모라면 가족관계와 실제 간호 필요성을, 형제자매 등 다른 친족이라면 동거 사실도 살핍니다. 입원 기간과 퇴원 후 돌봄이 이어졌다면 본인이 맡아야 했던 기간을 합쳐 정리하세요.</p>' + '<p>' + ui.employeeEligibility + '</p>' },
+      { title: '간호 기간과 회사 사정', content: '<p>부모나 동거 친족의 질병·부상 등으로 본인이 30일 이상 간호해야 하는데 회사 사정상 휴가나 휴직이 허용되지 않아 이직했는지 봅니다. 일부 휴가만 승인됐다면 필요한 기간과 비교하세요. 휴직을 제안받고 거절한 경우에는 그 조건으로 간호가 어려웠던 이유를 설명하세요.</p>' + ui.diagnosisLink },
+      { title: '간호 필요성을 입증할 자료', content: '<p>의료진 소견과 보호자 일정, 대체 돌봄 가능 여부, 휴직 신청서와 회사 답변을 준비하세요. 민감한 진료 내역은 필요한 범위로 한정하고 안전한 제출 방법을 문의하세요.</p>' + '<p>' + ui.benefitPeriod + '</p>' },
+      ui.benefitReview.section,
     ],
-    cases: [
-      {
-        title: '판례 — 자발적 이직과 정당한 이직사유 판단',
-        summary:
-          '대법원 2018두63235 사건(대법원, 2020 선고)에서 법원은 자발적 이직이라도 사회통념상 정당한 사정이 있다면 구직급여 수급자격이 제한되지 않으며, 가족 간병·중증환자 돌봄 등 시행규칙 별표2 사유는 정당이직으로 평가된다는 취지로 판시했습니다.',
-        takeaway: '돌봄 사유는 표준 입증자료만 갖추면 자진퇴사 코드라도 수급권이 인정될 수 있습니다.',
-      },
+    sources: [
+      ...ui.employeeSources,
+      ui.law('70조', '고용보험법 시행령'),
+      ...ui.appealSources,
     ],
+    cases: [{
+      title: '시행규칙 별표 2 제7호의 가족 간호',
+      summary: '간호 대상과 기간, 휴가나 휴직이 허용되지 않은 사정을 살핍니다.',
+      takeaway: '의사 소견과 회사 회신으로 돌봄 경위를 설명하세요.',
+    }],
     faq: [
-      {
-        question: '동거하지 않는 부모님 간병 때문에 사직해도 인정되나요?',
-        answer:
-          '<strong>동거 여부보다 직접 돌봄 필요성이 우선입니다.</strong> 다른 가족이 돌볼 수 없는 상황 + 본인이 매일 방문 돌봄을 한다면 인정 가능해요.',
-      },
-      {
-        question: '회사가 가족돌봄휴직을 거부했다면 어떻게 입증하나요?',
-        answer:
-          '<strong>거부 메일·카톡·인사팀 답변을 그대로 보관하세요.</strong> 또는 "휴직 신청서 접수 거부" 자체가 회사 측 책임으로 인정될 수 있어요.',
-      },
-      {
-        question: '진단서에 "30일 이상" 문구가 없으면 안 되나요?',
-        answer:
-          '<strong>"장기 치료 필요" 등 동등 표현도 가능합니다.</strong> 다만 "30일 이상" 명시가 가장 안전하니 발급 시 의사에게 요청하세요.',
-      },
-      {
-        question: '돌봄 끝나고 다시 취업하면 실업급여 환수되나요?',
-        answer:
-          '<strong>구직활동 중 취업하면 환수 없이 정상 종료됩니다.</strong> 조기재취업수당까지 받을 수 있으니 신고 의무를 지키세요.',
-      },
-      {
-        question: '본인이 외동인 경우 입증이 더 쉬운가요?',
-        answer:
-          '<strong>네, 가족관계증명서로 외동임이 확인되면 "대체인력 부재"가 자동 인정될 수 있습니다.</strong> 형제자매가 있다면 그들의 돌봄 불가 사유서를 첨부하세요.',
-      },
+      { question: '부모님과 주소가 달라도 되나요?', answer: '부모와 그 밖의 동거 친족을 구분합니다. 따로 살았다면 언제부터 어디에서 직접 간호했는지 설명하세요.' },
+      { question: '진단서에 30일이라는 표현이 꼭 필요한가요?', answer: '서류 한 문구만으로 판단하기 어렵습니다. 예상 치료 기간과 실제 필요한 도움, 본인이 30일 이상 맡아야 하는 이유를 보완하세요.' },
+      { question: '외동이면 자동으로 인정되나요?', answer: '가족 수만으로 정해지지 않습니다. 간호가 필요한 시간과 다른 지원을 이용하기 어려웠던 사정을 제출하세요.' },
+      { question: '돌봄을 계속해야 해서 구직이 어렵다면요?', answer: '퇴직 직후 고용센터에 알려 수급기간 연기 사유인지 확인하세요. 구직할 수 있게 된 날과 재취업을 위한 활동도 기록하세요.' },
+      ui.benefitReview.faq,
     ],
     cta: { text: '실업급여 받을 수 있는지 AI로 점검하기', link: '/chat?domain=unemployment' },
     internalLinks: [

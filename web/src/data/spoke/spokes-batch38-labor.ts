@@ -1,4 +1,5 @@
 import { SpokePage } from '../spoke-pages';
+import * as ui from '../unemployment-guidance';
 
 // ───────────────────────────────────────────────────────────────────────────────
 // batch38 노동 10개: 실업 3 + 퇴직 3 + 임금 2 + 해고 2
@@ -207,66 +208,30 @@ export const spokesBatch38Labor: SpokePage[] = [
         '가족 사업장에서 일한 후 실업급여를 받으려면 고용보험 가입·근로자성 입증이 필요합니다. 요건과 심사 포인트를 지금 확인하세요.',
     },
     intro:
-      '<p>부모님·형제가 운영하는 사업장에서 근무하다가 그만둔 경우 실업급여 자격이 있는지 헷갈립니다. 친족근로자도 고용보험에 정상 가입되어 있었고 실질적 근로관계였다면 수급이 가능하지만, 일반 직장보다 심사가 엄격합니다. 자격 요건·입증 자료·심사 포인트를 체계적으로 정리합니다.</p>',
+      '<p>가족 회사에서 일했다면 친족관계, 실제로 근로자로 일한 사실, 퇴직 경위를 나눠 보세요. 급여를 받았거나 보험료를 냈다는 사실만으로 수급자격이 확정되지는 않습니다.</p>',
     sections: [
-      {
-        title: '친족근로자의 고용보험 가입 조건',
-        content:
-          '<p><strong style="color:#1e3a5f">사업주의 배우자·4촌 이내 친족은 원칙적으로 고용보험 당연가입 대상이 아니지만 특정 요건을 충족하면 임의가입이 가능합니다.</strong></p>\n<ul>\n<li><strong>당연가입 예외</strong> — 고용보험법 시행령 제2조: 사업주의 배우자·4촌 이내 친족은 당연가입 대상에서 제외됩니다.</li>\n<li><strong>임의가입 허용</strong> — 실제 고용관계와 임금 수령이 객관적으로 입증되면 임의 가입이 가능합니다.</li>\n<li><strong>가입 이력 조회</strong> — work.go.kr에서 "피보험자격 이력조회"로 본인의 가입 이력을 확인할 수 있습니다.</li>\n<li><strong>미가입 시 소급 신고</strong> — 실제 근로했는데 미가입이면 근로복지공단에 소급 가입 신청이 가능합니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 고용보험 가입 + 보험료 납부 이력이 있어야 실업급여 자격 심사의 출발선에 설 수 있습니다.</blockquote>',
-        links: [{ label: '가족 사업장에서 고용보험 가입 기록이 없다면?', href: '/guide/unemployment/unemployment-employer-no-insurance' }],
-      },
-      {
-        title: '근로자성 입증 — 실질적 종속관계 요건',
-        content:
-          '<p><strong style="color:#1e3a5f">가족 사업장에서는 근로자성 판단이 까다롭기 때문에 실질적 종속 관계를 객관적으로 입증해야 합니다.</strong></p>\n<ul>\n<li><strong>출퇴근 관리</strong> — 정해진 시간에 출근·퇴근한 기록이 있어야 합니다.</li>\n<li><strong>업무 지시</strong> — 사업주의 지시·감독 하에 일했음을 입증하는 업무 이메일·카톡·지시문.</li>\n<li><strong>급여 정기 지급</strong> — 매월 일정 금액이 본인 계좌로 이체된 내역. 현금 지급·부정기적 지급은 불리.</li>\n<li><strong>4대보험 가입</strong> — 국민연금·건강보험·고용보험·산재보험 전부 가입 상태.</li>\n<li><strong>업무 독립성 결여</strong> — 본인이 독립 자영업자가 아니라 지시 받아 일한 종속 노동자임.</li>\n</ul>',
-        links: [{ label: '배우자의 사업장에서 실제로 일한 자료 모으기', href: '/guide/unemployment/unemployment-family-business-spouse-insured-status-recognition-track' }],
-      },
-      {
-        title: '비자발적 퇴사 사유 입증',
-        content:
-          '<p><strong style="color:#1e3a5f">가족 회사 퇴사는 허위 처리 의심을 받기 쉽기 때문에 비자발적 사유를 명확히 입증해야 합니다.</strong></p>\n<ul>\n<li><strong>사업장 폐업</strong> — 사업자 등록 말소·폐업 신고서 등 객관적 자료로 입증.</li>\n<li><strong>권고사직</strong> — 권고사직 합의서·해직 통지서에 사유·시기를 명확히 기재.</li>\n<li><strong>경영상 해고</strong> — 경영 악화 자료(재무제표·매출 감소 증빙) 등을 함께 제출.</li>\n<li><strong>이직확인서 사유 코드</strong> — 회사가 발급한 이직확인서에 비자발 사유 코드가 기재되어야 합니다.</li>\n<li><strong>현장 조사 대비</strong> — 고용센터가 사업장 방문 조사를 할 수 있으므로 근무 사실을 입증할 자료를 정리해두세요.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: "가족이니까 편의를 봐달라"고 자진 퇴사로 기재하면 수급 자격이 박탈됩니다.</blockquote>',
-      },
-      {
-        title: '심사 단계에서 주의할 점',
-        content:
-          '<p><strong style="color:#1e3a5f">가족 사업장 퇴사자는 일반 근로자보다 심사가 엄격하므로 증빙 자료를 체계적으로 준비해야 합니다.</strong></p>\n<ul>\n<li><strong>담당자 사전 상담</strong> — 신청 전에 고용센터 담당자와 상담해 필요한 서류를 정확히 파악.</li>\n<li><strong>자료 일관성</strong> — 근로계약서·급여 이체·업무 지시 기록이 모두 일관된 내용이어야 합니다.</li>\n<li><strong>허위 진술 금지</strong> — 가족과 짜고 허위 이직 사유를 제출하면 부정수급으로 처벌 대상으로 검토될 수 있습니다.</li>\n<li><strong>불수리 시 이의신청</strong> — 수급자격 불인정 시 90일 이내에 심사청구·재심사청구를 할 수 있습니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 가족 회사 퇴사자는 노무사·변호사 상담을 받은 뒤 신청하는 것이 수급 확률을 높이는 길입니다.</blockquote>',
-      },
+      { title: '가족 사업장 근로자의 가입 이력', content: '<p>사업주와의 관계와 동거 여부, 다른 직원도 근무하는지, 사업체의 형태와 경영 참여 정도를 확인하세요. 개인사업주의 배우자나 동거 친족은 실제 근무 형태와 적용 여부를 근로복지공단에서 구체적으로 확인해야 합니다.</p>' + '<p>' + ui.employeeEligibility + '</p>', links: [{ label: '가족 사업장에서 고용보험 가입 기록이 없다면?', href: '/guide/unemployment/unemployment-employer-no-insurance' }] },
+      { title: '근로자성을 보여 주는 근무 자료', content: '<p>누가 업무와 출퇴근 시간을 정했는지, 휴가를 승인받았는지, 정해진 급여를 받았는지 기록하세요. 출퇴근 기록, 지시 내용, 급여대장, 다른 직원과 같은 근무 규정을 제출하면 업무 실태를 설명할 수 있습니다.</p>', links: [{ label: '배우자의 사업장에서 실제로 일한 자료 모으기', href: '/guide/unemployment/unemployment-family-business-spouse-insured-status-recognition-track' }] },
+      { title: '해고·폐업 등 실제 퇴직 사유 확인', content: '<p>회사 장부의 가족 간 송금과 임금을 구분하세요. 고용 종료 통보, 폐업 공지와 마지막 출근 기록을 대조하고, 신고된 이직 사유가 다르면 정정 요청 내역도 내세요.</p>' + '<p>' + ui.benefitPeriod + '</p>' },
+      ui.insuranceReview.section,
     ],
-    cases: [
-      {
-        title: '판례 — 근로자성 판단의 종합적 기준',
-        summary:
-          '대법원 2023다54914 사건(대법원, 2026.01.29 선고)에서 법원은 근로자 해당 여부를 판단할 때 "사용자의 지휘·감독 관계, 업무 내용의 귀속, 근로 제공의 독립성 등을 종합적으로 고려해야 한다"고 판시했습니다.',
-        takeaway:
-          '가족 사업장에서도 지휘·감독 관계가 실질적으로 인정되면 근로자로 보호되어 실업급여 자격이 인정될 수 있으며, 자료 준비와 입증 전략이 중요합니다.',
-      },
+    sources: [
+      ...ui.employeeSources,
+      ui.law('17조'),
+      ui.law('2조', '근로기준법'),
+      ...ui.appealSources,
     ],
+    cases: [{
+      title: '대법원 2023두54914',
+      summary: '협동조합에서 임금을 목적으로 종속적인 관계에서 일했는지를 판단한 사건입니다.',
+      takeaway: '가족회사에서의 근로자성과 고용보험 적용은 구체적 근로 여건을 따로 확인해야 합니다.',
+    }],
     faq: [
-      {
-        question: '사업주 배우자도 실업급여 받을 수 있나요?',
-        answer:
-          '<strong>배우자는 원칙적으로 고용보험 당연가입 대상이 아니지만, 임의가입과 근로자성 인정 시 가능합니다.</strong> 일반 직장보다 심사가 엄격하며 자료 준비가 필수입니다.',
-      },
-      {
-        question: '현금으로 급여를 받았으면 불리한가요?',
-        answer:
-          '<strong>네, 매우 불리합니다.</strong> 계좌 이체 기록이 없으면 근로자성 입증이 어렵습니다. 이체 내역·세금 원천징수·급여명세서 등 간접 증거를 최대한 확보하세요.',
-      },
-      {
-        question: '사업장이 폐업한 경우 증빙 어떻게 하나요?',
-        answer:
-          '<strong>사업자 등록 말소·폐업 신고서·세무서 폐업 증명서를 제출합니다.</strong> 고용센터는 폐업 사실을 확인한 뒤 비자발적 사유로 인정합니다.',
-      },
-      {
-        question: '고용보험 소급 가입이 가능한가요?',
-        answer:
-          '<strong>네, 근로 사실 입증 시 소급 가입이 가능합니다.</strong> 근로복지공단(1588-0075)에 신청하며, 근로계약서·급여 이체·세금 원천징수 기록이 필요합니다.',
-      },
-      {
-        question: '수급자격 거부됐는데 이의제기 가능한가요?',
-        answer:
-          '<strong>네, 결정 통지일로부터 90일 이내에 심사청구가 가능합니다.</strong> 고용보험심사관에게 서면으로 청구하며, 재심사는 고용보험심사위원회에서 진행됩니다.',
-      },
+      { question: '배우자의 회사에서 근무했어요.', answer: '사업주 본인의 배우자인지, 법인이 고용한 직원인지와 경영에 관여한 정도 등 구체적인 사정을 공단에 알려 확인하세요.' },
+      { question: '현금으로 급여를 받았어요.', answer: '급여 수령증과 출근부, 회계 기록, 같은 근무조의 진술 등 서로 대조할 수 있는 자료를 준비하세요.' },
+      { question: '회사 폐업 후 어떤 서류를 낼 수 있나요?', answer: '계약서와 당시 작업 기록, 고용 종료 안내와 영업 중단 자료를 준비하세요. 사업주와 연락되지 않는 경위도 설명하세요.' },
+      { question: '가입 누락을 뒤늦게 알았어요.', answer: '근로복지공단에 취득·상실 확인을 청구하세요. 고용센터에는 가입 확인 진행 상황을 설명하고 별도로 급여 신청을 상담하세요.' },
+      ui.insuranceReview.faq,
     ],
     cta: { text: 'AI로 무료 진단 시작하기', link: '/chat?domain=unemployment', layout: 'split' },
     internalLinks: [

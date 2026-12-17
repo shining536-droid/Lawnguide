@@ -1,4 +1,5 @@
 import { SpokePage } from '../spoke-pages';
+import * as ui from '../unemployment-guidance';
 
 // batch71 wage-unemp-retire — 5개 (2026-05-21)
 //
@@ -186,68 +187,37 @@ export const spokesBatch71WageUnempRetire: SpokePage[] = [
     type: '절차형',
     perspective: 'victim',
     meta: {
-      title: '실업급여 질병 재발 연장 — 5단계 진단서·90일 연장 신청 정리 | 로앤가이드',
-      description:
-        '실업급여 수급 중 만성질환이 재발해 구직이 어려워졌다면 진단서·90일 연장 5가지 트랙을 지금 확인하세요.',
+      title: '실업급여 질병 재발 연장 — 수급기간 연기와 상병급여 청구 | 로앤가이드',
+      description: '구직급여 수급 중 질병이 재발했다면 실업인정과 수급기간 연기, 상병급여 청구 중 어떤 절차가 맞는지 진단서와 신청 시기를 기준으로 확인하세요.',
     },
     intro:
-      '<p>"퇴사 후 실업급여를 받기 시작한 지 4개월차예요. 1년 전 회사 다닐 때 우울증 진단을 받아 약을 복용했었고, 디스크 수술 이력도 있는데 다행히 안정 상태였습니다. 그런데 한 달 전부터 우울증이 재발해 외출이 어렵고, 디스크 통증도 다시 심해져 진단서 기준 \'4주 이상 안정 가료\' 안내를 받았어요. 매주 가야 하는 실업인정 출석이 어렵고 구직활동도 불가능한 상황. 고용센터에 \'질병으로 구직활동을 못 한다\'고 말했더니 \'수급 정지될 수 있다\'는 답변. 이런 경우 연장 신청이 안 되는 건가요?" 고용보험법은 ① 수급자격자가 임신·출산·질병·부상 그 밖에 대통령령으로 정하는 사유로 ② 취업할 수 없는 경우 ③ 그 기간만큼 수급기간을 연장할 수 있고 ④ 진단서 등 객관적 자료 제출 시 90일 이내(특별 사유 시 더 장기) 연장이 가능하다는 점을 시사한 영역. 질병 재발 + 진단서 + 구직활동 곤란 결합 시 연장 평가가 가능한 트랙입니다. 대응은 ① 진단서 ② 연장 신청 ③ 부지급 시 이의 ④ 심사위 ⑤ 행정소송 5단계입니다.</p>',
+      '<p>구직급여를 받던 중 병이 재발했다면 다음 실업인정일까지 기다리지 말고 담당 고용센터에 알리세요. 출석만 어려운지, 치료 때문에 취업 자체가 불가능한지에 따라 절차가 달라집니다.</p>',
     sections: [
-      {
-        title: 'Q. 실업급여 질병 재발 연장 5단계 점검',
-        content:
-          '<p><strong style="color:#1e3a5f">A. 진단·신청·이의·심사·소송 5단계로 점검할 수 있습니다.</strong></p>\n<ul>\n<li><strong>① 진단서·소견서 확보</strong> — 4주 이상 안정 가료 명시.</li>\n<li><strong>② 수급기간 연장 신청</strong> — 사유 발생일부터 30일 이내.</li>\n<li><strong>③ 부지급 처분 시 이의신청 (90일 내)</strong> — 고용보험심사관.</li>\n<li><strong>④ 고용보험심사위원회 재심사 (90일 내)</strong></li>\n<li><strong>⑤ 행정소송 (1년 내)</strong> — 단계적 회복.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 질병으로 구직활동이 어려운 경우 수급기간 자체를 연장 신청할 수 있는 영역. 정지가 아닌 \'기간 연장\'으로 평가될 수 있는 트랙입니다.</blockquote>',
-      },
-      {
-        title: '📌 이렇게 진행됩니다 — 신청 5단계',
-        content:
-          '<p><strong style="color:#1e3a5f">A. 고용센터 안내 절차를 참고하면 다음 흐름으로 진행됩니다.</strong></p>\n<ol>\n<li><strong>1단계 — 진료·진단서 확보 (즉시)</strong> — 안정 가료 기간·상병명 명시.</li>\n<li><strong>2단계 — 수급기간 연장 사유 신고 (사유 발생일 30일 내)</strong> — 고용센터.</li>\n<li><strong>3단계 — 연장 기간 결정 (1~2주)</strong> — 진단서 기준 90일 이내.</li>\n<li><strong>4단계 — 부지급 처분 시 이의신청 (90일 내)</strong> — 고용보험심사관.</li>\n<li><strong>5단계 — 심사위·재심사·행정소송</strong> — 단계적 진행.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 실업급여 신청 순서, AI로 먼저 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">질병 재발 연장 신청 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
-      },
-      {
-        title: '📋 준비서류 체크리스트 — 7가지',
-        content:
-          '<p><strong style="color:#1e3a5f">A. 진단·치료·수급 갈래입니다.</strong></p>\n<ul>\n<li><strong>진단서 (상병명·안정 가료 기간 명시)</strong></li>\n<li><strong>소견서·진료기록 (재발·악화 입증)</strong></li>\n<li><strong>약 처방전·약국 영수증</strong></li>\n<li><strong>과거 진단 이력 (재발성 입증)</strong></li>\n<li><strong>수급자격증·실업인정 신청 기록</strong></li>\n<li><strong>구직활동 곤란 사정 자료 (보호자 진술 등)</strong></li>\n<li><strong>건강보험 진료내역 (치료 이력 종합)</strong></li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 진단서에 \'4주 이상 안정 가료 필요\' 또는 \'구직활동 곤란\' 같은 표현이 명시되면 연장 평가에 결정적. 정신과·정형외과 등 전문의 진단서가 우선. 만성질환은 재발 이력이 평가에 유리.</blockquote>',
-      },
-      {
-        title: '⚠️ 다툼 포인트 + 🏛️ 신청·상담 경로',
-        content:
-          '<p><strong style="color:#1e3a5f">A. 자주 발생하는 다툼과 무료 상담 기관입니다.</strong></p>\n<ul>\n<li><strong>30일 이내 신고</strong> — 사유 발생일 기준.</li>\n<li><strong>진단서 명시 사항</strong> — 안정 가료·구직 곤란.</li>\n<li><strong>연장 기간 산정</strong> — 진단서 기준 90일 이내.</li>\n<li><strong>특별 사유 추가 연장</strong> — 임신·출산·산재 등.</li>\n<li><strong>이의 시효 90일</strong> — 처분 통지일부터.</li>\n</ul>\n<p><strong style="color:#1e3a5f">🏛️ 무료 상담·신고 기관</strong></p>\n<ul>\n<li><strong>고용노동부 고객센터 1350</strong></li>\n<li><strong>고용보험 1577-7114</strong></li>\n<li><strong>대한법률구조공단 132</strong></li>\n</ul>',
-      },
+      { title: '질병 재발 시 수급기간 연기와 상병급여', content: '<p>실업을 신고한 뒤 질병·부상 때문에 취업할 수 없어 실업인정을 받지 못한 날은 구직급여를 대신하는 상병급여를 청구할 수 있습니다. 연기는 취업이 어려운 기간만큼 수급기간을 늘리는 제도입니다. 같은 질병으로 상병급여를 받았다면 그 질병을 연기 사유로 중복 적용할 수 없습니다.</p>' + '<p>' + ui.postponement + '</p>' },
+      { title: '진단서와 신청 일정 다섯 단계', content: '<p>① 증상이 재발한 날과 실업인정일을 적으세요. ② 의료진에게 취업 불가능 기간을 확인하세요. ③ 센터와 증명서 제출 방법을 정하세요. ④ 상병급여와 수급기간 연기 중 적용할 절차를 확인하세요. ⑤ 접수증을 보관하고 회복 시점을 알리세요.</p>' + ui.diagnosisLink },
+      { title: '서류를 내는 시점', content: '<p>수급기간 연기 신청은 원칙적으로 수급기간 안에 합니다. 상병급여 청구서는 원칙적으로 취업할 수 없던 사유가 없어진 날부터 14일 이내에 냅니다. 그 기간 중 수급기간이 끝났다면 종료 후 30일 이내가 기준입니다. 불가피한 사유에 따른 예외도 있어 날짜를 바로 확인하세요.</p>' },
+      ui.benefitReview.section,
     ],
-    cases: [
-      {
-        title: '판례 — 질병 사유 수급기간 연장 평가',
-        summary:
-          '대법원 2018두63235(대법원, 2020.10.15 선고) 영역에서 법원은 수급자격자가 임신·출산·질병·부상으로 취업이 어려운 경우 수급기간 연장 신청의 요건과 진단서 등 객관적 자료의 평가 기준을 제시하며 신고 기한과 연장 기간 산정 원칙을 다룬 사례 흐름이 있습니다.',
-        takeaway: '실업급여 수급 중 만성질환 재발도 진단서·구직활동 곤란 입증 시 수급기간 연장 평가 가능 영역. 정지가 아닌 연장으로 해석될 여지 있는 트랙.',
-      },
+    sources: [
+      ui.law('44조'),
+      ui.law('48조'),
+      ui.law('63조'),
+      ui.law('70조', '고용보험법 시행령'),
+      ui.law('71조', '고용보험법 시행령'),
+      ui.law('82조', '고용보험법 시행령'),
+      ...ui.appealSources,
     ],
+    cases: [{
+      title: '고용보험법 제48조의 수급기간',
+      summary: '질병 때문에 취업이 어려운 경우 수급기간 연기 요건을 살펴야 합니다.',
+      takeaway: '상병급여 청구와 연기 신청의 기한을 구분하세요.',
+    }],
     faq: [
-      {
-        question: '연장 신청 기한을 놓치면 어떻게 되나요?',
-        answer:
-          '<strong>사유 발생일부터 30일 이내 신고가 원칙이며 정당한 사유가 입증되면 사후 신청 평가가 가능한 영역입니다.</strong>',
-      },
-      {
-        question: '우울증 같은 정신질환도 연장 사유가 되나요?',
-        answer:
-          '<strong>정신질환도 구직활동 곤란이 진단서로 입증되면 연장 사유 평가가 가능한 영역입니다.</strong>',
-      },
-      {
-        question: '연장 기간은 얼마까지인가요?',
-        answer:
-          '<strong>일반적으로 사유 지속 기간만큼이며 임신·출산·산재 등 특별 사유는 최대 4년까지 연장 평가가 가능한 영역입니다.</strong>',
-      },
-      {
-        question: '연장 기간 동안 구직급여가 나오나요?',
-        answer:
-          '<strong>연장 기간 자체는 미지급이며 사유 종료 후 잔여 일수만큼 다시 수급이 시작되는 영역입니다.</strong>',
-      },
-      {
-        question: '이의신청은 어디로 하나요?',
-        answer:
-          '<strong>처분 통지일부터 90일 이내 고용보험심사관에 이의신청합니다.</strong>',
-      },
+      { question: '며칠만 출석하기 어렵다면요?', answer: '질병이나 부상으로 출석할 수 없던 기간이 계속 7일 미만이라면 증명서로 실업인정을 받을 수 있는지 먼저 문의하세요.' },
+      { question: '정신질환도 해당하나요?', answer: '진단명 하나로 결정되지 않습니다. 취업과 구직활동이 어려웠던 기간과 의사 소견을 준비하세요.' },
+      { question: '90일을 일괄 연장해 주나요?', answer: '이 절차에 공통으로 적용되는 90일 연장 기준은 없습니다. 인정된 취업 불가능 기간과 전체 수급기간 한도, 남은 급여일수를 따로 확인하세요.' },
+      { question: '연기 중 급여도 나오나요?', answer: '연기는 남은 급여일수를 나중에 사용할 수 있도록 수급기간을 조정합니다. 그 자체로 연기 중 급여가 지급되지는 않습니다.' },
+      ui.benefitReview.faq,
     ],
     cta: { text: '실업급여 신청 순서, AI로 먼저 정리하기', link: '/chat?domain=unemployment' },
     internalLinks: [

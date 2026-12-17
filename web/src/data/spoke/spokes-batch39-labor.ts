@@ -1,4 +1,5 @@
 import { SpokePage } from '../spoke-pages';
+import * as ui from '../unemployment-guidance';
 
 // batch39 노동 14개: 실업 5 + 퇴직 3 + 임금 3 + 해고 3
 
@@ -362,68 +363,34 @@ export const spokesBatch39Labor: SpokePage[] = [
     perspective: 'victim',
     meta: {
       title: '실업급여 거부 시 심사·재심사 청구 절차 | 로앤가이드',
-      description:
-        '실업급여 수급자격 불인정 결정을 받았을 때 이의신청·심사·재심사 절차와 준비서류를 정리했습니다. 90일 시효와 승소 포인트를 지금 확인하세요.',
+      description: '실업급여 수급자격 불인정 처분을 받았다면 심사청구와 재심사청구의 90일을 각각 언제부터 세는지, 준비서류와 소송 기한은 어떻게 다른지 확인하세요.',
     },
     intro:
-      '<p>실업급여 신청 후 "수급자격 불인정" 통지를 받으면 망연자실하지만 포기할 필요는 없습니다. 고용보험심사관·심사위원회에 이의제기하면 결정을 뒤집는 사례가 상당하며, 90일 시효 내 절차만 지키면 기회가 있습니다.</p>',
+      '<p>실업급여 수급자격 불인정 통지를 받았다면 처분을 처음 안 날과 불인정 이유부터 적으세요. 심사청구 기간은 회사에 정정을 요청한 날이나 관련 증거를 모두 모은 날을 기준으로 다시 시작되지 않습니다.</p>',
     sections: [
-      {
-        title: '불인정 사유 유형과 반박 포인트',
-        content:
-          '<p><strong style="color:#1e3a5f">불인정 결정의 주요 사유에 따라 이의제기 방향을 달리해야 합니다.</strong></p>\n<ul>\n<li><strong>자진퇴사 분류</strong> — 사직이 아닌 실질적 비자발 사유(임금체불·괴롭힘 등) 입증.</li>\n<li><strong>피보험기간 부족</strong> — 합산 누락·가입이력 오기재 확인.</li>\n<li><strong>부정수급 오인</strong> — 소득 신고 정확성·의도 없음 입증.</li>\n<li><strong>구직활동 부족</strong> — 활동 증빙 보완 제출.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">핵심: 왜 거부됐는지 구체적 사유를 안 뒤 이에 맞춘 반박 자료를 구성합니다.</blockquote>',
-      },
-      {
-        title: '심사청구 — 90일 시효·고용보험심사관',
-        content:
-          '<p><strong style="color:#1e3a5f">결정 통지일로부터 90일 이내에 고용보험심사관에게 심사청구서를 제출해야 합니다.</strong></p>\n<ul>\n<li><strong>신청 기한</strong> — 결정 통지일로부터 90일.</li>\n<li><strong>제출처</strong> — 관할 고용보험심사관(지방고용노동청).</li>\n<li><strong>필수 서류</strong> — 심사청구서, 결정통지서 사본, 이의 사유·증빙.</li>\n<li><strong>처리 기간</strong> — 보통 2~3개월 내 결과.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 수급 불인정 사유의 반박 가능성을 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
-      },
-      {
-        title: '재심사청구 — 심사위원회·추가 90일',
-        content:
-          '<p><strong style="color:#1e3a5f">심사청구 결과에도 불복할 경우 90일 내 고용보험심사위원회에 재심사 청구가 가능합니다.</strong></p>\n<ul>\n<li><strong>재심사 대상</strong> — 심사관 결정에 불복.</li>\n<li><strong>기한</strong> — 심사 결정 통지일로부터 90일.</li>\n<li><strong>기구</strong> — 중앙 고용보험심사위원회.</li>\n<li><strong>추가 증거 제출</strong> — 심사 단계에서 제출 못한 자료 보완.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 재심사 단계에서 법률전문가 조력을 받으면 승소율이 올라갑니다.</blockquote>',
-      },
-      {
-        title: '행정소송 — 마지막 단계',
-        content:
-          '<p><strong style="color:#1e3a5f">재심사에서도 불복하면 행정소송(취소소송)으로 법원 판단을 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>관할</strong> — 행정법원.</li>\n<li><strong>기한</strong> — 재심사 결정 통지일로부터 90일.</li>\n<li><strong>청구 취지</strong> — 수급자격 불인정 처분 취소.</li>\n<li><strong>비용</strong> — 인지대·송달료·대리인 수임료 발생.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 행정소송 전 단계 심사·재심사를 가능한 한 거쳐야 하며, 소급 수급 가능성을 변호사와 상담하세요.</blockquote>',
-      },
+      { title: '수급 거부 이유별로 준비할 자료', content: '<p>가입 기간 문제라면 자격 이력과 급여대장을, 퇴직 사유 문제라면 사직서와 회사의 퇴직 제안을 준비하세요. 취업 여부가 문제라면 일한 날과 소득, 실업인정 신청 내용을 대조하세요.</p>' },
+      { title: '심사청구서에 담을 내용', content: '<p>취소나 변경을 원하는 처분을 특정하고 처분청, 통지 내용과 처분이 있음을 안 날짜를 적으세요. 고용센터 설명과 다른 사실을 항목별로 정리하고 증빙에 번호를 붙이세요. 접수증과 제출본을 보관하세요.</p>' + ui.diagnosisLink },
+      { title: '재심사와 취소소송의 기한 관리', content: '<p>심사관의 결정 이유를 읽고 판단이 빠진 자료와 추가 증거를 구분하세요. 심사·재심사와 소송의 기간 계산은 다릅니다. 심사만 청구하고 재심사를 생략한다면 제소기간이 새로 시작된다고 가정하지 마세요.</p>' + '<p>' + ui.lawsuit + '</p>' },
+      ui.insuranceReview.section,
     ],
-    cases: [
-      {
-        title: '판례 — 수급자격 심사의 실질 판단 원칙',
-        summary:
-          '대법원 2018두63235 사건(대법원, 2022.10.27 선고)에서 법원은 수급자격 심사에서 형식적 분류가 아닌 실질적 사유를 종합 판단해야 하며 이의제기 절차는 실질적 구제 기능을 가진다고 판시했습니다.',
-        takeaway:
-          '형식적 거부에도 실질적 사유가 있다면 심사·재심사 단계에서 구제받을 가능성이 높습니다.',
-      },
+    sources: [
+      ui.law('17조'),
+      ui.law('104조'),
+      ui.law('18조', '행정소송법'),
+      ui.law('20조', '행정소송법'),
+      ...ui.appealSources,
     ],
+    cases: [{
+      title: '고용보험법 제87조의 심사와 재심사',
+      summary: '처분과 심사결정을 언제 알았는지 각각 확인합니다.',
+      takeaway: '대상 처분과 각 단계의 결정서를 구분하세요.',
+    }],
     faq: [
-      {
-        question: '심사청구서 양식은 어디서 받나요?',
-        answer:
-          '<strong>고용보험 홈페이지(ei.go.kr) 또는 관할 고용노동청에서 받을 수 있습니다.</strong> 전자신청도 가능합니다.',
-      },
-      {
-        question: '심사 중에 실업급여 받을 수 있나요?',
-        answer:
-          '<strong>원칙적으로 거부 결정이 유지되는 동안 수급은 어렵습니다.</strong> 승소 시 소급 지급이 가능합니다.',
-      },
-      {
-        question: '변호사 없이 혼자 해도 되나요?',
-        answer:
-          '<strong>가능하지만 복잡한 사건은 노무사·변호사 도움이 유리합니다.</strong> 무료법률지원센터(대한법률구조공단) 활용을 고려하세요.',
-      },
-      {
-        question: '결정통지서 못 받았다면 기한은 어떻게 되나요?',
-        answer:
-          '<strong>송달 시점부터 90일이 기산됩니다.</strong> 미송달 사실을 입증하면 기한이 연장될 수 있습니다.',
-      },
-      {
-        question: '부정수급 오인 거부의 반박 핵심은?',
-        answer:
-          '<strong>고의 없음·오인 가능성·사후 회복 노력을 구체적 증빙으로 입증해야 합니다.</strong> 자료 일관성이 핵심입니다.',
-      },
+      { question: '심사청구서 양식은 어디서 받나요?', answer: '처분한 고용센터에 양식과 제출 방법을 문의하세요. 피보험자격 취득·상실 확인 자체를 다툴 때는 공단을 거칩니다.' },
+      { question: '심사 중에도 급여가 나오나요?', answer: '심사를 청구한 사실만으로 불인정 처분이 변경되지는 않습니다. 구직활동 기록을 남기고 담당 센터에 실업인정 절차를 문의하세요.' },
+      { question: '변호사 없이 신청할 수 있나요?', answer: '본인이 직접 청구할 수 있습니다. 처분 이유와 반박할 사실을 같은 순서로 적으면 자료를 찾기 쉽습니다.' },
+      { question: '우편을 받지 못하면 기한이 시작되지 않나요?', answer: '우편 외에 전자문서 등으로 이미 처분을 알았을 수 있습니다. 통지 방식과 실제로 알게 된 시점에 관한 기록을 확인하세요.' },
+      ui.insuranceReview.faq,
     ],
     cta: {
       text: '실업급여 거부 AI 이의신청 점검',
