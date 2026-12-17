@@ -22,6 +22,25 @@ afterEach(() => {
 });
 
 describe('광고 목록 및 공통 카드', () => {
+  it('등록 분야의 별도 표기는 해당 광고에만 적용하고 연결 주소와 필터는 유지한다', () => {
+    const fields = ['assault', 'fraud', 'sex-crime'];
+    const ad = { ...fixtures[0], fields, fieldLabels: { assault: '폭행·상해', fraud: '사기·재산범죄' } };
+    const other = { ...fixtures[1], fields };
+    const { container } = render(<>
+      <LawyerAdList candidates={[ad, other]} placement="category" field="assault" />
+      <LawyerProfile ad={ad} />
+    </>);
+    const card = screen.getByRole('article', { name: ad.name + ' 광고' });
+    const tags = ['폭행·상해', '사기·재산범죄', '성범죄'];
+    expect(Array.from(card.querySelectorAll('.lawyer-tags li'), li => li.textContent)).toEqual(tags);
+    const otherCard = screen.getByRole('article', { name: other.name + ' 광고' });
+    expect(within(otherCard).getByText(registry.fieldLabel('assault'))).toBeTruthy();
+    const links = Array.from(container.querySelectorAll('.profile-tags a'));
+    expect(links.map(a => a.textContent)).toEqual(tags);
+    expect(links.map(a => a.getAttribute('href'))).toEqual(fields.map(f => '/lawyers?field=' + f));
+    expect(screen.getByText('폭행·상해 가이드 보기').getAttribute('href')).toBe('/guide/assault');
+  });
+
   it('광고주가 없으면 진단 결과에 빈 광고 영역이나 추적 이벤트가 생기지 않는다', () => {
     vi.spyOn(registry, 'getLawyerAdCandidates').mockReturnValue([]);
     expect(renderToStaticMarkup(<ResultLawyerAds domainKey="fraud" />)).toBe('');

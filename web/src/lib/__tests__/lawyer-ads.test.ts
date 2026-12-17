@@ -87,6 +87,15 @@ describe('filterByField / fieldsOf', () => {
 });
 
 describe('validateLawyerAds', () => {
+  it('광고별 분야 표기는 등록된 분야의 비어 있지 않은 값만 허용한다', () => {
+    const ad = mk({ id: 'labels', fields: ['assault', 'fraud'] });
+    expect(validateLawyerAds([{ ...ad, fieldLabels: { assault: '폭행·상해' } }])).toEqual([]);
+    const invalid: Record<string, string>[] = [{ fraud: '  ' }, { 'sex-crime': '성범죄' }];
+    for (const fieldLabels of invalid) {
+      expect(validateLawyerAds([{ ...ad, fieldLabels }]).some(e => e.includes('등록 분야 표기'))).toBe(true);
+    }
+  });
+
   it('소개가 없는 프로필은 허용하고 공백과 글자 수 초과는 거부한다', () => {
     const ad = mk({ id: 'no-bio', intro: undefined });
     expect(validateLawyerAds([ad])).toEqual([]);
