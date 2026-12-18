@@ -102,6 +102,75 @@ describe('실제 설정의 참조 무결성', () => {
   });
 });
 
+describe('진단 진행과 답변 수정', () => {
+  const counts = (name: string) => track.mock.calls.filter(row => row[1] === name);
+  const path = ['근로자 또는 유족입니다', '유족급여', '불승인', '일부만 있음'];
+
+  it('보류한 자료는 미확인으로 남고 재선택해도 첫 응답과 결과는 한 번만 센다', () => {
+    start('industrial-accident2');
+    path.forEach(choose);
+    choose('자료 선택은 나중에 할게요');
+    const text = () => document.querySelector('.chat-report')?.textContent;
+    expect(text()).toContain('자료 선택을 보류했어요');
+    expect(text()).not.toContain('추가로 준비하면 좋은 자료');
+    expect(screen.getByRole('button', { name: /유족급여 청구서/ }).textContent).toContain('미확인');
+    choose('이전 질문');
+    expect(text()).toBeUndefined();
+    const opt = screen.getByRole('checkbox', { name: '유족급여 청구서' });
+    fireEvent.click(opt);
+    choose('무료 진단 결과 보기');
+    expect(text()).not.toContain('자료 선택을 보류했어요');
+    expect(screen.getByRole('button', { name: /유족급여 청구서/ }).getAttribute('aria-pressed')).toBe('true');
+    for (const event of ['chat_first_answer', 'chat_complete', 'diagnosis_evidence_view', 'diagnosis_evidence_skip']) {
+      expect(counts(event)).toHaveLength(1);
+    }
+    expect(counts('diagnosis_evidence_submit')).toHaveLength(0);
+    for (const event of ['diagnosis_question_view', 'diagnosis_question_answer']) {
+      expect(counts(event).map(row => row[2])).toEqual([1, 2, 3, 4].map(step_index => ({ entry_surface: 'chat_route', step_index })));
+    }
+    expect(JSON.stringify(track.mock.calls)).not.toMatch(/유족|불승인|일부만|청구서/);
+  });
+
+  it('결과에서 유형을 바꾸면 후속 질문과 이전 자료 선택이 사라진다', () => {
+    start('industrial-accident2');
+    path.forEach(choose);
+    fireEvent.click(screen.getByRole('checkbox', { name: '유족급여 청구서' }));
+    choose('무료 진단 결과 보기');
+    choose('이전 질문');
+    expect((screen.getByRole('checkbox', { name: '유족급여 청구서' }) as HTMLInputElement).checked).toBe(true);
+    for (let i = 0; i < 3; i++) choose('이전 질문');
+    choose('잘 모르겠어요');
+    expect(screen.queryByText('불승인')).toBeNull();
+    expect(screen.queryByText('일부만 있음')).toBeNull();
+    expect(screen.queryByText('유족급여 청구서')).toBeNull();
+    expect(document.querySelector('.chat-report')).toBeNull();
+    expect(counts('chat_first_answer')).toHaveLength(1);
+  });
+
+  it('답변 직후 이전 질문을 눌러도 대기 중이던 문항이 끼어들지 않는다', () => {
+    start('fraud');
+    fireEvent.click(screen.getByRole('button', { name: '피해를 입었습니다' }));
+    choose('이전 질문');
+    expect(screen.getByRole('button', { name: '피해를 입었습니다' })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: '보이스피싱' })).toBeNull();
+    choose('잘 모르겠어요');
+    expect(counts('chat_first_answer')).toHaveLength(1);
+    expect(counts('diagnosis_question_view')).toHaveLength(2);
+  });
+
+  it('단계형 이혼은 안전 질문부터 문항별 행동을 남기지 않는다', () => {
+    render(<DiagnosisFlow {...inputs('divorce')} domain="divorce" domainName="이혼" />);
+    choose('이혼을 원합니다');
+    choose('답변하지 않고 계속할게요');
+    expect(counts('diagnosis_question_view')).toHaveLength(1);
+    expect(counts('diagnosis_question_answer')).toHaveLength(1);
+    choose('← 이전 질문');
+    choose('네, 안전을 위한 안내가 필요합니다');
+    expect(screen.getByRole('alert')).toBeTruthy();
+    expect(counts('situation_start')).toHaveLength(1);
+  });
+});
+
 const track = vi.fn();
 beforeEach(() => {
   vi.useFakeTimers();
@@ -127,7 +196,7 @@ function choose(label: string) {
 }
 function finish() {
   fireEvent.click(screen.getByRole('checkbox', { name: '없음' }));
-  choose('다음');
+  choose('무료 진단 결과 보기');
   expect(track.mock.calls.filter(args => args[1] === 'chat_complete')).toHaveLength(1);
   const node = document.querySelector<HTMLElement>('.chat-report')!;
   expect(node).toBeTruthy();
@@ -200,7 +269,7 @@ describe('상담 준비 자료의 보유 여부', () => {
     start('industrial-accident2');
     ['근로자 또는 유족입니다', '유족급여', '불승인', '일부만 있음'].forEach(choose);
     fireEvent.click(screen.getByRole('checkbox', { name: '유족급여 청구서' }));
-    choose('다음');
+    choose('무료 진단 결과 보기');
     const button = screen.getByRole('button', { name: /유족급여 청구서/ });
     expect(prepared()).toContain('유족급여 청구서');
     fireEvent.click(button);

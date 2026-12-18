@@ -3,10 +3,11 @@
 interface ProgressBarProps {
   current: number;
   total: number;
+  minimum: number;
   stage?: string;
 }
 
-export default function ProgressBar({ current, total, stage }: ProgressBarProps) {
+export default function ProgressBar({ current, total, minimum, stage }: ProgressBarProps) {
   const pct = Math.round((current / total) * 100);
   return (
     <div className="mb-8">
@@ -15,7 +16,7 @@ export default function ProgressBar({ current, total, stage }: ProgressBarProps)
           {stage && <span className="font-semibold text-navy-700">{stage}</span>}
         </span>
         <span className="text-gray-400">
-          {current}/{total}
+          {minimum === total ? <>{current}/{total}</> : `${current}번째 질문 · 총 ${minimum}~${total}개`}
         </span>
       </div>
       <div role="progressbar" aria-label={stage || '진행 상황'} aria-valuenow={current} aria-valuemin={0}

@@ -33,6 +33,8 @@ interface ChatResultCardProps {
   answerLabels?: Record<string, string>;
   /** 대화형에서는 사실 질문의 답변과 보유 자료 선택을 섞지 않는다. */
   selectedEvidence?: string[];
+  deferred?: boolean;
+  completionRef?: { current: boolean };
   domainName: string;
   /** 도메인 키 (예: fraud, dismissal). GA4 guide_domain 파라미터용. 없으면 domainName 사용 */
   domainKey?: string;
@@ -79,7 +81,7 @@ function SectionHeader({ icon, title }: { icon: React.ReactNode; title: string }
 }
 
 /* ─── Interactive checkbox for documents ─── */
-function DocCheckbox({ doc, checked, onToggle }: { doc: DocumentItem; checked: boolean; onToggle: () => void }) {
+function DocCheckbox({ doc, checked, onToggle, deferred }: { deferred?: boolean; doc: DocumentItem; checked: boolean; onToggle: () => void }) {
   return (
     <button
       type="button"
@@ -104,8 +106,8 @@ function DocCheckbox({ doc, checked, onToggle }: { doc: DocumentItem; checked: b
         <span className={`text-sm ${checked ? 'text-gray-500 line-through' : 'text-gray-800'}`}>{doc.label}</span>
       </div>
       {!checked && (
-        <span className="text-xs font-medium px-2 py-0.5 rounded-full bg-red-100 text-red-700">
-          필요
+        <span className={`shrink-0 text-xs font-medium px-2 py-0.5 rounded-full ${deferred ? 'bg-gray-100 text-gray-700' : 'bg-red-100 text-red-700'}`}>
+          {deferred ? '미확인' : '필요'}
         </span>
       )}
       {checked && (
@@ -298,7 +300,7 @@ function ProcedureDeadlinesSection({ deadlines, sourceUrls }: { deadlines: { lab
 }
 
 /* ─── Main Component ─── */
-export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, domainName, domainKey, procedure, procedureId, consultationTopic, onRestart }: ChatResultCardProps) {
+export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, deferred, completionRef, domainName, domainKey, procedure, procedureId, consultationTopic, onRestart }: ChatResultCardProps) {
   const flow = procedureId ? procedure?.all_flows.find(item => item.id === procedureId) : undefined;
   const allDocs = [
     ...(result.checklist_priority ?? []),
@@ -335,12 +337,13 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
 
   // chat_complete — 결과 카드가 실제로 마운트된 시점(= 진단 flow 가 결과 상태로 전환 완료).
   // 버튼 노출이 아니라 상태 전환 기준이며, ref 가드로 리렌더 중복 발사를 막는다.
-  const completeFired = useRef(false);
+  const localCompletion = useRef(false);
+  const completeFired = completionRef ?? localCompletion;
   useEffect(() => {
     if (completeFired.current) return;
     completeFired.current = true;
     trackFunnel('chat_complete');
-  }, [trackFunnel]);
+  }, [trackFunnel, completeFired]);
 
   // diagnosis_save — 클릭이 아니라 브라우저 인쇄 대화상자가 닫힌 뒤(afterprint) 1회.
   // 브라우저는 "실제 저장 성공" 신호를 주지 않으므로 취소와 저장을 구분할 수 없다(ANALYTICS_EVENTS.md 한계 참조).
@@ -504,7 +507,7 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
         {/* ═══ 2.5. 자료 준비 상태 — 이미 준비된 / 추가로 준비하면 좋은 자료 ═══
              아래 체크리스트와 같은 데이터를 쓰지만, 상담 전에 "무엇이 비었는지" 를
              한눈에 보여주는 것이 리포트의 핵심 가치라 별도 블록으로 먼저 보여준다. */}
-        <EvidenceSplit buckets={evidenceBuckets} />
+        <EvidenceSplit deferred={deferred} buckets={evidenceBuckets} />
 
         {/* ═══ 3. 준비서류 ═══ */}
         {allDocs.length > 0 && (
@@ -519,6 +522,7 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
                 <DocCheckbox
                   key={i}
                   doc={doc}
+                  deferred={deferred}
                   checked={!!checkedDocs[i]}
                   onToggle={() => toggleDoc(i)}
                 />
