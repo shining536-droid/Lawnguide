@@ -23,63 +23,7 @@ import {
 } from './consult-report';
 import ResultLawyerAds from './lawyer/ResultLawyerAds';
 
-// Fallback values for template variables that may not exist in answers
-const TEMPLATE_FALLBACKS: Record<string, string> = {
-  duration: '최근',
-  timeline: '최근',
-  existing_docs: '정리된 자료가 많지 않은 상태',
-  progress_stage: '확인이 필요한',
-  counterparty_contact: '연락 상태 확인이 필요한',
-  contact_status: '연락 상태 확인이 필요한',
-  first_action_short: '기본 자료부터 정리해두는 것',
-  perspective: '해당',
-  situation_type: '해당',
-  problem_type: '해당',
-  residence_status: '확인이 필요한',
-  deposit_status: '확인이 필요한',
-  payment_status: '확인이 필요한',
-  employment_status: '확인이 필요한',
-  move_in_report: '확인이 필요한',
-  fixed_date: '확인이 필요한',
-  assault_type: '해당',
-  report_status: '확인 전',
-  medical_exam: '확인 전',
-  crime_subtype: '해당',
-  harassment_type: '해당',
-  stalking_type: '해당',
-  divorce_type: '해당',
-  dispute_type: '해당',
-  claim_type: '해당',
-  debtor_type: '해당',
-  fraud_type: '해당',
-  issue_type: '해당',
-  sale_stage: '해당',
-  auction_stage: '해당',
-  accident_type: '해당',
-  benefit_type: '해당',
-  separation_reason_ue: '해당',
-  defamation_type: '해당',
-  violence_type: '해당',
-  support_status: '해당',
-  inheritance_status: '해당',
-};
-
-// Template replacement: {field} -> answer value with fallback
-function renderTemplate(template: string, answers: Record<string, string>, result?: ResultEntry): string {
-  // Derive first_action_short from result if not in answers
-  const vars: Record<string, string> = { ...answers };
-  if (result?.first_action?.items?.[0] && !vars.first_action_short) {
-    vars.first_action_short = result.first_action.items[0]
-      .replace(/해보세요$/, '해보는 것')
-      .replace(/하세요$/, '하는 것')
-      .replace(/받아보세요$/, '받아보는 것')
-      .replace(/보세요$/, '보는 것');
-  }
-
-  return template.replace(/\{(\w+)\}/g, (_, field) => {
-    return vars[field] || TEMPLATE_FALLBACKS[field] || '';
-  });
-}
+import { renderTemplate } from '@/lib/diagnosis-summary';
 
 // [A] Safety Warning
 function SafetyWarning({ message }: { message: string }) {
@@ -132,7 +76,7 @@ function FirstActionBox({ firstAction, onScrollTo }: { firstAction: FirstAction;
 // [C] Status Summary
 function StatusSummary({ result, answers }: { result: ResultEntry; answers?: Record<string, string> }) {
   const summary = result.status_summary_template && answers
-    ? renderTemplate(result.status_summary_template, answers, result)
+    ? renderTemplate(result.status_summary_template, answers)
     : result.status_summary;
 
   return (

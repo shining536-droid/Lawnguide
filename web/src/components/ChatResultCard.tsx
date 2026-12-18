@@ -13,6 +13,7 @@ import {
   ReportSaveBanner,
   ReportPrintTitle,
 } from './consult-report';
+import { renderTemplate } from '@/lib/diagnosis-summary';
 import ResultLawyerAds from './lawyer/ResultLawyerAds';
 
 /**
@@ -34,6 +35,7 @@ interface ChatResultCardProps {
   /** 대화형에서는 사실 질문의 답변과 보유 자료 선택을 섞지 않는다. */
   selectedEvidence?: string[];
   deferred?: boolean;
+  emergency?: { support: boolean };
   completionRef?: { current: boolean };
   domainName: string;
   /** 도메인 키 (예: fraud, dismissal). GA4 guide_domain 파라미터용. 없으면 domainName 사용 */
@@ -300,7 +302,7 @@ function ProcedureDeadlinesSection({ deadlines, sourceUrls }: { deadlines: { lab
 }
 
 /* ─── Main Component ─── */
-export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, deferred, completionRef, domainName, domainKey, procedure, procedureId, consultationTopic, onRestart }: ChatResultCardProps) {
+export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, deferred, emergency, completionRef, domainName, domainKey, procedure, procedureId, consultationTopic, onRestart }: ChatResultCardProps) {
   const flow = procedureId ? procedure?.all_flows.find(item => item.id === procedureId) : undefined;
   const allDocs = [
     ...(result.checklist_priority ?? []),
@@ -379,21 +381,50 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
   /* ─── 상담 준비 리포트용 파생값 (AI 호출 없음, answers/result 만 사용) ───
      FIELD_LABELS 에 없는 key 는 buildFacts 가 버리므로 영문 field 명이 노출되지 않는다. */
   const facts = buildFacts(answers, answerLabels);
+  const summary = result.status_summary_template && answers
+    ? renderTemplate(result.status_summary_template, answers) : result.status_summary;
+  const [first, ...remaining] = result.first_action?.items ?? [];
+  const hasMore = !!(result.actions.today?.length || result.actions.this_week?.length || result.key_checkpoints?.length);
   const { caution, do_not, important } = result.actions;
   const hasCaution = (caution?.length ?? 0) + (do_not?.length ?? 0) + (important?.length ?? 0) > 0;
 
   return (
     <div className="chat-report bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden">
       {/* ═══ Header ═══ */}
-      <div className="px-5 pt-5 pb-4">
+      <div className="px-4 pt-4 pb-4 sm:px-5 sm:pt-5">
         <ReportPrintTitle domainName={domainName} />
         <div className="chat-report-title flex items-center justify-between mb-2">
           <h3 className="text-lg font-bold text-gray-900">{domainName} 진단 결과</h3>
           <RiskBadge level={result.risk_level} />
         </div>
         <p className="text-sm text-gray-600">{result.type_name}</p>
-        {/* ① 사건 한줄 요약 */}
-        <p className="text-sm text-gray-500 mt-1 leading-relaxed report-block">{result.status_summary}</p>
+        {first && (
+          <div className="chat-first-action mt-3 rounded-xl bg-primary-50 px-4 py-3 text-primary-900">
+            {emergency && (
+              <div className="report-hide mb-3 grid auto-cols-fr grid-flow-col gap-2 text-[13px] font-bold sm:text-sm">
+                <a className="flex min-h-11 items-center justify-center rounded-lg bg-red-700 px-1 text-white" href="tel:112">112 긴급 신고</a>
+                {emergency.support && (
+                  <a className="flex min-h-11 items-center justify-center rounded-lg border border-primary-300 bg-white px-1 text-primary-800" href="tel:1366">1366 상담 전화</a>
+                )}
+              </div>
+            )}
+            <h5 className="mb-1 text-sm font-bold">{result.first_action?.title}</h5>
+            <ul>
+              <li className="text-[15px] font-medium leading-relaxed">{first}</li>
+            </ul>
+          </div>
+        )}
+
+        <h4 className="mt-4 mb-1 text-sm font-bold text-gray-900">내 답변 요약</h4>
+        <p className="text-sm leading-relaxed text-gray-700 report-block">{summary}</p>
+        {remaining.length > 0 && (
+          <div className="mt-4 border-t border-gray-100 pt-3">
+            <h4 className="mb-2 text-sm font-bold text-gray-900">이어서 확인할 내용</h4>
+            <ul className="list-disc space-y-2 pl-4 text-sm leading-relaxed text-gray-700 marker:text-primary-500">
+              {remaining.map((item, i) => <li key={i}>{item}</li>)}
+            </ul>
+          </div>
+        )}
 
         {/* ═══ 상담 준비 리포트 저장 (상단) — 하단까지 스크롤하지 않아도 보이게 ═══ */}
         <div className="mt-4">
@@ -443,29 +474,12 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
           </div>
         )}
 
-        {/* ═══ 2. 지금 할 일 ═══ */}
-        <div>
+        {/* 별도 일정·체크포인트가 있는 단계형 결과 */}
+        {hasMore && <div>
           <SectionHeader
             icon={<svg className="w-5 h-5 text-red-500" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z" /><path strokeLinecap="round" strokeLinejoin="round" d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z" /></svg>}
             title="지금 할 일"
           />
-
-          {/* First action */}
-          {result.first_action && (
-            <div className="bg-primary-50 rounded-xl p-4 mb-4">
-              <h5 className="font-semibold text-primary-800 mb-2">{result.first_action.title}</h5>
-              <ul className="space-y-1.5">
-                {result.first_action.items.map((item, i) => (
-                  <li key={i} className="flex items-start gap-2 text-sm text-primary-700">
-                    <svg className="w-4 h-4 text-primary-500 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                    </svg>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
 
           {/* 지금 할 일 단일 박스 — today + this_week 통합 우선순위 순 (2026-04-26 통합 결정) */}
           {((result.actions.today?.length ?? 0) + (result.actions.this_week?.length ?? 0)) > 0 && (
@@ -499,7 +513,7 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
               </div>
             </div>
           )}
-        </div>
+        </div>}
 
         {/* ═══ 2-A. 이 분야 변호사 광고 — "지금 할 일" 바로 다음 (인쇄본에서는 숨긴다) ═══ */}
         <ResultLawyerAds domainKey={domainKey} />

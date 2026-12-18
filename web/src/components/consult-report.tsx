@@ -16,6 +16,7 @@
  */
 
 import { useState } from 'react';
+import { factValue } from '@/lib/diagnosis-summary';
 import { FIELD_LABELS } from '@/data/answer-field-labels';
 
 /* ─── answers → 사실관계 목록 ────────────────────────────────── */
@@ -30,13 +31,13 @@ export interface Fact {
 function isBlank(v: unknown): boolean {
   if (v === null || v === undefined) return true;
   const s = String(v).trim();
-  return s === '' || s === '모름' || s === '잘 모르겠어요' || s === '선택 안 함' || s === '해당없음';
+  return s === '' || s === '모름' || s === '모르겠음' || s === '잘 모르겠어요' || s === '선택 안 함' || s === '해당없음';
 }
 
 /**
  * answers 를 "라벨 — 값" 목록으로 변환.
  * - 라벨을 못 찾는 key(영문 field, factCheck id 등)는 **버린다.** 원시 key 노출 방지.
- * - 쉼표로 여러 값이 온 항목(다중선택)은 " · " 로 이어 붙인다.
+ * - 보유 자료(다중선택)은 " · " 로 이어 붙인다.
  */
 export function buildFacts(
   answers: Record<string, string> | undefined,
@@ -51,13 +52,9 @@ export function buildFacts(
   const out: Fact[] = [];
   for (const [key, raw] of Object.entries(answers)) {
     const label = extraLabels?.[key] ?? FIELD_LABELS[key];
-    if (!label) continue;
+    if (!label || key === 'domestic_violence') continue;
     if (isBlank(raw)) continue;
-    const value = String(raw)
-      .split(',')
-      .map((s) => s.trim())
-      .filter((s) => s && !isBlank(s))
-      .join(' · ');
+    const value = factValue(key, raw);
     if (!value) continue;
     out.push({ key, label, value });
   }
