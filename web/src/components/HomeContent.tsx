@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { LawnGuideArtwork, ReportIcon, Tick, TopicIcon, type TopicIconKey } from './home/HomeArtwork';
 import './home/hero.css';
@@ -12,7 +12,7 @@ import { getLawyerAdCandidates } from '@/lib/lawyer-ads';
 
 /* ─── 실제 결과 예시 3개 ─── */
 interface ResultExample {
-  domain: TopicIconKey;
+  domain: TopicIconKey | 'small-claims';
   badge: string;
   scenario: string;
   lawRef: string;
@@ -22,18 +22,18 @@ interface ResultExample {
 
 const RESULT_EXAMPLES: ResultExample[] = [
   {
-    domain: 'fraud',
-    badge: '사기 피해',
+    domain: 'small-claims',
+    badge: '빌려준 돈',
     scenario: '친구한테 500만원 빌려줬는데 안 갚아요',
-    lawRef: '형법 제347조(사기죄) · 민법 제598조(금전소비대차)',
+    lawRef: '민법 제598조(소비대차의 의의)',
     documents: [
       { label: '카톡 대화·송금 내역', have: true },
       { label: '차용증 (없어도 가능)', have: false },
     ],
     actions: [
       '계좌이체 내역·카톡 대화 증거 일체 보관',
-      '내용증명으로 상환 촉구 발송',
-      '지급명령 신청 검토 (청구금액 하한 없음)',
+      '약속한 상환일과 아직 받지 못한 금액 확인',
+      '지급명령이나 소액사건재판을 이용할 수 있는지 검토',
     ],
   },
   {
@@ -79,6 +79,73 @@ const POPULAR_DOMAINS = [
   { label: '음주운전', domain: 'dui', desc: '단속·사고 대응' },
   { label: '교통사고', domain: 'traffic-accident', desc: '합의·보험·과실' },
 ] as const;
+
+// 한 버튼에 여러 분야가 표시되면, 진단 시작 전에 실제 분야를 고르게 한다.
+const ENTRY_CHOICES: Partial<Record<TopicIconKey, [string, string][]>> = {
+  dismissal: [
+    ['dismissal', '해고 통보·부당해고'],
+    ['wage', '임금체불·월급·수당'],
+    ['retirement', '퇴직금·퇴직연금'],
+    ['unemployment', '실업급여'],
+  ],
+  jeonse: [
+    ['jeonse', '전월세 보증금·임대차 계약'],
+    ['jeonse-fraud', '전세사기 의심·피해'],
+    ['sangga', '상가 임대차·권리금'],
+    ['real-estate-sale', '부동산 매매'],
+    ['real-estate-auction', '부동산 경매'],
+    ['neighbor-dispute', '이웃 간 분쟁·층간소음'],
+  ],
+  divorce: [
+    ['divorce', '이혼·재산분할·양육권'],
+    ['child-support', '양육비'],
+    ['inheritance', '상속'],
+  ],
+};
+
+function TopicShortcut({ item }: { item: typeof POPULAR_DOMAINS[number] }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const choices = ENTRY_CHOICES[item.domain];
+  const label = item.label.replace('/', '·');
+  const tile = <><TopicIcon topic={item.domain} /><span>{label}</span></>;
+  if (!choices) {
+    return (
+      <Link className="lg-shortcut" href={'/chat?domain=' + item.domain} title={item.desc}>
+        {tile}<span className="sr-only">{item.desc}</span>
+      </Link>
+    );
+  }
+  const title = 'choose-' + item.domain;
+  return (
+    <>
+      <button type="button" className="lg-shortcut" aria-haspopup="dialog" onClick={() => {
+        if (dialog.current?.showModal) dialog.current.showModal();
+        else window.location.assign('/guide');
+      }}>{tile}</button>
+      <dialog className="lgd-finder" ref={dialog} aria-labelledby={title}
+        onClick={event => {
+          const el = event.currentTarget;
+          if (event.target !== el) return;
+          const rect = el.getBoundingClientRect();
+          if (event.clientX < rect.left || event.clientX > rect.right ||
+              event.clientY < rect.top || event.clientY > rect.bottom) el.close();
+        }}>
+        <div className="lgd-row">
+          <h2 id={title}>{label} 무료진단</h2>
+          <button type="button" className="lgd-search" aria-label="닫기" onClick={() => dialog.current?.close()}>×</button>
+        </div>
+        <p>어떤 문제로 도움이 필요하세요?</p>
+        <div className="lgd-matches">
+          {choices.map(([domain, text]) => (
+            <Link key={domain} href={'/chat?domain=' + domain} onClick={() => dialog.current?.close()}>
+              <strong>{text}</strong><ArrowRight className="h-4 w-4 shrink-0" />
+            </Link>
+          ))}
+        </div>
+      </dialog>
+    </>
+  );
+}
 
 /* ─── 분야별 카테고리 ─── */
 interface DomainItem {
@@ -150,6 +217,7 @@ const CATEGORIES: Category[] = [
       { id: 'wage', name: '임금', desc: '체불임금, 최저임금 등' },
       { id: 'retirement', name: '퇴직급여', desc: '퇴직금 계산, DB/DC 등' },
       { id: 'dismissal', name: '해고근로자', desc: '부당해고, 해고예고 등' },
+      { id: 'industrial-accident', name: '산재·산업재해', desc: '업무상 재해 인정과 보험급여 종합 안내' },
       { id: 'industrial-accident1', name: '산업재해보상보험 I', desc: '업무상 재해, 요양급여 등' },
       { id: 'industrial-accident2', name: '산업재해보상보험 II', desc: '장해급여, 유족급여 등' },
       { id: 'unemployment', name: '실업급여', desc: '수급자격, 신청 절차 등' },
@@ -157,7 +225,7 @@ const CATEGORIES: Category[] = [
   },
   {
     id: 'debt',
-    label: '채무/금융',
+    label: '채무/민사',
     domains: [
       { id: 'small-claims', name: '소액사건재판', desc: '소액소송 절차 등' },
       { id: 'rehabilitation', name: '개인회생', desc: '채무 조정, 변제계획 등' },
@@ -251,7 +319,7 @@ function Examples() {
               role={active === null ? undefined : 'tabpanel'} tabIndex={active === null ? undefined : 0}
               aria-labelledby={active === null ? undefined : 'tab-' + ex.domain}
               hidden={active !== null && active !== index}>
-              <h3><TopicIcon topic={ex.domain} />&ldquo;{ex.scenario}&rdquo;</h3>
+              <h3><TopicIcon topic={ex.domain === 'small-claims' ? 'fraud' : ex.domain} />&ldquo;{ex.scenario}&rdquo;</h3>
               <dl>
                 <dt>해당 법조문</dt>
                 <dd>{ex.lawRef}</dd>
@@ -273,9 +341,16 @@ function Examples() {
                   </ol>
                 </dd>
               </dl>
-              <Link href={'/chat?domain=' + ex.domain}>
-                내 상황 AI로 무료 정리하기<ArrowRight className="h-4 w-4" />
-              </Link>
+              {ex.domain === 'small-claims' ? (
+                <div className="flex flex-wrap gap-x-6">
+                  <Link href="/chat?domain=small-claims">빌려준 돈 돌려받기<ArrowRight className="h-4 w-4" /></Link>
+                  <Link href="/chat?domain=fraud">사기가 의심돼요<ArrowRight className="h-4 w-4" /></Link>
+                </div>
+              ) : (
+                <Link href={'/chat?domain=' + ex.domain}>
+                  내 상황 AI로 무료 정리하기<ArrowRight className="h-4 w-4" />
+                </Link>
+              )}
             </article>
           ))}
           <p className="mt-4 text-[13px] leading-relaxed text-slate-600">위 결과는 AI 요약 예시이며, 법적 효력을 갖는 유권해석이 아닙니다.</p>
@@ -327,13 +402,7 @@ export default function HomeContent() {
         </div>
         <ul className="lg-list" role="list" aria-label="많이 찾는 분야">
           {POPULAR_DOMAINS.map(d => (
-            <li key={d.domain}>
-              <Link href={'/chat?domain=' + d.domain} title={d.desc}>
-                <TopicIcon topic={d.domain} />
-                <span>{d.label.replace('/', '·')}</span>
-                <span className="sr-only">{d.desc}</span>
-              </Link>
-            </li>
+            <li key={d.domain}><TopicShortcut item={d} /></li>
           ))}
         </ul>
       </section>

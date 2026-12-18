@@ -2,17 +2,10 @@
 
 import { useId, useRef, useState } from 'react'
 import { DOMAINS } from '@/lib/domains-client'
-import { GROUPS, SEARCH_KEYWORDS } from '@/lib/guide-search'
+import { GROUPS, searchGuides } from '@/lib/guide-search'
 
-const entries = DOMAINS.map(({ id, name, description }) => ({
-  href: '/guide/' + id,
-  name,
-  group: GROUPS.find(g => g.ids.includes(id))?.label ?? '기타',
-  aliases: description + ' ' + (SEARCH_KEYWORDS[id] ?? ''),
-}))
-
-const groups = ['', ...Array.from(new Set(entries.map(item => item.group)))]
-const clean = (s: string) => s.toLowerCase().replace(/[\s·]/g, '').replace(/전세금/g, '보증금')
+const groups = ['', ...GROUPS.map(g => g.label)]
+const labels = new Map(GROUPS.flatMap(g => g.ids.map(id => [id, g.label] as const)))
 
 export default function GuideFinder({ onOpen }: { onOpen: () => void }) {
   const modal = useRef<HTMLDialogElement>(null)
@@ -22,9 +15,7 @@ export default function GuideFinder({ onOpen }: { onOpen: () => void }) {
   const [active, setActive] = useState(false)
   const [term, setTerm] = useState('')
   const [group, setGroup] = useState('')
-  const query = clean(term)
-  const matches = entries.filter(e => (!group || e.group === group) &&
-    clean([e.name, e.aliases, e.group].join(' ')).includes(query))
+  const matches = searchGuides(DOMAINS, term).filter(d => !group || labels.get(d.id) === group)
 
   function open() {
     const dialog = modal.current
@@ -65,17 +56,21 @@ export default function GuideFinder({ onOpen }: { onOpen: () => void }) {
           <h2 id={title}>분야별 가이드</h2>
           <button type="button" className="lgd-search" onClick={() => modal.current?.close()} aria-label="닫기">×</button>
         </div>
-        <input ref={field} type="search" value={term} aria-label="법률 분야 검색" placeholder="월급, 보증금, 사고 등으로 검색"
+        <input ref={field} type="search" value={term} aria-label="법률 분야 검색" placeholder="월급이 밀려요, 중고거래 사기 등"
           autoComplete="off" maxLength={80} onChange={event => setTerm(event.currentTarget.value)} />
         <div className="lgd-groups" role="group" aria-label="분야 선택" ref={filters}>
           {groups.map(g => <button key={g} type="button" aria-pressed={g === group} onClick={() => setGroup(g)}>{g || '전체'}</button>)}
         </div>
         <div role="status">{matches.length}개 분야</div>
-        <div key={group + '|' + query} className="lgd-matches">
-          {active && matches.map(e => <a href={e.href} key={e.href} onClick={() => modal.current?.close()}>
-            <strong>{e.name}</strong><span>{e.group}</span>
+        <div key={group + '|' + term} className="lgd-matches">
+          {active && matches.map(e => <a href={'/guide/' + e.id} key={e.id} onClick={() => modal.current?.close()}>
+            <strong>{e.name}</strong><span>{labels.get(e.id)}</span>
           </a>)}
-          {!matches.length && <p>일치하는 분야가 없어요. 더 짧은 단어로 찾아보세요.</p>}
+          {!matches.length && <div>
+            <p>일치하는 분야가 없어요. 더 짧은 단어로 찾아보세요.</p>
+            {group && <button type="button" className="min-h-11 text-brand-primary" onClick={() => setGroup('')}>전체 분야에서 검색</button>}
+            <a href="/chat" onClick={() => modal.current?.close()}>상황 정리 시작하기</a>
+          </div>}
         </div>
       </dialog>
     </>

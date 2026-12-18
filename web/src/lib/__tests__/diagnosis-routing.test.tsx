@@ -134,6 +134,28 @@ function finish() {
   return node.textContent!;
 }
 
+it.each([
+  ['돈을 보내거나 빌려줬는데', '소액사건재판', '사기/재산범죄'],
+  ['맞거나 다쳤어요', '폭행', '학교폭력'],
+  ['성적인 문제나', '스토킹', '디지털성범죄'],
+  ['가족 / 이혼', '양육비', '이혼'],
+  ['집 / 전세', '주택임대차', '전세사기 피해'],
+  ['회사 / 해고', '임금', '산재·산업재해'],
+  ['교통사고 / 음주운전', '교통사고', '음주운전'],
+  ['그 외 법률', '개인회생', '개인파산'],
+])('분야를 모르는 경우 "%s"에서 임의로 첫 분야를 시작하지 않는다', (group, first, second) => {
+  const data = Object.fromEntries(DOMAINS.map(d => [d.id, inputs(d.id)]));
+  render(<ChatBot allDomainData={data} subtypesData={configs} />);
+  runTimers();
+  for (const text of ['분야를 모르겠어요', group, '정확히는 모르겠어요']) {
+    fireEvent.click(screen.getByRole('button', { name: new RegExp(text) }));
+    runTimers();
+  }
+  expect(screen.getByText('어떤 분야에 해당하는 것 같으세요?')).toBeTruthy();
+  for (const name of [first, second]) expect(screen.getByRole('button', { name: new RegExp(name + '$') })).toBeTruthy();
+  expect(track.mock.calls.some(c => c[1] === 'chat_first_answer')).toBe(false);
+});
+
 it('대화 진입과 첫 답변을 구분하고 다음 선택과 리렌더는 시작 수에 더하지 않는다', () => {
   start('fraud');
   expect(track.mock.calls.filter(c => c[1] === 'chat_first_answer')).toHaveLength(0);
