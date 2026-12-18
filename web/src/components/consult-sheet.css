@@ -1,0 +1,62 @@
+.consult-tools { overflow: hidden; border: 1px solid #cdddf5; background: white; border-radius: 16px; }
+.consult-reference { display: block; padding: .9rem 1rem; color: #104b9f; background: #eef5ff; word-break: keep-all; overflow-wrap: anywhere; }
+.consult-reference:hover { background: #e2efff; }
+.consult-reference > span:first-child { display: block; color: #385976; font-size: .8rem; font-weight: 600; }
+.consult-reference strong { display: block; margin-top: .15rem; font-size: .95rem; }
+.consult-save { padding: .35rem 1rem 1rem; }
+.consult-actions { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .8rem; align-items: start; }
+.consult-btn { padding: .55rem .65rem; min-height: 44px; background: #fff; border: 1px solid #b5c8de; border-radius: .65rem; font-weight: 600; color: #173555; font-size: .875rem; }
+.consult-actions .consult-btn { width: 100%; }
+.consult-btn:hover { background: #f2f7ff; }
+.consult-btn.main { background: #152b4e; border-color: #152b4e; color: white; }
+.consult-btn.main:hover { background: #1a416d; }
+.consult-dialog { width: min(44rem, 96vw); max-width: 100%; max-height: 94vh; max-height: 94dvh; margin: auto; padding: 0; border: 0; border-radius: 18px; color: #192f50; overflow: hidden; }
+.consult-dialog[open] { display: flex; flex-direction: column; }
+.consult-dialog::backdrop { background: rgba(11,31,58,.54); }
+body:has(.consult-dialog[open]) { overflow: hidden; }
+.consult-dialog-bar, .consult-dialog-foot { flex-shrink: 0; }
+.consult-dialog-bar { padding: .6rem 1rem; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #d7e1ef; }
+.consult-dialog-foot { padding: .75rem 1rem max(1rem, env(safe-area-inset-bottom)); font-size: .8rem; color: #4a617a; border-top: 1px solid #d7e1ef; max-height: 38dvh; overflow: auto; }
+.consult-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 1.3rem; overscroll-behavior: contain; }
+.consult-page { font-size: 15px; line-height: 1.58; background: white; color: #19324e; word-break: keep-all; overflow-wrap: anywhere; }
+.consult-mast { display: flex; align-items: center; justify-content: space-between; border-top: 4px solid #1951aa; padding-top: .6em; color: #53687e; font-size: .88em; }
+.consult-mast b { color: #1951aa; font-size: 1.15em; }
+.consult-page h2 { font-size: 1.65em; font-weight: 750; letter-spacing: -.05em; line-height: 1.35; margin: .55em 0 .2em; }
+.consult-caption { color: #42628a; font-weight: 600; }
+.consult-part { margin-top: 1.1em; }
+.consult-part h3 { color: #104b9f; font-weight: 700; font-size: 1em; margin-bottom: .36em; }
+.consult-next { padding: .85em 1em; background: #f1f6fc; border-left: 3px solid #3c72bc; }
+.consult-page ol { list-style: decimal; padding-left: 1.3em; }
+.consult-page li + li { margin-top: .25em; }
+.consult-page dl > div { border-top: 1px solid #d8e3f0; padding: .35em 0; display: grid; grid-template-columns: 7em 1fr; gap: .45em; }
+.consult-page dt { font-weight: 600; }
+.consult-page .consult-reference { margin-top: 1em; font-size: .95em; padding: .65em .9em; }
+.consult-page .consult-reference > span:first-child, .consult-page .consult-reference strong { font-size: inherit; }
+.consult-note, .consult-fine { color: #486078; font-size: .88em; margin-top: .8em; }
+.consult-fine { border-top: 1px solid #bfccdb; padding-top: .7em; }
+.consult-memo > div { padding: .6em 0; color: #516780; border-bottom: 1px solid #c9d6e5; font-size: .9em; }
+.consult-copy { max-width: 100%; min-width: 0; }
+.consult-copy:has(textarea) { grid-column: 1/-1; width: 100%; }
+.consult-print { display: none; }
+@media screen and (max-width: 460px) {
+  .consult-page dl > div { grid-template-columns: 1fr; gap: .1em; }
+  .consult-scroll { padding: 1rem; }
+  .consult-actions .consult-btn { font-size: .82rem; padding-inline: .25rem; }
+  .consult-save { padding-inline: .75rem; }
+}
+@media screen and (max-height: 480px) {
+  .consult-dialog[open] { display: block; overflow: auto; }
+  .consult-scroll, .consult-dialog-foot { max-height: none; overflow: visible; }
+}
+/* 대화, 광고, 화면용 조작 버튼과 분리된 요약만 인쇄한다. */
+@media print {
+  body:has(> .consult-print) { display: block !important; min-height: 0 !important; padding: 0 !important; margin: 0 !important; }
+  body:has(> .consult-print) > :not(.consult-print) { display: none !important; }
+  body:has(> .consult-print) > .consult-print { display: block !important; }
+  .consult-print .consult-page { font-size: 10.8pt; line-height: 1.5; font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  .consult-print .consult-page .consult-reference > span:first-child { display: inline; margin-right: 1em; }
+  .consult-print .consult-page .consult-reference strong { display: inline; }
+  .consult-print .consult-page .consult-part { margin-top: 12pt; }
+  .consult-print .consult-page .consult-memo > div { line-height: 2.1; padding: 3pt 0; }
+  .consult-print .consult-page .consult-fine { font-size: 9pt; }
+}

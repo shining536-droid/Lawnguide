@@ -37,6 +37,7 @@ interface SubtypeResultData {
   consultationTopic: string;
   role: string;
   incomplete: boolean;
+  subtype: string;
   perspectiveLabel: string;
   subtypeLabel: string;
 }
@@ -449,11 +450,11 @@ function buildSubtypeResultEntry(
   subtypeResult: SubtypeResultData,
   domain: string | null,
 ): ResultEntry {
-  const reqDocs = subtypeResult.requiredDocs ?? [];
+  const reqDocs = subtypeResult.incomplete ? neutralDocs : subtypeResult.requiredDocs ?? [];
   const userEv = subtypeResult.userEvidence ?? [];
 
   // first_action.items: top 3 required docs as 보관/확보 안내
-  const firstActionItems = reqDocs.slice(0, 3).map((doc) =>
+  const firstActionItems = reqDocs.filter(doc => !/^반성문/.test(doc)).slice(0, 3).map((doc) =>
     evidenceMatches(userEv, doc) ? `${doc} 보관 상태를 확인해 보세요` : `준비할 수 있는지 확인해 보세요 — ${doc}`,
   );
 
@@ -465,7 +466,7 @@ function buildSubtypeResultEntry(
 
   // 절차는 ChatResultCard에서 해당 분야의 절차 자료가 있을 때만 안내한다.
   const steps = Array.from(new Set(subtypeResult.preparatorySteps));
-  const preparation = subtypeResult.deferred
+  const preparation = subtypeResult.deferred || subtypeResult.incomplete
     ? steps : [...steps, ...firstActionItems.slice(0, Math.max(0, 3 - steps.length))];
 
   // 무료 상담 기관 — domain-specific + 132
@@ -980,6 +981,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       const template = plan.incomplete ? undefined : currentSubtypeData.resultTemplates[selectedPerspectiveKey]?.[selectedSubtype];
       const subtypeResultData: SubtypeResultData = {
         summary: plan.summary,
+        subtype: selectedSubtype,
         legalBasis: template?.legalBasis,
         requiredDocs: template?.requiredDocs ?? [],
         userEvidence, deferred,
@@ -1578,6 +1580,8 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
                 answers={msg.answers ?? {}}
                 answerLabels={msg.subtypeResult.labels}
                 selectedEvidence={msg.subtypeResult.userEvidence}
+                role={msg.subtypeResult.role}
+                subtype={msg.subtypeResult.subtype}
                 emergency={msg.subtypeResult.emergency}
                 deferred={msg.subtypeResult.deferred}
                 completionRef={completed}
