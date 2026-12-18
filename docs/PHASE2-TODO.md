@@ -150,10 +150,7 @@ URL 을 바꾸지 않기 위해 **DOMAINS 에 허브를 추가하는 방향**으
 
 ---
 
-## P2-12. `/diagnosis` 인쇄 계측 없음
+## P2-12. 무료진단 리포트 측정 통합 완료 (2026-12-18)
 
-- `/chat` 의 PDF 저장은 `afterprint` → `diagnosis_save` 로 계측된다.
-- `/diagnosis` 의 저장 버튼(`SaveReportButton`, `ShareButtons`)은 **이벤트를 발사하지 않는다.**
-  Phase 1 에서 새 이벤트를 임의로 늘리지 않기로 해서 의도적으로 비워 뒀다.
-- 주간 리포트에 "리포트 저장" 지표를 넣으려면 `/diagnosis` 쪽도 `situation_save` 같은 이름으로
-  추가해야 한다. 이름은 `ANALYTICS_EVENTS.md` 의 경로별 분리 원칙(`chat_*` vs `situation_*`)을 따를 것.
+대화형과 단계형 모두 인쇄 요청을 기록한다. 과거 `diagnosis_save`에는 인쇄 취소도 포함된다.
+현재 이벤트와 비교 기준은 [무료진단 리포트 측정](DIAGNOSIS-MEASUREMENT.md)을 참고한다.

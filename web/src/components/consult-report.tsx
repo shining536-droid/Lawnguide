@@ -8,13 +8,12 @@
  *  - **단정적 법률 판단 금지.** "핵심 법률 쟁점" 은 쟁점만 제시하고 귀속 판단을 하지 않는다.
  *    자료는 "이미 준비된 자료 / 추가로 준비하면 좋은 자료 / 아직 확인이 필요한 항목" 3단계로 나눠
  *    추론이 불확실한 항목을 단정하지 않는다.
- *  - **GA4 이벤트를 새로 발사하지 않는다.** 인쇄 계측은 부모가 넘기는 onPrint 에서만 처리한다
- *    (ChatResultCard 의 afterprint → diagnosis_save 흐름을 그대로 유지).
  *  - 런타임 fs 없음. 라벨 맵은 `@/data/answer-field-labels` 상수뿐.
  *  - 인쇄 대상 블록은 `report-block`, 인쇄에서 숨길 요소는 `report-hide` 클래스를 쓴다
  *    (globals.css 의 @media print 규칙과 짝).
  */
 
+import { reportAction, requestReportPrint, type ReportSurface } from '@/lib/report-events';
 import { CopyConsultText } from './ConsultTools';
 import { useState } from 'react';
 import { factValue } from '@/lib/diagnosis-summary';
@@ -191,12 +190,14 @@ export function EvidenceSplit({ buckets, deferred }: { buckets: EvidenceBuckets;
 
 /* ─── 4. 변호사에게 물어볼 질문 ─────────────────────────────── */
 
-export function LawyerQuestions({ questions }: { questions: string[] }) {
+export function LawyerQuestions({ questions, surface }: { questions: string[]; surface: ReportSurface }) {
   return (
     <div className="report-block">
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <p className="text-sm font-bold text-gray-900">❓ 변호사에게 물어볼 질문</p>
-        <CopyConsultText label="질문 복사" text={() => questions.map((q, i) => (i + 1) + '. ' + q).join('\n')} />
+        <CopyConsultText label="질문 복사"
+          onCopied={() => reportAction(surface, { name: 'diagnosis_questions_copy', location: 'result' })}
+          text={() => questions.map((q, i) => (i + 1) + '. ' + q).join('\n')} />
       </div>
       <ol className="space-y-1.5">
         {questions.map((q, i) => (
@@ -212,22 +213,14 @@ export function LawyerQuestions({ questions }: { questions: string[] }) {
 
 /* ─── 5. 리포트 저장 버튼 (상단·하단 공용) ──────────────────── */
 
-/**
- * 브라우저 인쇄 기반. 서버사이드 PDF 생성을 하지 않는다.
- * onPrint 를 주면 그 핸들러를 쓴다(ChatResultCard 는 afterprint → diagnosis_save 계측에 필요).
- * 없으면 window.print() 만 호출하고 **어떤 이벤트도 발사하지 않는다.**
- */
 export function SaveReportButton({
-  onPrint,
+  surface,
   variant = 'primary',
 }: {
-  onPrint?: () => void;
+  surface: ReportSurface;
   variant?: 'primary' | 'subtle';
 }) {
-  const handle = () => {
-    if (onPrint) onPrint();
-    else if (typeof window !== 'undefined') window.print();
-  };
+  const handle = () => requestReportPrint(surface, 'bottom');
   const cls =
     variant === 'primary'
       ? 'w-full rounded-lg bg-navy-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-navy-800'

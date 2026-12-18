@@ -12,6 +12,9 @@ import {
   LawyerQuestions,
 } from './consult-report';
 import { renderTemplate } from '@/lib/diagnosis-summary';
+import { keepSupportLinkPrivate, requestReportPrint } from '@/lib/report-events';
+import { trackEvent } from '@/lib/measurement-page';
+import { DOMAINS } from '@/lib/domains-client';
 import { ConsultTools } from './ConsultTools';
 import { consultationFor, questionsFor } from '@/lib/consultation';
 import ResultLawyerAds from './lawyer/ResultLawyerAds';
@@ -195,7 +198,7 @@ function ProcedureAgenciesSection({
               <div className="flex-1 min-w-0">
                 <p className="text-gray-800 font-medium">{name}</p>
                 {url && (
-                  <a href={url} target="_blank" rel="noopener noreferrer" className="text-xs text-blue-600 hover:text-blue-800 hover:underline break-all">
+                  <a onClickCapture={keepSupportLinkPrivate} href={url} target="_blank" rel="noopener noreferrer" className="text-xs text-blue-600 hover:text-blue-800 hover:underline break-all">
                     {url.replace(/^https?:\/\//, '').split('/')[0]}
                   </a>
                 )}
@@ -292,7 +295,7 @@ function ProcedureDeadlinesSection({ deadlines, sourceUrls }: { deadlines: { lab
           출처: {sourceUrls.slice(0, 3).map((u, i) => (
             <span key={i}>
               {i > 0 && ' · '}
-              <a href={u} target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 underline">
+              <a onClickCapture={keepSupportLinkPrivate} href={u} target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 underline">
                 {u.replace(/^https?:\/\//, '').split('/')[0]}
               </a>
             </span>
@@ -318,24 +321,13 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
      결과 하단 "{분야} 분야 변호사 · 광고" 목록(ResultLawyerAds)으로 대체됐다. 세 이벤트는 이 화면에서 더 이상 발생하지 않는다
      (docs/ads/04 §1 표 갱신). */
 
-  /* ─── 진단 퍼널 계측 (chat_start → chat_complete → diagnosis_save / diagnosis_share) ───
-     PII 금지: answers(사용자 자유입력)·status_summary(사용자 값이 섞인 문장)는 절대 보내지 않는다.
-     앱이 정의한 카테고리 값(type_id, risk_level, guide_domain)만 보낸다. */
-  const funnelDomain = domainKey ?? domainName;
-  // risk_level 은 경로에 따라 문장이 들어올 수 있어(subtype 결과는 안내 문구를 넣는다)
-  // GA4 차원값으로 쓰기 전에 정해진 카테고리로만 좁힌다. 목록 밖은 'other'.
-  const riskBucket = ['높음', '보통', '낮음'].includes(result.risk_level) ? result.risk_level : 'other';
+  // 공개된 분야만 남긴다. 결과 유형과 위험도는 사용자의 답변을 드러낼 수 있다.
+  const funnelDomain = DOMAINS.find(d => d.id === domainKey)?.id ?? 'unknown';
   const trackFunnel = useCallback(
-    (eventName: 'chat_complete' | 'diagnosis_save' | 'diagnosis_share') => {
-      if (typeof window === 'undefined' || typeof window.gtag !== 'function') return;
-      window.gtag('event', eventName, {
-        guide_domain: funnelDomain,
-        result_type_id: result.type_id,
-        risk_level: riskBucket,
-        page_path: window.location.pathname,
-      });
+    (eventName: 'chat_complete' | 'diagnosis_share') => {
+      trackEvent(eventName, { guide_domain: funnelDomain, entry_surface: 'chat_route' });
     },
-    [funnelDomain, result.type_id, riskBucket]
+    [funnelDomain]
   );
 
   // chat_complete — 결과 카드가 실제로 마운트된 시점(= 진단 flow 가 결과 상태로 전환 완료).
@@ -348,30 +340,14 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
     trackFunnel('chat_complete');
   }, [trackFunnel, completeFired]);
 
-  // diagnosis_save — 클릭이 아니라 브라우저 인쇄 대화상자가 닫힌 뒤(afterprint) 1회.
-  // 브라우저는 "실제 저장 성공" 신호를 주지 않으므로 취소와 저장을 구분할 수 없다(ANALYTICS_EVENTS.md 한계 참조).
-  // 그래도 클릭 시점 발사보다는 실제 인쇄 흐름에 가깝다.
-  const saveArmed = useRef(false);
-  const handleSaveClick = useCallback(() => {
-    if (typeof window === 'undefined') return;
-    if (!saveArmed.current) {
-      saveArmed.current = true;
-      window.addEventListener(
-        'afterprint',
-        () => {
-          trackFunnel('diagnosis_save');
-          saveArmed.current = false;
-        },
-        { once: true }
-      );
-    }
-    window.print();
-  }, [trackFunnel]);
+  const handleSaveClick = () => requestReportPrint('chat_route', 'bottom');
 
   // diagnosis_share — 클립보드 쓰기가 성공한 경우에만. 실패(catch)에서는 발사하지 않는다.
   const handleCopyLink = async () => {
     try {
-      await navigator.clipboard.writeText(window.location.href);
+      const link = new URL('/chat', window.location.origin);
+      if (funnelDomain !== 'unknown') link.searchParams.set('domain', funnelDomain);
+      await navigator.clipboard.writeText(link.href);
       trackFunnel('diagnosis_share');
       alert('링크가 복사되었습니다.');
     } catch {
@@ -404,9 +380,9 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
           <div className="chat-first-action mt-3 rounded-xl bg-primary-50 px-4 py-3 text-primary-900">
             {emergency && (
               <div className="report-hide mb-3 grid auto-cols-fr grid-flow-col gap-2 text-[13px] font-bold sm:text-sm">
-                <a className="flex min-h-11 items-center justify-center rounded-lg bg-red-700 px-1 text-white" href="tel:112">112 긴급 신고</a>
+                <a onClickCapture={keepSupportLinkPrivate} className="flex min-h-11 items-center justify-center rounded-lg bg-red-700 px-1 text-white" href="tel:112">112 긴급 신고</a>
                 {emergency.support && (
-                  <a className="flex min-h-11 items-center justify-center rounded-lg border border-primary-300 bg-white px-1 text-primary-800" href="tel:1366">1366 상담 전화</a>
+                  <a onClickCapture={keepSupportLinkPrivate} className="flex min-h-11 items-center justify-center rounded-lg border border-primary-300 bg-white px-1 text-primary-800" href="tel:1366">1366 상담 전화</a>
                 )}
               </div>
             )}
@@ -430,8 +406,8 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
 
         {/* ═══ 상담 준비 리포트 저장 (상단) — 하단까지 스크롤하지 않아도 보이게 ═══ */}
         <div className="mt-4">
-          <ConsultTools domainName={domainName} label={result.type_name} summary={summary} plan={plan}
-            buckets={evidenceBuckets} questions={questions} deferred={deferred} onPrint={handleSaveClick}
+          <ConsultTools surface="chat_route" domainName={domainName} label={result.type_name} summary={summary} plan={plan}
+            buckets={evidenceBuckets} questions={questions} deferred={deferred}
             actions={first ? [first, ...remaining] : result.actions.today ?? []} />
         </div>
       </div>
@@ -563,7 +539,7 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
           </div>
         )}
 
-        <LawyerQuestions questions={questions} />
+        <LawyerQuestions surface="chat_route" questions={questions} />
 
         {/* ═══ 3.5. 이렇게 진행됩니다 (procedure 데이터 — 기한은 단계 안에 통합) ═══ */}
         {procedure && flow && (
@@ -623,7 +599,7 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
                     {conn.note && <p className="text-gray-500 text-xs mt-0.5">{conn.note}</p>}
                   </div>
                   {conn.phone && (
-                    <a
+                    <a onClickCapture={keepSupportLinkPrivate}
                       href={`tel:${conn.phone}`}
                       className="flex-shrink-0 bg-primary-600 text-white text-sm font-medium px-3 py-1.5 rounded-lg hover:bg-primary-700 transition-colors"
                     >

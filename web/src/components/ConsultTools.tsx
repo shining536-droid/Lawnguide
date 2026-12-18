@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { ConsultPlan } from '@/lib/consultation';
 import type { EvidenceBuckets } from './consult-report';
+import { keepSupportLinkPrivate, reportAction, requestReportPrint, type ReportSurface } from '@/lib/report-events';
 import './consult-sheet.css';
 
 interface SheetData {
@@ -17,10 +18,15 @@ interface SheetData {
   questions: string[];
 }
 
-function Reference({ plan }: { plan: ConsultPlan }) {
+function Reference({ plan, onFollow }: { plan: ConsultPlan; onFollow?: () => void }) {
   const [href, title] = plan.guide;
   return (
-    <a href={href} rel="noopener noreferrer" target="_blank" className="consult-reference">
+    <a href={href} onClickCapture={event => {
+      // 지원기관 주소가 자동 외부 클릭 이벤트에 복사되지 않게 한다.
+      // 링크의 기본 이동과 새 탭 열기는 브라우저가 처리한다.
+      if (!href.startsWith('/')) keepSupportLinkPrivate(event);
+      onFollow?.();
+    }} rel="noopener noreferrer" target="_blank" className="consult-reference">
       <span>{plan.indexOnly ? '분야별 가이드' : href.startsWith('/') ? '관련 가이드' : '공식 지원 안내'}</span>
       <strong>{title} <span aria-hidden="true">↗</span></strong>
       <span className="sr-only">새 탭에서 열기</span>
@@ -37,7 +43,7 @@ function groups({ buckets, deferred }: SheetData) {
 }
 
 // 미리보기, 인쇄와 복사에서 서로 다른 체크 상태가 섞이지 않도록 같은 데이터를 사용한다.
-function Summary({ data, date }: { data: SheetData; date: string }) {
+function Summary({ data, date, onFollow }: { data: SheetData; date: string; onFollow?: () => void }) {
   const { plan, label, domainName, summary, actions, questions } = data;
   return (
     <article className="consult-page" lang="ko">
@@ -61,7 +67,7 @@ function Summary({ data, date }: { data: SheetData; date: string }) {
         <h3>04　변호사에게 물어볼 질문</h3>
         <ol>{questions.map((q, i) => <li key={i}>{q}</li>)}</ol>
       </div>
-      <Reference plan={plan} />
+      <Reference plan={plan} onFollow={onFollow} />
       <div className="consult-part consult-memo">
         <h3>05　상담 메모</h3>
         <div>상담 일시와 상담처</div>
@@ -85,7 +91,7 @@ function summaryText(data: SheetData) {
   ].join('\n');
 }
 
-export function CopyConsultText({ text, label }: { text: () => string; label: string }) {
+export function CopyConsultText({ text, label, onCopied }: { text: () => string; label: string; onCopied: () => void }) {
   const [message, setMessage] = useState('');
   const [manual, setManual] = useState(false);
   const copy = async () => {
@@ -93,6 +99,7 @@ export function CopyConsultText({ text, label }: { text: () => string; label: st
       await navigator.clipboard.writeText(text());
       setMessage('복사했어요.');
       setManual(false);
+      onCopied();
     } catch {
       setManual(true);
       setMessage('아래 내용을 길게 누르거나 선택해서 복사해 주세요.');
@@ -108,7 +115,7 @@ export function CopyConsultText({ text, label }: { text: () => string; label: st
   );
 }
 
-export function ConsultTools({ onPrint, ...data }: SheetData & { onPrint?: () => void }) {
+export function ConsultTools({ surface, ...data }: SheetData & { surface: ReportSurface }) {
   const [date, setDate] = useState('');
   const dialog = useRef<HTMLDialogElement>(null);
   const view = useRef<HTMLDivElement>(null);
@@ -116,17 +123,18 @@ export function ConsultTools({ onPrint, ...data }: SheetData & { onPrint?: () =>
   useEffect(() => {
     setDate(new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', dateStyle: 'long' }).format(new Date()));
   }, []);
-  const print = () => {
-    dialog.current?.close();
-    if (onPrint) onPrint();
-    else window.print();
+  const print = (location: 'result' | 'preview' | 'fallback') => {
+    if (dialog.current?.open) dialog.current.close();
+    requestReportPrint(surface, location);
   };
   const open = () => {
     if (!dialog.current?.showModal) {
-      print();
+      print('fallback');
       return;
     }
+    if (dialog.current.open) return;
     dialog.current.showModal();
+    reportAction(surface, { name: 'diagnosis_report_preview', location: 'result' });
     if (view.current) view.current.scrollTop = 0;
   };
   const jump = () => {
@@ -138,7 +146,7 @@ export function ConsultTools({ onPrint, ...data }: SheetData & { onPrint?: () =>
   const pending = data.buckets.todo;
   return (
     <div className="consult-tools report-hide">
-      <Reference plan={data.plan} />
+      <Reference plan={data.plan} onFollow={() => reportAction(surface, { name: 'diagnosis_guide_click', location: 'result' })} />
       <div className="consult-save">
         <div className="flex flex-wrap items-center justify-between gap-x-2">
           <strong className="text-base text-navy-800">상담 준비 리포트</strong>
@@ -150,7 +158,7 @@ export function ConsultTools({ onPrint, ...data }: SheetData & { onPrint?: () =>
         {pending.length > 0 && <p className="mt-1 text-sm text-gray-700">먼저 확인할 자료　<strong>{pending[0]}</strong></p>}
         <div className="consult-actions">
           <button type="button" ref={trigger} aria-haspopup="dialog" onClick={open} className="consult-btn">요약 미리보기</button>
-          <button type="button" onClick={print} className="consult-btn main">PDF 저장·인쇄</button>
+          <button type="button" onClick={() => print('result')} className="consult-btn main">PDF 저장·인쇄</button>
         </div>
         <p className="mt-2 text-xs leading-relaxed text-slate-600">인쇄 메뉴에서 PDF 저장 또는 공유를 선택하세요. 저장 메뉴가 없으면 미리보기에서 내용을 복사할 수 있어요.</p>
       </div>
@@ -164,13 +172,15 @@ export function ConsultTools({ onPrint, ...data }: SheetData & { onPrint?: () =>
               <button type="button" onClick={() => dialog.current?.close()} className="consult-btn">닫기</button>
             </div>
             <div ref={view} className="consult-scroll" tabIndex={0}>
-              <Summary data={data} date={date} />
+              <Summary data={data} date={date}
+                onFollow={() => reportAction(surface, { name: 'diagnosis_guide_click', location: 'preview' })} />
             </div>
             <div className="consult-dialog-foot">
               <p>개인적인 내용이 포함돼요. 저장하거나 복사하기 전에 기기와 공유 대상을 확인하세요.</p>
               <div className="consult-actions">
-                <CopyConsultText label="요약 복사" text={() => summaryText(data)} />
-                <button type="button" onClick={print} className="consult-btn main">PDF 저장·인쇄</button>
+                <CopyConsultText label="요약 복사" text={() => summaryText(data)}
+                  onCopied={() => reportAction(surface, { name: 'diagnosis_report_copy', location: 'preview' })} />
+                <button type="button" onClick={() => print('preview')} className="consult-btn main">PDF 저장·인쇄</button>
               </div>
             </div>
           </dialog>
