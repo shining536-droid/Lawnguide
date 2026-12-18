@@ -109,7 +109,7 @@ export default function ChatPage({ searchParams }: PageProps) {
   return (
     <div className="lg-chat bg-gray-50 min-h-[calc(100vh-4rem)]">
       <ChatStartTracker domain={searchParams.domain} />
-      {/* 히어로는 ChatBot 이 받아 결과 화면에서 숨긴다(모바일 상단 간소화, 2026-12-12). 진행 중에는 기존과 같은 위치에 렌더된다. */}
+      {/* 첫 선택 이후에는 질문에 집중할 수 있도록 소개를 접는다. */}
       <ChatBot
         key={searchParams.domain || ''}
         allDomainData={allDomainData}

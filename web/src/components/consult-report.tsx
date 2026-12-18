@@ -138,8 +138,17 @@ export function useEvidenceChecklist(
   return { checkedDocs, toggleDoc, evidenceBuckets };
 }
 
-export function EvidenceSplit({ buckets }: { buckets: EvidenceBuckets }) {
+export function EvidenceSplit({ buckets, deferred }: { buckets: EvidenceBuckets; deferred?: boolean }) {
   const { ready, todo, unsure } = buckets;
+  if (deferred) return (
+    <div className="report-block rounded-xl border border-blue-100 bg-blue-50 p-4 text-sm text-blue-950">
+      <p className="font-bold">자료 선택을 보류했어요</p>
+      <p className="mt-1">{ready.length + todo.length > 0
+        ? '아래에서 가지고 있는 자료를 체크해 주세요. 체크하지 않은 자료는 보유 여부가 미확인 상태예요.'
+        : '상담 전에 가지고 있는 자료를 확인해 보세요.'}</p>
+      {ready.length > 0 && <p className="mt-2 font-medium">확인한 자료 · {ready.join(', ')}</p>}
+    </div>
+  );
   if (ready.length + todo.length + unsure.length === 0) return null;
   return (
     <div className="report-block grid gap-3 sm:grid-cols-2">

@@ -61,3 +61,21 @@
   .diagnosis-title p { font-size: .875rem; }
   .diagnosis-result section { padding: 1.15rem; }
 }
+
+@media screen {
+  .diagnosis-step { scroll-margin-top: 5rem; }
+  .lg-diagnosis:has(.diagnosis-step[tabindex], .diagnosis-result) .diagnosis-title :is(span,p) { display: none; }
+  .lg-diagnosis [tabindex="-1"]:focus { outline: none; }
+  .diagnosis-actions {
+    position: sticky;
+    bottom: 0;
+    background: white;
+    display: grid;
+    text-align: center;
+    padding-top: .55rem;
+  }
+  .diagnosis-question:has(input) label { min-height: 44px; padding-block: .55rem; }
+}
+@media screen and (max-width: 767px) {
+  .diagnosis-actions { bottom: calc(3.5rem + env(safe-area-inset-bottom)); }
+}

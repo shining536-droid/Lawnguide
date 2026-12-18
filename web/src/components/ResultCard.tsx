@@ -310,12 +310,14 @@ function PriorityChecklist({
   priority = [],
   optional = [],
   fallback,
+  deferred,
   checkedDocs,
   toggleDoc,
 }: {
   priority?: DocumentItem[];
   optional?: DocumentItem[];
   fallback: DocumentItem[];
+  deferred?: boolean;
   checkedDocs: boolean[];
   toggleDoc: (index: number) => void;
 }) {
@@ -342,7 +344,7 @@ function PriorityChecklist({
           >
             {isChecked ? '\u2713' : ''}
           </span>
-          {isChecked ? '준비 완료' : '준비 필요'}
+          {isChecked ? '준비 완료' : deferred ? '보유 여부 미확인' : '준비 필요'}
         </span>
       </button>
     );
@@ -493,6 +495,7 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
   const actions = result.actions;
   /* 상담 준비 리포트: 체크리스트를 '이미 준비된 / 추가로 준비하면 좋은' 으로 3분류.
      AI 호출 없이 result.checklist_* + answers 만 사용한다. */
+  const deferred = answers?.existing_docs === '';
   const reportDocs = [
     ...(result.checklist_priority ?? []),
     ...(result.checklist_optional ?? []),
@@ -599,12 +602,13 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       {answers && Object.keys(answers).length > 0 && <PrepMemo answers={answers} />}
 
       {/* 자료 준비 상태 — 이미 준비된 / 추가로 준비하면 좋은 자료 */}
-      <EvidenceSplit buckets={evidenceBuckets} />
+      <EvidenceSplit deferred={deferred} buckets={evidenceBuckets} />
 
       {/* [I] Checklist */}
       <PriorityChecklist
         priority={result.checklist_priority}
         optional={result.checklist_optional}
+        deferred={deferred}
         fallback={fallback}
         checkedDocs={checkedDocs}
         toggleDoc={toggleDoc}

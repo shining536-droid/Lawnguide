@@ -4,6 +4,8 @@ import { useState, useCallback, useMemo, useEffect, useRef, type ReactNode } fro
 import type { Question, BranchesFile, ResultsFile, ResultEntry, DomainMeta } from '@/lib/domains-client';
 import { DOMAINS } from '@/lib/domains-client';
 import { trackEvent, trackGuideStart } from '@/lib/measurement-page';
+import EvidenceChoices from './EvidenceChoices';
+import { useDiagnosisEvents } from '@/lib/use-diagnosis-events';
 import DiagnosisSafety from './DiagnosisSafety';
 import type { ChatProcedure } from '@/lib/procedure-data';
 import ChatResultCard from './ChatResultCard';
@@ -27,6 +29,7 @@ interface SubtypeResultData {
   legalBasis?: string;
   requiredDocs: string[];
   userEvidence: string[];
+  deferred: boolean;
   labels: Record<string, string>;
   preparatorySteps: string[];
   procedureId?: string;
@@ -75,7 +78,7 @@ interface ChatBotProps {
   subtypesData: Record<string, SubtypeData>;
   procedureData?: Record<string, ChatProcedure>;
   initialDomain?: string;
-  /** 진입 히어로(서버 컴포넌트). 결과 화면에서는 숨겨 모바일 상단을 간소화한다 */
+  /** 진입 히어로(서버 컴포넌트). 첫 선택 후 숨긴다 */
   hero?: ReactNode;
   restartHero?: ReactNode;
 }
@@ -335,13 +338,6 @@ function getSubtypeId(item: SubtypeItem): string {
 }
 
 /* ─────────────── Utility ─────────────── */
-
-const TYPING_DELAY_MIN = 500;
-const TYPING_DELAY_MAX = 800;
-
-function typingDelay(): number {
-  return Math.floor(Math.random() * (TYPING_DELAY_MAX - TYPING_DELAY_MIN + 1)) + TYPING_DELAY_MIN;
-}
 
 let _msgId = 0;
 function nextId(): string {
@@ -630,7 +626,8 @@ function BotAvatar() {
 
 export default function ChatBot({ allDomainData, subtypesData, procedureData, initialDomain, hero, restartHero }: ChatBotProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
-  const bottomRef = useRef<HTMLDivElement>(null);
+  const sessionRef = useRef<HTMLDivElement>(null);
+  const completed = useRef(false);
 
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [currentPhase, setCurrentPhase] = useState<Phase>('category');
@@ -671,30 +668,39 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
   );
 
   // Total questions for legacy diagnosis flow
-  const effectiveTotal = useMemo(() => {
-    if (!questions.length) return 0;
-    const branchPrefixes = new Set<string>();
-    for (const q of questions) {
-      const m = q.id.match(/^Q_(V|A|F|P|R|C)/);
-      if (m) branchPrefixes.add(m[1]);
-    }
-    if (branchPrefixes.size === 0) return questions.length;
-    const branched = questions.filter((q) => /^Q_(V|A|F|P|R|C)\d/.test(q.id));
-    const groupSize = Math.floor(branched.length / branchPrefixes.size);
-    return questions.length - groupSize * Math.max(0, branchPrefixes.size - 1);
-  }, [questions]);
+  const last = messages[messages.length - 1];
+  const active = !isTyping && (last?.type === 'options' || last?.type === 'multiselect');
+  const latestReply = messages.reduce((lastIndex, msg, i) => msg.type === 'user' ? i : lastIndex, -1);
+  const engaged = latestReply !== -1;
+  const inLegacyDocs = currentPhase === 'diagnosis' && currentQuestion?.field === 'existing_docs';
+  const step = !active || !selectedDomain ? null
+    : currentPhase === 'evidence' || inLegacyDocs ? 'evidence' : 'question';
+  const ordinal = currentPhase === 'diagnosis'
+    ? history.filter(i => questions[i].field !== 'existing_docs').length
+    : (selectedPerspectiveKey ? 1 : 0) + (selectedSubtype && selectedPerspectiveKey !== UNDECIDED ? 1 : 0) + factCheckIndex + 1;
+  const { answer: recordStep, reset: resetEvents } = useDiagnosisEvents('chat_route',
+    currentPhase === 'diagnosis' && selectedDomain === 'divorce' && history.length > 1 ? null : step, ordinal);
 
-  /* ── Auto scroll ── */
   const lastBotRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (!scrollRef.current || !lastBotRef.current) return;
     const container = scrollRef.current;
     const target = lastBotRef.current;
-    requestAnimationFrame(() => {
-      const targetTop = target.offsetTop - container.offsetTop;
-      container.scrollTo({ top: Math.max(0, targetTop - 16), behavior: 'smooth' });
+    if (!container || !target || isTyping) return;
+    const frame = requestAnimationFrame(() => {
+      if (engaged) {
+        sessionRef.current?.scrollIntoView?.({ behavior: 'instant', block: 'start' });
+        target.focus({ preventScroll: true });
+      }
+      // 직전 답변부터 모두 들어가면 함께 보여 주고, 좁은 화면은 새 질문부터 시작한다.
+      const reply = container.querySelector('[data-latest-reply]');
+      const bottom = target.firstElementChild?.getBoundingClientRect().bottom;
+      const anchor = reply && bottom && bottom - reply.getBoundingClientRect().top < container.clientHeight - 32
+        ? reply : target;
+      const offset = anchor.getBoundingClientRect().top - container.getBoundingClientRect().top;
+      container.scrollTop = engaged ? container.scrollTop + offset - 12 : 0;
     });
-  }, [messages, isTyping]);
+    return () => cancelAnimationFrame(frame);
+  }, [last?.id, engaged, isTyping]);
 
   // 재시작 직전에 예약된 질문/결과가 다음 상담에 섞이지 않게 한다.
   const conversation = useRef(0);
@@ -709,7 +715,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
   const addBotMessage = useCallback(
     (msg: Omit<ChatMessage, 'id'>, callback?: () => void) => {
       setIsTyping(true);
-      const delay = typingDelay();
+      const delay = msg.type === 'options' || msg.type === 'multiselect' ? 120 : 0;
       later(() => {
         setIsTyping(false);
         setMessages((prev) => [...prev, { ...msg, id: nextId() }]);
@@ -722,17 +728,6 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
   const addMessageImmediate = useCallback((msg: Omit<ChatMessage, 'id'>) => {
     setMessages((prev) => [...prev, { ...msg, id: nextId() }]);
   }, []);
-
-  /* ── Progress message logic (legacy) ── */
-  const getProgressMessage = useCallback(
-    (answeredCount: number, total: number): string | null => {
-      if (answeredCount === 3 && total > 5) return '잘 하고 계세요. 몇 가지만 더 여쭤볼게요.';
-      if (total - answeredCount === 2) return '거의 다 왔어요. 2개만 더 답하면 결과를 볼 수 있어요.';
-      if (total - answeredCount === 1) return '마지막 질문이에요.';
-      return null;
-    },
-    [],
-  );
 
   /* ══════════════════════════════════════════════════════
      NEW FLOW: perspective → subtype → factCheck → evidence → result
@@ -884,7 +879,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       const factChecks = resolveFactChecks(currentSubtypeData, perspKey, subtypeId);
       if (!factChecks || index >= factChecks.length) {
         // No more fact checks, go to evidence
-        showEvidenceStep(perspKey);
+        showEvidenceStep(perspKey, subtypeId);
         return;
       }
 
@@ -894,32 +889,12 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         options.push({ value: '잘 모르겠어요', label: '잘 모르겠어요' });
       }
 
-      // Progress message for fact checks
-      const total = factChecks.length;
-      let progressMsg: string | null = null;
-      if (index === 0 && total > 2) {
-        progressMsg = `핵심 사실 ${total}가지를 확인할게요.`;
-      } else if (index === total - 1) {
-        progressMsg = '마지막 질문이에요.';
-      }
-
-      if (progressMsg) {
-        addBotMessage({ type: 'progress', content: progressMsg }, () => {
-          addBotMessage({
-            type: 'options',
-            content: fc.question,
-            options,
-            whyText: fc.why,
-          });
-        });
-      } else {
-        addBotMessage({
-          type: 'options',
-          content: fc.question,
-          options,
-          whyText: fc.why,
-        });
-      }
+      addBotMessage({
+        type: 'options',
+        content: fc.question,
+        options,
+        whyText: fc.why,
+      });
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [currentSubtypeData, addBotMessage],
@@ -947,7 +922,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       if (nextIndex >= factChecks.length) {
         // Done with fact checks, go to evidence
         setCurrentPhase('evidence');
-        showEvidenceStep(selectedPerspectiveKey);
+        showEvidenceStep(selectedPerspectiveKey, selectedSubtype);
       } else {
         showFactCheckQuestion(selectedPerspectiveKey, nextIndex, selectedSubtype);
       }
@@ -958,7 +933,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
 
   /** Show evidence checklist step */
   const showEvidenceStep = useCallback(
-    (perspKey: string) => {
+    (perspKey: string, subtypeId: string | null) => {
       if (!currentSubtypeData) return;
       setCurrentPhase('evidence');
 
@@ -972,10 +947,10 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         domainItems = (ec.domain_specific as Record<string, string[]>)[perspKey] ?? [];
       }
 
-      const required = currentSubtypeData.resultTemplates[perspKey]?.[selectedSubtype ?? '']?.requiredDocs ?? [];
-      const scoped = ec.by_subtype?.[perspKey + ':' + selectedSubtype];
-      const allItems = perspKey === UNDECIDED || selectedSubtype === UNDECIDED
-        ? neutralDocs : Array.from(new Set([...(scoped ?? [...commonItems, ...domainItems]), ...required]));
+      const required = currentSubtypeData.resultTemplates[perspKey]?.[subtypeId ?? '']?.requiredDocs ?? [];
+      const scoped = ec.by_subtype?.[perspKey + ':' + subtypeId];
+      const allItems = perspKey === UNDECIDED || subtypeId === UNDECIDED
+        ? neutralDocs : Array.from(new Set([...(scoped ?? []), ...required, ...(scoped ? [] : [...commonItems, ...domainItems])]));
       const options = allItems.map((item) => ({ value: item, label: item }));
       options.push({ value: '_none', label: '없음' });
       options.push({ value: '_other', label: '기타' });
@@ -983,42 +958,18 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       setEvidenceSelected({});
 
       addBotMessage({
-        type: 'bot',
-        content: '현재 보유하고 계신 자료를 모두 선택해주세요.',
-      }, () => {
-        addBotMessage({
-          type: 'multiselect',
-          content: '해당하는 자료를 모두 선택하고 "다음"을 눌러주세요.',
-          options,
-        });
+        type: 'multiselect',
+        content: '지금 가지고 있는 자료가 있나요?',
+        whyText: '여러 개를 선택하거나 바로 결과를 볼 수 있어요.',
+        options,
       });
     },
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [currentSubtypeData, selectedSubtype, addBotMessage],
+    [currentSubtypeData, addBotMessage],
   );
-
-  /** Handle evidence selection confirm */
-  const handleEvidenceConfirm = useCallback(() => {
-    const selected = Object.entries(evidenceSelected)
-      .filter(([, v]) => v)
-      .map(([k]) => k);
-
-    // If "없음" is selected, treat as no evidence
-    const hasNone = selected.includes('_none');
-    const userEvidence = hasNone ? [] : selected.filter((s) => s !== '_other');
-
-    addMessageImmediate({
-      type: 'user',
-      content: hasNone ? '보유 자료 없음' : [...userEvidence, ...(selected.includes('_other') ? ['기타 자료'] : [])].join(', ') || '자료 선택 보류',
-    });
-
-    setCurrentPhase('result');
-    showNewFlowResult(userEvidence);
-  }, [evidenceSelected, addMessageImmediate]);
 
   /** Show result for new flow */
   const showNewFlowResult = useCallback(
-    (userEvidence: string[]) => {
+    (userEvidence: string[], deferred: boolean) => {
       if (!selectedDomain || !selectedPerspectiveKey || !selectedSubtype || !currentSubtypeData) return;
 
       const checks = resolveFactChecks(currentSubtypeData, selectedPerspectiveKey, selectedSubtype);
@@ -1029,7 +980,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         summary: plan.summary,
         legalBasis: template?.legalBasis,
         requiredDocs: template?.requiredDocs ?? [],
-        userEvidence,
+        userEvidence, deferred,
         labels: labelsFor(checks),
         preparatorySteps: plan.items,
         procedureId: template && plan.procedureId,
@@ -1110,28 +1061,16 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
 
   /* ── Show next question as bot message (legacy) ── */
   const showQuestion = useCallback(
-    (qIndex: number, answeredCount: number) => {
+    (qIndex: number) => {
       const q = questions[qIndex];
       if (!q) return;
-
-      const progressMsg = getProgressMessage(answeredCount, effectiveTotal);
-      if (progressMsg) {
-        addBotMessage({ type: 'progress', content: progressMsg }, () => {
-          addBotMessage({
-            type: 'options',
-            content: q.text,
-            options: q.options.map((o) => ({ value: String(o.value), label: o.label })),
-          });
-        });
-      } else {
-        addBotMessage({
-          type: 'options',
-          content: q.text,
-          options: q.options.map((o) => ({ value: String(o.value), label: o.label })),
-        });
-      }
+      addBotMessage({
+        type: 'options',
+        content: q.text,
+        options: q.options.map(o => ({ value: String(o.value), label: o.label })),
+      });
     },
-    [questions, effectiveTotal, getProgressMessage, addBotMessage],
+    [questions, addBotMessage],
   );
 
   /* ── Advance to next question or finish (legacy) ── */
@@ -1167,7 +1106,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       const updatedHistory = [...newHistory, nextIndex];
       setCurrentQuestionIndex(nextIndex);
       setHistory(updatedHistory);
-      showQuestion(nextIndex, updatedHistory.length);
+      showQuestion(nextIndex);
     },
     [questions, domainData, addBotMessage, addMessageImmediate, showQuestion],
   );
@@ -1234,7 +1173,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     const selectedLabels = currentQuestion.options
       .filter((o) => selected.includes(String(o.value)))
       .map((o) => o.label);
-    addMessageImmediate({ type: 'user', content: selectedLabels.join(', ') || '(선택 없음)' });
+    addMessageImmediate({ type: 'user', content: selectedLabels.join(', ') || '자료 선택 보류' });
 
     const newAnswers = { ...answers, [currentQuestion.field]: value };
     setAnswers(newAnswers);
@@ -1248,40 +1187,21 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
      CATEGORY / DOMAIN / LIFE-LANGUAGE SELECTION
      ══════════════════════════════════════════════════════ */
 
-  /* 페이지에서 domain별 key를 부여한다. StrictMode의 재실행에서도 첫 질문은 한 번만 예약한다. */
+  const showCategories = useCallback(() => {
+    addMessageImmediate({ type: 'bot', content: '안녕하세요! 법률 상황 정리를 도와드릴게요.' });
+    const options = CATEGORIES.map(c => ({ value: c.label, label: c.label, icon: c.icon }));
+    options.push({ value: '_dont_know_category', label: '분야를 모르겠어요', icon: '🤔' });
+    addBotMessage({ type: 'options', content: '어떤 문제로 고민하고 계신가요?', options });
+  }, [addMessageImmediate, addBotMessage]);
+
   const initialized = useRef(false);
   const [restarted, setRestarted] = useState(false);
   useEffect(() => {
     if (initialized.current) return;
     initialized.current = true;
-    if (initialDomain && allDomainData[initialDomain]) {
-      startAfterDomain(initialDomain);
-    } else {
-      addBotMessage({
-        type: 'bot',
-        content: '안녕하세요! 법률 상황 정리를 도와드릴게요.',
-      }, () => {
-        later(() => {
-          setIsTyping(true);
-          later(() => {
-            setIsTyping(false);
-            const catOptions = CATEGORIES.map((c) => ({ value: c.label, label: c.label, icon: c.icon }));
-            catOptions.push({ value: '_dont_know_category', label: '분야를 모르겠어요', icon: '🤔' });
-            setMessages((prev) => [
-              ...prev,
-              {
-                id: nextId(),
-                type: 'options',
-                content: '어떤 문제로 고민하고 계신가요?',
-                options: catOptions,
-              },
-            ]);
-          }, typingDelay());
-        }, 200);
-      });
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+    if (initialDomain && allDomainData[initialDomain]) startAfterDomain(initialDomain);
+    else showCategories();
+  }, [initialDomain, allDomainData, startAfterDomain, showCategories]);
 
   /* ── Handle category select ── */
   const handleCategorySelect = useCallback(
@@ -1423,52 +1343,60 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     [addMessageImmediate, startAfterDomain],
   );
 
-  /* ── Handle back ── */
-  const handleBack = useCallback(() => {
-    if (currentPhase === 'diagnosis') {
-      // Legacy back
-      if (history.length <= 1) return;
-      setMultiSelectState({});
-      const newHistory = history.slice(0, -1);
-      const prevIndex = newHistory[newHistory.length - 1];
+  // 답변 직전의 불변 상태만 복원한다. 돌아간 이후의 문항·선택·결과는 모두 버린다.
+  const undo = useRef<Array<() => void>>([]);
+  const accept = (deferred = false) => {
+    if (!active) return;
+    undo.current.push(() => {
+      setMessages(messages);
+      setCurrentPhase(currentPhase);
+      setSelectedDomain(selectedDomain);
+      setSelectedLifeCategory(selectedLifeCategory);
+      setShowUnsupported(showUnsupported);
+      setSelectedPerspective(selectedPerspective);
+      setSelectedPerspectiveKey(selectedPerspectiveKey);
+      setSelectedSubtype(selectedSubtype);
+      setSelectedSubtypeLabel(selectedSubtypeLabel);
+      setFactCheckIndex(factCheckIndex);
+      setFactAnswers(factAnswers);
+      setEvidenceSelected(evidenceSelected);
+      setCurrentQuestionIndex(currentQuestionIndex);
+      setAnswers(answers);
+      setHistory(history);
+      setMultiSelectState(multiSelectState);
+    });
+    recordStep(deferred);
+  };
 
-      const leavingQ = questions[history[history.length - 1]];
-      const newAnswers = { ...answers };
-      if (leavingQ) delete newAnswers[leavingQ.field];
-      setAnswers(newAnswers);
+  const handleBack = () => {
+    conversation.current += 1;
+    setIsTyping(false);
+    undo.current.pop()?.();
+  };
 
-      setHistory(newHistory);
-      setCurrentQuestionIndex(prevIndex);
+  const confirmLegacy = () => {
+    accept(!Object.values(multiSelectState).some(Boolean));
+    handleMultiSelectConfirm();
+  };
 
-      setMessages((prev) => {
-        const optionIndices: number[] = [];
-        prev.forEach((m, i) => { if (m.type === 'options') optionIndices.push(i); });
-        if (optionIndices.length >= 2) {
-          const cutAt = optionIndices[optionIndices.length - 1];
-          let removeFrom = cutAt;
-          for (let i = cutAt - 1; i >= 0; i--) {
-            if (prev[i].type === 'user') { removeFrom = i; break; }
-          }
-          return prev.slice(0, removeFrom);
-        }
-        return prev;
-      });
-
-      const prevQ = questions[prevIndex];
-      if (prevQ) {
-        addBotMessage({
-          type: 'options',
-          content: prevQ.text,
-          options: prevQ.options.map((o) => ({ value: String(o.value), label: o.label })),
-        });
-      }
-    }
-    // For new flow phases, back is more complex - we simplify by allowing restart
-  }, [currentPhase, history, questions, answers, addBotMessage]);
+  const handleEvidenceConfirm = (skip: boolean) => {
+    const selected = Object.keys(evidenceSelected).filter(key => evidenceSelected[key]);
+    const deferred = skip || !selected.length;
+    accept(deferred);
+    const docs = deferred ? [] : selected.filter(key => key !== '_none' && key !== '_other');
+    const content = deferred ? '자료 선택 보류' : selected.includes('_none') ? '보유 자료 없음'
+      : [...docs, ...(selected.includes('_other') ? ['기타 자료'] : [])].join(', ');
+    addMessageImmediate({ type: 'user', content });
+    setCurrentPhase('result');
+    showNewFlowResult(docs, deferred);
+  };
 
   /* ── Handle restart ── */
   const handleRestart = useCallback(() => {
     started.current = false;
+    completed.current = false;
+    undo.current = [];
+    resetEvents();
     conversation.current += 1;
     setRestarted(true);
     setMessages([]);
@@ -1489,55 +1417,39 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     setEvidenceSelected({});
     setSelectedLifeCategory(null);
 
-    later(() => {
-      addBotMessage({
-        type: 'bot',
-        content: '안녕하세요! 법률 상황 정리를 도와드릴게요.',
-      }, () => {
-        const catOptions = CATEGORIES.map((c) => ({ value: c.label, label: c.label, icon: c.icon }));
-        catOptions.push({ value: '_dont_know_category', label: '분야를 모르겠어요', icon: '🤔' });
-        addBotMessage({
-          type: 'options',
-          content: '어떤 문제로 고민하고 계신가요?',
-          options: catOptions,
-        });
-      });
-    }, 100);
-  }, [addBotMessage, later]);
+    showCategories();
+  }, [resetEvents, showCategories]);
 
-  /* ── Handle option click (routes based on phase) ── */
-  const handleOptionClick = useCallback(
-    (value: string) => {
-      switch (currentPhase) {
-        case 'category':
-          handleCategorySelect(value);
-          break;
-        case 'dont-know-1':
-          handleLifeCategorySelect(value);
-          break;
-        case 'dont-know-2':
-          handleLifeSubcategorySelect(value);
-          break;
-        case 'dont-know-3':
-        case 'domain-select':
-          handleDomainSelect(value);
-          break;
-        case 'perspective':
-          handlePerspectiveSelect(value);
-          break;
-        case 'subtype':
-          handleSubtypeSelect(value);
-          break;
-        case 'fact-check':
-          handleFactCheckAnswer(value);
-          break;
-        case 'diagnosis':
-          handleAnswerSelect(value);
-          break;
-      }
-    },
-    [currentPhase, handleCategorySelect, handleLifeCategorySelect, handleLifeSubcategorySelect, handleDomainSelect, handlePerspectiveSelect, handleSubtypeSelect, handleFactCheckAnswer, handleAnswerSelect],
-  );
+  const handleOptionClick = (value: string) => {
+    accept();
+    switch (currentPhase) {
+      case 'category':
+        handleCategorySelect(value);
+        break;
+      case 'dont-know-1':
+        handleLifeCategorySelect(value);
+        break;
+      case 'dont-know-2':
+        handleLifeSubcategorySelect(value);
+        break;
+      case 'dont-know-3':
+      case 'domain-select':
+        handleDomainSelect(value);
+        break;
+      case 'perspective':
+        handlePerspectiveSelect(value);
+        break;
+      case 'subtype':
+        handleSubtypeSelect(value);
+        break;
+      case 'fact-check':
+        handleFactCheckAnswer(value);
+        break;
+      case 'diagnosis':
+        handleAnswerSelect(value);
+        break;
+    }
+  };
 
   /* ── Check if last options message is multiselect ── */
   const isCurrentMultiselect = (currentPhase === 'diagnosis' && currentQuestion?.type === 'multiselect') || currentPhase === 'evidence';
@@ -1600,56 +1512,10 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
                 {/* Multiselect (evidence or legacy multiselect) */}
                 {isCurrentMultiselect || msg.type === 'multiselect' ? (
                   <>
-                    {msg.options.map((opt) => {
-                      const checkState = currentPhase === 'evidence' ? evidenceSelected : multiSelectState;
-                      const setCheckState = currentPhase === 'evidence' ? setEvidenceSelected : setMultiSelectState;
-                      const isChecked = !!checkState[opt.value];
-
-                      // Handle "없음" exclusivity
-                      const handleChange = () => {
-                        if (opt.value === '_none') {
-                          // Uncheck everything else, toggle this
-                          if (isChecked) {
-                            setCheckState({});
-                          } else {
-                            setCheckState({ _none: true });
-                          }
-                        } else {
-                          // Uncheck "없음" if selecting something else
-                          setCheckState((prev: Record<string, boolean>) => {
-                            const next = { ...prev, [opt.value]: !prev[opt.value] };
-                            delete next['_none'];
-                            return next;
-                          });
-                        }
-                      };
-
-                      return (
-                        <label
-                          key={opt.value}
-                          className={`flex cursor-pointer items-center gap-3 rounded-xl border-2 px-4 py-3 text-left font-medium transition-all ${
-                            isChecked
-                              ? 'border-primary-500 bg-primary-50 text-primary-700'
-                              : 'border-gray-200 text-gray-700 hover:border-primary-500 hover:bg-primary-50'
-                          }`}
-                        >
-                          <input
-                            type="checkbox"
-                            checked={isChecked}
-                            onChange={handleChange}
-                            className="h-4 w-4 rounded border-gray-300 text-primary-600 focus:ring-primary-500"
-                          />
-                          {opt.icon && <span>{opt.icon}</span>}
-                          <span>{opt.label}</span>
-                        </label>
-                      );
-                    })}
-                    <button
-                      onClick={currentPhase === 'evidence' ? handleEvidenceConfirm : handleMultiSelectConfirm}
-                      className="mt-1 w-full rounded-xl bg-primary-600 px-4 py-3 text-base font-semibold text-white hover:bg-primary-700 transition-colors"
-                    >
-                      다음
-                    </button>
+                    <EvidenceChoices options={msg.options}
+                      selected={currentPhase === 'evidence' ? evidenceSelected : multiSelectState}
+                      setSelected={currentPhase === 'evidence' ? setEvidenceSelected : setMultiSelectState}
+                    />
                   </>
                 ) : (
                   /* Single select */
@@ -1688,27 +1554,13 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
                 )}
               </div>
             )}
-            {/* Show past options as disabled if not the last */}
-            {!isLastOptions && msg.options && (
-              <div className="flex flex-col gap-1 pl-2 opacity-50">
-                {msg.options.map((opt) => (
-                  <div
-                    key={opt.value}
-                    className="w-full text-left rounded-xl border border-gray-100 px-4 py-2 text-sm text-gray-400"
-                  >
-                    {opt.icon && <span className="mr-2">{opt.icon}</span>}
-                    {opt.label}
-                  </div>
-                ))}
-              </div>
-            )}
           </div>
         );
 
       case 'result':
         return (
           <div key={msg.id} className="w-full">
-            {msg.result && <ChatResultCard result={msg.result} answers={msg.answers ?? {}} domainName={domainMeta?.name ?? ''} domainKey={selectedDomain ?? undefined} onRestart={handleRestart} />}
+            {msg.result && <ChatResultCard completionRef={completed} deferred={msg.answers?.existing_docs === ''} result={msg.result} answers={msg.answers ?? {}} domainName={domainMeta?.name ?? ''} domainKey={selectedDomain ?? undefined} onRestart={handleRestart} />}
           </div>
         );
 
@@ -1723,6 +1575,8 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
                 answers={msg.answers ?? {}}
                 answerLabels={msg.subtypeResult.labels}
                 selectedEvidence={msg.subtypeResult.userEvidence}
+                deferred={msg.subtypeResult.deferred}
+                completionRef={completed}
                 domainName={domainMeta?.name ?? ''}
                 domainKey={selectedDomain ?? undefined}
                 procedure={selectedDomain && msg.subtypeResult.procedureId ? procedureData?.[selectedDomain] : undefined}
@@ -1739,26 +1593,32 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     }
   };
 
-  /* ── Determine if back button should show ── */
-  const showBackButton =
-    (currentPhase === 'diagnosis' && history.length > 1 && !isTyping);
-
-  /* 결과 화면 상단 간소화(2026-12-12): 히어로·진행 전 안내 띠를 숨기고 제목은 "{분야} 분야 · 상황 정리 결과", 버튼은 "다시 시작".
-     360px 에서 제목은 truncate, 버튼은 줄바꿈 금지(shrink-0). 진행 중 화면은 기존 그대로. */
+  const facts = currentPhase === 'fact-check' && currentSubtypeData && selectedPerspectiveKey
+    ? resolveFactChecks(currentSubtypeData, selectedPerspectiveKey, selectedSubtype).length : 0;
+  const stages = currentSubtypeData
+    ? ['상황 선택', '사실 확인', '자료 확인', '결과']
+    : ['상황 선택', '질문 답변', '결과'];
+  const stage = currentPhase === 'result' ? stages.length - 1
+    : currentPhase === 'evidence' ? 2
+    : currentPhase === 'fact-check' || currentPhase === 'diagnosis' ? 1 : 0;
+  const selectedCount = Object.values(evidenceSelected).filter(Boolean).length;
   const isResultPhase = currentPhase === 'result';
-  const Heading = isResultPhase ? 'h1' : 'h2';
+  const Heading = engaged ? 'h1' : 'h2';
   const headerTitle = isResultPhase
     ? `${domainMeta?.name ? `${domainMeta.name} 분야 · ` : ''}상황 정리 결과`
-    : '로앤가이드 상황정리';
+    : domainMeta ? domainMeta.name + ' 상황 정리' : '로앤가이드 상황정리';
 
   return (
     <>
-    {!isResultPhase && (restarted && restartHero ? restartHero : hero)}
-    <div id="chat-questions" className="chat-session flex flex-col h-[calc(100vh-4rem)] md:h-[calc(100vh-4rem)] bg-gray-50">
+    {!engaged && (restarted && restartHero ? restartHero : hero)}
+    <div ref={sessionRef} id="chat-questions" data-engaged={engaged} className="chat-session flex flex-col h-[calc(100vh-4rem)] md:h-[calc(100vh-4rem)] bg-gray-50">
       {/* Header */}
       <div className="report-hide flex items-center justify-between gap-2 border-b border-gray-200 bg-white px-4 py-3" data-chat-header={isResultPhase ? 'result' : 'progress'}>
         <div className="flex min-w-0 items-center gap-2">
-          {!isResultPhase && <img src="/lawnguide/art/mark.svg" width={23} height={23} alt="" />}
+          {engaged && (
+            <button className="chat-back" type="button" onClick={handleBack}>이전 질문</button>
+          )}
+          {!engaged && <img src="/lawnguide/art/mark.svg" width={23} height={23} alt="" />}
           <Heading className={`truncate font-bold text-gray-800 ${isResultPhase ? 'text-[15px] tracking-tight md:text-base md:tracking-normal' : 'text-base'}`}>{headerTitle}</Heading>
         </div>
         <button
@@ -1768,9 +1628,14 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
           {isResultPhase ? '다시 시작' : '처음부터 다시 시작'}
         </button>
       </div>
-      {!isResultPhase && (
-        <div className="report-hide bg-primary-50 px-4 py-2 text-center">
-          <p className="text-xs text-primary-700">변호사 만나기 전, AI가 빠르게 대응 전략을 세워드립니다.</p>
+      {selectedDomain && (
+        <div className="chat-progress report-hide" aria-label="진단 진행 단계" role="list">
+          {stages.map((label, i) => (
+            <span role="listitem" key={label} aria-current={i === stage ? 'step' : undefined}
+              data-reached={i <= stage}>
+              {label}{i === 1 && facts > 0 ? ' ' + Math.min(factCheckIndex + 1, facts) + '/' + facts : ''}
+            </span>
+          ))}
         </div>
       )}
 
@@ -1779,12 +1644,11 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
       {/* Messages area */}
       <div ref={scrollRef} className="chat-stream flex-1 overflow-y-auto px-4 py-6 space-y-4">
         {messages.map((msg, i) => {
-          const lastUserIdx = messages.reduce((acc, m, idx) => m.type === 'user' ? idx : acc, -1);
-          const isScrollTarget = i === lastUserIdx + 1 && i > 0;
+          const isScrollTarget = i === messages.length - 1;
           return (
             /* data-report: 인쇄 시 결과 카드만 남기고 대화 기록은 숨긴다(globals.css @media print). */
-            <div key={msg.id} data-report={msg.type === 'result' || msg.type === 'subtype-result' ? 'keep' : 'hide'}>
-              {isScrollTarget && <div ref={lastBotRef} />}
+            <div key={msg.id} data-latest-reply={i === latestReply ? true : undefined}
+              ref={isScrollTarget ? lastBotRef : undefined} tabIndex={isScrollTarget ? -1 : undefined} data-report={msg.type === 'result' || msg.type === 'subtype-result' ? 'keep' : 'hide'}>
               {renderMessage(msg, i)}
             </div>
           );
@@ -1793,24 +1657,27 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         {/* Typing indicator */}
         {isTyping && (
           <div>
-            {messages.length > 0 && messages[messages.length - 1].type === 'user' && <div ref={lastBotRef} />}
             <TypingIndicator />
           </div>
         )}
 
-        {/* Invisible scroll anchor */}
-        <div ref={bottomRef} />
       </div>
 
-      {/* Bottom actions */}
-      {showBackButton && (
-        <div className="border-t border-gray-200 bg-white px-4 py-3">
-          <button
-            onClick={handleBack}
-            className="text-sm font-medium text-gray-500 hover:text-primary-600 transition-colors"
-          >
-            ← 이전으로
-          </button>
+      {active && currentPhase === 'diagnosis' && isCurrentMultiselect && (
+        <div className="chat-confirm report-hide">
+          <button className="chat-submit" onClick={confirmLegacy}>다음</button>
+          {inLegacyDocs && !Object.values(multiSelectState).some(Boolean) && (
+            <button className="chat-skip" onClick={confirmLegacy}>자료 선택은 나중에 할게요</button>
+          )}
+        </div>
+      )}
+
+      {active && currentPhase === 'evidence' && (
+        <div className="chat-confirm report-hide">
+          <button className="chat-submit" onClick={() => handleEvidenceConfirm(false)}>무료 진단 결과 보기</button>
+          {selectedCount
+            ? <span aria-live="polite">{evidenceSelected._none ? '보유 자료 없음' : selectedCount + '개 선택됨'}</span>
+            : <button className="chat-skip" onClick={() => handleEvidenceConfirm(true)}>자료 선택은 나중에 할게요</button>}
         </div>
       )}
 

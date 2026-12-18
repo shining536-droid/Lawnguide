@@ -1,5 +1,7 @@
 'use client';
 
+import { useDiagnosisEvents } from '@/lib/use-diagnosis-events';
+import EvidenceChoices from './EvidenceChoices';
 import DiagnosisSafety from './DiagnosisSafety';
 
 import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
@@ -98,6 +100,21 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
   const [multiSelectState, setMultiSelectState] = useState<Record<string, boolean>>({});
 
   const currentQuestion = questions[currentIndex];
+  const snapshots = useRef<Array<{ answers: typeof answers; choices: typeof multiSelectState }>>([]);
+  const docs = currentQuestion?.field === 'existing_docs';
+  // 안전 안내로 곧바로 종료했는지 추론할 수 없도록 이혼은 첫 질문까지만 세부 계측한다.
+  const step = !currentQuestion || finished || redirect || (domain === 'divorce' && history.length > 1)
+    ? null : docs ? 'evidence' : 'question';
+  const { answer: recordStep, reset: resetEvents } = useDiagnosisEvents('diagnosis_route', step,
+    history.filter(i => questions[i]?.field !== 'existing_docs').length);
+
+  const screenRef = useRef<HTMLDivElement>(null);
+  const moved = useRef(false);
+  useEffect(() => {
+    if (!moved.current) return;
+    screenRef.current?.scrollIntoView?.({ block: 'start', behavior: 'instant' });
+    screenRef.current?.focus({ preventScroll: true });
+  }, [currentIndex, finished, redirect]);
 
   /* ─── /diagnosis 퍼널 계측 (situation_start → situation_complete) ───
      기존 이벤트(chat_start·chat_complete·diagnosis_save·diagnosis_share)는 /chat 결과카드에서 발사되는 것이라
@@ -145,36 +162,32 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     });
   }, [finished, finishedResult, trackDiagnosis, domain]);
 
-  // Calculate effective total: exclude branched questions not on the user's path
-  const effectiveTotal = useMemo(() => {
-    if (questions.some(q => q.next_if?.length)) {
-      // 앞선 선택으로 생략된 문항을 제외하고, 남아 있는 최장 경로만 센다.
-      const lengths = new Map<string, number>();
-      const remaining = (q: Question): number => {
-        const known = lengths.get(q.id);
-        if (known !== undefined) return known;
-        lengths.set(q.id, 0);
-        const length = 1 + Math.max(0, ...q.options.map(option => {
-          const id = nextStepId(q, String(option.value), answers);
-          const child = questions.find(item => item.id === id);
-          return child ? remaining(child) : 0;
-        }));
-        lengths.set(q.id, length);
-        return length;
-      };
-      return history.length - 1 + remaining(currentQuestion);
-    }
-    const branchPrefixes = new Set<string>();
-    for (const q of questions) {
-      const match = q.id.match(/^Q_(V|A|F|P|R|C)/);
-      if (match) branchPrefixes.add(match[1]);
-    }
-    if (branchPrefixes.size === 0) return questions.length - (q1Skip ? 1 : 0);
-
-    const branchedQuestions = questions.filter((q) => /^Q_(V|A|F|P|R|C)\d/.test(q.id));
-    const branchGroupSize = Math.floor(branchedQuestions.length / branchPrefixes.size);
-    return questions.length - branchGroupSize * Math.max(0, branchPrefixes.size - 1) - (q1Skip ? 1 : 0);
-  }, [questions, q1Skip, answers, history.length, currentQuestion]);
+  // 이전 답을 반영해 지금 가능한 최장 경로를 계산한다. 앞으로 갈라질 경로는 상한으로 표시한다.
+  const [minimum, maximum] = useMemo(() => {
+    if (!currentQuestion) return [history.length, history.length];
+    const keys = Array.from(new Set(['perspective', ...questions.flatMap(q => q.next_if?.map(r => r.field) ?? [])]));
+    type Range = [number, number];
+    const lengths = new Map<string, Range>();
+    const remaining = (q: Question, state: Record<string, string>): Range => {
+      const key = JSON.stringify([q.id, ...keys.map(k => state[k])]);
+      const known = lengths.get(key);
+      if (known !== undefined) return known;
+      lengths.set(key, [0, 0]);
+      const paths = q.options.map((option): Range => {
+        const value = String(option.value);
+        const next = keys.includes(q.field) ? { ...state, [q.field]: value } : state;
+        const child = questions.find(item => item.id === nextStepId(q, value, next));
+        return child ? remaining(child, next) : [0, 0];
+      });
+      const range: Range = paths.length ? [
+        1 + Math.min(...paths.map(p => p[0])),
+        1 + Math.max(...paths.map(p => p[1])),
+      ] : [1, 1];
+      lengths.set(key, range);
+      return range;
+    };
+    return remaining(currentQuestion, answers).map(n => history.length - 1 + n);
+  }, [questions, answers, history.length, currentQuestion]);
 
   const advanceToNext = useCallback(
     (nextId: string | undefined) => {
@@ -197,75 +210,50 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     [questions]
   );
 
-  const handleSelect = useCallback(
-    (value: string) => {
-      if (!currentQuestion) return;
-      fireStartOnce();
-
-      const newAnswers = { ...answers, [currentQuestion.field]: value };
-      setAnswers(newAnswers);
-
-      const nextId = nextStepId(currentQuestion, value, newAnswers);
-      advanceToNext(nextId);
-    },
-    [answers, currentQuestion, advanceToNext, fireStartOnce]
-  );
-
-  const handleMultiSelectConfirm = useCallback(() => {
+  const handleSelect = (value: string) => {
     if (!currentQuestion) return;
+    moved.current = true;
+    snapshots.current.push({ answers, choices: multiSelectState });
     fireStartOnce();
-    const selected = Object.entries(multiSelectState)
-      .filter(([, v]) => v)
-      .map(([k]) => k);
-    const value = selected.join(',');
+    recordStep(docs && !value);
     const newAnswers = { ...answers, [currentQuestion.field]: value };
     setAnswers(newAnswers);
     setMultiSelectState({});
-
     advanceToNext(nextStepId(currentQuestion, value, newAnswers));
-  }, [answers, currentQuestion, multiSelectState, advanceToNext, fireStartOnce]);
+  };
 
-  const handleBack = useCallback(() => {
-    if (redirect) {
-      setRedirect(null);
-      return;
+  const handleBack = () => {
+    const previous = snapshots.current.pop();
+    if (!previous) return;
+    setAnswers(previous.answers);
+    setMultiSelectState(previous.choices);
+    if (!finished && !redirect) {
+      setHistory(history.slice(0, -1));
+      setCurrentIndex(history[history.length - 2]);
     }
-    if (history.length <= 1) return;
-    setMultiSelectState({});
-
-    // Pop the current entry from history
-    const newHistory = history.slice(0, -1);
-    const prevIndex = newHistory[newHistory.length - 1];
-
-    // Remove the answer for the question we're leaving
-    const leavingQuestion = questions[history[history.length - 1]];
-    if (leavingQuestion) {
-      const newAnswers = { ...answers };
-      delete newAnswers[leavingQuestion.field];
-      setAnswers(newAnswers);
-    }
-
-    setHistory(newHistory);
-    setCurrentIndex(prevIndex);
-  }, [history, answers, questions, redirect]);
+    setFinished(false);
+    setRedirect(null);
+  };
 
   const handleRestart = useCallback(() => {
     // "다시 정리하기" 는 새로운 진단 1회다. 다시 답하면 start, 다시 끝내면 complete 가 각각 1회 더 발사된다.
     startFired.current = false;
     completeFired.current = false;
+    snapshots.current = [];
+    resetEvents();
     setAnswers(q1Skip?.answers ?? {});
     setCurrentIndex(q1Skip?.startIndex ?? 0);
     setHistory([q1Skip?.startIndex ?? 0]);
     setMultiSelectState({});
     setFinished(false);
     setRedirect(null);
-  }, [q1Skip]);
+  }, [q1Skip, resetEvents]);
 
   // Redirect screen
   if (redirect) {
     const info = REDIRECTS[redirect];
     return (
-      <div>
+      <div ref={screenRef} tabIndex={-1} className="scroll-mt-20">
         <div className="rounded-xl border border-gray-200 bg-white p-8 shadow-sm text-center">
           <p className="mb-6 text-lg text-gray-700">{info?.message ?? '별도 상황 정리를 이용해주세요.'}</p>
           <Link
@@ -290,7 +278,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     // 안전 안내를 요청한 경우 다른 답변이나 자료 준비를 요구하지 않는다.
     if (domain === 'divorce' && result.type_id === 'TYPE_VIOLENCE') {
       return (
-        <div className="diagnosis-result space-y-5">
+        <div ref={screenRef} tabIndex={-1} className="scroll-mt-20 diagnosis-result space-y-5">
           <section role="alert" className="rounded-xl border-2 border-red-300 bg-white p-5 shadow-sm">
             <h2 className="text-xl font-bold text-red-800">지금은 안전이 먼저예요</h2>
             <p className="mt-3 leading-relaxed">당장 위험하다면 가능한 한 안전한 곳으로 이동하고 112에 신고하세요. 질문을 더 진행할 필요는 없어요.</p>
@@ -299,6 +287,7 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
             <a href="tel:1366" className="mt-3 block rounded-xl border border-primary-600 px-5 py-3 text-center font-bold text-primary-700">1366 상담 전화</a>
             <p className="mt-4 text-sm text-gray-600">전화하면 기기에 통화 기록이 남을 수 있어요.</p>
           </section>
+          <button type="button" className="btn-secondary" onClick={handleBack}>이전 질문</button>
           <button type="button" className="btn-secondary" onClick={handleRestart}>처음부터 다시 정리하기</button>
         </div>
       );
@@ -312,12 +301,13 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
       : undefined;
 
     return (
-      <div className="diagnosis-result">
+      <div ref={screenRef} tabIndex={-1} className="scroll-mt-20 diagnosis-result">
         {/* 조작 버튼 행은 인쇄본에서 숨긴다 (report-hide). 리포트 저장 버튼은
             ResultCard 상단 배너에도 있어 여기서 가려도 접근성이 떨어지지 않는다. */}
         <div className="report-hide mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <h2 className="text-xl font-bold text-navy-700 md:text-2xl">준비사항 확인</h2>
           <div className="grid grid-cols-2 gap-2 md:flex md:items-center">
+            <button onClick={handleBack} className="btn-secondary btn-sm">이전 질문</button>
             <ShareButtons />
             <button
               onClick={handleRestart}
@@ -343,10 +333,11 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
   if (!currentQuestion) return null;
 
   return (
-    <div className="diagnosis-step">
+    <div className="diagnosis-step" ref={screenRef} tabIndex={history.length > 1 ? -1 : undefined}>
       <ProgressBar
         current={history.length}
-        total={effectiveTotal}
+        total={maximum}
+        minimum={minimum}
         stage={currentQuestion.stage}
       />
 
@@ -363,31 +354,21 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
 
         {currentQuestion.type === 'multiselect' ? (
           <div className="space-y-2.5">
-            {currentQuestion.options.map((option) => (
-              <label
-                key={String(option.value)}
-                className="flex cursor-pointer items-center gap-3 rounded-xl border border-gray-200 px-5 py-3.5 text-base text-gray-700 transition-colors hover:border-primary-300 hover:bg-primary-50"
+            <EvidenceChoices key={currentQuestion.id} options={currentQuestion.options}
+              selected={multiSelectState} setSelected={setMultiSelectState} />
+            <div className="diagnosis-actions">
+              <button
+                onClick={() => handleSelect(Object.keys(multiSelectState).filter(k => multiSelectState[k]).join(','))}
+                className="btn-primary w-full"
               >
-                <input
-                  type="checkbox"
-                  checked={!!multiSelectState[String(option.value)]}
-                  onChange={() =>
-                    setMultiSelectState((prev) => ({
-                      ...prev,
-                      [String(option.value)]: !prev[String(option.value)],
-                    }))
-                  }
-                  className="h-4 w-4 rounded border-gray-300 text-primary-600 focus:ring-primary-500"
-                />
-                {option.label}
-              </label>
-            ))}
-            <button
-              onClick={handleMultiSelectConfirm}
-              className="btn-primary mt-4 w-full"
-            >
-              다음
-            </button>
+                다음
+              </button>
+              {docs && !Object.values(multiSelectState).some(Boolean) && (
+                <button type="button" onClick={() => handleSelect('')} className="min-h-11 text-sm font-medium text-blue-800">
+                  자료 선택은 나중에 할게요
+                </button>
+              )}
+            </div>
           </div>
         ) : (
           <div className="space-y-3">
