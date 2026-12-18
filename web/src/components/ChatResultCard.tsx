@@ -10,10 +10,10 @@ import {
   LegalIssues,
   EvidenceSplit,
   LawyerQuestions,
-  ReportSaveBanner,
-  ReportPrintTitle,
 } from './consult-report';
 import { renderTemplate } from '@/lib/diagnosis-summary';
+import { ConsultTools } from './ConsultTools';
+import { consultationFor, questionsFor } from '@/lib/consultation';
 import ResultLawyerAds from './lawyer/ResultLawyerAds';
 
 /**
@@ -43,6 +43,8 @@ interface ChatResultCardProps {
   procedure?: ChatProcedure;
   procedureId?: string;
   consultationTopic?: string;
+  role?: string;
+  subtype?: string;
   onRestart?: () => void;
 }
 
@@ -302,14 +304,13 @@ function ProcedureDeadlinesSection({ deadlines, sourceUrls }: { deadlines: { lab
 }
 
 /* ─── Main Component ─── */
-export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, deferred, emergency, completionRef, domainName, domainKey, procedure, procedureId, consultationTopic, onRestart }: ChatResultCardProps) {
+export default function ChatResultCard({ result, answers, answerLabels, selectedEvidence, deferred, emergency, completionRef, domainName, domainKey, procedure, procedureId, consultationTopic, role, subtype, onRestart }: ChatResultCardProps) {
   const flow = procedureId ? procedure?.all_flows.find(item => item.id === procedureId) : undefined;
-  const allDocs = [
-    ...(result.checklist_priority ?? []),
-    ...(result.checklist_optional ?? []),
-  ];
+  const plan = consultationFor({ domain: domainKey ?? '', role, subtype, answers, result,
+    safety: consultationTopic === 'divorceSafety' || !!emergency?.support });
+  const allDocs = plan.docs;
 
-  const { checkedDocs, toggleDoc, evidenceBuckets } = useEvidenceChecklist(
+  const { checkedDocs, toggleDoc, evidenceBuckets, edited } = useEvidenceChecklist(
     allDocs, selectedEvidence ?? answers.existing_docs?.split(',') ?? [],
   );
 
@@ -380,9 +381,11 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
 
   /* ─── 상담 준비 리포트용 파생값 (AI 호출 없음, answers/result 만 사용) ───
      FIELD_LABELS 에 없는 key 는 buildFacts 가 버리므로 영문 field 명이 노출되지 않는다. */
-  const facts = buildFacts(answers, answerLabels);
+  const visibleAnswers = edited ? { ...answers, existing_docs: evidenceBuckets.ready.join(',') } : answers;
+  const facts = buildFacts(visibleAnswers, answerLabels);
+  const questions = questionsFor(plan, evidenceBuckets.ready, evidenceBuckets.todo, deferred);
   const summary = result.status_summary_template && answers
-    ? renderTemplate(result.status_summary_template, answers) : result.status_summary;
+    ? renderTemplate(result.status_summary_template, visibleAnswers) : result.status_summary;
   const [first, ...remaining] = result.first_action?.items ?? [];
   const hasMore = !!(result.actions.today?.length || result.actions.this_week?.length || result.key_checkpoints?.length);
   const { caution, do_not, important } = result.actions;
@@ -392,7 +395,6 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
     <div className="chat-report bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden">
       {/* ═══ Header ═══ */}
       <div className="px-4 pt-4 pb-4 sm:px-5 sm:pt-5">
-        <ReportPrintTitle domainName={domainName} />
         <div className="chat-report-title flex items-center justify-between mb-2">
           <h3 className="text-lg font-bold text-gray-900">{domainName} 진단 결과</h3>
           <RiskBadge level={result.risk_level} />
@@ -428,7 +430,9 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
 
         {/* ═══ 상담 준비 리포트 저장 (상단) — 하단까지 스크롤하지 않아도 보이게 ═══ */}
         <div className="mt-4">
-          <ReportSaveBanner onPrint={handleSaveClick} />
+          <ConsultTools domainName={domainName} label={result.type_name} summary={summary} plan={plan}
+            buckets={evidenceBuckets} questions={questions} deferred={deferred} onPrint={handleSaveClick}
+            actions={first ? [first, ...remaining] : result.actions.today ?? []} />
         </div>
       </div>
 
@@ -521,7 +525,9 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
         {/* ═══ 2.5. 자료 준비 상태 — 이미 준비된 / 추가로 준비하면 좋은 자료 ═══
              아래 체크리스트와 같은 데이터를 쓰지만, 상담 전에 "무엇이 비었는지" 를
              한눈에 보여주는 것이 리포트의 핵심 가치라 별도 블록으로 먼저 보여준다. */}
-        <EvidenceSplit deferred={deferred} buckets={evidenceBuckets} />
+        <div id="consult-materials" tabIndex={-1} className="scroll-mt-24">
+          <EvidenceSplit deferred={deferred} buckets={evidenceBuckets} />
+        </div>
 
         {/* ═══ 3. 준비서류 ═══ */}
         {allDocs.length > 0 && (
@@ -530,7 +536,7 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
               icon={<svg className="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" /></svg>}
               title="준비서류"
             />
-            <p className="text-xs text-gray-500 mb-3">체크하면서 준비 상황을 확인하세요</p>
+            <p className="text-xs text-gray-500 mb-3">{plan.tip}</p>
             <div className="space-y-2">
               {allDocs.map((doc, i) => (
                 <DocCheckbox
@@ -557,6 +563,8 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
           </div>
         )}
 
+        <LawyerQuestions questions={questions} />
+
         {/* ═══ 3.5. 이렇게 진행됩니다 (procedure 데이터 — 기한은 단계 안에 통합) ═══ */}
         {procedure && flow && (
           <ProcedureFlowSection primary={flow} agencies={procedure.agency_names} />
@@ -566,10 +574,6 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
         {procedure && flow && procedure.agency_names && procedure.agency_names.length > 0 && (
           <ProcedureAgenciesSection agencies={procedure.agency_names} sourceUrls={procedure.source_urls} />
         )}
-
-        {/* ═══ 3.7. 변호사에게 물어볼 질문 ═══
-             우리가 판단을 내리는 섹션이 아니라 사용자가 상담에서 던질 질문 목록이다. */}
-        <LawyerQuestions domainKey={consultationTopic ?? domainKey} />
 
         {/* ═══ 4. 주의할 점 ═══ */}
         {hasCaution && (

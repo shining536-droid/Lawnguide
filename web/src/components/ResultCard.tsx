@@ -5,7 +5,7 @@ import type { ResultEntry, DocumentItem, KeyCheckpoint, TimelineStep, FirstActio
 interface ResultCardProps {
   result: ResultEntry;
   answers?: Record<string, string>;
-  /** 도메인 id. 변호사 질문 목록(LAWYER_QUESTIONS) 조회에 사용. */
+  /** 도메인 id. 분야별 가이드와 상담 준비 자료를 선택한다. */
   domain?: string;
   /** 표시용 도메인명. 인쇄 머리글에 들어간다. */
   domainName?: string;
@@ -15,12 +15,12 @@ import {
   useEvidenceChecklist,
   EvidenceSplit,
   LawyerQuestions,
-  ReportSaveBanner,
   SaveReportButton,
-  ReportPrintTitle,
   FactTimeline,
   buildFacts,
 } from './consult-report';
+import { ConsultTools } from './ConsultTools';
+import { consultationFor, questionsFor } from '@/lib/consultation';
 import ResultLawyerAds from './lawyer/ResultLawyerAds';
 
 import { renderTemplate } from '@/lib/diagnosis-summary';
@@ -440,16 +440,15 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
   /* 상담 준비 리포트: 체크리스트를 '이미 준비된 / 추가로 준비하면 좋은' 으로 3분류.
      AI 호출 없이 result.checklist_* + answers 만 사용한다. */
   const deferred = answers?.existing_docs === '';
-  const reportDocs = [
-    ...(result.checklist_priority ?? []),
-    ...(result.checklist_optional ?? []),
-  ];
-  const fallback = (result.documents ?? []).map((doc): DocumentItem =>
-    typeof doc === 'string' ? { label: doc, status: 'need' } : doc,
+  const plan = consultationFor({ domain: domain ?? '', answers: answers ?? {}, result });
+  const reportDocs = plan.docs;
+  const { checkedDocs, toggleDoc, evidenceBuckets, edited } = useEvidenceChecklist(
+    reportDocs, answers?.existing_docs?.split(',') ?? [],
   );
-  const { checkedDocs, toggleDoc, evidenceBuckets } = useEvidenceChecklist(
-    reportDocs.length ? reportDocs : fallback, answers?.existing_docs?.split(',') ?? [],
-  );
+  const visibleAnswers = edited ? { ...answers, existing_docs: evidenceBuckets.ready.join(',') } : answers;
+  const summary = result.status_summary_template && visibleAnswers
+    ? renderTemplate(result.status_summary_template, visibleAnswers) : result.status_summary;
+  const questions = questionsFor(plan, evidenceBuckets.ready, evidenceBuckets.todo, deferred);
   const isOk = result.type_id === 'TYPE_OK';
 
   // 같은 행동은 가장 먼저 나오는 곳에 남긴다. 기한이나 예외가 한 글자라도 다르면 보존한다.
@@ -465,7 +464,7 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
   const today = unique(actions?.today);
   const thisWeek = unique(actions?.this_week);
   const buttons = [
-    { target: 'checklist', label: '체크리스트 보기', available: reportDocs.length || fallback.length },
+    { target: 'checklist', label: '체크리스트 보기', available: reportDocs.length },
     { target: 'institutions', label: '무료 상담 기관', available: result.connections?.public?.length },
   ].filter(btn => btn.available).map(({ target, label }) =>
     first?.buttons?.find(btn => btn.target === target) ?? { target, label }
@@ -509,7 +508,6 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
 
   return (
     <div className="space-y-5 md:space-y-6">
-      <ReportPrintTitle domainName={domainName} />
 
       {/* [A] Safety Warning */}
       {result.safety_warning && <SafetyWarning message={result.safety_warning} />}
@@ -518,10 +516,11 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       {first && <FirstActionBox firstAction={{ ...first, items: firstItems, buttons }} onScrollTo={scrollTo} />}
 
       {/* [C] Status Summary */}
-      <StatusSummary result={result} answers={answers} />
+      <StatusSummary result={result} answers={visibleAnswers} />
 
       {/* 상담 준비 리포트 저장 (상단) — 하단까지 스크롤하지 않아도 보이게 */}
-      <ReportSaveBanner />
+      <ConsultTools domainName={domainName ?? ''} label={result.type_name} plan={plan} summary={summary}
+        buckets={evidenceBuckets} questions={questions} deferred={deferred} actions={[...firstItems, ...today, ...thisWeek]} />
 
       {/* [D] Key Checkpoints */}
       {result.key_checkpoints && result.key_checkpoints.length > 0 && (
@@ -543,20 +542,27 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       {result.timeline_steps && result.timeline_steps.length > 0 && <Timeline steps={result.timeline_steps} />}
 
       {/* [H] Prep Memo */}
-      {answers && Object.keys(answers).length > 0 && <PrepMemo answers={answers} />}
+      {visibleAnswers && Object.keys(visibleAnswers).length > 0 && <PrepMemo answers={visibleAnswers} />}
 
       {/* 자료 준비 상태 — 이미 준비된 / 추가로 준비하면 좋은 자료 */}
-      <EvidenceSplit deferred={deferred} buckets={evidenceBuckets} />
+      <div id="consult-materials" tabIndex={-1} className="scroll-mt-24">
+        <EvidenceSplit deferred={deferred} buckets={evidenceBuckets} />
+        <p className="mt-3 text-sm leading-relaxed text-slate-700">{plan.tip}</p>
+      </div>
 
       {/* [I] Checklist */}
       <PriorityChecklist
-        priority={result.checklist_priority}
-        optional={result.checklist_optional}
+        priority={plan.primary}
+        optional={plan.additional}
         deferred={deferred}
-        fallback={fallback}
+        fallback={[]}
         checkedDocs={checkedDocs}
         toggleDoc={toggleDoc}
       />
+
+      <section className="rounded-xl border border-gray-200 bg-white p-4 shadow-sm md:p-8">
+        <LawyerQuestions questions={questions} />
+      </section>
 
       {/* Caution Items */}
       {actions?.caution && actions.caution.length > 0 && <CautionSection items={actions.caution} />}
@@ -574,10 +580,6 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       {/* [L] Related Systems & Legal Basis */}
       <LegalInfo result={result} />
 
-      {/* 변호사에게 물어볼 질문 */}
-      <section className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm md:p-8">
-        <LawyerQuestions domainKey={['혐의', '사실과다름', '임대인'].includes(answers?.perspective ?? '') ? 'COMMON' : domain} />
-      </section>
 
       {/* 리포트 저장 (하단) */}
       <SaveReportButton variant="subtle" />

@@ -15,6 +15,7 @@
  *    (globals.css 의 @media print 규칙과 짝).
  */
 
+import { CopyConsultText } from './ConsultTools';
 import { useState } from 'react';
 import { factValue } from '@/lib/diagnosis-summary';
 import { FIELD_LABELS } from '@/data/answer-field-labels';
@@ -132,7 +133,7 @@ export function useEvidenceChecklist(
     todo: docs.filter((_, i) => !checkedDocs[i]).map(doc => doc.label),
     unsure: evidence.filter(item => !docs.some(doc => docKey(doc.label) === docKey(item))),
   };
-  return { checkedDocs, toggleDoc, evidenceBuckets };
+  return { checkedDocs, toggleDoc, evidenceBuckets, edited: Object.keys(changes).length > 0 };
 }
 
 export function EvidenceSplit({ buckets, deferred }: { buckets: EvidenceBuckets; deferred?: boolean }) {
@@ -190,94 +191,12 @@ export function EvidenceSplit({ buckets, deferred }: { buckets: EvidenceBuckets;
 
 /* ─── 4. 변호사에게 물어볼 질문 ─────────────────────────────── */
 
-/**
- * 도메인별 질문. 우선 적용 7개 도메인은 개별 작성, 나머지는 COMMON 폴백.
- * 우리가 답을 주는 섹션이 아니라 **사용자가 변호사에게 던지는 문장**이므로
- * 톤 리스크가 가장 낮다. 판단·확정 표현을 쓰지 않는다.
- */
-export const LAWYER_QUESTIONS: Record<string, string[]> = {
-  wage: [
-    '이 자료만으로 임금체불 진정이 가능한가요?',
-    '노동청 진정과 민사청구 중 무엇을 먼저 해야 하나요?',
-    '회사가 일부만 지급한 경우 어떻게 대응해야 하나요?',
-    '소멸시효 3년이 지난 기간은 회수 방법이 없나요?',
-  ],
-  divorceSafety: [
-    '상대방과 직접 만나지 않고 절차를 진행하려면 어떻게 해야 하나요?',
-    '거주지와 연락처를 보호하려면 어떤 신청이 필요한가요?',
-    '보호조치가 필요할 때 어디에 먼저 요청하면 되나요?',
-  ],
-  divorce: [
-    '협의이혼으로 가능한지, 재판이혼이 필요한지 봐야 하나요?',
-    '재산분할에서 먼저 정리할 자료는 무엇인가요?',
-    '양육비·친권·면접교섭을 같이 정리해야 하나요?',
-    '상대방 명의 재산이 분할 대상에 들어갈 수 있나요?',
-  ],
-  fraud: [
-    '형사 고소와 민사 회수를 병행해야 하나요?',
-    '현재 증거로 기망행위를 입증할 수 있나요?',
-    '합의가 가능한 경우 어떤 문구를 조심해야 하나요?',
-    '상대방 재산을 모를 때 회수 실효성은 어떻게 판단하나요?',
-  ],
-  'traffic-accident': [
-    '합의 전 추가 치료나 후유증 가능성을 더 확인해야 하나요?',
-    '보험사 제시 금액이 적정한지 어떻게 판단하나요?',
-    '과실비율을 다투는 것이 실익이 있나요?',
-    '이미 합의했는데 증상이 남으면 추가 청구가 되나요?',
-  ],
-  'jeonse-fraud': [
-    '임차권등기, 지급명령, 소송 중 어떤 순서가 맞나요?',
-    '전세사기 피해자 지원제도 신청 대상인지 확인해야 하나요?',
-    '지금 이사하면 대항력이 사라지나요?',
-    '경매로 넘어갔을 때 배당 순위는 어떻게 되나요?',
-  ],
-  unemployment: [
-    '제 이직 사유가 수급 자격에 해당하는지 봐야 하나요?',
-    '이직확인서 사유가 실제와 다르면 어떻게 정정하나요?',
-    '피보험단위기간이 부족해 보이는데 합산 방법이 있나요?',
-    '수급 중 아르바이트 신고 기준은 어떻게 되나요?',
-  ],
-  inheritance: [
-    '상속포기와 한정승인 중 어느 쪽을 검토해야 하나요?',
-    '3개월 기간이 지났는데 아직 방법이 있나요?',
-    '피상속인 채무 규모를 어떻게 확인하나요?',
-    '유류분 청구가 가능한 상황인지 봐야 하나요?',
-  ],
-  COMMON: [
-    '제 상황에서 지금 가장 먼저 해야 할 일은 무엇인가요?',
-    '지금 가진 자료로 부족한 부분은 무엇인가요?',
-    '놓치면 안 되는 기한이 있나요?',
-    '예상되는 절차와 소요 기간, 비용은 어느 정도인가요?',
-  ],
-};
-
-export function getLawyerQuestions(domainKey?: string): string[] {
-  const own = domainKey && domainKey !== 'COMMON' ? LAWYER_QUESTIONS[domainKey] : undefined;
-  // 도메인 전용 질문 + 공통 질문 중 비용·기간 1개를 붙여 상담 실무에 바로 쓰이게 한다.
-  if (own) return [...own, LAWYER_QUESTIONS.COMMON[3]];
-  return LAWYER_QUESTIONS.COMMON;
-}
-
-export function LawyerQuestions({ domainKey }: { domainKey?: string }) {
-  const questions = getLawyerQuestions(domainKey);
-  const copy = () => {
-    if (typeof navigator === 'undefined' || !navigator.clipboard) return;
-    navigator.clipboard.writeText(questions.map((q, i) => `${i + 1}. ${q}`).join('\n')).then(
-      () => alert('질문이 복사되었습니다.'),
-      () => alert('복사에 실패했습니다.')
-    );
-  };
-
+export function LawyerQuestions({ questions }: { questions: string[] }) {
   return (
     <div className="report-block">
-      <div className="mb-2 flex items-center justify-between gap-2">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <p className="text-sm font-bold text-gray-900">❓ 변호사에게 물어볼 질문</p>
-        <button
-          onClick={copy}
-          className="report-hide rounded-md border border-gray-300 px-2 py-1 text-xs font-medium text-gray-600 hover:bg-gray-50"
-        >
-          질문 복사
-        </button>
+        <CopyConsultText label="질문 복사" text={() => questions.map((q, i) => (i + 1) + '. ' + q).join('\n')} />
       </div>
       <ol className="space-y-1.5">
         {questions.map((q, i) => (
@@ -320,37 +239,6 @@ export function SaveReportButton({
   );
 }
 
-/**
- * 인쇄물 맨 위에만 나타나는 머리글 (화면에서는 globals.css 가 숨긴다).
- * 종이만 보고도 무슨 문서인지 알 수 있게 한다.
- */
-export function ReportPrintTitle({ domainName }: { domainName?: string }) {
-  return (
-    <div className="report-print-title report-block mb-3 border-b border-gray-300 pb-2">
-      <p className="text-base font-bold text-gray-900">
-        상담 준비 리포트{domainName ? ` — ${domainName}` : ''}
-      </p>
-      <p className="mt-0.5 text-xs text-gray-600">로앤가이드 · lawnguide.co.kr</p>
-    </div>
-  );
-}
-
-/** 결과 상단에 붙는 안내 + 저장 버튼 */
-export function ReportSaveBanner({ onPrint }: { onPrint?: () => void }) {
-  return (
-    <div className="report-hide rounded-xl border border-primary-200 bg-primary-50/60 p-3">
-      <p className="text-sm font-semibold text-navy-800">📄 이 화면을 저장해서 상담에 가져가세요</p>
-      <p className="mt-1 text-xs leading-relaxed text-gray-600">
-        사실관계 · 쟁점 · 준비서류 · 물어볼 질문이 한 장에 정리됩니다.
-      </p>
-      <div className="mt-2.5">
-        <SaveReportButton onPrint={onPrint} />
-      </div>
-    </div>
-  );
-}
-
-/** 인쇄물 하단 면책 문구 — 화면에도 보이고 인쇄에도 남는다. */
 export function ReportDisclaimer() {
   return (
     <div className="report-block rounded-lg border border-amber-200 bg-amber-50 px-3 py-2.5">
