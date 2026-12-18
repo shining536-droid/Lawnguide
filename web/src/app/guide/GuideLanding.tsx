@@ -3,7 +3,7 @@
 import { useId, useMemo, useState } from 'react';
 import Link from 'next/link';
 import type { DomainMeta } from '@/lib/domains';
-import { GROUPS, SEARCH_KEYWORDS } from '@/lib/guide-search';
+import { GROUPS, searchGuides } from '@/lib/guide-search';
 import { hasTopicIcon, TopicIcon } from '@/components/home/HomeArtwork';
 import './directory.css';
 import DomainCard from '@/components/DomainCard';
@@ -21,65 +21,8 @@ const POPULAR_IDS = [
   'traffic-accident',
 ];
 
-// 카테고리 필터 (필터 id 는 기존과 동일 — 외부 링크·계측 영향 없음)
-const FILTERS = [
-  { id: 'all', label: '전체' },
-  { id: 'labor', label: '노동' },
-  { id: 'criminal', label: '형사' },
-  { id: 'family', label: '가족' },
-  { id: 'housing', label: '부동산' },
-  { id: 'traffic', label: '교통' },
-] as const;
-
-type FilterId = typeof FILTERS[number]['id'];
-
-const DOMAIN_CATEGORY: Record<string, Exclude<FilterId, 'all'>> = {
-  // 노동
-  wage: 'labor',
-  retirement: 'labor',
-  dismissal: 'labor',
-  unemployment: 'labor',
-  'industrial-accident': 'labor',
-  'industrial-accident1': 'labor',
-  'industrial-accident2': 'labor',
-  'sexual-harassment': 'labor',
-  // 형사
-  fraud: 'criminal',
-  assault: 'criminal',
-  'sex-crime': 'criminal',
-  'child-sex-crime': 'criminal',
-  'digital-sex-crime': 'criminal',
-  defamation: 'criminal',
-  stalking: 'criminal',
-  'drug-crime': 'criminal',
-  prostitution: 'criminal',
-  'school-violence': 'criminal',
-  // 가족
-  divorce: 'family',
-  'child-support': 'family',
-  inheritance: 'family',
-  // 부동산
-  jeonse: 'housing',
-  'jeonse-fraud': 'housing',
-  sangga: 'housing',
-  'real-estate-sale': 'housing',
-  'real-estate-auction': 'housing',
-  'neighbor-dispute': 'housing',
-  // 교통
-  dui: 'traffic',
-  'traffic-accident': 'traffic',
-  // 기타 (소액)
-  'small-claims': 'criminal',
-  rehabilitation: 'criminal',
-  bankruptcy: 'criminal',
-};
-
-function normalize(s: string) {
-  return s.toLowerCase().replace(/\s+/g, '');
-}
-
 export default function GuideLanding({ domains }: { domains: DomainMeta[] }) {
-  const [filter, setFilter] = useState<FilterId>('all');
+  const [filter, setFilter] = useState('all');
   const [query, setQuery] = useState('');
   const searchId = useId();
   const resultsId = useId();
@@ -96,25 +39,16 @@ export default function GuideLanding({ domains }: { domains: DomainMeta[] }) {
       ...g,
       items: g.ids.map((id) => byId.get(id)).filter((d): d is DomainMeta => d !== undefined),
     })).filter((g) => g.items.length > 0);
-    if (rest.length > 0) list.push({ id: 'etc', label: '기타', ids: rest.map((d) => d.id), items: rest });
+    if (rest.length > 0) list.push({ id: 'etc', filter: '기타', label: '기타', ids: rest.map((d) => d.id), items: rest });
     return list;
   }, [domains, byId]);
 
   const trimmed = query.trim();
   const searching = trimmed.length > 0;
 
-  const searchResults = useMemo(() => {
-    if (!searching) return [];
-    const tokens = normalize(trimmed).split(/[,/·]/).filter(Boolean);
-    return domains.filter((d) => {
-      const hay = normalize(`${d.name} ${d.description} ${SEARCH_KEYWORDS[d.id] ?? ''}`);
-      return tokens.every((t) => hay.includes(t));
-    });
-  }, [domains, searching, trimmed]);
-
-  const filteredMode = filter !== 'all';
-  const filteredList = domains.filter((d) => DOMAIN_CATEGORY[d.id] === filter);
-  const activeFilterLabel = FILTERS.find((f) => f.id === filter)?.label;
+  const searchResults = useMemo(() => searchGuides(domains, trimmed), [domains, trimmed]);
+  const filters = [{ id: 'all', label: '전체' }, ...groups.map(g => ({ id: g.id, label: g.filter }))];
+  const activeGroup = groups.find(g => g.id === filter);
 
   const clearSearch = () => setQuery('');
 
@@ -156,7 +90,8 @@ export default function GuideLanding({ domains }: { domains: DomainMeta[] }) {
                     clearSearch();
                   }
                 }}
-                placeholder="예: 보증금, 해고, 합의"
+                maxLength={80}
+                placeholder="‘월급이 밀려요’처럼 검색"
                 aria-controls={resultsId}
                 aria-describedby={`${searchId}-hint`}
                 className="h-12 w-full rounded-[14px] border border-brand-line bg-brand-surface pl-10 pr-10 text-[15px] text-navy-700 placeholder:text-brand-muted/80 focus:border-brand-accent focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-accent/30 [&::-webkit-search-cancel-button]:appearance-none"
@@ -184,7 +119,7 @@ export default function GuideLanding({ domains }: { domains: DomainMeta[] }) {
         {!searching && (
           <div className="directory-filters">
             <div className="flex flex-wrap" role="group" aria-label="분야 묶음 필터">
-              {FILTERS.map((f) => {
+              {filters.map((f) => {
                 const active = filter === f.id;
                 return (
                   <button
@@ -220,7 +155,7 @@ export default function GuideLanding({ domains }: { domains: DomainMeta[] }) {
               <section className="rounded-[14px] border border-dashed border-brand-line bg-brand-surface px-5 py-8 text-center">
                 <p className="text-[15px] font-semibold text-navy-700">&lsquo;{trimmed}&rsquo;에 맞는 분야를 찾지 못했어요</p>
                 <p className="mt-1.5 break-keep text-sm text-brand-muted">
-                  다른 표현(예: 보증금, 해고, 합의)으로 다시 검색하거나, 어느 분야인지 모르겠다면 상황 정리부터 시작해보세요.
+                  보증금, 해고, 합의 등으로 다시 검색하거나, 어느 분야인지 모르겠다면 상황 정리부터 시작해보세요.
                 </p>
                 <div className="mt-4 flex flex-col items-center justify-center gap-2 sm:flex-row">
                   <button
@@ -239,12 +174,12 @@ export default function GuideLanding({ domains }: { domains: DomainMeta[] }) {
                 </div>
               </section>
             )
-          ) : filteredMode ? (
+          ) : activeGroup ? (
             <section>
               <SectionHeading>
-                {activeFilterLabel} 분야 <span className="text-brand-muted">{filteredList.length}개</span>
+                {activeGroup.label} 분야 <span className="text-brand-muted">{activeGroup.items.length}개</span>
               </SectionHeading>
-              <DomainGrid items={filteredList} />
+              <DomainGrid items={activeGroup.items} />
             </section>
           ) : (
             <>

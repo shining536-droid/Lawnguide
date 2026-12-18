@@ -76,8 +76,8 @@
   .directory-search { width: 100%; margin-top: 1rem; }
   .directory-search input { height: 3.1rem; }
   .directory-filters { margin-top: 1rem; }
-  .directory-filters > div { gap: 4px; }
-  .directory-filters button { flex: 1 0 auto; padding: 0 .4rem; min-height: 40px; font-size: .82rem; }
+  .directory-filters > div { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px 4px; }
+  .directory-filters button { padding: 0 .1rem; min-height: 44px; font-size: min(3.4vw, .85rem); letter-spacing: -.05em; }
   .lg-directory [aria-live] h2 { font-size: 1.13rem; }
   .directory-shortcuts { gap: .36rem; }
   .directory-shortcuts a { font-size: clamp(.71rem, 3.1vw, .88rem); padding: .65rem 0; border-radius: 12px; letter-spacing: -.05em; }
@@ -89,5 +89,5 @@
 @media (max-width: 359px) {
   .directory-shortcuts a { min-height: 6.9rem; }
   .directory-group ul { grid-template-columns: 1fr; }
-  .directory-filters button { padding-inline: .25rem; font-size: .78rem; }
+  .directory-filters button { padding-inline: 0; font-size: 3.45vw; }
 }

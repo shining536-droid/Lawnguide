@@ -24,7 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const home: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
-      lastModified: SITE_LASTMOD,
+      // 홈의 진단 선택지와 대여금 예시를 개편한 날짜. 가이드 수정일과 분리한다.
+      lastModified: SITE_LASTMOD > '2026-12-18' ? SITE_LASTMOD : '2026-12-18',
       changeFrequency: 'weekly',
       priority: 1.0,
     },

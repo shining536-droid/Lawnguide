@@ -118,15 +118,19 @@ const CATEGORIES = [
   },
   {
     label: '해고/임금', icon: '💰',
-    domains: ['dismissal', 'wage', 'retirement', 'unemployment', 'industrial-accident1', 'industrial-accident2'],
+    domains: ['dismissal', 'wage', 'retirement', 'unemployment', 'industrial-accident', 'industrial-accident1', 'industrial-accident2'],
   },
   {
     label: '음주운전/교통', icon: '🚗',
     domains: ['dui', 'traffic-accident'],
   },
   {
+    label: '채무/민사', icon: '📄',
+    domains: ['small-claims', 'rehabilitation', 'bankruptcy'],
+  },
+  {
     label: '기타', icon: '📋',
-    domains: ['defamation', 'school-violence', 'drug-crime', 'small-claims', 'rehabilitation', 'bankruptcy', 'neighbor-dispute'],
+    domains: ['defamation', 'school-violence', 'drug-crime', 'neighbor-dispute'],
   },
 ];
 
@@ -141,14 +145,14 @@ interface LifeCategory {
   subcategories: LifeSubcategory[];
 }
 
+const UNSURE = '정확히는 모르겠어요';
 const LIFE_CATEGORIES: LifeCategory[] = [
   { label: '돈을 보내거나 빌려줬는데 문제가 생겼어요', icon: '💸', subcategories: [
     { label: '중고거래 / 온라인거래', domains: ['fraud'] },
     { label: '투자 / 코인 / 고수익 제안', domains: ['fraud'] },
-    { label: '지인에게 빌려준 돈', domains: ['fraud', 'small-claims'] },
+    { label: '지인에게 빌려준 돈', domains: ['small-claims', 'fraud'] },
     { label: '계약금 / 대금 문제', domains: ['small-claims', 'real-estate-sale'] },
     { label: '빚이 너무 많아요 (회생/파산)', domains: ['rehabilitation', 'bankruptcy'] },
-    { label: '정확히는 모르겠어요', domains: ['fraud'] },
   ]},
   { label: '맞거나 다쳤어요 / 위협받고 있어요', icon: '🤕', subcategories: [
     { label: '일방적으로 맞았어요', domains: ['assault'] },
@@ -156,7 +160,6 @@ const LIFE_CATEGORIES: LifeCategory[] = [
     { label: '협박을 받고 있어요', domains: ['assault', 'stalking'] },
     { label: '누가 따라다녀요', domains: ['stalking'] },
     { label: '학교에서 폭력이 있었어요', domains: ['school-violence'] },
-    { label: '정확히는 모르겠어요', domains: ['assault'] },
   ]},
   { label: '성적인 문제나 불안한 상황이 있어요', icon: '🔒', subcategories: [
     { label: '성폭행 / 성추행', domains: ['sex-crime'] },
@@ -165,13 +168,11 @@ const LIFE_CATEGORIES: LifeCategory[] = [
     { label: '스토킹', domains: ['stalking'] },
     { label: '아동 관련', domains: ['child-sex-crime'] },
     { label: '성매매 관련', domains: ['prostitution'] },
-    { label: '정확히는 모르겠어요', domains: ['sex-crime'] },
   ]},
   { label: '가족 / 이혼 / 양육 문제예요', icon: '👨‍👩‍👧', subcategories: [
     { label: '이혼을 생각하고 있어요', domains: ['divorce'] },
     { label: '양육비 문제', domains: ['child-support'] },
     { label: '상속 문제', domains: ['inheritance'] },
-    { label: '정확히는 모르겠어요', domains: ['divorce'] },
   ]},
   { label: '집 / 전세 / 계약 문제예요', icon: '🏠', subcategories: [
     { label: '전세보증금 반환', domains: ['jeonse'] },
@@ -180,20 +181,17 @@ const LIFE_CATEGORIES: LifeCategory[] = [
     { label: '매매 계약 문제', domains: ['real-estate-sale'] },
     { label: '경매', domains: ['real-estate-auction'] },
     { label: '이웃 간 분쟁 (층간소음 등)', domains: ['neighbor-dispute'] },
-    { label: '정확히는 모르겠어요', domains: ['jeonse'] },
   ]},
   { label: '회사 / 해고 / 임금 문제예요', icon: '🏢', subcategories: [
     { label: '해고 통보 받았어요', domains: ['dismissal'] },
     { label: '월급 / 수당 안 줘요', domains: ['wage'] },
     { label: '퇴직금 문제', domains: ['retirement'] },
-    { label: '산재 / 업무상 재해', domains: ['industrial-accident1', 'industrial-accident2'] },
+    { label: '산재 / 업무상 재해', domains: ['industrial-accident', 'industrial-accident1', 'industrial-accident2'] },
     { label: '실업급여', domains: ['unemployment'] },
-    { label: '정확히는 모르겠어요', domains: ['dismissal'] },
   ]},
   { label: '교통사고 / 음주운전 문제예요', icon: '🚗', subcategories: [
     { label: '교통사고', domains: ['traffic-accident'] },
     { label: '음주운전 적발', domains: ['dui'] },
-    { label: '정확히는 모르겠어요', domains: ['traffic-accident'] },
   ]},
   { label: '그 외 법률 문제', icon: '📋', subcategories: [
     { label: '명예훼손 / 모욕', domains: ['defamation'] },
@@ -201,7 +199,6 @@ const LIFE_CATEGORIES: LifeCategory[] = [
     { label: '층간소음 / 이웃 분쟁', domains: ['neighbor-dispute'] },
     { label: '개인회생 / 파산', domains: ['rehabilitation', 'bankruptcy'] },
     { label: '소액소송 / 지급명령', domains: ['small-claims'] },
-    { label: '정확히는 모르겠어요', domains: ['defamation'] },
   ]},
   { label: '잘 모르겠어요 / 여기에 없어요', icon: '❓', subcategories: [] },
 ];
@@ -1364,6 +1361,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         label: sc.label,
       }));
 
+      subOptions.push({ value: UNSURE, label: UNSURE });
       addBotMessage({
         type: 'options',
         content: '좀 더 구체적으로 어떤 상황인가요?',
@@ -1378,7 +1376,11 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
     (label: string) => {
       if (!selectedLifeCategory) return;
 
-      const sc = selectedLifeCategory.subcategories.find((s) => s.label === label);
+      // 불확실한 답을 임의의 분야로 확정하지 않고 관련 선택지만 다시 보여 준다.
+      const { subcategories } = selectedLifeCategory;
+      const sc = label === UNSURE
+        ? { domains: Array.from(new Set(subcategories.flatMap(s => s.domains))) }
+        : subcategories.find(s => s.label === label);
       if (!sc) return;
 
       addMessageImmediate({ type: 'user', content: label });
@@ -1395,7 +1397,9 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
             return { value: d, label: meta?.name ?? d, icon: meta?.icon };
           });
 
-        if (domainOptions.length === 1) {
+        if (domainOptions.length === 0) {
+          addBotMessage({ type: 'bot', content: '지금은 이 분야를 불러올 수 없어요. 처음부터 다시 시작해 주세요.' });
+        } else if (domainOptions.length === 1 && label !== UNSURE) {
           startAfterDomain(domainOptions[0].value);
         } else {
           addBotMessage({
