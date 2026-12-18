@@ -56,7 +56,7 @@ export default function GuideFinder({ onOpen }: { onOpen: () => void }) {
           <h2 id={title}>분야별 가이드</h2>
           <button type="button" className="lgd-search" onClick={() => modal.current?.close()} aria-label="닫기">×</button>
         </div>
-        <input ref={field} type="search" value={term} aria-label="법률 분야 검색" placeholder="월급이 밀려요, 중고거래 사기 등"
+        <input ref={field} type="search" value={term} aria-label="법률 분야 검색" placeholder="‘월급이 밀려요’처럼 검색"
           autoComplete="off" maxLength={80} onChange={event => setTerm(event.currentTarget.value)} />
         <div className="lgd-groups" role="group" aria-label="분야 선택" ref={filters}>
           {groups.map(g => <button key={g} type="button" aria-pressed={g === group} onClick={() => setGroup(g)}>{g || '전체'}</button>)}

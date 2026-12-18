@@ -91,7 +91,7 @@ export default function GuideLanding({ domains }: { domains: DomainMeta[] }) {
                   }
                 }}
                 maxLength={80}
-                placeholder="월급이 밀려요, 중고거래 사기 등"
+                placeholder="‘월급이 밀려요’처럼 검색"
                 aria-controls={resultsId}
                 aria-describedby={`${searchId}-hint`}
                 className="h-12 w-full rounded-[14px] border border-brand-line bg-brand-surface pl-10 pr-10 text-[15px] text-navy-700 placeholder:text-brand-muted/80 focus:border-brand-accent focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-accent/30 [&::-webkit-search-cancel-button]:appearance-none"
