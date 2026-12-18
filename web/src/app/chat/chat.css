@@ -239,3 +239,11 @@
   .chat-confirm { flex-direction: row; gap: .4rem; font-size: .8rem; padding-block: .4rem; }
   .chat-submit { width: 50%; }
 }
+@media screen and (max-width: 360px) {
+  /* 짧은 화면에서도 두 전화 버튼과 첫 안전 안내가 한 화면에 들어오도록 한다. */
+  .chat-report > div:first-child { padding: .75rem; }
+  .chat-report-title { row-gap: .15rem; }
+  .chat-report-title h3 { font-size: 1.0625rem; }
+  .chat-report .chat-first-action { margin-top: .5rem; padding: .625rem .75rem; }
+  .chat-report .chat-first-action li { line-height: 1.5; }
+}

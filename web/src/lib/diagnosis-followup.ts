@@ -81,7 +81,20 @@ function neighbor(kind?: string) {
 
 function landlordAdvice(domain: string, sub: string, f: Facts): string[] {
   if (domain === 'jeonse-fraud') {
-    if (sub === 'false-fraud-report') return ['신고 내용과 다른 점을 항목별로 정리하세요.', f['fc-jf-lff2'] ? '반박 자료의 원본과 작성 일시를 보존하세요.' : '계약 당시 고지한 내역과 확인 가능한 자료를 대조하세요.'];
+    if (sub === 'false-fraud-report') {
+      const proof = f['fc-jf-lff2'];
+      const allegation = f['fc-jf-lff1'];
+      const focus = allegation === '보증금을 돌려줬는데 안 받았다고 주장'
+        ? '반환했다고 보는 금액과 날짜를 신고 내용과 대조하세요.'
+        : allegation === '근저당 고지를 했는데 안 했다고 주장'
+          ? '계약 전후에 근저당을 설명한 시점과 방법을 구분해 적으세요.'
+          : '신고 내용과 다른 점을 항목별로 정리하세요.';
+      const record = proof === '계좌이체 내역' ? '은행에서 수취인·송금액·입금일이 표시된 이체확인증을 발급받으세요.'
+        : proof === '카카오톡/문자 기록' ? '대화 상대와 시간, 앞뒤 내용이 함께 보이도록 대화 원본을 보관하세요.'
+          : proof === '녹음' ? '보유 중인 녹음 원본을 편집하지 말고 관련 발언이 나오는 시점을 표시하세요.'
+            : '반박 자료의 원본과 작성 일시를 확인하세요.';
+      return [focus, record];
+    }
     if (sub === 'fraud-accusation') return ['계약 당시 권리관계와 반환 자금 계획, 고지 내역을 정리하세요.', f['fc-jf-lfa2'] === '선임함' ? '선임한 변호인에게 조사 통지와 계약 자료를 전달하세요.' : '조사 일정을 확인하고 진술 전에 변호인과 상담하세요.'];
     return [sub === 'deposit-return-auction' ? '법원 사건번호와 배당 일정을 확인하세요.' : '계약 당시와 현재의 권리관계를 비교하세요.', f['fc-jf-l2'] === '즉시 반환 가능' ? '반환 금액과 수령 기록을 서면으로 남기세요.' : '미반환 잔액과 자금 조달 계획을 정리하세요.'];
   }
@@ -164,9 +177,28 @@ export function followupChat(domain: string, role: string, sub: string, f: Facts
         sub === 'license' ? licence : '측정 일시와 수치, 단속 통지서와 면허 처분서를 구분해 보관하세요.',
         f['prior-record'] && f['prior-record'] !== '초범' ? repeat : '측정 거부 여부와 측정 결과를 구분하고 적용 조항을 확인하세요.'];
     case 'traffic-accident': {
-      const video = (role === 'victim' ? f['fc-ta-v1'] : f['fc-ta-o1']) === '예';
-      return [role === 'victim' ? crashVictim : crash, video ? '블랙박스 원본이 덮어쓰기 되기 전에 보존하세요.' : '주변 CCTV 위치와 시간대를 기록하고 보존을 요청하세요.',
-        role === 'victim' ? '치료 내역과 사고 접수번호를 모으고 보장 범위를 보험사에 확인하세요.' : insured];
+      const victim = role === 'victim';
+      const video = victim ? f['fc-ta-v1'] : f['fc-ta-o1'];
+      const records = video === '예' ? '블랙박스 원본이 덮어쓰기 되기 전에 보존하세요.'
+        : video === '아니오' ? '주변 CCTV 위치와 시간대를 기록하고 보존을 요청하세요.'
+          : '차량 영상 유무와 주변 CCTV 위치를 확인하고 보존을 요청하세요.';
+      if (!victim) {
+        const actions = [crash, records, insured];
+        if (f['fc-ta-o2'] === '중상해' || f['fc-ta-o2'] === '사망') actions.push('조사 일정과 사고 관련 기록을 확인하고 변호인과 신속히 상담하세요.');
+        if (f['fc-ta-o3'] === '예') actions.push('보험사에 사고 접수번호와 담당자, 보장 범위를 확인하세요.');
+        if (f['fc-ta-o4'] === '합의 완료') actions.push('합의서 사본과 실제 지급 기록을 함께 보관하세요.');
+        return actions;
+      }
+      const actions = [crashVictim];
+      if (f['fc-ta-v2'] === '입원/수술 필요' || f['fc-ta-v2'] === '병원 치료 필요') actions.push('필요한 치료를 먼저 받고 진료기록과 진료비 영수증을 보관하세요.');
+      actions.push(records);
+      const claim = f['fc-ta-v3'] === '아니오' ? '본인 보험사에 무보험 사고의 보장 여부와 필요한 서류를 문의하세요.'
+        : f['fc-ta-v3'] === '예' ? '상대방 보험사와 사고 접수번호, 담당자를 확인하세요.'
+          : '상대방의 보험 가입 여부와 사고 접수 방법을 확인하세요.';
+      actions.push(claim);
+      if (f['fc-ta-v4'] === '예') actions.push('신고 시각과 접수한 경찰서, 사건번호를 적어 두세요.');
+      if (f['fc-ta-v5'] === '예') actions.push('과실비율 산정 근거를 요청하고 신호·차선·충돌 위치를 사고 기록과 대조하세요.');
+      return actions;
     }
     case 'drug-crime':
       return [f['investigation-stage'] === '긴급체포/구속' ? custody : '수사기관의 요청 내용, 조사 일정과 변호인 참여 방법을 확인하세요.',

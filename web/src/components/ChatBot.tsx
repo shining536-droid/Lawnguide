@@ -32,6 +32,7 @@ interface SubtypeResultData {
   deferred: boolean;
   labels: Record<string, string>;
   preparatorySteps: string[];
+  emergency?: { support: boolean };
   procedureId?: string;
   consultationTopic: string;
   role: string;
@@ -464,7 +465,8 @@ function buildSubtypeResultEntry(
 
   // 절차는 ChatResultCard에서 해당 분야의 절차 자료가 있을 때만 안내한다.
   const steps = Array.from(new Set(subtypeResult.preparatorySteps));
-  const preparation = [...steps, ...firstActionItems.slice(0, Math.max(0, 3 - steps.length))];
+  const preparation = subtypeResult.deferred
+    ? steps : [...steps, ...firstActionItems.slice(0, Math.max(0, 3 - steps.length))];
 
   // 무료 상담 기관 — domain-specific + 132
   const publicConnections: ResultEntry['connections']['public'] = [
@@ -983,6 +985,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
         userEvidence, deferred,
         labels: labelsFor(checks),
         preparatorySteps: plan.items,
+        emergency: plan.emergency,
         procedureId: template && plan.procedureId,
         consultationTopic: plan.consultationTopic,
         role: selectedPerspectiveKey,
@@ -1575,6 +1578,7 @@ export default function ChatBot({ allDomainData, subtypesData, procedureData, in
                 answers={msg.answers ?? {}}
                 answerLabels={msg.subtypeResult.labels}
                 selectedEvidence={msg.subtypeResult.userEvidence}
+                emergency={msg.subtypeResult.emergency}
                 deferred={msg.subtypeResult.deferred}
                 completionRef={completed}
                 domainName={domainMeta?.name ?? ''}

@@ -1,3 +1,5 @@
+import { preparationHint } from './diagnosis-preparation';
+import { summarizeFacts } from './diagnosis-summary';
 import { chatGuidance, stepGuidance, safetyNotice, procedureIds, needsDivorceSafety } from './diagnosis-guidance';
 import type { BranchesFile, Question, ResultEntry, ResultsFile } from './domains-client';
 
@@ -61,6 +63,7 @@ export const UNDECIDED = '_dont_know';
 export interface FactCheck {
   id: string;
   question: string;
+  summaryLabel?: string;
   why?: string;
   options: string[];
 }
@@ -105,10 +108,6 @@ export function prepareSummary(
   } else if (!known.length) {
     summary.push('선택하신 유형 외에 확인된 내용이 없어요. 추가 사실을 확인한 뒤 다시 정리할 수 있어요.');
   } else if (domain === 'fraud' && role === 'victim') {
-    const fields = [['amount', '피해 금액'], ['transaction-method', '거래 방식'], ['contact-status', '연락 상태'],
-      ['police-report', '신고 상태'], ['time-elapsed', '발생 시점']];
-    const details = fields.filter(([id]) => isKnown(facts[id])).map(([id, name]) => name + ' ' + facts[id]);
-    if (details.length) summary.push(details.join(' · '));
     const report = facts['police-report'];
     if (report === '신고 완료' || report === '사이버수사대 접수') {
       items.push('접수 일자와 접수번호, 담당 기관에서 받은 안내를 정리해 두세요.');
@@ -129,25 +128,22 @@ export function prepareSummary(
       }
     }
   }
-  if (known.length && (!summary.length || uncertain)) {
+  if (known.length) {
+    if (!uncertain) summary.push(summarizeFacts(domain, known, facts));
     const pending = checks.filter(c => !isKnown(facts[c.id]));
-    if (!uncertain) {
-      const first = known[0];
-      summary.push('“' + first.question + '”에 대한 답변은 “' + facts[first.id] + '”입니다.');
-    }
     if (pending.length) {
       summary.push('아직 확인할 내용이 ' + pending.length + '개 있어요. 먼저 “' + pending[0].question + '”에 대한 답을 확인해 보세요.');
-    } else if (!uncertain) {
-      summary.push('아래에서 나머지 답변과 준비할 자료를 확인하세요.');
     }
   }
   if (incomplete && !items.length) items.push('기억나는 사실과 아직 확인하지 못한 내용을 나눠 적어 두세요.');
   const confirmed = Object.fromEntries(known.map(c => [c.id, facts[c.id]]));
+  const notice = safetyNotice(domain, role === 'victim', subtype);
   if (!incomplete) {
     items.unshift(...chatGuidance(domain, role, subtype, confirmed));
+    const hint = preparationHint(domain, role, subtype, confirmed);
+    if (hint) items.push(hint);
   } else {
     // 세부 사실이 미정이어도 이미 선택한 위험 상황의 도움말은 결과에서 유지한다.
-    const notice = safetyNotice(domain, role === 'victim', subtype);
     if (notice) items.unshift(notice.text + (notice.support ? ' 긴급 신고 112 · 상담 1366' : ''));
   }
   const missingTitle = domain === 'child-support' && confirmed['agreement-type'] !== '법원 판결/조정';
@@ -155,5 +151,7 @@ export function prepareSummary(
   const consultationTopic = domain === 'divorce' && needsDivorceSafety(subtype, confirmed)
     ? 'divorceSafety'
     : incomplete || ['offender', 'falsely_accused', 'landlord', 'employer'].includes(role) ? 'COMMON' : domain;
-  return { summary: summary.join(' '), incomplete, items, procedureId, consultationTopic };
+  const emergency = notice && (domain !== 'divorce' || incomplete || consultationTopic === 'divorceSafety')
+    ? { support: notice.support } : undefined;
+  return { summary: summary.join(' '), incomplete, items, procedureId, consultationTopic, emergency };
 }
