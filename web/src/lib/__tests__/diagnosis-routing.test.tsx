@@ -455,7 +455,7 @@ describe('단계형 실제 화면', () => {
     expect(screen.getByText('준비사항 확인')).toBeTruthy();
     expect(resolveResult(props.branches, { perspective: 'respondent', domestic_violence: '모름' })).toBe('TYPE_RESPONDENT');
     expect(track.mock.calls.find(args => args[1] === 'situation_complete')?.[2]).toEqual({
-      guide_domain: 'divorce', entry_surface: 'diagnosis_route', page_path: window.location.pathname,
+      guide_domain: 'divorce', entry_surface: 'diagnosis_route',
     });
   });
 
@@ -467,7 +467,10 @@ describe('단계형 실제 화면', () => {
       choose(q.type === 'multiselect' ? '다음' : option.label);
     }
     expect(!!screen.queryByText('자료가 부족할 때 먼저 확인할 내용')).toBe(level === '부족');
-    expect(track.mock.calls.find(args => args[1] === 'situation_complete')?.[2].result_type_id).toBe('TYPE_PT_LOAN');
+    expect(track.mock.calls.find(args => args[1] === 'situation_complete')?.[2]).toEqual({
+      guide_domain: 'small-claims', entry_surface: 'diagnosis_route',
+    });
+    expect(JSON.stringify(track.mock.calls)).not.toMatch(/TYPE_PT_LOAN|risk_level|result_type_id|evidence_level|충분|부족/);
   });
 });
 

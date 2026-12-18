@@ -519,7 +519,7 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       <StatusSummary result={result} answers={visibleAnswers} />
 
       {/* 상담 준비 리포트 저장 (상단) — 하단까지 스크롤하지 않아도 보이게 */}
-      <ConsultTools domainName={domainName ?? ''} label={result.type_name} plan={plan} summary={summary}
+      <ConsultTools surface="diagnosis_route" domainName={domainName ?? ''} label={result.type_name} plan={plan} summary={summary}
         buckets={evidenceBuckets} questions={questions} deferred={deferred} actions={[...firstItems, ...today, ...thisWeek]} />
 
       {/* [D] Key Checkpoints */}
@@ -561,7 +561,7 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
       />
 
       <section className="rounded-xl border border-gray-200 bg-white p-4 shadow-sm md:p-8">
-        <LawyerQuestions questions={questions} />
+        <LawyerQuestions surface="diagnosis_route" questions={questions} />
       </section>
 
       {/* Caution Items */}
@@ -582,7 +582,7 @@ export default function ResultCard({ result, answers, domain, domainName }: Resu
 
 
       {/* 리포트 저장 (하단) */}
-      <SaveReportButton variant="subtle" />
+      <SaveReportButton surface="diagnosis_route" variant="subtle" />
 
       {/* [M] Disclaimer */}
       <Disclaimer />

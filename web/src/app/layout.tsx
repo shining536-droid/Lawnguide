@@ -1,3 +1,4 @@
+import { analyticsBootstrap } from '@/lib/analytics-bootstrap';
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import Header from '@/components/Header';
@@ -38,12 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <>
             <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
             <Script id="gtag" strategy="beforeInteractive">
-              {`window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', '${GA_ID}', location.pathname.indexOf('/diagnosis/') === 0
-            ? { page_location: location.origin + location.pathname }
-            : {});`}
+              {analyticsBootstrap(GA_ID)}
             </Script>
           </>
         )}

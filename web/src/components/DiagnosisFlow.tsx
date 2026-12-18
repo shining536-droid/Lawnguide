@@ -1,5 +1,6 @@
 'use client';
 
+import { requestReportPrint } from '@/lib/report-events';
 import { useDiagnosisEvents } from '@/lib/use-diagnosis-events';
 import EvidenceChoices from './EvidenceChoices';
 import DiagnosisSafety from './DiagnosisSafety';
@@ -37,13 +38,14 @@ function ShareButtons() {
   const handleCopyLink = useCallback(() => {
     const url = `${window.location.origin}${window.location.pathname}`;
     navigator.clipboard.writeText(url).then(() => {
+      trackEvent('diagnosis_share', { entry_surface: 'diagnosis_route' });
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     });
   }, []);
 
   const handleSavePDF = useCallback(() => {
-    window.print();
+    requestReportPrint('diagnosis_route', 'share');
   }, []);
 
   return (
@@ -116,19 +118,10 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
     screenRef.current?.focus({ preventScroll: true });
   }, [currentIndex, finished, redirect]);
 
-  /* ─── /diagnosis 퍼널 계측 (situation_start → situation_complete) ───
-     기존 이벤트(chat_start·chat_complete·diagnosis_save·diagnosis_share)는 /chat 결과카드에서 발사되는 것이라
-     이름·파라미터를 건드리지 않는다. 이름이 섞이지 않도록 /diagnosis 경로는 화면 명칭('상황 정리')을 따라
-     situation_* 으로 분리하고, entry_surface='diagnosis_route' 를 함께 보낸다 (ANALYTICS_EVENTS.md 참조).
-     PII 금지: 사용자의 선택 조합(answers)·자유입력·결과 문구는 보내지 않고, 앱이 정의한 카테고리 값만 보낸다. */
+  // 결과 유형·위험도·경로·선택값은 전송하지 않는다.
   const trackDiagnosis = useCallback(
-    (eventName: 'situation_start' | 'situation_complete', params?: Record<string, string>) => {
-      trackEvent(eventName, {
-        guide_domain: domain,
-        entry_surface: 'diagnosis_route',
-        page_path: window.location.pathname,
-        ...params,
-      });
+    (eventName: 'situation_start' | 'situation_complete') => {
+      trackEvent(eventName, { guide_domain: domain, entry_surface: 'diagnosis_route' });
     },
     [domain]
   );
@@ -154,13 +147,8 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
   useEffect(() => {
     if (!finished || !finishedResult || completeFired.current) return;
     completeFired.current = true;
-    // 안전 안내를 본 이용자를 구분할 수 없도록 이혼 경로 전체에 같은 완료 항목을 보낸다.
-    trackDiagnosis('situation_complete', domain === 'divorce' ? {} : {
-      result_type_id: finishedResult.type_id,
-      // risk_level 은 경로에 따라 안내 문장이 들어올 수 있어 ChatResultCard 와 동일한 화이트리스트로 좁힌다.
-      risk_level: ['높음', '보통', '낮음'].includes(finishedResult.risk_level) ? finishedResult.risk_level : 'other',
-    });
-  }, [finished, finishedResult, trackDiagnosis, domain]);
+    trackDiagnosis('situation_complete');
+  }, [finished, finishedResult, trackDiagnosis]);
 
   // 이전 답을 반영해 지금 가능한 최장 경로를 계산한다. 앞으로 갈라질 경로는 상한으로 표시한다.
   const [minimum, maximum] = useMemo(() => {
