@@ -1,6 +1,8 @@
 import { fireEvent, render, screen, cleanup, waitFor } from '@testing-library/react';
 import { describe, expect, it, afterEach, vi } from 'vitest';
-import { CopyConsultText } from '@/components/ConsultTools';
+import { getResults } from '../domains';
+import { consultationFor } from '../consultation';
+import { ConsultTools, CopyConsultText } from '@/components/ConsultTools';
 import { reportAction, requestReportPrint } from '../report-events';
 import { analyticsBootstrap } from '../analytics-bootstrap';
 
@@ -76,4 +78,28 @@ describe('상담 리포트 행동별 전송', () => {
       entry_surface: 'chat_route', action_location: 'preview',
     }]] : []);
   });
+});
+
+it('지원기관 이동은 유지하고 문서의 외부 클릭 측정에는 주소를 넘기지 않는다', () => {
+  const tag = vi.fn();
+  vi.stubGlobal('gtag', tag);
+  const plan = consultationFor({
+    domain: 'prostitution', role: 'victim', answers: { perspective: '피해' },
+    result: getResults('prostitution').results[0],
+  });
+  render(<ConsultTools surface="chat_route" domainName="분야" label="확인"
+    plan={plan} buckets={{ ready: [], todo: [], unsure: [] }} actions={[]} questions={[]} summary="내용" />);
+  const link = screen.getByRole('link');
+  expect(link.getAttribute('target')).toBe('_blank');
+  expect(link.getAttribute('href')).toMatch(/^https:\/\/www\.mogef\.go\.kr\//);
+  const autoClick = vi.fn();
+  document.addEventListener('click', autoClick);
+  try {
+    expect(fireEvent.click(link)).toBe(true);
+    expect(autoClick).not.toHaveBeenCalled();
+    expect(tag.mock.calls).toEqual([['event', 'diagnosis_guide_click',
+      { entry_surface: 'chat_route', action_location: 'result' }]]);
+  } finally {
+    document.removeEventListener('click', autoClick);
+  }
 });

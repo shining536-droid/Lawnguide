@@ -19,3 +19,9 @@ export function requestReportPrint(surface: ReportSurface, location: PrintLocati
   reportAction(surface, { name: 'diagnosis_print_request', location });
   window.print();
 }
+
+// 공공기관·긴급 지원 링크는 목적지로부터 진단 내용을 추론할 수 있다.
+// 새 탭과 통화 등 브라우저의 기본 동작을 유지하고 문서의 자동 클릭 측정만 막는다.
+export function keepSupportLinkPrivate(event: { stopPropagation(): void }) {
+  event.stopPropagation();
+}

@@ -1,6 +1,6 @@
 'use client';
 
-import { requestReportPrint } from '@/lib/report-events';
+import { keepSupportLinkPrivate, requestReportPrint } from '@/lib/report-events';
 import { useDiagnosisEvents } from '@/lib/use-diagnosis-events';
 import EvidenceChoices from './EvidenceChoices';
 import DiagnosisSafety from './DiagnosisSafety';
@@ -270,9 +270,9 @@ export default function DiagnosisFlow({ questions, branches, results, domainName
           <section role="alert" className="rounded-xl border-2 border-red-300 bg-white p-5 shadow-sm">
             <h2 className="text-xl font-bold text-red-800">지금은 안전이 먼저예요</h2>
             <p className="mt-3 leading-relaxed">당장 위험하다면 가능한 한 안전한 곳으로 이동하고 112에 신고하세요. 질문을 더 진행할 필요는 없어요.</p>
-            <a href="tel:112" className="mt-4 block rounded-xl bg-red-700 px-5 py-3 text-center font-bold text-white">112 긴급 신고</a>
+            <a onClickCapture={keepSupportLinkPrivate} href="tel:112" className="mt-4 block rounded-xl bg-red-700 px-5 py-3 text-center font-bold text-white">112 긴급 신고</a>
             <p className="mt-5 leading-relaxed">여성긴급전화 1366은 24시간 상담을 제공하고 필요한 보호 시설을 안내해요.</p>
-            <a href="tel:1366" className="mt-3 block rounded-xl border border-primary-600 px-5 py-3 text-center font-bold text-primary-700">1366 상담 전화</a>
+            <a onClickCapture={keepSupportLinkPrivate} href="tel:1366" className="mt-3 block rounded-xl border border-primary-600 px-5 py-3 text-center font-bold text-primary-700">1366 상담 전화</a>
             <p className="mt-4 text-sm text-gray-600">전화하면 기기에 통화 기록이 남을 수 있어요.</p>
           </section>
           <button type="button" className="btn-secondary" onClick={handleBack}>이전 질문</button>

@@ -12,7 +12,7 @@ import {
   LawyerQuestions,
 } from './consult-report';
 import { renderTemplate } from '@/lib/diagnosis-summary';
-import { requestReportPrint } from '@/lib/report-events';
+import { keepSupportLinkPrivate, requestReportPrint } from '@/lib/report-events';
 import { trackEvent } from '@/lib/measurement-page';
 import { DOMAINS } from '@/lib/domains-client';
 import { ConsultTools } from './ConsultTools';
@@ -198,7 +198,7 @@ function ProcedureAgenciesSection({
               <div className="flex-1 min-w-0">
                 <p className="text-gray-800 font-medium">{name}</p>
                 {url && (
-                  <a href={url} target="_blank" rel="noopener noreferrer" className="text-xs text-blue-600 hover:text-blue-800 hover:underline break-all">
+                  <a onClickCapture={keepSupportLinkPrivate} href={url} target="_blank" rel="noopener noreferrer" className="text-xs text-blue-600 hover:text-blue-800 hover:underline break-all">
                     {url.replace(/^https?:\/\//, '').split('/')[0]}
                   </a>
                 )}
@@ -295,7 +295,7 @@ function ProcedureDeadlinesSection({ deadlines, sourceUrls }: { deadlines: { lab
           출처: {sourceUrls.slice(0, 3).map((u, i) => (
             <span key={i}>
               {i > 0 && ' · '}
-              <a href={u} target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 underline">
+              <a onClickCapture={keepSupportLinkPrivate} href={u} target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 underline">
                 {u.replace(/^https?:\/\//, '').split('/')[0]}
               </a>
             </span>
@@ -380,9 +380,9 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
           <div className="chat-first-action mt-3 rounded-xl bg-primary-50 px-4 py-3 text-primary-900">
             {emergency && (
               <div className="report-hide mb-3 grid auto-cols-fr grid-flow-col gap-2 text-[13px] font-bold sm:text-sm">
-                <a className="flex min-h-11 items-center justify-center rounded-lg bg-red-700 px-1 text-white" href="tel:112">112 긴급 신고</a>
+                <a onClickCapture={keepSupportLinkPrivate} className="flex min-h-11 items-center justify-center rounded-lg bg-red-700 px-1 text-white" href="tel:112">112 긴급 신고</a>
                 {emergency.support && (
-                  <a className="flex min-h-11 items-center justify-center rounded-lg border border-primary-300 bg-white px-1 text-primary-800" href="tel:1366">1366 상담 전화</a>
+                  <a onClickCapture={keepSupportLinkPrivate} className="flex min-h-11 items-center justify-center rounded-lg border border-primary-300 bg-white px-1 text-primary-800" href="tel:1366">1366 상담 전화</a>
                 )}
               </div>
             )}
@@ -599,7 +599,7 @@ export default function ChatResultCard({ result, answers, answerLabels, selected
                     {conn.note && <p className="text-gray-500 text-xs mt-0.5">{conn.note}</p>}
                   </div>
                   {conn.phone && (
-                    <a
+                    <a onClickCapture={keepSupportLinkPrivate}
                       href={`tel:${conn.phone}`}
                       className="flex-shrink-0 bg-primary-600 text-white text-sm font-medium px-3 py-1.5 rounded-lg hover:bg-primary-700 transition-colors"
                     >

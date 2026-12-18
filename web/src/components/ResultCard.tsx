@@ -1,5 +1,6 @@
 'use client';
 
+import { keepSupportLinkPrivate } from '@/lib/report-events';
 import type { ResultEntry, DocumentItem, KeyCheckpoint, TimelineStep, FirstAction } from '@/lib/domains';
 
 interface ResultCardProps {
@@ -341,12 +342,12 @@ function PublicConnections({ connections }: { connections: { name: string; phone
               <span className="break-keep text-lg font-semibold text-navy-700">{conn.name}</span>
               <div className="flex flex-wrap items-center gap-2">
                 {conn.phone && (
-                  <a href={`tel:${conn.phone}`} aria-label={`${conn.name} ${conn.phone} 전화하기`} className="rounded-lg bg-primary-600 px-4 py-1.5 text-base font-medium text-white hover:bg-primary-700">
+                  <a onClickCapture={keepSupportLinkPrivate} href={`tel:${conn.phone}`} aria-label={`${conn.name} ${conn.phone} 전화하기`} className="rounded-lg bg-primary-600 px-4 py-1.5 text-base font-medium text-white hover:bg-primary-700">
                     {conn.phone}
                   </a>
                 )}
                 {conn.url?.startsWith('https://') && (
-                  <a href={conn.url} target="_blank" rel="noopener noreferrer" aria-label={`${conn.name} 홈페이지 열기 (새 창)`}
+                  <a onClickCapture={keepSupportLinkPrivate} href={conn.url} target="_blank" rel="noopener noreferrer" aria-label={`${conn.name} 홈페이지 열기 (새 창)`}
                     className="rounded-lg border border-primary-600 bg-white px-3 py-1.5 text-base font-medium text-primary-700 hover:bg-primary-50">
                     <span className="report-hide">홈페이지 <span aria-hidden="true">↗</span></span>
                     <span className="hidden break-all print:inline">{new URL(conn.url).hostname}</span>

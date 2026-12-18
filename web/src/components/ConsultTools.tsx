@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { ConsultPlan } from '@/lib/consultation';
 import type { EvidenceBuckets } from './consult-report';
-import { reportAction, requestReportPrint, type ReportSurface } from '@/lib/report-events';
+import { keepSupportLinkPrivate, reportAction, requestReportPrint, type ReportSurface } from '@/lib/report-events';
 import './consult-sheet.css';
 
 interface SheetData {
@@ -21,7 +21,12 @@ interface SheetData {
 function Reference({ plan, onFollow }: { plan: ConsultPlan; onFollow?: () => void }) {
   const [href, title] = plan.guide;
   return (
-    <a href={href} onClick={onFollow} rel="noopener noreferrer" target="_blank" className="consult-reference">
+    <a href={href} onClickCapture={event => {
+      // 지원기관 주소가 자동 외부 클릭 이벤트에 복사되지 않게 한다.
+      // 링크의 기본 이동과 새 탭 열기는 브라우저가 처리한다.
+      if (!href.startsWith('/')) keepSupportLinkPrivate(event);
+      onFollow?.();
+    }} rel="noopener noreferrer" target="_blank" className="consult-reference">
       <span>{plan.indexOnly ? '분야별 가이드' : href.startsWith('/') ? '관련 가이드' : '공식 지원 안내'}</span>
       <strong>{title} <span aria-hidden="true">↗</span></strong>
       <span className="sr-only">새 탭에서 열기</span>
