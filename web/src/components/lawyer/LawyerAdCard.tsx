@@ -68,7 +68,7 @@ export default function LawyerAdCard({
       </div>
 
       {placement !== 'guide' && (
-        <ul className="lawyer-tags" aria-label="등록 분야">
+        <ul className="lawyer-tags" aria-label="변호사가 선택한 광고 분야">
           {ad.fields.slice(0, 3).map((f) => (
             <li key={f}>
               <Chip>{fieldLabel(f, ad)}</Chip>

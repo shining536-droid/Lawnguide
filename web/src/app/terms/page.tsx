@@ -28,6 +28,10 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 export default function TermsPage() {
   return (
     <div className="container-narrow py-10 md:py-14">
+      <aside aria-label="변호사 광고 이용 안내" className="mb-7 rounded-2xl border border-blue-100 bg-blue-50 p-5 text-sm leading-relaxed text-slate-700">
+        <strong className="text-base text-slate-900">분야별 변호사 찾기 이용 안내</strong>
+        <p className="mt-1">광고를 신청한 변호사의 사무소로 직접 연락할 수 있습니다. 로앤가이드는 사건을 소개·알선하거나 상담을 접수하지 않습니다. 상담은 변호사가 제공하며, 상담 비용과 조건은 해당 사무소에 먼저 확인해 주세요.</p>
+      </aside>
       <article>
         <h1 className="text-2xl font-bold text-navy-700 md:text-3xl">이용약관</h1>
         <p className="mt-2 text-sm text-gray-500">시행일 {EFFECTIVE_DATE}</p>

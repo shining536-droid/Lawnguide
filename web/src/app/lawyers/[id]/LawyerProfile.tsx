@@ -7,6 +7,7 @@ import Link from 'next/link';
 import type { LawyerAd } from '@/data/lawyer-ads';
 import { fieldLabel, filterPublishable } from '@/lib/lawyer-ads';
 import { useProfileView } from '@/lib/lawyer-ad-analytics';
+import { AdFieldsNotice, AdReportLink, ConsultationNotice } from '@/components/lawyer/AdNotice';
 import LawyerAvatar from '@/components/lawyer/LawyerAvatar';
 import LawyerContactButtons from '@/components/lawyer/LawyerContactButtons';
 import { AdBadge, FixtureBadge } from '@/components/ui/Primitives';
@@ -53,7 +54,7 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
         <nav aria-label="현재 위치" className="lawyer-trail">
           <Link href="/" className="hover:text-brand-accent">홈</Link>
           <span aria-hidden="true">›</span>
-          <Link href="/lawyers" className="hover:text-brand-accent">변호사 광고</Link>
+          <Link href="/lawyers" className="hover:text-brand-accent">분야별 변호사 찾기</Link>
           <span aria-hidden="true">›</span>
           <span aria-current="page">프로필</span>
         </nav>
@@ -82,8 +83,11 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
               </div>
             </header>
 
-            {/* 주요 분야 */}
-            <ul className="profile-tags" aria-label="주요 분야">
+            {ad.localBar && (
+              <p className="profile-bar">소속 지방변호사회 <strong>{ad.localBar}</strong></p>
+            )}
+            <h2 className="profile-field-label">광고 분야</h2>
+            <ul className="profile-tags" aria-label="광고 분야 전체">
               {ad.fields.slice(0, 3).map((f) => (
                 <li key={f}>
                   <Link href={`/lawyers?field=${f}`} className="chip hover:text-brand-accent">
@@ -92,6 +96,7 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
                 </li>
               ))}
             </ul>
+            <div className="profile-fields-note"><AdFieldsNotice /></div>
 
             {description.length === 0 && ad.intro?.trim() && (
               <p className="mt-5 break-keep text-[17px] font-semibold leading-relaxed text-brand-ink" data-profile-intro>
@@ -103,11 +108,12 @@ export default function LawyerProfile({ ad }: { ad: LawyerAd }) {
           {/* 연락 */}
           <section className="profile-contact" aria-labelledby="profile-contact">
             <h2 id="profile-contact" className="text-lg font-bold text-brand-ink">연락하기</h2>
+            <div className="lawyer-disclosure" role="note" aria-label="상담 안내">
+              <ConsultationNotice />
+              <p>사무소에 직접 연락할 수 있습니다. 진단 답변과 결과는 전달되지 않으며, 버튼을 눌러도 상담이나 수임이 확정되지 않습니다.</p>
+            </div>
             <LawyerContactButtons ad={ad} placement="profile" showNumber allowCopy layout="flow" className="mt-3" />
-            <p className="mt-3 break-keep text-[13px] leading-relaxed text-brand-muted">
-              광고 · 사무소·지역·분야·경력·연락처는 변호사가 확인한 정보만 표시합니다. 연락은 사무소로 직접 연결되며 버튼 클릭은
-              상담 신청이나 수임을 뜻하지 않습니다. 로앤가이드는 이용자의 답변·진단 내용을 전달하지 않습니다.
-            </p>
+            <AdReportLink />
           </section>
 
           {(description.length > 0 || career.length > 0 || education.length > 0 || address.length > 0) && (

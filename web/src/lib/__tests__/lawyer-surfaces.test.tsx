@@ -22,6 +22,38 @@ afterEach(() => {
 });
 
 describe('광고 목록 및 공통 카드', () => {
+  it.each(['home', 'category', 'guide', 'directory', 'result'] as const)('%s에서 광고·상담 고지 후 연락할 수 있고 순서만 바꿀 수 있다', placement => {
+    const ads = fixtures.slice(0, 3).map((ad, i) => ({ ...ad, name: ['최사례', '강예시', '이테스트'][i] }));
+    const { container } = render(<LawyerAdList candidates={ads} placement={placement} />);
+    const notice = screen.getByRole('note');
+    expect(notice.textContent).toContain('광고를 신청한 변호사만');
+    expect(notice.textContent).toContain('대한변협 등록 전문분야');
+    expect(notice.textContent).toContain('상담은 변호사가 제공합니다');
+    expect(notice.textContent).toContain('이용자와 변호사 사이에서만');
+    expect(notice.textContent).toContain('상담 내용에 책임을 지지 않습니다');
+    expect(notice.compareDocumentPosition(container.querySelector('[data-contact]')!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    const order = () => Array.from(container.querySelectorAll<HTMLElement>('[data-lawyer-id]'), node => node.dataset.lawyerId);
+    const initial = order();
+    const select = screen.getByRole('combobox', { name: '표시 순서' });
+    fireEvent.change(select, { target: { value: 'name' } });
+    expect(order()).toEqual([ads[1].id, ads[2].id, ads[0].id]);
+    expect(Array.from(container.querySelectorAll('[data-position]'), node => node.getAttribute('data-position'))).toEqual(['1', '2', '3']);
+    fireEvent.change(select, { target: { value: 'visit' } });
+    expect(order()).toEqual(initial);
+    const href = screen.getByRole('link', { name: /사칭·불법 상담 신고/ }).getAttribute('href')!;
+    expect(href.startsWith('mailto:')).toBe(true);
+    expect(Array.from(new URL(href).searchParams.keys())).toEqual(['subject']);
+  });
+
+  it('프로필에 지방회와 전체 광고 분야, 연락 전 상담 안내를 표시한다', () => {
+    const ad = { ...fixtures[0], localBar: '인천지방변호사회', region: '서울' };
+    const { container } = render(<LawyerProfile ad={ad} />);
+    expect(screen.getByText(ad.localBar)).toBeTruthy();
+    expect(within(screen.getByRole('list', { name: '광고 분야 전체' })).getAllByRole('link')).toHaveLength(ad.fields.length);
+    expect(screen.getByRole('note').compareDocumentPosition(container.querySelector('[data-contact]')!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(screen.getByRole('link', { name: /사칭·불법 상담 신고/ })).toBeTruthy();
+  });
+
   it('등록 분야의 별도 표기는 해당 광고에만 적용하고 연결 주소와 필터는 유지한다', () => {
     const fields = ['assault', 'fraud', 'sex-crime'];
     const ad = { ...fixtures[0], fields, fieldLabels: { assault: '폭행·상해', fraud: '사기·재산범죄' } };

@@ -24,6 +24,7 @@
 .directory-title { position: relative; padding-right: 7.5rem; }
 .directory-title h1 {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: .75rem;
   font-weight: 750;
@@ -33,21 +34,6 @@
 }
 .directory-title p { margin-top: .6rem; color: #395476; line-height: 1.65; }
 .directory-title img { position: absolute; top: -.85rem; right: 2%; width: 6.8rem; }
-.directory-notice {
-  display: flex;
-  align-items: flex-start;
-  gap: .75rem;
-  margin-top: 1.6rem;
-  padding: 1.1rem 1.3rem;
-  background: #fff;
-  box-shadow: 0 6px 18px #162e5c05;
-  border: 1px solid var(--lawyer-line);
-  border-radius: 16px;
-  color: var(--lawyer-muted);
-  font-size: .885rem;
-  line-height: 1.65;
-}
-.directory-notice p + p { margin-top: .28rem; }
 .lawyer-filter { display: flex; align-items: flex-start; gap: .4rem; margin-top: 1.65rem; }
 .lawyer-filter [role=group] { display: flex; flex-wrap: wrap; gap: .5rem; }
 .lawyer-filter a, .lawyer-filter button { min-height: 44px; flex: none; }
@@ -131,7 +117,6 @@
   gap: .4rem;
 }
 .profile-contact button:hover { background: #e3efff; }
-.profile-contact > p:last-child { margin-top: 1.1rem; font-size: .83rem; color: var(--lawyer-muted); line-height: 1.7; }
 .profile-details { grid-column: 1; }
 .profile-details > :first-child { margin-top: 0; border-top: none; padding-top: 0; }
 .profile-details p, .profile-details li { line-height: 1.8; color: #374d68; }
@@ -168,7 +153,6 @@
   .directory-title h1 { padding-right: 3.25rem; font-size: 1.5rem; gap: .4rem; }
   .directory-title p { font-size: .9rem; padding-right: 1rem; }
   .directory-title img { top: -.55rem; right: 0; width: 3.4rem; }
-  .directory-notice { margin-top: .95rem; padding: .88rem; gap: .55rem; font-size: .8rem; }
   .lawyer-directory .lawyer-ad-list { margin-top: 1.1rem; }
   .lawyer-count { font-size: 1.1rem; margin-bottom: .65rem; }
   .lawyer-filter { margin-top: 1rem; }
@@ -204,3 +188,12 @@
   .profile-summary [data-profile-header] > img { width: 4rem; height: 4rem; }
   .profile-summary h1 { font-size: 1.16rem; }
 }
+
+.profile-bar, .profile-fields-note { color: #3e5779; font-size: .9rem; line-height: 1.6; }
+.profile-bar { margin-top: 1rem; }
+.profile-bar strong { margin-left: .35rem; color: #183860; }
+.profile-field-label { margin-top: 1.25rem; font-weight: 700; }
+.profile-summary .profile-tags { margin-top: .5rem; }
+.profile-fields-note { margin-top: .7rem; text-wrap: pretty; }
+.profile-contact .lawyer-disclosure { margin-top: .8rem; }
+.profile-contact .lawyer-report { margin-top: .5rem; }

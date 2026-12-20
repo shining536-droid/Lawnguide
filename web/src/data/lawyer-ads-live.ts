@@ -2,12 +2,13 @@ import type { LawyerAd } from './lawyer-ads';
 
 // 공개 항목만 포함한다. 변호사가 확인한 사진과 소개만 사용하고 기간 종료 시 목록에서 제거한다.
 // 노출 여부는 브라우저에서 게재 기간을 다시 검사한다.
-export const LAWYER_ADS_LIVE: LawyerAd[] = [
+export const LAWYER_ADS_LIVE: (LawyerAd & { localBar: string; address: string[] })[] = [
   {
     id: 'lw-0001',
     photo: '/lawyers/lw-0001.webp',
     intakeNo: 1,
     name: '전우석',
+    localBar: '서울지방변호사회',
     title: '대표변호사',
     firm: '법무법인 해방',
     region: '서울',
@@ -34,6 +35,7 @@ export const LAWYER_ADS_LIVE: LawyerAd[] = [
     photo: '/lawyers/lw-0002.webp',
     intakeNo: 2,
     name: '김성호',
+    localBar: '인천지방변호사회',
     title: '대표변호사',
     firm: '김성호 법률사무소',
     region: '인천 미추홀구',
@@ -52,6 +54,7 @@ export const LAWYER_ADS_LIVE: LawyerAd[] = [
     photo: '/lawyers/lw-0003.webp',
     intakeNo: 3,
     name: '남권율',
+    localBar: '서울지방변호사회',
     title: '대표변호사',
     firm: '법률사무소 국보',
     region: '서울 서초구',
@@ -84,6 +87,7 @@ export const LAWYER_ADS_LIVE: LawyerAd[] = [
     photo: '/lawyers/lw-0004.jpg',
     intakeNo: 4,
     name: '이진훈',
+    localBar: '경기중앙지방변호사회',
     title: '대표변호사',
     firm: '법률사무소 리브',
     region: '경기 수원시 영통구',

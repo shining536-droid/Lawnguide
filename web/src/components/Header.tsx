@@ -89,7 +89,7 @@ export default function Header() {
                 showSolid ? 'text-gray-600 hover:text-primary-600' : 'text-white/80 hover:text-white'
               }`}
             >
-              변호사 광고
+              분야별 변호사 찾기
             </Link>
           )}
         </nav>

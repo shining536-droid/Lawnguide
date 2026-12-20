@@ -3,13 +3,13 @@
 import Link from 'next/link';
 import { useVisibleAds } from './lawyer/useAdPeriod';
 import { getLawyerAdCandidates } from '@/lib/lawyer-ads';
-
-const CONTACT_EMAIL = 'shining8930@naver.com';
+import { AD_REPORT_HREF, CONTACT_EMAIL } from '@/lib/ad-report';
 
 // 네비게이션: 실제 존재하는 라우트만 사용
 const NAV_LINKS: { label: string; href: string }[] = [
   { label: '서비스 안내', href: '/guide' },
-  { label: '변호사 광고', href: '/lawyers' },
+  { label: '분야별 변호사 찾기', href: '/lawyers' },
+  { label: '사칭·불법 상담 신고', href: AD_REPORT_HREF },
   { label: '이용약관', href: '/terms' },
   { label: '개인정보처리방침', href: '/privacy' },
   { label: '문의하기', href: `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('[로앤가이드] 문의')}` },

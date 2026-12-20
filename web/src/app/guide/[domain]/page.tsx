@@ -596,8 +596,7 @@ export default function GuideHubPage({ params }: PageProps) {
             placement="category"
             field={params.domain}
             columns={2}
-            title={`${meta.name} 분야 변호사 · 광고`}
-            description="이 분야를 선택한 광고 변호사입니다. 연락은 사무소로 직접 연결됩니다."
+            title={`${meta.name} 분야 변호사`}
             emptyMode="hide"
             moreHref={`/lawyers?field=${params.domain}`}
           />
@@ -764,8 +763,7 @@ export default function GuideHubPage({ params }: PageProps) {
           placement="category"
           field={params.domain}
           columns={2}
-          title={`${meta.name} 분야 변호사 · 광고`}
-          description="이 분야를 선택한 광고 변호사입니다. 연락은 사무소로 직접 연결됩니다."
+          title={`${meta.name} 분야 변호사`}
           emptyMode="hide"
           moreHref={`/lawyers?field=${params.domain}`}
         />

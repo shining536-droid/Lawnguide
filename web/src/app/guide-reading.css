@@ -35,7 +35,7 @@
     box-shadow: 0 5px 18px #153b7506;
   }
   [data-lg-section="/guide"] + main section.bg-white > :is(p,ul,ol),
-  [data-lg-section="/guide"] + main > main section > div > p {
+  [data-lg-section="/guide"] + main > main section:where(:not(.lawyer-ad-list)) > div > p {
     font-size: 1rem;
     line-height: 1.85;
   }

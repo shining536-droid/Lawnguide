@@ -1,12 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { LawyerAd } from '@/data/lawyer-ads';
 import type { CardPlacement } from '@/lib/measurement-page';
 import { fieldLabel, getLawyerAdCandidates } from '@/lib/lawyer-ads';
 import { AdBadge } from '@/components/ui/Primitives';
 import LawyerAdCard from './LawyerAdCard';
+import { AdNotice, AdReportLink } from './AdNotice';
 import { useOrderedAds } from './useOrderedAds';
 import './lawyer-ads.css';
 
@@ -27,7 +28,6 @@ export function GuideAdList({ field }: { field: string }) {
       placement="guide"
       field={field}
       title={fieldLabel(field) + ' 분야 변호사'}
-      description="원하는 사무소에 직접 연락할 수 있어요."
     />
   );
 }
@@ -45,12 +45,10 @@ export default function LawyerAdList({
   sendCategory = true,
   columns = 2,
   title,
-  description,
   emptyMode = 'hide',
   emptyGuideHref,
   moreHref,
   headingLevel = 'h2',
-  showDisclosure = true,
   className,
   id,
 }: {
@@ -62,19 +60,21 @@ export default function LawyerAdList({
   sendCategory?: boolean;
   columns?: AdColumns;
   title?: ReactNode;
-  description?: ReactNode;
   emptyMode?: 'hide' | 'notice';
   /** 비었을 때 안내할 기존 가이드 링크 */
   emptyGuideHref?: string;
   /** "이 분야 광고 전체 보기" 링크 */
   moreHref?: string;
   headingLevel?: 'h2' | 'h3';
-  /** 하단 고지 문구. 페이지 상단에 같은 고지를 이미 보여주면 false(중복 방지) */
-  showDisclosure?: boolean;
   className?: string;
   id?: string;
 }) {
-  const ordered = useOrderedAds(candidates, field);
+  const [sort, setSort] = useState<'visit' | 'name'>('visit');
+  const visitOrder = useOrderedAds(candidates, field);
+  // 같은 후보 안에서만 순서를 변경한다. 선택한 정렬이나 사건 정보는 저장하지 않는다.
+  const ordered = sort === 'name' && visitOrder
+    ? [...visitOrder].sort((a, b) => a.name.localeCompare(b.name, 'ko'))
+    : visitOrder;
   // 개별 글에서는 게재 시각이 확인되기 전 제목과 빈 카드를 노출하지 않는다.
   if (placement === 'guide' && ordered === null) return null;
   const serverCount = field ? candidates.filter((c) => c.fields.includes(field)).length : candidates.length;
@@ -84,17 +84,14 @@ export default function LawyerAdList({
 
   const Heading = headingLevel;
   const category = sendCategory && field ? field : undefined;
-  const label = field ? `${fieldLabel(field)} 분야 변호사 · 광고` : '변호사 광고';
+  const label = field ? `${fieldLabel(field)} 분야 변호사` : '변호사 광고';
 
   return (
     <section className={['lawyer-ad-list', className].filter(Boolean).join(' ')} id={id} aria-label={typeof title === 'string' ? title : label} aria-busy={ordered === null}>
-      {(title || description) && (
-        <div className="mb-4">
-          <div className="flex flex-wrap items-center gap-2">
-            <Heading className="break-keep text-lg font-bold leading-snug text-brand-ink md:text-xl">{title ?? label}</Heading>
-            <AdBadge />
-          </div>
-          {description && <p className="mt-1 break-keep text-[14px] leading-relaxed text-brand-muted">{description}</p>}
+      {title && (
+        <div className="mb-3 flex flex-wrap items-center gap-2">
+          <Heading className="break-keep text-lg font-bold leading-snug text-brand-ink md:text-xl">{title}</Heading>
+          <AdBadge />
         </div>
       )}
 
@@ -103,6 +100,18 @@ export default function LawyerAdList({
           {field ? fieldLabel(field) + ' 분야' : '전체 분야'}
           {ordered && <span>{ordered.length}명</span>}
         </p>
+      )}
+
+      {ordered && ordered.length > 0 && (
+        <AdNotice>
+          <label className="lawyer-sort">
+            <span className="sr-only">표시 순서</span>
+            <select value={sort} onChange={e => setSort(e.target.value === 'name' ? 'name' : 'visit')}>
+              <option value="visit">무작위순</option>
+              <option value="name">이름순</option>
+            </select>
+          </label>
+        </AdNotice>
       )}
 
       {ordered === null ? (
@@ -121,19 +130,15 @@ export default function LawyerAdList({
         </ul>
       )}
 
-      {moreHref && ordered && ordered.length > 0 && (
-        <div className="mt-4">
-          <Link href={moreHref} className="btn-secondary">
-            {field ? '이 분야 광고 전체 보기' : '변호사 광고 전체 보기'}
-          </Link>
+      {ordered && ordered.length > 0 && (
+        <div className="lawyer-list-foot">
+          {moreHref && (
+            <Link href={moreHref} className="btn-secondary">
+              {field ? '이 분야 광고 전체 보기' : '분야별 변호사 찾기'}
+            </Link>
+          )}
+          <AdReportLink />
         </div>
-      )}
-
-      {showDisclosure && (
-        <p className="lawyer-disclosure mt-4 break-keep text-[13px] leading-relaxed text-brand-muted">
-          광고 · 표시 순서는 방문마다 무작위이며 광고비 차등이 없습니다. 로앤가이드는 사건을 소개·알선하지 않고 이용자의
-          답변·진단 내용을 변호사에게 전달하지 않습니다.
-        </p>
       )}
     </section>
   );

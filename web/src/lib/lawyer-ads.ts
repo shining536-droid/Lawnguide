@@ -44,6 +44,10 @@ export function validateLawyerAds(ads: LawyerAd[], opts?: { source?: 'live' | 'f
     if (ids.has(ad.id)) errors.push(`${tag} id 중복`);
     ids.add(ad.id);
     if (!ad.name?.trim()) errors.push(`${tag} 성명 누락`);
+    if (opts?.source === 'live' && ad.status === 'active' && ad.verified) {
+      if (!ad.localBar?.trim().endsWith('지방변호사회')) errors.push(`${tag} 소속 지방변호사회 누락`);
+      if (!ad.address?.some(line => line.trim())) errors.push(`${tag} 근무 사무소 주소 누락`);
+    }
     if (ad.intro !== undefined && !ad.intro.trim()) errors.push(`${tag} 소개에 빈 값`);
     if (!ad.fields || ad.fields.length === 0) errors.push(`${tag} 분야 0개`);
     if (ad.fields && ad.fields.length > LAWYER_AD_POLICY.maxFieldsPerLawyer)

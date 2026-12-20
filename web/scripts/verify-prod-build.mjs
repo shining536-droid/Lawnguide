@@ -5,7 +5,7 @@
  * 기대값은 하드코딩하지 않고 소스 데이터에서 계산한다(2026-12-12):
  *   - 공개 후보 N = lawyer-ads-live.ts 중 status==='active' && verified (SSG 가 HTML 에 넣는 집합. 날짜는 클라이언트 판정)
  *   - 게재 시작·종료일: 검증 시각 기준 기간 밖(시작 전·만료) 항목이 live 에 있으면 FAIL(날짜는 클라이언트 판정이지만 SSG·번들에 성명이 실리므로)
- *   - N=0  → 홈 광고 섹션·헤더/푸터 '변호사 광고' 메뉴 없음, /lawyers/{id} 페이지 0개
+ *   - N=0  → 홈 광고 섹션·헤더/푸터 '분야별 변호사 찾기' 메뉴 없음, /lawyers/{id} 페이지 0개
  *   - 1≤N≤6 → 홈 섹션 있음, 홈 카드 id 집합 == 후보 id 집합, 메뉴 있음, 후보마다 /lawyers/{id}.html, 비후보(draft·paused 등)는 페이지·성명 0건
  *   - 항상 → 가상(fixture) 데이터 0건, 초안(lawyer-ads-drafts.ts) 성명·id 0건, 운영 GA ID 포함, 테스트 GA·debug_mode 없음, /lawyers noindex
  * 실패 1건이라도 있으면 exit 1.
@@ -73,7 +73,7 @@ const profileIds = profilePages.map((p) => p.replace(/\\/g, '/').split('/').pop(
 const homeAdSection = (() => { const i = homeHtml.indexOf('aria-busy="true"'); return i < 0 ? '' : homeHtml.slice(i, homeHtml.indexOf('</section>', i)); })();
 const homeSkeletonCount = (homeAdSection.match(/<li\b/g) || []).length;
 const hasHomeSection = homeHtml.includes('aria-label="변호사 광고"');
-const hasMenuLink = /href="\/lawyers"[^>]*>\s*변호사 광고/.test(homeHtml) || />변호사 광고<\/a>/.test(homeHtml);
+const hasMenuLink = /<a\b[^>]*href="\/lawyers"[^>]*>\s*분야별 변호사 찾기\s*<\/a>/.test(homeHtml);
 
 // 0. 소스 정합성
 check('live 소스에 isFixture 없음', live.every((a) => !a.isFixture));
@@ -120,18 +120,22 @@ for (const a of nonCandidates) {
 if (N === 0) {
   check('N=0: 홈 변호사 광고 섹션 없음', !hasHomeSection);
   check('N=0: 홈 카드 자리 0개', homeSkeletonCount === 0, `스켈레톤 ${homeSkeletonCount}`);
-  check("N=0: 헤더/푸터 '변호사 광고' 메뉴 없음", !hasMenuLink);
+  check("N=0: 헤더/푸터 '분야별 변호사 찾기' 메뉴 없음", !hasMenuLink);
   check('N=0: /lawyers/{id} 페이지 0개', profilePages.length === 0, profileIds.join(', '));
 } else {
   const cand = new Set(candidates.map((a) => a.id));
   check(`N=${N}: 홈 변호사 광고 섹션 있음`, hasHomeSection);
   check(`N=${N}: 홈 카드 자리 수 == min(N, 6)`, homeSkeletonCount === Math.min(N, 6), `스켈레톤 ${homeSkeletonCount}`);
-  check(`N=${N}: 헤더/푸터 '변호사 광고' 메뉴 있음`, hasMenuLink);
+  check(`N=${N}: 헤더/푸터 '분야별 변호사 찾기' 메뉴 있음`, hasMenuLink);
   check(`N=${N}: 후보마다 /lawyers/{id}.html`, candidates.every((a) => profileIds.includes(a.id)), `페이지 ${profileIds.join(', ')}`);
   check(`N=${N}: 후보 외 프로필 페이지 없음`, profileIds.every((id) => cand.has(id)), profileIds.filter((id) => !cand.has(id)).join(', '));
   for (const a of candidates) {
     const page = join(lawyersDir, `${a.id}.html`);
     const html = existsSync(page) ? read(page) : '';
+    check(`${a.id}: 프로필 소속 지방변호사회 및 사무소 주소`,
+      Boolean(a.localBar?.endsWith('지방변호사회') && html.includes(a.localBar) && a.address?.length && a.address.every(line => line.trim() && html.includes(line))));
+    check(`${a.id}: 광고 분야와 상담 주체 고지`,
+      html.includes('대한변협 등록 전문분야와 구분') && html.includes('상담은 변호사가 제공합니다'));
     const given = Object.entries(a.contacts).filter(([, v]) => v);
     const okContacts = given.every(([, v]) => html.includes(v));
     const shown = [...html.matchAll(/data-contact="(phone|kakao|website)"/g)].map((m) => m[1]);

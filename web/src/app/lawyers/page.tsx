@@ -9,12 +9,12 @@ import LawyersDirectory from './LawyersDirectory';
  * - 광고주 데이터는 빌드 시 TS 상수. 순서·게재기간 판정은 클라이언트(방문 seed·현재 시각).
  */
 export const metadata: Metadata = {
-  title: '변호사 광고 — 분야별 변호사 목록 | 로앤가이드',
+  title: '분야별 변호사 찾기 · 광고 | 로앤가이드',
   description: '로앤가이드에 광고를 게재한 변호사 목록입니다. 분야를 선택해 사무소 정보를 확인하고 전화·카카오톡·홈페이지로 직접 연락할 수 있습니다.',
   robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
   alternates: { canonical: 'https://www.lawnguide.co.kr/lawyers' },
   openGraph: {
-    title: '변호사 광고 — 분야별 변호사 목록 | 로앤가이드',
+    title: '분야별 변호사 찾기 · 광고 | 로앤가이드',
     description: '분야를 선택해 광고 변호사의 사무소 정보를 확인하고 직접 연락할 수 있습니다.',
     url: 'https://www.lawnguide.co.kr/lawyers',
     siteName: '로앤가이드',
