@@ -32,7 +32,7 @@ export default function LawyersDirectory({ candidates }: { candidates: LawyerAd[
         <nav aria-label="현재 위치" className="lawyer-trail">
           <Link href="/" className="hover:text-brand-accent">홈</Link>
           <span aria-hidden="true">›</span>
-          <Link href="/lawyers" className="hover:text-brand-accent">변호사 광고</Link>
+          <Link href="/lawyers" className="hover:text-brand-accent">분야별 변호사 찾기</Link>
           {field && (
             <>
               <span aria-hidden="true">›</span>
@@ -43,21 +43,12 @@ export default function LawyersDirectory({ candidates }: { candidates: LawyerAd[
 
         <header className="directory-title">
           <h1>
-            {field ? fieldLabel(field) + ' 분야 변호사' : '변호사 광고'}
-            {field && <AdBadge />}
+            분야별 변호사 찾기
+            <AdBadge />
           </h1>
           <p>분야와 사무소 정보를 보고 직접 선택하세요. 연락은 사무소로 바로 연결됩니다.</p>
           <img src="/lawnguide/art/icon-gavel.webp" alt="" width={84} height={84} />
         </header>
-
-        <div className="directory-notice">
-          <AdBadge />
-          <div>
-            <p>표시 순서는 방문마다 무작위이며 광고비 차등이 없습니다. 로앤가이드는 특정 변호사를 추천하거나 사건을
-              소개·알선하지 않고 이용자의 답변·진단 내용을 전달하지 않습니다.</p>
-            <p>비용 부담 없이 먼저 상담하려면 대한법률구조공단(국번 없이 132)을 이용할 수 있습니다.</p>
-          </div>
-        </div>
 
         {fields.length > 0 && (
           <div className="lawyer-filter" data-expanded={expanded}>
@@ -93,9 +84,11 @@ export default function LawyersDirectory({ candidates }: { candidates: LawyerAd[
           columns={2}
           emptyMode="notice"
           emptyGuideHref={field ? `/guide/${field}` : '/guide'}
-          showDisclosure={false}
         />
 
+        <p className="mt-5 text-sm leading-relaxed text-brand-muted">
+          비용 부담 없이 먼저 상담하려면 대한법률구조공단(국번 없이 132)을 이용할 수 있습니다.
+        </p>
         {field && (
           <p className="mt-8 border-t border-brand-line pt-6 text-[14px] text-brand-muted">
             {fieldLabel(field)} 분야의 절차·준비 자료는{' '}

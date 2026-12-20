@@ -1,11 +1,11 @@
 /* 홈·목록·진단 결과에서 실제로 배정된 카드 폭을 기준으로 연락 수단을 배치한다. */
 .lawyer-ad-list {
+  container: ad-list / inline-size;
   color: #102341;
   letter-spacing: -.03em;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
-.lawyer-ad-list > div:first-child > p, .lawyer-disclosure { color: #516580; }
 .lawyer-ad-list .ad-badge, .lawyer-page .ad-badge {
   background: #edf4ff;
   color: #154fae;
@@ -86,7 +86,69 @@
   outline-offset: 2px;
 }
 .lawyer-card:focus-within { border-color: #abc7f3; }
-.lawyer-disclosure { line-height: 1.75; }
+/* 카드와 연락 버튼보다 먼저, 어떤 화면에서도 접히지 않는 광고·상담 고지 */
+.lawyer-disclosure {
+  margin: 0 0 1rem;
+  padding: .85rem 1rem;
+  border: 1px solid #c9dafa;
+  border-radius: 14px;
+  background: #f1f6ff;
+  color: #334e72;
+  font-size: .89rem;
+  line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.lawyer-disclosure strong { color: #143966; font-weight: 700; }
+.lawyer-disclosure p { margin: .22rem 0 0; font-size: inherit; line-height: inherit; color: inherit; }
+.lawyer-disclosure p:first-child { margin-top: 0; }
+.lawyer-order, .lawyer-list-foot, .lawyer-sort {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .25rem .75rem;
+  justify-content: space-between;
+}
+.lawyer-order > strong { color: #12499d; font-size: .94rem; }
+.lawyer-notice-body { margin-top: .45rem; }
+.lawyer-notice-body > div + div { margin-top: .5rem; }
+@container ad-list (min-width: 51rem) {
+  .lawyer-notice-body { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .lawyer-notice-body > div + div { border-left: 1px solid #c9dafa; padding-left: 1.5rem; margin-top: 0; }
+}
+@container ad-list (max-width: 24rem) {
+  .lawyer-order { flex-wrap: nowrap; gap: .4rem; }
+  .lawyer-order > strong { text-wrap: balance; }
+}
+.lawyer-sort { font-weight: 600; gap: .5rem; }
+.lawyer-sort select {
+  appearance: auto;
+  font: inherit;
+  color: #163d76;
+  background: white;
+  border: 1px solid #b6cbea;
+  min-height: 44px;
+  border-radius: 10px;
+  padding: 0 .6rem;
+}
+.lawyer-sort select:focus-visible { outline: 3px solid #125ddf; outline-offset: 2px; }
+.lawyer-list-foot { margin-top: .75rem; }
+.lawyer-list-foot .lawyer-report { margin-left: auto; }
+.lawyer-report {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #3d577d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: .87rem;
+}
+.lawyer-report:hover { color: #124fb9; }
+@media (max-width: 640px) {
+  .lawyer-disclosure { padding: .8rem; font-size: .86rem; }
+  .lawyer-sort select { padding-inline: .38rem; }
+}
 .guide-lawyer-ads { padding-block: .25rem; }
 .guide-lawyer-ads .lawyer-card { scroll-margin-block: 5rem; }
 .guide-lawyer-ads .lawyer-identity { flex: 1; }

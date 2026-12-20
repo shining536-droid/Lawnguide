@@ -34,6 +34,8 @@ export interface LawyerAd {
   name: string;
   firm: string;
   region: string;
+  /** 실제 가입한 지방회. 사무소 주소에서 추론하지 않는다. */
+  localBar?: string;
   /** 변호사가 제공·확인한 사진 경로(/public 기준). 없으면 사진 영역 생략 */
   photo?: string;
   /** 직책(예: 대표변호사). 변호사가 확인한 표기만 */

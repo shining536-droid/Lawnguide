@@ -13,6 +13,8 @@ function mk(over: Partial<LawyerAd> & { id: string }): LawyerAd {
     name: `테스트 ${over.id}`,
     firm: '테스트 사무소',
     region: '서울',
+    localBar: '서울지방변호사회',
+    address: ['테스트 사무소 주소'],
     intro: '소개',
     fields: ['fraud'],
     contacts: { phone: '02-000-0000' },
@@ -87,6 +89,11 @@ describe('filterByField / fieldsOf', () => {
 });
 
 describe('validateLawyerAds', () => {
+  it('실명 광고의 소속 지방회와 사무소 주소를 지역명으로 대체할 수 없다', () => {
+    const errors = validateLawyerAds([mk({ id: 'a', localBar: undefined, address: [] })], { source: 'live', now: NOW });
+    expect(errors).toEqual(['[a] 소속 지방변호사회 누락', '[a] 근무 사무소 주소 누락']);
+  });
+
   it('광고별 분야 표기는 등록된 분야의 비어 있지 않은 값만 허용한다', () => {
     const ad = mk({ id: 'labels', fields: ['assault', 'fraud'] });
     expect(validateLawyerAds([{ ...ad, fieldLabels: { assault: '폭행·상해' } }])).toEqual([]);

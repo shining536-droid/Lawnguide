@@ -415,8 +415,7 @@ export default function HomeContent() {
               candidates={adCandidates}
               placement="home"
               columns={3}
-              title="변호사 광고"
-              description="분야와 사무소 정보를 보고 직접 선택하세요. 광고 프로필을 확인하고 전화·카카오톡·홈페이지 중 원하는 방법으로 직접 연락할 수 있습니다."
+              title="분야별 변호사 찾기"
               emptyMode="hide"
               moreHref="/lawyers"
             />

@@ -15,7 +15,7 @@ export default function HomeHeader({ hasAds, active = '/' }: {
     ['/', '홈'],
     ['/guide', '분야별 안내'],
     ['/chat', 'AI 법률진단'],
-    ...(hasAds ? [['/lawyers', '변호사 광고']] : []),
+    ...(hasAds ? [['/lawyers', '분야별 변호사 찾기']] : []),
     [active === '/' ? '#faq' : '/#faq', '자주 묻는 질문'],
   ];
 
@@ -44,7 +44,7 @@ export default function HomeHeader({ hasAds, active = '/' }: {
           </button>
         </div>
         <nav id="home-nav" aria-label="주요 메뉴"
-          className={`${open ? 'flex' : 'hidden'} absolute inset-x-0 top-full max-h-[70dvh] flex-col overflow-auto border-y bg-white px-[5%] py-3 shadow-lg lg:static lg:flex lg:flex-row lg:gap-7 lg:border-0 lg:p-0 lg:shadow-none xl:gap-10`}>
+          className={`${open ? 'flex' : 'hidden'} absolute inset-x-0 top-full max-h-[70dvh] flex-col overflow-auto border-y bg-white px-[5%] py-3 shadow-lg lg:static lg:flex lg:whitespace-nowrap lg:flex-row lg:gap-5 lg:border-0 lg:p-0 lg:shadow-none xl:gap-8`}>
           {links.map(([href, title]) => (
             <Link key={href} href={href} onClick={() => setOpen(false)} aria-current={href === active ? 'page' : undefined}
               className="flex min-h-11 items-center font-semibold text-slate-700 hover:text-blue-700 aria-[current=page]:text-[#165be0]">{title}</Link>
