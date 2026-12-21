@@ -10,6 +10,7 @@ export default function Header() {
   const pathname = usePathname();
   const hasAds = useVisibleAds(getLawyerAdCandidates()).length > 0;
   if (pathname === '/') return <HomeHeader hasAds={hasAds} />;
+  if (pathname === '/lawyer-center') return <HomeHeader hasAds={hasAds} active="/lawyer-center" />;
 
   if (pathname === '/guide' || pathname.startsWith('/guide/')) {
     return <HomeHeader hasAds={hasAds} active="/guide" />;
