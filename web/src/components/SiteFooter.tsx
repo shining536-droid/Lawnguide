@@ -9,6 +9,7 @@ import { AD_REPORT_HREF, CONTACT_EMAIL } from '@/lib/ad-report';
 const NAV_LINKS: { label: string; href: string }[] = [
   { label: '서비스 안내', href: '/guide' },
   { label: '분야별 변호사 찾기', href: '/lawyers' },
+  { label: '변호사 등록 및 광고 안내', href: '/lawyer-center' },
   { label: '사칭·불법 상담 신고', href: AD_REPORT_HREF },
   { label: '이용약관', href: '/terms' },
   { label: '개인정보처리방침', href: '/privacy' },
@@ -26,14 +27,14 @@ export default function SiteFooter() {
       <div className="container-wide py-8 md:py-10">
         <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
           {/* Brand */}
-          <div>
+          <div className="shrink-0">
             <p className="text-base font-semibold text-navy-700">로앤가이드</p>
             <p className="mt-1 text-sm text-gray-500">법률문제 해결을 위한 정보 가이드</p>
           </div>
 
           {/* Navigation */}
           <nav aria-label="푸터 메뉴">
-            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-gray-600">
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-gray-600 md:max-w-[34rem] md:justify-end">
               {NAV_LINKS.filter(link => hasAds || link.href !== '/lawyers').map((link) =>
                 link.href.startsWith('mailto:') ? (
                   <li key={link.href}>

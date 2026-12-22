@@ -17,7 +17,7 @@ export default function LayoutShell() {
     <>
       {!isChatPage && <SiteFooter />}
       {!isChatPage && <MobileBottomNav />}
-      <FloatingChatButton />
+      {pathname !== '/lawyer-center' && <FloatingChatButton />}
     </>
   );
 }
