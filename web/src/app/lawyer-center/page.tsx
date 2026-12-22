@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { CONTACT_EMAIL } from '@/lib/ad-report';
 
-const title = '변호사센터 | 변호사 등록 및 광고 안내 - 로앤가이드';
+const title = '로앤가이드 변호사센터 | 변호사 등록 및 광고 안내';
 const description = '로앤가이드 변호사 프로필 등록과 광고 게재 절차, 문의 방법을 안내합니다. 현재 회원가입은 준비 중입니다.';
 const url = 'https://www.lawnguide.co.kr/lawyer-center';
 
@@ -45,7 +45,9 @@ export default function LawyerCenterPage() {
             <span className="inline-flex items-center gap-2 rounded-full bg-[#dfeaff] px-3 py-1.5 text-sm font-bold text-[#164db2]">
               <span aria-hidden="true" className="h-2 w-2 rounded-full bg-[#2466dc]" />회원가입 준비 중
             </span>
-            <h1 id="center-title" className="mb-4 mt-4 text-[36px] font-extrabold leading-tight tracking-[-.055em] lg:text-[48px]">변호사센터</h1>
+            <h1 id="center-title" className="my-4 text-[36px] font-extrabold leading-tight tracking-[-.055em] md:text-[33px] lg:text-[44px] xl:text-[48px]">
+              <span className="max-md:mb-1 max-md:block max-md:text-xl">로앤가이드</span>{' '}변호사센터
+            </h1>
             <p className="text-lg font-semibold leading-relaxed tracking-[-.035em] lg:text-[21px]">변호사 프로필 등록과 광고 안내</p>
             <p className="mt-2 text-[15px] leading-7 text-slate-600 md:text-base">본인인증 준비가 끝날 때까지<br />회원가입과 등록 신청을 받지 않습니다.</p>
             <a href="#contact" className="mt-6 inline-flex min-h-12 items-center gap-3 rounded-xl bg-[#165be0] px-5 font-bold text-white hover:bg-blue-700 focus-visible:ring-4 focus-visible:ring-blue-300">
