@@ -43,7 +43,9 @@ jobs:
         working-directory: previous
         run: |
           npm --prefix web ci --no-audit --no-fund
-          npm --prefix web run verify:prod
+          # The SEO baseline is historical. Its ads may have expired since deployment.
+          # Only the candidate must be publishable today (verify:prod below).
+          npm --prefix web run build:prod
           python scripts/seo_release_guard.py snapshot --mode static --out "$RUNNER_TEMP/before.json"
       - name: Verify proposed build
         working-directory: candidate

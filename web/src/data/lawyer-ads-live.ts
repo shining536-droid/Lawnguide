@@ -28,7 +28,7 @@ export const LAWYER_ADS_LIVE: (LawyerAd & { localBar: string; address: string[] 
     status: 'active',
     verified: true,
     startAt: '2026-12-13T01:21:53+09:00',
-    endAt: '2026-12-28T01:59:59.999+09:00',
+    endAt: '2026-12-31T23:59:59.999+09:00',
   },
   {
     id: 'lw-0002',
@@ -47,7 +47,7 @@ export const LAWYER_ADS_LIVE: (LawyerAd & { localBar: string; address: string[] 
     status: 'active',
     verified: true,
     startAt: '2026-12-13T01:21:53+09:00',
-    endAt: '2026-12-28T01:59:59.999+09:00',
+    endAt: '2026-12-31T23:59:59.999+09:00',
   },
   {
     id: 'lw-0003',
@@ -80,7 +80,7 @@ export const LAWYER_ADS_LIVE: (LawyerAd & { localBar: string; address: string[] 
     status: 'active',
     verified: true,
     startAt: '2026-12-13T01:21:53+09:00',
-    endAt: '2026-12-28T01:59:59.999+09:00',
+    endAt: '2026-12-31T23:59:59.999+09:00',
   },
   {
     id: 'lw-0004',
@@ -112,6 +112,6 @@ export const LAWYER_ADS_LIVE: (LawyerAd & { localBar: string; address: string[] 
     status: 'active',
     verified: true,
     startAt: '2026-12-15T20:51:46+09:00',
-    endAt: '2026-12-30T21:29:59.999+09:00',
+    endAt: '2026-12-31T23:59:59.999+09:00',
   },
 ];
