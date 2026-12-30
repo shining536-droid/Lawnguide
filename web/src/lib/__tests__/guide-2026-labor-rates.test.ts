@@ -1,8 +1,22 @@
 // @vitest-environment node
 import { expect, it } from 'vitest';
+import { RICH_GUIDES } from '@/data/rich-hub-guides';
 import { getSpokePage } from '@/data/spoke-pages';
 import { reviewedText } from '@/lib/guide-evidence';
 import { applyCitationReview } from '@/lib/guide-series';
+
+it.each(['wage', 'unemployment'])('%s 분야 안내도 개별 글과 같은 2026년 기준을 사용한다', domain => {
+  const text = JSON.stringify(RICH_GUIDES[domain]);
+  expect(text).toContain('2026년');
+  expect(text).not.toMatch(/10,?030원|66,?000원/);
+  if (domain === 'wage') {
+    expect(text).toContain('10,320원');
+    expect(text).toContain('단순노무');
+  } else {
+    expect(text).toContain('68,100원');
+    expect(text).toContain('66,048원');
+  }
+});
 
 function article(domain: string, slug: string) {
   const page = getSpokePage(domain, slug);
