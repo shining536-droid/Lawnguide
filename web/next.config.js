@@ -9,6 +9,8 @@ const nextConfig = {
   // 실수로 kb/, content/ 를 끌어오는 경우 폭발 반경을 축소하는 안전망. 0 위험, 패시브 보호.
   // 패턴은 web/ 와 monorepo root 양쪽에서 매칭되도록 ../prefix 와 prefix 없는 형태 둘 다 포함.
   experimental: {
+    // Webpack 설정을 지정해도 Next 14의 빌드 워커 격리를 유지한다.
+    webpackBuildWorker: true,
     outputFileTracingExcludes: {
       '*': [
         '../kb/**/*',
@@ -25,6 +27,16 @@ const nextConfig = {
         '__pycache__/**/*',
       ],
     },
+  },
+
+  // 대량의 정적 가이드를 컴파일할 때 캐시 복원 및 동시 처리로 인한 메모리 급증을 줄인다.
+  // 개발 서버의 캐시와 이용자에게 제공되는 페이지·이미지 캐시는 그대로 둔다.
+  webpack(config, { dev }) {
+    if (!dev) {
+      config.cache = false;
+      config.parallelism = Math.min(config.parallelism || 8, 8);
+    }
+    return config;
   },
 
   images: {
