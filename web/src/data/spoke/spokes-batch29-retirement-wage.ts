@@ -406,12 +406,12 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
       {
         title: '2026년 최저임금과 위반 판단 기준',
         content:
-          '<p><strong style="color:#1e3a5f">2026년 최저임금은 시급 10,030원입니다.</strong></p>\n<p>이보다 낮은 시급으로 근로계약을 체결하면 최저임금법 위반입니다. 최저임금에 미달하는 근로계약은 해당 부분이 무효이며, 최저임금이 적용됩니다.</p>\n<ul>\n<li><strong>수습 감액</strong> — 1년 이상 근로계약의 수습 3개월에 한해 최저임금의 90%까지 감액 가능합니다. 1년 미만 계약은 수습 감액이 불가합니다.</li>\n<li><strong>월급제 환산</strong> — 월급제의 경우 월급÷209시간(주 40시간 기준)으로 시급을 환산하여 최저임금 이상인지 확인합니다.</li>\n<li><strong>포함 항목</strong> — 기본급과 정기적으로 지급되는 수당이 포함되며, 식대·교통비 등 복리후생적 수당은 제외됩니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 최저임금 위반은 3년 이하 징역 또는 2,000만원 이하 벌금의 형사처벌 대상입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">2026년 최저임금은 시급 10,320원입니다.</strong></p>\n<p>고용노동부 고시 제2025-47호에 따른 금액입니다. 근무한 연도에 적용되는 최저임금보다 낮게 정한 임금은 그 부분이 무효이고, 해당 최저임금을 지급해야 합니다.</p>\n<ul>\n<li><strong>수습 감액</strong> — 1년 이상 근로계약을 맺고 수습을 시작한 날부터 3개월 이내에는 최저임금의 90%를 적용할 수 있습니다. 고용노동부가 고시한 단순노무 직종은 감액할 수 없습니다.</li>\n<li><strong>월급제 환산</strong> — 주 40시간 근무에 유급 주휴 8시간을 포함하는 경우 월 기준시간은 209시간입니다. 2026년 월 환산액은 10,320원 × 209시간 = 2,156,880원입니다. 근무 조건이 다르면 기준시간도 달라집니다.</li>\n<li><strong>포함 항목</strong> — 매월 1회 이상 정기적으로 현금으로 지급하는 임금 성격의 식대·교통비는 2024년부터 전액 포함합니다. 현물이나 실비 변상금, 연장근로수당 등은 제외합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 최저임금 위반은 3년 이하 징역 또는 2,000만원 이하 벌금의 형사처벌 대상입니다.</blockquote>',
       },
       {
         title: '차액 계산과 청구 방법',
         content:
-          '<p><strong style="color:#1e3a5f">최저임금과 실제 지급액의 차액을 소급하여 청구할 수 있습니다.</strong></p>\n<ul>\n<li><strong>차액 계산</strong> — (최저임금 시급 - 실제 시급) × 근로시간으로 계산합니다.</li>\n<li><strong>소급 기간</strong> — 임금 청구 소멸시효 3년 이내의 차액을 모두 청구할 수 있습니다.</li>\n<li><strong>지연이자</strong> — 퇴직 후 14일이 지나면 연 20%의 지연이자도 청구 가능합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>최저임금 차액과 청구 가능 금액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">시급, 근무시간, 근무기간을 입력하면 차액을 무료로 계산합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">최저임금과 실제 지급액의 차액을 소급하여 청구할 수 있습니다.</strong></p>\n<ul>\n<li><strong>차액 계산</strong> — 해당 연도 최저임금과 비교 대상 임금을 같은 시간 기준으로 환산해 비교합니다. 연도가 바뀌면 기간을 나누어 계산하세요.</li>\n<li><strong>소급 기간</strong> — 임금 청구 소멸시효 3년 이내의 차액을 모두 청구할 수 있습니다.</li>\n<li><strong>지연이자</strong> — 퇴직 후 14일이 지나면 연 20%의 지연이자도 청구 가능합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>최저임금 차액과 청구 가능 금액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">시급, 근무시간, 근무기간을 입력하면 차액을 무료로 계산합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '고용노동부 신고 절차',
@@ -432,7 +432,7 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
       {
         question: '수습 기간이면 최저임금을 안 줘도 되나요?',
         answer:
-          '<p>1년 이상 근로계약의 수습 3개월에 한해 최저임금의 90%까지만 감액 가능합니다. 1년 미만 계약이거나 수습 3개월을 초과하면 감액할 수 없습니다.</p>',
+          '<p>아니요. 1년 이상 근로계약을 맺은 경우 수습 시작일부터 3개월 이내에만 최저임금의 90%까지 낮출 수 있습니다. 고용노동부가 고시한 단순노무 직종은 수습 중에도 감액할 수 없습니다.</p>',
       },
       {
         question: '재직 중에도 최저임금 차액을 청구할 수 있나요?',
@@ -447,10 +447,14 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
       {
         question: '식대와 교통비를 포함하면 최저임금 이상인데 기본급만으로는 미달입니다.',
         answer:
-          '<p>최저임금 산입 범위에 포함되지 않는 복리후생적 수당(식대, 교통비 등)은 제외하고 판단해야 합니다. 기본급+정기수당만으로 최저임금 이상이어야 합니다.</p>',
+          '<p>기본급만으로 판단하지 않습니다. 2024년부터 매월 1회 이상 정기적으로 현금으로 지급하는 임금 성격의 식대와 교통비는 전액 포함합니다. 현물이나 실제 쓴 비용을 돌려받는 실비 변상금은 제외합니다.</p>',
       },
     ],
     cta: { text: '최저임금 위반 차액 계산 AI로 즉시 확인하기', link: '/chat?domain=wage' },
+    sources: [
+      { label: '고용노동부 고시 제2025-47호 · 2026년 적용 최저임금', url: 'https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4657' },
+      { label: '고용노동부 노동포털 · 최저임금제도', url: 'https://labor.moel.go.kr/minwonSysInfo/minwagesys.do' },
+    ],
     internalLinks: [
       { label: '임금체불 신고 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
       { label: '임금체불 증거 수집', href: '/guide/wage/unpaid-wage-evidence-checklist' },

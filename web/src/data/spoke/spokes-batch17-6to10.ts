@@ -366,7 +366,7 @@ export const spokesBatch17_6to10: SpokePage[] = [
       {
         title: '넷째, 퇴사 후 12개월 이내에 신청하세요',
         content:
-          '<p><strong style="color:#1e3a5f">실업급여 수급자격 인정신청은 이직일 다음 날부터 12개월 이내에 해야 합니다</strong></p>\n<p>고용보험법 제43조에 따라 수급 기간은 이직일 다음 날부터 <strong>12개월</strong>입니다. 이 기간 내에 신청하지 않으면 받을 수 있는 급여일수가 줄어들거나 아예 받지 못할 수 있습니다.</p>\n<p>신청 절차: ①<strong>워크넷 구직등록</strong> → ②<strong>관할 고용센터 방문</strong> → ③<strong>수급자격 인정신청</strong> → ④<strong>취업지원 설명회 참석</strong> → ⑤<strong>실업인정 시작</strong></p>\n<p>급여액은 <strong>퇴직 전 평균임금의 60% × 소정급여일수</strong>입니다. 2026년 기준 1일 상한액은 <strong>66,000원</strong>, 하한액은 <strong>63,104원</strong>입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기한: 이직일 다음 날부터 12개월 | 급여: 평균임금 60% | 상한 66,000원/일</blockquote>',
+          '<p><strong style="color:#1e3a5f">실업급여 수급자격 인정신청은 이직일 다음 날부터 12개월 이내에 해야 합니다</strong></p>\n<p>고용보험법 제43조에 따라 수급 기간은 이직일 다음 날부터 <strong>12개월</strong>입니다. 이 기간 내에 신청하지 않으면 받을 수 있는 급여일수가 줄어들거나 아예 받지 못할 수 있습니다.</p>\n<p>신청 절차: ①<strong>워크넷 구직등록</strong> → ②<strong>관할 고용센터 방문</strong> → ③<strong>수급자격 인정신청</strong> → ④<strong>취업지원 설명회 참석</strong> → ⑤<strong>실업인정 시작</strong></p>\n<p>구직급여는 원칙적으로 기초일액의 60%에 상·하한을 적용해 계산합니다. 2026년에 이직한 근로자의 하루 상한액은 <strong>68,100원</strong>이고, 1일 소정근로시간이 8시간이면 하한액은 <strong>66,048원</strong>입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">기한: 이직일 다음 날부터 12개월 | 구직급여 상한 68,100원/일(2026년 이직자)</blockquote>',
       },
       {
         title: '다섯째, 계약직 반복 갱신 후 만료 시 특수한 경우를 확인하세요',

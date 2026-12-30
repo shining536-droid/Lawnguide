@@ -35,7 +35,7 @@ export const spokesBatch33Unemployment: SpokePage[] = [
       {
         title: '2026년 기준 상한액·하한액과 적용 방법',
         content:
-          '<p><strong style="color:#1e3a5f">2026년 기준 구직급여 일액 상한액은 66,000원, 하한액은 최저임금의 80% × 1일 소정근로시간입니다.</strong></p>\n<ul>\n<li><strong>상한액 66,000원</strong> — 퇴직 전 월급이 아무리 높아도 하루 최대 66,000원까지만 지급됩니다. 월 환산 시 약 198만 원(66,000원 × 30일)이 최대치입니다</li>\n<li><strong>하한액 산정</strong> — 2026년 최저시급 10,030원 기준, 하한액은 10,030원 × 8시간 × 80% = 64,192원입니다. 즉 저임금 근로자라도 일 64,192원 이상을 보장받습니다</li>\n<li><strong>역전 현상</strong> — 상한액(66,000원)과 하한액(64,192원)의 차이가 매우 작아, 대부분의 구직자가 비슷한 수준의 일액을 받게 됩니다</li>\n<li><strong>단시간 근로자</strong> — 1일 소정근로시간이 8시간 미만이면 하한액도 비례하여 줄어듭니다</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 내 실업급여 예상 금액, AI가 계산해드립니다</strong></p>\n<p style="margin:0;font-size:0.95em">퇴직 전 급여 정보를 입력하면 예상 수령액과 수급일수를 바로 확인할 수 있습니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">2026년에 이직한 근로자의 구직급여는 하루 상한 68,100원이며, 하한액은 이직 당시 1일 소정근로시간에 따라 달라집니다.</strong></p>\n<ul>\n<li><strong>상한액 산정</strong> — 급여기초 임금일액 상한 113,500원의 60%는 68,100원입니다. 상한액을 30일간 지급받는 예시라면 68,100원 × 30일 = 2,043,000원입니다.</li>\n<li><strong>하한액 산정</strong> — 1일 소정근로시간이 8시간이면 2026년 최저시급 10,320원 × 8시간 × 80% = 66,048원입니다.</li>\n<li><strong>상한액과 하한액 차이</strong> — 1일 소정근로시간이 8시간인 경우 두 금액의 차이는 하루 2,052원입니다.</li>\n<li><strong>단시간 근로자</strong> — 이직 당시 1일 소정근로시간이 6시간이면 하한액은 10,320원 × 6시간 × 80% = 49,536원입니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 내 실업급여 예상 금액, AI가 계산해드립니다</strong></p>\n<p style="margin:0;font-size:0.95em">퇴직 전 급여 정보를 입력하면 예상 수령액과 수급일수를 바로 확인할 수 있습니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '피보험기간·나이별 소정급여일수 한눈에 보기',
@@ -93,6 +93,10 @@ export const spokesBatch33Unemployment: SpokePage[] = [
       text: '내 실업급여 예상 금액, AI가 바로 계산해드립니다',
       link: '/chat?domain=unemployment',
     },
+    sources: [
+      { label: '고용노동부 · 2026년 이직자의 구직급여 상한액과 소정근로시간별 하한액', url: 'https://1350.moel.go.kr/rtmview.do?id=1000324861' },
+      { label: '고용보험법 제46조 · 구직급여일액', url: 'https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033120109' },
+    ],
     internalLinks: [
       { label: '실업급여 수급 요건 총정리', href: '/guide/unemployment/unemployment-benefit-requirements' },
       { label: '자발적 퇴사 실업급여', href: '/guide/unemployment/unemployment-voluntary-quit-benefits' },

@@ -195,7 +195,7 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
     sections: [
       {
         title: '야간수당이란?',
-        content: '<p><strong style="color:#1e3a5f">근로기준법 제56조에 따라 오후 10시~오전 6시 사이의 근로에 대해 통상임금의 50%를 가산하여 지급해야 합니다.</strong></p>\n<ul>\n<li><strong>적용 대상</strong> — 5인 이상 사업장에 근무하는 모든 근로자(정규직, 계약직, 아르바이트 포함)</li>\n<li><strong>계산 예시</strong> — 시급 10,030원(2026년 최저임금), 야간 4시간 근무 시: 10,030원 × 1.5 × 4시간 = 60,180원</li>\n<li><strong>연장+야간 중복</strong> — 야간에 연장근로까지 하면 통상임금의 100%(연장 50% + 야간 50%)가 가산됩니다.</li>\n</ul>',
+        content: '<p><strong style="color:#1e3a5f">근로기준법 제56조에 따라 오후 10시~오전 6시 사이의 근로에 대해 통상임금의 50%를 가산하여 지급해야 합니다.</strong></p>\n<ul>\n<li><strong>적용 대상</strong> — 5인 이상 사업장에 근무하는 모든 근로자(정규직, 계약직, 아르바이트 포함)</li>\n<li><strong>계산 예시</strong> — 상시 5인 이상 사업장에서 통상시급이 2026년 최저임금인 10,320원이고 연장·휴일근로가 아닌 야간근로를 4시간 했다면, 50% 가산분은 20,640원이고 기본 임금 포함 합계는 10,320원 × 1.5 × 4시간 = 61,920원입니다.</li>\n<li><strong>연장+야간 중복</strong> — 야간에 연장근로까지 하면 통상임금의 100%(연장 50% + 야간 50%)가 가산됩니다.</li>\n</ul>',
       },
       {
         title: '미지급 야간수당 청구 방법',
@@ -238,7 +238,7 @@ export const spokesBatch27RetirementWage: SpokePage[] = [
     sections: [
       {
         title: '5인 미만에도 적용되는 규정',
-        content: '<p><strong style="color:#1e3a5f">5인 미만 사업장에서도 다음 규정은 가능한 한 적용됩니다.</strong></p>\n<ul>\n<li><strong>임금 지급 원칙</strong> — 임금은 매월 1회 이상 정기적으로 전액 지급해야 합니다.</li>\n<li><strong>최저임금</strong> — 2026년 시급 10,030원이 동일하게 적용됩니다.</li>\n<li><strong>퇴직금</strong> — 1년 이상 근무 시 퇴직금을 지급해야 합니다.</li>\n<li><strong>근로계약서 교부</strong> — 서면 근로계약서 교부 의무가 있습니다.</li>\n<li><strong>퇴직 후 14일 내 금품 청산</strong> — 퇴직 후 14일 내에 모든 금품을 지급해야 합니다.</li>\n</ul>',
+        content: '<p><strong style="color:#1e3a5f">5인 미만 사업장에서도 다음 규정은 가능한 한 적용됩니다.</strong></p>\n<ul>\n<li><strong>임금 지급 원칙</strong> — 임금은 매월 1회 이상 정기적으로 전액 지급해야 합니다.</li>\n<li><strong>최저임금</strong> — 2026년에는 상시 근로자 5인 미만 사업장에도 원칙적으로 시급 10,320원이 적용됩니다.</li>\n<li><strong>퇴직금</strong> — 1년 이상 근무 시 퇴직금을 지급해야 합니다.</li>\n<li><strong>근로계약서 교부</strong> — 서면 근로계약서 교부 의무가 있습니다.</li>\n<li><strong>퇴직 후 14일 내 금품 청산</strong> — 퇴직 후 14일 내에 모든 금품을 지급해야 합니다.</li>\n</ul>',
       },
       {
         title: '5인 미만에서 적용되지 않는 규정',

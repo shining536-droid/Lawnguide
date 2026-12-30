@@ -925,7 +925,7 @@ export const spokesBatch43Labor: SpokePage[] = [
       {
         title: '수급 기간·금액 — 실제 얼마나 받나',
         content:
-          '<p><strong style="color:#1e3a5f">근속·나이에 따라 120~270일, 하루 상한 66,000원(2026년 기준).</strong></p>\n<ul>\n<li><strong>소정급여일수</strong> — 50세 미만: 근속 1년 미만 120일 ~ 10년 이상 240일.</li>\n<li><strong>50세 이상·장애인</strong> — 150일 ~ 270일.</li>\n<li><strong>구직급여 일액</strong> — 평균임금의 60%(상한 66,000원, 하한 64,192원).</li>\n<li><strong>조기재취업수당</strong> — 수급기간 절반 이상 남기고 재취업 시 잔여분 50% 지급.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 수급 중 단기 알바 시작했다 신고 안 하면 부정수급, 환수·형사 고발 대상.</blockquote>',
+          '<p><strong style="color:#1e3a5f">2026년에 이직한 근로자의 구직급여는 하루 상한 68,100원이며 소정급여일수는 120~270일입니다.</strong></p>\n<ul>\n<li><strong>소정급여일수</strong> — 50세 미만은 피보험기간이 1년 미만이면 120일, 10년 이상이면 240일입니다.</li>\n<li><strong>50세 이상·장애인</strong> — 피보험기간이 1년 미만이면 120일, 10년 이상이면 270일입니다.</li>\n<li><strong>구직급여 일액</strong> — 기초일액의 60%에 상·하한을 적용합니다. 2026년 이직자의 1일 소정근로시간이 8시간인 경우 하한액은 10,320원 × 8시간 × 80% = 66,048원입니다.</li>\n<li><strong>조기재취업수당</strong> — 수급기간 절반 이상 남기고 재취업 시 잔여분 50% 지급.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 수급 중 단기 알바 시작했다 신고 안 하면 부정수급, 환수·형사 고발 대상.</blockquote>',
       },
     ],
     cases: [
