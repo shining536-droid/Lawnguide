@@ -157,7 +157,7 @@ export const spokesBatch28PogualDismissal: SpokePage[] = [
       {
         title: '계약서에서 반드시 확인해야 할 5가지',
         content:
-          '<p><strong style="color:#1e3a5f">신입사원이 놓치기 쉬운 포괄임금 계약서의 핵심 체크포인트입니다.</strong></p>\n<ol>\n<li><strong>기본급과 수당이 구분되어 있는가</strong> — "월급 총액 OOO만원"만 적혀 있고 기본급과 각종 수당(연장·야간·휴일)이 분리되어 있지 않으면 위험합니다.</li>\n<li><strong>고정OT 시간이 명시되어 있는가</strong> — "OT 20시간 포함" 등 포함된 초과근로시간이 구체적으로 적혀 있어야 합니다.</li>\n<li><strong>초과분 별도 지급 조항이 있는가</strong> — 고정OT를 초과하는 연장근로에 대해 별도로 수당을 지급한다는 조항이 있어야 합니다.</li>\n<li><strong>최저임금 이상인가</strong> — 기본급을 소정근로시간(209시간)으로 나눈 시급이 2026년 최저시급(10,030원) 이상이어야 합니다.</li>\n<li><strong>퇴직금이 월급에 포함되어 있지 않은가</strong> — "퇴직금 포함"이라는 조항은 무효입니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 계약서에 서명했더라도 법에 반하는 조항은 무효입니다. 서명 후에도 문제 제기가 가능합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">신입사원이 놓치기 쉬운 포괄임금 계약서의 핵심 체크포인트입니다.</strong></p>\n<ol>\n<li><strong>기본급과 수당이 구분되어 있는가</strong> — "월급 총액 OOO만원"만 적혀 있고 기본급과 각종 수당(연장·야간·휴일)이 분리되어 있지 않으면 위험합니다.</li>\n<li><strong>고정OT 시간이 명시되어 있는가</strong> — "OT 20시간 포함" 등 포함된 초과근로시간이 구체적으로 적혀 있어야 합니다.</li>\n<li><strong>초과분 별도 지급 조항이 있는가</strong> — 고정OT를 초과하는 연장근로에 대해 별도로 수당을 지급한다는 조항이 있어야 합니다.</li>\n<li><strong>최저임금 이상인가</strong> — 최저임금에 산입되는 월 임금을 해당 월 환산 기준시간(주 40시간과 유급 주휴 8시간인 경우 209시간)으로 나누어 2026년 최저시급 10,320원과 비교합니다.</li>\n<li><strong>퇴직금이 월급에 포함되어 있지 않은가</strong> — "퇴직금 포함"이라는 조항은 무효입니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 계약서에 서명했더라도 법에 반하는 조항은 무효입니다. 서명 후에도 문제 제기가 가능합니다.</blockquote>',
       },
       {
         title: '불리한 조항 발견 시 대처법',
@@ -397,7 +397,7 @@ export const spokesBatch28PogualDismissal: SpokePage[] = [
     meta: {
       title: '음식점 포괄임금제 무효 조건 3가지 판단 기준 | 로앤가이드',
       description:
-        '음식점 포괄임금제가 최저임금에 미달한다면 계약 자체가 무효입니다. 무효 판단 기준 3가지를 지금 확인하세요.',
+        '음식점 포괄임금 계약에서 최저임금과 연장근로수당을 구분해 확인하는 방법과 약정 효력을 판단할 때 살펴볼 3가지를 정리했습니다.',
     },
     intro:
       '<p>하루 12시간씩 주 6일 근무하는데, 월급은 250만원입니다. 계약서에는 "포괄임금제"라고만 적혀 있고, 기본급과 수당 구분이 없습니다. 시급으로 계산해보면 최저임금에도 못 미치는 것 같습니다. 이런 포괄임금 약정은 무효가 될 수 있습니다.</p>',
@@ -410,12 +410,12 @@ export const spokesBatch28PogualDismissal: SpokePage[] = [
       {
         title: '포괄임금이 무효가 되는 3가지 조건',
         content:
-          '<p><strong style="color:#1e3a5f">아래 3가지 중 하나라도 해당하면 포괄임금 약정은 무효입니다.</strong></p>\n<ol>\n<li><strong>최저임금 미달</strong> — 포괄임금 총액을 실제 총 근로시간으로 나눈 시급이 최저시급(2026년 10,030원) 미만이면 무효입니다.</li>\n<li><strong>근로시간 산정 가능</strong> — 출퇴근 시간이 정해져 있고 근로시간을 산정할 수 있는 음식점에서 포괄임금을 적용하면 오남용입니다.</li>\n<li><strong>기본급·수당 미구분</strong> — "월급 총액 OOO만원"만 적혀 있고 기본급, 연장수당, 야간수당, 주휴수당이 구분되어 있지 않으면 위법 소지가 있습니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 음식점은 영업시간이 정해져 있어 근로시간 산정이 가능합니다. 포괄임금 적용의 전제 조건에 해당하지 않습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">최저임금 충족 여부와 포괄임금 약정의 효력은 구분해서 확인하세요.</strong></p>\n<ol>\n<li><strong>최저임금 미달</strong> — 최저임금에 산입되는 임금을 시간급으로 환산해 2026년 최저시급 10,320원과 비교합니다. 최저임금에 미달하도록 정한 부분은 무효입니다.</li>\n<li><strong>근로시간 산정 가능</strong> — 출퇴근 시간이 정해져 있고 근로시간을 산정할 수 있는 음식점에서 포괄임금을 적용하면 오남용입니다.</li>\n<li><strong>기본급·수당 미구분</strong> — "월급 총액 OOO만원"만 적혀 있고 기본급, 연장수당, 야간수당, 주휴수당이 구분되어 있지 않으면 위법 소지가 있습니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 음식점은 영업시간이 정해져 있어 근로시간 산정이 가능합니다. 포괄임금 적용의 전제 조건에 해당하지 않습니다.</blockquote>',
       },
       {
         title: '시급 역산 방법 — 직접 계산해보세요',
         content:
-          '<p><strong style="color:#1e3a5f">내 월급이 최저임금 이상인지 직접 확인할 수 있습니다.</strong></p>\n<ol>\n<li><strong>총 근로시간 계산</strong> — 하루 12시간 × 6일 = 주 72시간. 소정근로 40시간 + 연장근로 32시간입니다.</li>\n<li><strong>법정수당 포함 환산</strong> — 기본급(40시간) + 연장수당(32시간×1.5배) + 주휴수당(8시간) = 96시간분의 임금이 필요합니다.</li>\n<li><strong>시급 역산</strong> — 월급 250만원 ÷ (96시간 × 4.345주) ≒ 약 5,994원. 최저시급 10,030원에 한참 못 미칩니다.</li>\n<li><strong>월 최저임금</strong> — 같은 근무 패턴이면 월 최저 약 419만원을 받아야 합니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 월급이 최저임금 이상인지, AI가 즉시 계산해드립니다</strong></p>\n<p style="margin:0;font-size:0.95em">근무시간과 월급만 입력하면 최저임금 충족 여부와 차액을 무료로 확인하세요.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">내 월급이 최저임금 이상인지 직접 확인할 수 있습니다.</strong></p>\n<ol>\n<li><strong>총 근로시간 계산</strong> — 휴게시간을 제외하고 하루 12시간씩 6일 일했다면 주 72시간입니다. 아래는 주 40시간 근무와 유급 주휴 8시간을 가정한 계산 예시입니다.</li>\n<li><strong>최저임금 비교</strong> — 2026년 월 환산액은 10,320원 × 209시간 = 2,156,880원입니다. 월급 250만원 중 최저임금에 산입되는 항목만 합산해 비교합니다.</li>\n<li><strong>연장근로 별도 계산</strong> — 상시 5인 이상 사업장에서 통상시급이 10,320원이고 연장근로 32시간에 50%를 가산하면 한 주 연장근로분은 10,320원 × 32시간 × 1.5 = 495,360원입니다.</li>\n<li><strong>추가 확인</strong> — 이미 받은 수당과 비교하고 야간·휴일근로 여부도 살펴보세요. 이 예시는 장시간 근로가 허용된다는 뜻이 아닙니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 월급이 최저임금 이상인지, AI가 즉시 계산해드립니다</strong></p>\n<p style="margin:0;font-size:0.95em">근무시간과 월급만 입력하면 최저임금 충족 여부와 차액을 무료로 확인하세요.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '음식점 근로자가 흔히 겪는 문제',
@@ -427,9 +427,9 @@ export const spokesBatch28PogualDismissal: SpokePage[] = [
       {
         title: '판례 — 격일제 근무 최저임금 기준',
         summary:
-          '대법원 2022다257238 사건(대법원, 2025.07.18 선고)에서 법원은 격일제 근무 형태에서 최저임금액 이상의 임금을 지급해야 하는 소정근로시간이 1일 8시간에 제한되지 않는다고 판시했습니다. 장시간 근로에서도 실근로시간 전체를 기준으로 최저임금 충족 여부를 판단해야 합니다.',
+          '대법원 2022다257238 사건(대법원, 2025.07.18 선고)에서 법원은 격일제 근무 형태에서 최저임금액 이상의 임금을 지급해야 하는 소정근로시간이 1일 8시간에 제한되지 않는다고 판시했습니다. 근무 형태와 약정 내용에 따라 비교 기준시간을 확인해야 합니다.',
         takeaway:
-          '비슷한 상황이라면 음식점에서 하루 12시간 이상 근무하는 경우, 총 근로시간을 기준으로 시급을 역산하여 최저임금 미달 여부를 확인하세요. 미달이면 포괄임금 약정 자체가 무효이고 차액 전액을 청구할 수 있습니다.',
+          '음식점 근무도 소정근로와 연장근로를 나누어 기록하고, 최저임금 미달분과 별도로 더 받아야 할 법정수당이 있는지 확인하세요.',
       },
     ],
     faq: [

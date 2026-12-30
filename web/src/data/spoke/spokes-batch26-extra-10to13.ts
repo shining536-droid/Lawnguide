@@ -163,7 +163,7 @@ export const spokesBatch26Extra_10to13: SpokePage[] = [
       {
         title: '고정OT — 합법이 되는 3가지 조건',
         content:
-          '<p><strong style="color:#1e3a5f">고정OT(Fixed OT)는 매월 일정 시간의 연장근로를 가정하고 그에 해당하는 수당을 고정으로 지급하는 방식입니다.</strong></p>\n<p>고정OT가 합법이 되려면 다음 3가지 조건을 모두 충족해야 합니다.</p>\n<ol>\n<li><strong>약정 연장근로 시간이 명시되어야 합니다</strong> — "월 20시간 연장근로에 해당하는 수당 XX만원"과 같이 시간과 금액이 모두 특정되어야 합니다.</li>\n<li><strong>실제 연장근로가 고정액을 초과하면 차액을 지급해야 합니다</strong> — 고정OT가 합법이라도 실근로시간이 약정 시간을 초과하면 추가 수당을 지급해야 합니다.</li>\n<li><strong>최저임금 기준을 충족해야 합니다</strong> — 기본급 기준 통상시급이 최저임금(2026년 기준 10,030원/시간)에 미달하면 고정OT 약정 자체가 무효가 됩니다(대법원 2020다300299).</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">주의: 고정OT 약정이 있어도 초과분 차액 미지급은 임금체불로 신고할 수 있습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">고정OT(Fixed OT)는 매월 일정 시간의 연장근로를 가정하고 그에 해당하는 수당을 고정으로 지급하는 방식입니다.</strong></p>\n<p>고정OT가 합법이 되려면 다음 3가지 조건을 모두 충족해야 합니다.</p>\n<ol>\n<li><strong>약정 연장근로 시간이 명시되어야 합니다</strong> — "월 20시간 연장근로에 해당하는 수당 XX만원"과 같이 시간과 금액이 모두 특정되어야 합니다.</li>\n<li><strong>실제 연장근로가 고정액을 초과하면 차액을 지급해야 합니다</strong> — 고정OT가 합법이라도 실근로시간이 약정 시간을 초과하면 추가 수당을 지급해야 합니다.</li>\n<li><strong>최저임금 기준을 충족해야 합니다</strong> — 연장근로수당 등 제외 항목을 뺀 비교 대상 임금을 시간급으로 환산해 2026년 최저임금인 시급 10,320원과 비교합니다. 최저임금에 미달하도록 정한 부분은 무효입니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">주의: 고정OT 약정이 있어도 초과분 차액 미지급은 임금체불로 신고할 수 있습니다.</blockquote>',
       },
     ],
     cases: [

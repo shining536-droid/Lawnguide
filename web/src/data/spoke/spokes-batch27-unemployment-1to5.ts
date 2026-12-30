@@ -56,7 +56,7 @@ export const spokesBatch27Unemployment_1to5: SpokePage[] = [
       {
         title: '수급일수 확인 3단계',
         content:
-          '<p><strong style="color:#1e3a5f">내 수급일수를 정확히 확인하려면 아래 3가지를 먼저 파악하세요.</strong></p>\n<ol>\n<li><strong>이직일 기준 나이 확인</strong> — 50세 이상 여부는 이직일(퇴직일) 기준입니다. 퇴직일에 만 50세 이상이면 연장 수급일수가 적용됩니다.</li>\n<li><strong>고용보험 피보험기간 확인</strong> — 고용보험 가입 총 기간을 확인합니다. 여러 직장에서 가입한 기간을 합산할 수 있습니다. 고용보험 홈페이지나 1350에서 확인 가능합니다.</li>\n<li><strong>1일 수급액 확인</strong> — 퇴직 전 3개월 평균임금의 60%가 1일 수급액이며, 상한액(1일 66,000원)과 하한액(최저임금의 80% × 1일 소정근로시간)이 적용됩니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 실업급여 수급일수와 총액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 가입기간, 평균임금만 입력하면 수급기간과 총 수령액을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>\n<p>장애인 근로자도 50세 이상과 같은 지급일수 기준을 적용받습니다. 확인 방법은 <a href="/guide/unemployment/unemployment-disability-worker-special-eligibility">장애인 근로자 실업급여 특례</a>에서 확인하세요.</p>',
+          '<p><strong style="color:#1e3a5f">내 수급일수를 정확히 확인하려면 아래 3가지를 먼저 파악하세요.</strong></p>\n<ol>\n<li><strong>이직일 기준 나이 확인</strong> — 50세 이상 여부는 이직일(퇴직일) 기준입니다. 퇴직일에 만 50세 이상이면 연장 수급일수가 적용됩니다.</li>\n<li><strong>고용보험 피보험기간 확인</strong> — 고용보험 가입 총 기간을 확인합니다. 여러 직장에서 가입한 기간을 합산할 수 있습니다. 고용보험 홈페이지나 1350에서 확인 가능합니다.</li>\n<li><strong>1일 수급액 확인</strong> — 원칙적으로 기초일액의 60%에 상·하한을 적용합니다. 2026년 이직 근로자의 하루 상한액은 68,100원이며 하한액은 이직 당시 1일 소정근로시간에 따라 달라집니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 실업급여 수급일수와 총액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">나이, 가입기간, 평균임금만 입력하면 수급기간과 총 수령액을 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>\n<p>장애인 근로자도 50세 이상과 같은 지급일수 기준을 적용받습니다. 확인 방법은 <a href="/guide/unemployment/unemployment-disability-worker-special-eligibility">장애인 근로자 실업급여 특례</a>에서 확인하세요.</p>',
       },
       {
         title: '수급기간을 더 연장할 수 있는 경우',
@@ -97,7 +97,7 @@ export const spokesBatch27Unemployment_1to5: SpokePage[] = [
       {
         question: '실업급여 1일 상한액은 얼마인가요?',
         answer:
-          '<p>2026년 기준 1일 상한액은 66,000원입니다. 하한액은 최저임금의 80% × 1일 소정근로시간입니다.</p>',
+          '<p>2026년에 이직한 근로자의 1일 상한액은 68,100원입니다. 1일 소정근로시간이 8시간이면 하한액은 10,320원 × 8시간 × 80% = 66,048원입니다.</p>',
       },
     ],
     cta: { text: '내 실업급여 수급일수와 총액 AI로 즉시 계산하기', link: '/chat?domain=unemployment' },
@@ -182,7 +182,7 @@ export const spokesBatch27Unemployment_1to5: SpokePage[] = [
       {
         question: '플랫폼 노동자 실업급여 금액은 어떻게 계산하나요?',
         answer:
-          '<p>이직 전 12개월간의 보수 총액을 기준으로 산정합니다. 1일 수급액은 이직 전 1일 평균보수의 60%이며, 상한액(66,000원)과 하한액이 적용됩니다.</p>',
+          '<p>노무제공자의 구직급여일액은 기초일액의 60%이며, 2026년 1월 1일 이후 이직한 경우 하루 상한은 68,100원입니다. 기초일액은 원칙적으로 마지막 이직일 전 1년간 신고된 보수총액을 산정 기준 기간의 총일수로 나눕니다. 기준보수가 적용되는 경우 등에는 별도 산정 기준이 있습니다.</p>',
       },
     ],
     cta: { text: '플랫폼 노동자 실업급여 수급 가능 여부 AI로 확인하기', link: '/chat?domain=unemployment' },

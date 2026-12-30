@@ -103,30 +103,30 @@ export const spokesBatch20_22to27: SpokePage[] = [
     perspective: 'worker',
     meta: {
       title: '실업급여 받으면서 알바 3가지 조건 정리 | 로앤가이드',
-      description: '실업급여 수급 중 알바를 하면 급여가 끊길까 걱정된다면, 가능한 조건 3가지를 지금 확인하세요.',
+      description: '알바를 시작할 때 확인할 소정근로시간, 신고 방법, 계속 근로 기간과 일용근로자의 구직급여 지급 기준을 정리했습니다.',
     },
     intro:
-      '퇴사 후 실업급여를 받고 있는데 생활비가 빠듯합니다. 편의점이나 배달 알바를 하고 싶지만, 알바를 하면 실업급여가 끊기는 건 아닌지 불안합니다. 결론부터 말하면, 일정 조건을 지키면 알바를 하면서도 실업급여를 받을 수 있습니다. 단, 신고를 빠뜨리면 부정수급으로 적발되어 최대 5배 추가징수까지 당할 수 있으니 가능한 한 아래 기준을 확인하세요.',
+      '편의점에서 주 12시간만 일하면 실업급여를 계속 받을 수 있을까요? 근로시간 외에 일한 기간, 근로 형태와 보수도 확인해야 합니다. 근로계약서와 근무일별 기록을 준비해 관할 고용센터에 신고하세요.',
     sections: [
       {
-        title: '조건 1 — 월 60시간 미만, 주 15시간 미만의 단기 근로만 가능합니다',
+        title: '조건 1 — 근로계약에서 정한 시간을 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험법 제58조에 따라 월 60시간(주 15시간) 이상 근로하면 취업으로 간주되어 실업급여가 중단됩니다</strong></p>\n<p>알바를 하더라도 <strong>월 60시간 미만</strong>으로 유지해야 합니다. 주 15시간을 넘기는 순간 "취업 상태"로 전환되어 구직급여 수급 자격이 정지됩니다. 하루 3시간씩 주 4일(주 12시간) 정도가 안전선입니다.</p>\n<p>주의할 점은 <strong>여러 곳에서 알바를 병행하는 경우에도 합산</strong>된다는 것입니다. A 편의점에서 주 8시간, B 카페에서 주 8시간 근무하면 합계 주 16시간이 되어 기준을 초과합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 주 15시간 미만 + 월 60시간 미만 = 실업급여 유지 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용보험법 시행규칙 제92조에 따르면 1개월 소정근로시간을 60시간 이상 또는 1주 소정근로시간을 15시간 이상으로 정하고 일하면 취업으로 인정합니다</strong></p>\n<p>예를 들어 주 12시간씩 일하더라도 <strong>3개월 이상 계속 근로</strong>하거나 일용근로자로 일하면 취업 인정 기준에 해당할 수 있습니다.</p>\n<p>여러 곳에서 일한다면 <strong>사업장별로</strong> 약정한 시간과 실제 근무일, 보수를 기록해 고용센터에 알리세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">주 15시간 미만이라도 취업으로 인정되는 다른 사유가 있는지 확인하세요.</blockquote>',
       },
       {
         title: '조건 2 — 실업인정일에 반드시 근로 사실을 신고하세요',
         content:
-          '<p><strong style="color:#1e3a5f">알바를 한 날은 실업인정 신청서의 근로 일수에 정확히 기재해야 합니다</strong></p>\n<p>실업인정일(보통 2주마다)에 고용센터에 출석하거나 온라인으로 실업인정을 신청할 때, 알바를 한 날짜와 시간, 수입 금액을 <strong>빠짐없이 기재</strong>해야 합니다. 근로한 날은 실업급여가 지급되지 않고, 그만큼 수급 기간이 뒤로 연장됩니다.</p>\n<p>신고하지 않고 알바 소득을 숨기면 <strong>부정수급</strong>에 해당할 소지가 있습니다. 고용보험법 제62조에 따라 이미 받은 급여의 반환은 물론, 부정수급액의 최대 5배까지 추가 징수될 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 근로일 기재 → 해당 일수 급여 미지급 → 수급 기간 연장</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/chat?domain=unemployment" style="color:#1565c0;font-weight:600">내 알바 조건이 실업급여에 영향을 주는지 AI로 확인하기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">알바를 한 날은 실업인정 신청서의 근로 일수에 정확히 기재해야 합니다</strong></p>\n<p>지정된 실업인정일에 고용센터에 출석하거나 온라인으로 실업인정을 신청할 때, 알바를 한 날짜와 시간, 수입 금액을 <strong>빠짐없이 기재</strong>해야 합니다. 취업으로 인정된 날에는 구직급여가 지급되지 않으며, 근로한 일수만큼 수급기간이 자동 연장되지 않습니다.</p>\n<p>신고하지 않고 알바 소득을 숨기면 <strong>부정수급</strong>에 해당할 소지가 있습니다. 고용보험법 제62조에 따라 구직급여의 전부 또는 일부를 반환하고 부정수급액의 최대 2배를 추가로 낼 수 있습니다. 사업주와 공모한 경우 추가징수 한도는 부정수급액의 5배입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">근로 사실 신고 → 취업 여부 확인 → 실업인정일수에 따라 구직급여 지급</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/chat?domain=unemployment" style="color:#1565c0;font-weight:600">내 알바 조건이 실업급여에 영향을 주는지 AI로 확인하기 &rarr;</a>\n</div>',
       },
       {
-        title: '조건 3 — 3개월 이상 계속 근로하면 취업으로 전환됩니다',
+        title: '조건 3 — 3개월 이상 계속 일하는지 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">같은 사업장에서 3개월 이상 계속 근로하면 주 15시간 미만이라도 취업으로 간주될 수 있습니다</strong></p>\n<p>고용보험법 시행령에 따르면, 주 15시간 미만 근로라도 <strong>3개월 이상 계속 근무</strong>하면 고용보험 적용 대상이 됩니다. 이 경우 새로운 피보험 자격이 취득되어 기존 실업급여 수급이 중단될 수 있습니다.</p>\n<p>따라서 단기 알바를 할 때는 <strong>동일 사업장 3개월 미만</strong>으로 관리하는 것이 안전합니다. 3개월이 넘어가면 사업주가 고용보험 취득 신고를 해야 하고, 자동으로 실업급여가 정지됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 동일 사업장 3개월 미만 + 주 15시간 미만 = 안전</blockquote>\n<p>수급이 끝난 뒤 다시 취업했다가 실직한 경우의 재수급 요건은 <a href="/guide/unemployment/unemployment-reapply-after-expiry">실업급여 종료 후 재신청</a>에서 정리했습니다.</p>',
+          '<p><strong style="color:#1e3a5f">주 15시간 미만이어도 3개월 이상 계속 일하면 취업으로 인정합니다</strong></p>\n<p>고용보험법 시행규칙 제92조는 <strong>3개월 이상 계속 근로</strong>를 근로시간과 별도의 취업 인정 기준으로 정합니다.</p>\n<p>계약이 연장되거나 근무 일정이 바뀌면 최초 근무일과 변경된 조건을 고용센터에 알려 취업으로 인정되는 시점을 확인하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">3개월 미만이라도 근로 형태와 보수에 따라 취업으로 인정될 수 있습니다.</blockquote>\n<p>수급이 끝난 뒤 다시 취업했다가 실직한 경우의 재수급 요건은 <a href="/guide/unemployment/unemployment-reapply-after-expiry">실업급여 종료 후 재신청</a>에서 정리했습니다.</p>',
       },
       {
         title: '알바 소득이 실업급여 금액에 미치는 영향',
         content:
-          '<p><strong style="color:#1e3a5f">알바 소득에 따라 해당 일의 구직급여가 감액되거나 전액 지급 정지될 수 있습니다</strong></p>\n<p>알바를 한 날의 소득이 <strong>구직급여 일액</strong> 이상이면 해당 일의 급여는 지급되지 않습니다. 소득이 구직급여 일액 미만이면 차액만큼 감액 지급되는 구조입니다. 예를 들어, 구직급여 일액이 66,000원인데 알바로 4만 원을 벌었다면 26,000원만 지급됩니다.</p>\n<p>다만 알바를 하지 않은 날에는 구직급여가 <strong>정상적으로 전액 지급</strong>됩니다. 알바 소득이 적더라도 가능한 한 정직하게 신고하세요. 고용센터는 국세청·건보공단 자료를 통해 미신고 소득을 추적합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 근로일 소득 ≥ 구직급여 일액 → 해당일 미지급 / 소득 < 일액 → 차액 지급</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">부정수급 위험 없이 알바하려면</strong><br/>\n<a href="/diagnosis/unemployment" style="color:#1565c0;font-weight:600">내 상황에서 알바 가능 여부 AI로 진단받기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">근로자로서 구직급여를 받는 경우 알바 소득을 일률적으로 빼지 않습니다</strong></p>\n<p>고용보험법 시행규칙 제92조에 따르면 근로 대가로 <strong>구직급여일액 이상</strong>을 받는 경우 취업으로 인정합니다. 그보다 적게 받아도 일용근로자로 일한 날 등은 취업으로 인정되어 그날의 구직급여가 지급되지 않습니다.</p>\n<p>근로한 날짜·시간과 소득을 빠짐없이 신고하세요. 근로 형태와 기간 등을 확인한 뒤 <strong>실업으로 인정된 날</strong>에 대해 구직급여가 지급됩니다. 예술인·노무제공자 수급자에게는 별도의 소득 감액 규정이 적용됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">소득이 구직급여일액보다 적어도 근로 형태와 기간에 따라 취업으로 인정될 수 있습니다.</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">알바를 시작하기 전 확인할 사항</strong><br/>\n<a href="/diagnosis/unemployment" style="color:#1565c0;font-weight:600">내 상황에서 알바 가능 여부 AI로 진단받기 &rarr;</a>\n</div>',
       },
     ],
     cases: [
@@ -142,27 +142,27 @@ export const spokesBatch20_22to27: SpokePage[] = [
       {
         question: '배달 앱 알바도 실업급여에 영향을 주나요?',
         answer:
-          '배달 앱은 프리랜서(특수형태근로)로 분류되지만, <strong>소득이 발생하면 실업인정 시 가능한 한 신고</strong>해야 합니다. 배달 건수가 많아 주 15시간 이상 활동하면 취업으로 간주될 수 있으므로, 활동 시간을 기록해 두세요.',
+          '네. 배달 활동은 계약 형태에 따라 취업으로 인정되는 기준이 달라집니다. 주 15시간 미만이더라도 <strong>배달한 날과 시간, 보수</strong>를 고용센터에 알리세요. 정산 전이라면 활동 기록을 준비해 신고 방법을 확인하세요.',
       },
       {
         question: '알바를 하면 실업급여 수급 기간이 줄어드나요?',
         answer:
-          '줄어들지 않습니다. 알바를 한 날은 실업급여가 지급되지 않는 대신, <strong>수급 기간이 그만큼 뒤로 연장</strong>됩니다. 총 수급 일수는 변하지 않으므로 손해는 아닙니다.',
+          '구직급여는 원칙적으로 이직일 다음 날부터 <strong>12개월 이내</strong>에 소정급여일수 한도로 지급합니다. 알바를 한 날만큼 수급기간이 자동 연장되지 않으므로 기한이 지나면 남은 일수에 대한 급여를 받지 못할 수 있습니다.',
       },
       {
         question: '일용직 알바도 신고해야 하나요?',
         answer:
-          '<strong>네, 가능한 한 신고해야 합니다.</strong> 일용직이든 단기 아르바이트든 소득이 발생하면 실업인정 시 근로 사실을 기재해야 합니다. 일용직의 경우 사업주가 근로내용확인신고를 하므로 고용센터에서 교차검증이 이루어집니다.',
+          '<strong>네. 하루만 일해도 신고하세요.</strong> 일용근로자로 근로를 제공한 날은 취업으로 인정됩니다. 사업주의 신고와 별도로 본인이 실업인정을 신청할 때 일한 사실을 기재하세요.',
       },
       {
         question: '알바를 하다 그만두면 실업급여가 다시 나오나요?',
         answer:
-          '주 15시간 미만 알바를 그만둔 경우, 기존 수급 자격이 유지되어 <strong>다음 실업인정일부터 다시 지급</strong>됩니다. 다만 주 15시간 이상 근무하여 취업으로 전환된 경우에는 남은 수급 일수 범위 내에서 재수급 절차가 필요할 수 있습니다.',
+          '취업했다가 다시 실업한 경우 수급기간과 소정급여일수가 남아 있으면 실업인정 절차를 거쳐 지급받을 수 있습니다. <strong>이직일 다음 날부터 7일 이내</strong>에 관할 고용센터를 방문해 재실업 신고를 하세요.',
       },
       {
         question: '가족 가게를 도와주는 것도 신고 대상인가요?',
         answer:
-          '무급이라면 신고 의무는 없지만, <strong>급여를 받는다면 신고 대상</strong>입니다. 가족 사업장이라도 고용보험 적용 사업장이면 근로 사실이 자동으로 확인되므로, 숨기면 부정수급으로 적발될 위험이 있습니다.',
+          '<strong>무급이라도 고용센터에 알려 확인하세요.</strong> 가족 사업을 돕느라 다른 사업장에 상시 취업하기 어려운 경우에는 취업으로 인정될 수 있습니다. 도운 날짜와 시간, 맡은 일과 보수 여부를 기록하세요.',
       },
     ],
     cta: {
@@ -447,22 +447,22 @@ export const spokesBatch20_22to27: SpokePage[] = [
       {
         title: '구직급여 일액 계산 공식 — 퇴직 전 평균임금의 60%',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험법 제46조에 따라 구직급여 일액은 이직 전 평균임금의 60%입니다</strong></p>\n<p>계산 공식은 간단합니다.</p>\n<p><strong>구직급여 일액 = 이직 전 평균임금 × 60%</strong></p>\n<p>여기서 "이직 전 평균임금"은 퇴직 직전 <strong>3개월 간 총 급여(세전) ÷ 해당 일수</strong>로 계산됩니다. 예를 들어, 3개월 간 총 급여가 900만 원이고 해당 일수가 91일이면, 평균임금은 약 98,901원이고 구직급여 일액은 약 59,340원입니다.</p>\n<p>단, 상한액과 하한액이 있습니다.</p>\n<ul>\n<li><strong>상한액</strong>: 1일 66,000원 (2024년 기준)</li>\n<li><strong>하한액</strong>: 최저임금의 80% × 1일 소정근로시간 (2024년 기준 약 63,104원)</li>\n</ul>\n<p>하한액이 상한액에 가까운 수준이므로, 최저임금 수준의 급여를 받던 분도 <strong>하루 약 63,000원 이상</strong>을 받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 일액 = 평균임금 × 60% (상한 66,000원 / 하한 약 63,104원)</blockquote>',
+          '<p><strong style="color:#1e3a5f">고용보험법 제46조에 따라 구직급여 일액은 이직 전 평균임금의 60%입니다</strong></p>\n<p>계산 공식은 간단합니다.</p>\n<p><strong>구직급여 일액 = 이직 전 평균임금 × 60%</strong></p>\n<p>여기서 "이직 전 평균임금"은 퇴직 직전 <strong>3개월 간 총 급여(세전) ÷ 해당 일수</strong>로 계산됩니다. 예를 들어, 3개월 간 총 급여가 900만 원이고 해당 일수가 91일이면, 평균임금은 약 98,901원이고 상·하한 적용 전 60%는 약 59,341원입니다.</p>\n<p>2026년 이직자에게는 다음 기준을 적용합니다.</p>\n<ul>\n<li><strong>상한액</strong>: 1일 68,100원 (2026년 이직 기준)</li>\n<li><strong>하한액</strong>: 시간급 최저임금 10,320원 × 80% × 1일 소정근로시간 (8시간이면 66,048원)</li>\n</ul>\n<p>위 사례에서 1일 소정근로시간이 8시간이면 하한액을 적용해 <strong>하루 66,048원</strong>으로 계산합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">상한액과 하한액은 이직일을 기준으로 확인하세요.</blockquote>',
       },
       {
         title: '수급 기간표 — 나이와 가입 기간으로 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험법 제50조에 따라 수급 기간은 나이와 고용보험 피보험 기간에 따라 120일~270일입니다</strong></p>\n<p>아래 표에서 내 조건을 찾아보세요.</p>\n<p><strong>50세 미만 기준:</strong></p>\n<ul>\n<li>1년 미만: <strong>120일</strong></li>\n<li>1년 이상 ~ 3년 미만: <strong>150일</strong></li>\n<li>3년 이상 ~ 5년 미만: <strong>180일</strong></li>\n<li>5년 이상 ~ 10년 미만: <strong>210일</strong></li>\n<li>10년 이상: <strong>240일</strong></li>\n</ul>\n<p><strong>50세 이상 또는 장애인 기준:</strong></p>\n<ul>\n<li>1년 미만: <strong>120일</strong></li>\n<li>1년 이상 ~ 3년 미만: <strong>180일</strong></li>\n<li>3년 이상 ~ 5년 미만: <strong>210일</strong></li>\n<li>5년 이상 ~ 10년 미만: <strong>240일</strong></li>\n<li>10년 이상: <strong>270일</strong></li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 나이 50세 기준 + 가입 기간으로 수급 일수 결정</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">내 수급 일수와 총 금액 계산</strong><br/>\n<a href="/chat?domain=unemployment" style="color:#1565c0;font-weight:600">AI로 내 실업급여 예상 총액 계산받기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">고용보험법 제50조에 따라 수급 기간은 나이와 고용보험 피보험 기간에 따라 120일~270일입니다</strong></p>\n<p>아래 표에서 내 조건을 찾아보세요.</p>\n<p><strong>50세 미만 기준:</strong></p>\n<ul>\n<li>1년 미만: <strong>120일</strong></li>\n<li>1년 이상 ~ 3년 미만: <strong>150일</strong></li>\n<li>3년 이상 ~ 5년 미만: <strong>180일</strong></li>\n<li>5년 이상 ~ 10년 미만: <strong>210일</strong></li>\n<li>10년 이상: <strong>240일</strong></li>\n</ul>\n<p><strong>50세 이상 또는 장애인 기준:</strong></p>\n<ul>\n<li>1년 미만: <strong>120일</strong></li>\n<li>1년 이상 ~ 3년 미만: <strong>180일</strong></li>\n<li>3년 이상 ~ 5년 미만: <strong>210일</strong></li>\n<li>5년 이상 ~ 10년 미만: <strong>240일</strong></li>\n<li>10년 이상: <strong>270일</strong></li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 나이 50세 기준 + 가입 기간으로 수급 일수 결정</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">내 수급 일수와 총 금액 계산</strong><br/>\n<a href="/chat?domain=unemployment" style="color:#1565c0;font-weight:600">실업급여 관련 상황 정리하기 &rarr;</a>\n</div>',
       },
       {
         title: '월 수령액 예시 — 실제로 통장에 얼마가 들어오나',
         content:
-          '<p><strong style="color:#1e3a5f">구직급여는 2주 단위로 지급되며, 월 수령액은 일액 × 해당 월 인정 일수로 계산됩니다</strong></p>\n<p>실업인정일마다 2주(14일)분이 지급됩니다. 상한액 기준으로 계산하면:</p>\n<ul>\n<li>2주분: 66,000원 × 14일 = <strong>924,000원</strong></li>\n<li>4주분(약 1개월): 66,000원 × 28일 = <strong>1,848,000원</strong></li>\n</ul>\n<p>하한액 기준(약 63,104원)이라도:</p>\n<ul>\n<li>4주분(약 1개월): 63,104원 × 28일 = <strong>약 1,766,912원</strong></li>\n</ul>\n<p>단, 알바를 한 날이나 구직활동을 인정받지 못한 날은 <strong>해당 일의 급여가 차감</strong>됩니다. 실업인정일에 빠짐없이 구직활동을 보고해야 전액을 받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 상한액 기준 월 약 185만 원 / 하한액 기준 월 약 177만 원</blockquote>',
+          '<p><strong style="color:#1e3a5f">지급액은 구직급여 일액에 실업으로 인정된 일수를 곱해 계산합니다</strong></p>\n<p>2026년 이직자의 하루 상한액을 적용한 예시입니다.</p>\n<ul>\n<li>14일 인정 시 68,100원 × 14일 = <strong>953,400원</strong></li>\n<li>28일 인정 시 68,100원 × 28일 = <strong>1,906,800원</strong></li>\n</ul>\n<p>하루 소정근로시간이 8시간인 경우 하한액으로 계산하면 다음과 같습니다.</p>\n<ul>\n<li>28일 인정 시 66,048원 × 28일 = <strong>1,849,344원</strong></li>\n</ul>\n<p><strong>취업으로 인정되는 날</strong>은 지급 대상에서 빠집니다. 일한 날짜와 시간, 소득을 신고하고 지정된 실업인정일에 재취업 활동 내역을 제출하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">위 금액은 14일 또는 28일을 인정받았다고 가정한 예시입니다.</blockquote>',
       },
       {
         title: '총 수령액 시뮬레이션 — 수급 일수별 최대 금액',
         content:
-          '<p><strong style="color:#1e3a5f">수급 일수에 상한액을 곱하면 받을 수 있는 최대 총액을 알 수 있습니다</strong></p>\n<ul>\n<li>120일 × 66,000원 = <strong>최대 7,920,000원</strong></li>\n<li>150일 × 66,000원 = <strong>최대 9,900,000원</strong></li>\n<li>180일 × 66,000원 = <strong>최대 11,880,000원</strong></li>\n<li>210일 × 66,000원 = <strong>최대 13,860,000원</strong></li>\n<li>240일 × 66,000원 = <strong>최대 15,840,000원</strong></li>\n<li>270일 × 66,000원 = <strong>최대 17,820,000원</strong></li>\n</ul>\n<p>최대 270일 수급 시 <strong>약 1,782만 원</strong>까지 받을 수 있습니다. 신청이 늦어져 12개월 마감선에 걸리면 이 금액의 상당 부분을 잃게 되므로, 가능한 한 퇴사 직후 신청을 시작하세요.</p>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">내 조건에 맞는 정확한 금액은</strong><br/>\n<a href="/diagnosis/unemployment" style="color:#1565c0;font-weight:600">AI가 퇴직 전 급여 기준으로 정확히 계산해드립니다 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">2026년 이직자가 하루 상한액으로 소정급여일수 전부를 인정받았다고 가정한 예시입니다</strong></p>\n<ul>\n<li>120일 × 68,100원 = <strong>최대 8,172,000원</strong></li>\n<li>150일 × 68,100원 = <strong>최대 10,215,000원</strong></li>\n<li>180일 × 68,100원 = <strong>최대 12,258,000원</strong></li>\n<li>210일 × 68,100원 = <strong>최대 14,301,000원</strong></li>\n<li>240일 × 68,100원 = <strong>최대 16,344,000원</strong></li>\n<li>270일 × 68,100원 = <strong>최대 18,387,000원</strong></li>\n</ul>\n<p>최대 270일 수급 시 <strong>18,387,000원</strong>까지 받을 수 있습니다. 신청이 늦어져 12개월 마감선에 걸리면 이 금액의 상당 부분을 잃게 되므로, 가능한 한 퇴사 직후 신청을 시작하세요.</p>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">내 조건에 맞는 정확한 금액은</strong><br/>\n<a href="/diagnosis/unemployment" style="color:#1565c0;font-weight:600">실업급여 신청 조건 정리하기 &rarr;</a>\n</div>',
       },
     ],
     cases: [
@@ -493,12 +493,12 @@ export const spokesBatch20_22to27: SpokePage[] = [
       {
         question: '수급 기간 중 취업하면 남은 실업급여는 어떻게 되나요?',
         answer:
-          '수급 기간이 절반 이상 남은 상태에서 안정적으로 재취업하면 <strong>조기재취업수당</strong>을 받을 수 있습니다. 남은 수급 일수의 50%에 해당하는 금액이 일시금으로 지급됩니다.',
+          '재취업 전날 기준 소정급여일수가 절반 이상 남고 계속 고용 등 지급 요건을 충족하면 <strong>조기재취업수당</strong>을 받을 수 있습니다. 남은 수급 일수의 50%에 해당하는 금액이 일시금으로 지급됩니다.',
       },
       {
-        question: '2024년 기준 상한액이 왜 하한액과 비슷한가요?',
+        question: '2026년 이직자의 상한액과 하한액은 얼마나 차이 나나요?',
         answer:
-          '최저임금이 계속 인상되면서 <strong>하한액(최저임금의 80%)이 상한액(66,000원)에 근접</strong>하게 되었습니다. 이로 인해 고임금 근로자와 저임금 근로자의 실업급여 차이가 줄어든 구조입니다. 정부에서 상한액 인상을 검토 중이나 아직 확정되지 않았습니다.',
+          '하루 소정근로시간이 8시간이면 상한액은 68,100원, 하한액은 66,048원으로 <strong>하루 2,052원</strong> 차이입니다. 소정근로시간에 따라 하한액이 달라집니다.',
       },
       {
         question: '수급 기간을 연장할 수 있는 방법이 있나요?',
