@@ -3,6 +3,9 @@
 // max(SPOKE_MODIFIED[slug], PROCEDURE_BLOCK_MODIFIED[domain]) 로 계산한다 (web/src/lib/spoke-dates.ts).
 // 상태 파일: scripts/procedure_block_state.json
 export const PROCEDURE_BLOCK_MODIFIED: Record<string, string> = {
+  'bankruptcy': '2027-01-01', // 민법 제174조 최고 6개월 후속 조치와 시효중단 요건 정정
+  'rehabilitation': '2027-01-01', // 민법 제174조 최고 6개월 후속 조치와 시효중단 요건 정정
   'retirement': '2026-12-01', // 임금체불 진정 절차 5단계 벌칙 문구 현행화(근기법 107조①·퇴직급여법 43조, registry OV-01) — 도메인 전 스포크 렌더 변경 확인(빌드 HTML 전수 grep). 기준선 도입 전 변경이라 수동 기재
+  'small-claims': '2027-01-01', // 민법 제174조 최고 6개월 후속 조치와 시효중단 요건 정정
   'wage': '2026-12-01', // 임금체불 진정 절차 5단계 벌칙 문구 현행화(근기법 107조①·퇴직급여법 43조, registry OV-01) — 도메인 전 스포크 렌더 변경 확인(빌드 HTML 전수 grep). 기준선 도입 전 변경이라 수동 기재
 };

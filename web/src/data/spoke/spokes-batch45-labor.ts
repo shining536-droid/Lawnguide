@@ -595,7 +595,7 @@ export const spokesBatch45Labor: SpokePage[] = [
       { label: '근로감독관 신고 전 증거 준비', href: '/guide/wage/labor-inspector-complaint-evidence-prep' },
       { label: '월급 밀림 노동청 신고 절차 방법', href: '/guide/wage/delayed-salary-labor-office-report' },
       { label: '구두 근로계약 임금체불 신고 청구 방법', href: '/guide/wage/unpaid-wage-verbal-contract-claim-procedure' },
-      { label: '임금체불 지연이자 14.6%', href: '/guide/wage/unpaid-wage-delay-interest-calculation' },
+      { label: '임금체불 지연이자 연 20%', href: '/guide/wage/unpaid-wage-delay-interest-calculation' },
     ],
   },
 

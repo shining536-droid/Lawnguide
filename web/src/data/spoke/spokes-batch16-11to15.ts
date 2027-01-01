@@ -24,22 +24,22 @@ export const spokesBatch16_11to15: SpokePage[] = [
       {
         title: '2단계: 소장을 작성하고 접수하세요',
         content:
-          '<p><strong style="color:#1e3a5f">소장은 법원 양식을 활용하면 변호사 없이도 작성할 수 있습니다</strong></p>\n<p>대한민국 법원 전자소송 사이트(ecfs.scourt.go.kr)에서 <strong>소장 양식</strong>을 다운로드하세요. 소장에는 ①원고·피고 인적사항, ②청구 취지("피고는 원고에게 금 ○○원을 지급하라"), ③청구 원인(돈을 빌려준 경위·날짜·금액)을 기재합니다.</p>\n<p>첨부 서류로 <strong>차용증, 이체 내역, 카카오톡 대화</strong> 등 증거를 함께 제출하세요. 인지대는 소송금액에 따라 다르며, 2,000만원 청구 시 약 <strong>10만원 내외</strong>입니다. 송달료는 별도입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비물: 소장(법원양식) + 증거서류 + 인지대·송달료 | 전자소송 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">소장은 법원 양식을 활용하면 변호사 없이도 작성할 수 있습니다</strong></p>\n<p>대한민국 법원 전자소송 사이트(ecfs.scourt.go.kr)에서 <strong>소장 양식</strong>을 다운로드하세요. 소장에는 ①원고·피고 인적사항, ②청구 취지("피고는 원고에게 금 ○○원을 지급하라"), ③청구 원인(돈을 빌려준 경위·날짜·금액)을 기재합니다.</p>\n<p>첨부 서류로 <strong>차용증, 이체 내역, 카카오톡 대화</strong> 등 증거를 함께 제출하세요. 인지대는 소송금액에 따라 다르며, 2,000만 원 청구 시 종이 소장 기준 <strong>95,000원</strong>입니다. 송달료는 별도입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비물: 소장(법원양식) + 증거서류 + 인지대·송달료 | 전자소송 가능</blockquote>',
       },
       {
         title: '3단계: 상대방 답변서에 대응하세요',
         content:
-          '<p><strong style="color:#1e3a5f">피고가 답변서를 내면 반박 준비서면을 제출하세요</strong></p>\n<p>소장이 접수되면 법원이 피고에게 <strong>소장 부본</strong>을 송달합니다. 피고는 30일 이내에 답변서를 제출할 수 있습니다. 피고가 "돈을 갚았다" 또는 "빌린 적 없다"고 다투면 이를 반박할 <strong>준비서면</strong>을 작성하세요.</p>\n<p>피고가 답변서를 제출하지 않으면 법원이 <strong>무변론 판결(이행권고결정)</strong>을 내릴 수 있어 재판 없이 승소할 수도 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">포인트: 답변서 미제출 → 이행권고결정 가능 | 다투면 → 반박 준비서면 제출</blockquote>',
+          '<p><strong style="color:#1e3a5f">피고가 답변서를 내면 반박 준비서면을 제출하세요</strong></p>\n<p>소장 부본을 받고 원고의 청구를 다투려면 원칙적으로 송달받은 날부터 30일 이내에 답변서를 내야 합니다. 다만 소액사건에서는 법원이 바로 변론기일을 정할 수 있으니 통지된 재판 날짜도 확인하세요.</p>\n<p>법원이 <strong>이행권고결정</strong>을 내렸다면 등본을 송달받은 날부터 2주 이내에 서면으로 이의신청을 해야 합니다. 소장에 답변하는 기한과 혼동하지 마세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">포인트: 소장 부본과 이행권고결정서 등본을 구분하고 송달일 확인</blockquote>',
       },
       {
         title: '4단계: 변론기일에 출석하세요',
         content:
-          '<p><strong style="color:#1e3a5f">소액사건은 보통 1회 변론으로 종결됩니다</strong></p>\n<p>법원에서 정한 <strong>변론기일</strong>에 출석합니다. 소액사건은 <strong>1회 변론주의</strong>가 적용되어, 첫 기일에 모든 주장과 증거를 제출해야 합니다. 증인이 있다면 미리 신청하세요.</p>\n<p>재판에서는 판사가 양측의 주장을 듣고 증거를 확인합니다. 조정(합의)을 권유받을 수도 있으며, 조정이 성립하면 <strong>판결과 같은 효력</strong>이 생깁니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 1회 변론 원칙 → 모든 증거 첫 기일에 제출 | 조정 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">소액사건은 보통 1회 변론으로 종결됩니다</strong></p>\n<p>법원에서 정한 <strong>변론기일</strong>에 출석합니다. 법원은 되도록 첫 기일에 심리를 마치므로 주장과 증거를 미리 준비하세요. 증인이 있다면 미리 신청하세요.</p>\n<p>재판에서는 판사가 양측의 주장을 듣고 증거를 확인합니다. 조정(합의)을 권유받을 수도 있으며, 조정이 성립하면 <strong>판결과 같은 효력</strong>이 생깁니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 1회 변론 원칙 → 모든 증거 첫 기일에 제출 | 조정 가능</blockquote>',
       },
       {
         title: '5단계: 판결 후 강제집행을 신청하세요',
         content:
-          '<p><strong style="color:#1e3a5f">승소해도 상대가 안 갚으면 강제집행이 필요합니다</strong></p>\n<p>판결이 확정되면 <strong>판결 정본</strong>에 집행문을 부여받아 강제집행을 신청할 수 있습니다. 상대방의 예금, 급여, 부동산 등을 <strong>압류</strong>할 수 있습니다.</p>\n<p>은행 예금 압류가 가장 빠릅니다. 상대방 거래 은행을 모르면 <strong>재산조회 신청</strong>(법원)을 먼저 하세요. 재산 은닉이 의심되면 <strong>재산명시·감치</strong> 절차도 활용할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">집행: 판결 확정 → 집행문 부여 → 예금·급여 압류 | 재산 불명 → 재산조회 신청</blockquote>',
+          '<p><strong style="color:#1e3a5f">승소해도 상대가 안 갚으면 강제집행이 필요합니다</strong></p>\n<p>판결이 확정되면 <strong>판결 정본</strong>에 집행문을 부여받아 강제집행을 신청할 수 있습니다. 상대방의 예금, 급여, 부동산 등을 <strong>압류</strong>할 수 있습니다.</p>\n<p>재산을 모르면 재산명시를 신청할 수 있는지 확인하세요. 재산명시를 신청한 뒤 확인한 재산이 부족한 경우 등 법정 요건이 충족되면 재산조회를 신청할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">집행: 판결 확정 → 집행문 부여 → 예금·급여 압류 | 재산 불명 → 재산명시 요건 확인</blockquote>',
       },
     ],
     cases: [
@@ -54,7 +54,7 @@ export const spokesBatch16_11to15: SpokePage[] = [
     faq: [
       {
         question: '소액소송 비용은 얼마인가요?',
-        answer: '인지대는 소송금액의 <strong>0.5%</strong>이고, 송달료는 약 5~6만원입니다. 500만원 소송이면 인지대 약 <strong>2만5천원</strong> + 송달료 합계 8만원 내외입니다.',
+        answer: '500만 원을 청구하는 소액사건에서 종이 접수 시 인지대는 25,000원입니다. 당사자 2명의 송달료 예납액은 118,800원입니다(2027년 1월 e-Post 적용 기준 2명 × 10회 × 5,940원). 두 항목을 합하면 143,800원입니다. 접수할 때 법원이 안내하는 최신 금액을 확인하세요. 남은 송달료는 돌려받을 수 있습니다.',
       },
       {
         question: '소액소송 기간은 얼마나 걸리나요?',
@@ -66,7 +66,7 @@ export const spokesBatch16_11to15: SpokePage[] = [
       },
       {
         question: '소액소송에서 지면 어떻게 되나요?',
-        answer: '소액사건은 <strong>항소</strong>할 수 있지만, 항소 이유가 법률 위반 등으로 제한됩니다. 패소하면 소송비용을 부담할 수 있습니다.',
+        answer: '제1심 판결에 불복하면 판결서를 송달받은 날부터 2주 이내에 제1심 법원에 항소장을 제출하세요. 대법원 판례에 어긋나는 판단 등으로 상고 사유가 제한되는 단계는 제2심 판결 이후입니다. 패소하면 소송비용을 부담할 수 있습니다.',
       },
       {
         question: '전자소송으로 접수할 수 있나요?',
@@ -110,12 +110,12 @@ export const spokesBatch16_11to15: SpokePage[] = [
       {
         title: '지급명령이란? 소송 없이 판결과 같은 효력을 얻는 절차입니다',
         content:
-          '<p><strong style="color:#1e3a5f">재판 없이 채무자에게 돈을 갚으라는 법원 명령을 받을 수 있습니다</strong></p>\n<p><strong>민사소송법 제462조</strong>에 따라 금전 등 대체물의 지급을 구하는 청구는 <strong>지급명령</strong>을 신청할 수 있습니다. 법원이 서면 심사만으로 명령을 내리므로 재판 출석이 필요 없습니다.</p>\n<p>인지대가 소송의 <strong>10분의 1</strong>이고, 처리 기간도 보통 <strong>1~2주</strong>로 빠릅니다. 채무자가 이의를 제기하지 않으면 확정되어 <strong>강제집행</strong>이 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">장점: 인지대 1/10 | 재판 출석 불필요 | 1~2주 처리 | 미이의 시 확정</blockquote>',
+          '<p><strong style="color:#1e3a5f">변론을 거치지 않고 채무자에게 돈을 갚으라는 법원 명령을 받을 수 있습니다</strong></p>\n<p><strong>민사소송법 제462조</strong>에 따라 금전·대체물·유가증권의 일정 수량을 청구하고 국내에서 공시송달 외의 방법으로 송달할 수 있으면 <strong>지급명령</strong>을 신청할 수 있습니다. 법원이 서면 심사만으로 명령을 내리므로 재판 출석이 필요 없습니다.</p>\n<p>인지대가 소송의 <strong>10분의 1</strong>이고 송달료는 별도입니다. 채무자가 송달받은 날부터 2주 안에 이의를 제기하지 않으면 확정되어 <strong>강제집행</strong>이 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">장점: 인지대 1/10 | 재판 출석 불필요 | 이의기간은 송달받은 날부터 2주 | 미이의 시 확정</blockquote>',
       },
       {
         title: '지급명령 신청서를 작성하고 접수하세요',
         content:
-          '<p><strong style="color:#1e3a5f">신청서에 채권 금액과 원인을 명시하세요</strong></p>\n<p>대한민국 법원 전자소송 사이트에서 <strong>지급명령 신청서 양식</strong>을 받을 수 있습니다. 기재 사항은 ①채권자·채무자 인적사항, ②청구 금액, ③청구 원인(빌려준 날짜·금액·약정)입니다.</p>\n<p>증거 서류로 <strong>차용증, 계좌이체 내역, 문자·카톡 대화</strong>를 첨부하세요. 인지대는 500만원 청구 시 약 <strong>2,500원</strong>(소송의 1/10), 송달료는 약 <strong>5만원</strong>입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">비용: 500만원 청구 기준 인지대 약 2,500원 + 송달료 약 5만원</blockquote>',
+          '<p><strong style="color:#1e3a5f">신청서에 채권 금액과 원인을 명시하세요</strong></p>\n<p>대한민국 법원 전자소송 사이트에서 <strong>지급명령 신청서 양식</strong>을 받을 수 있습니다. 기재 사항은 ①채권자·채무자 인적사항, ②청구 금액, ③청구 원인(빌려준 날짜·금액·약정)입니다.</p>\n<p>증거 서류로 <strong>차용증, 계좌이체 내역, 문자·카톡 대화</strong>를 첨부하세요. 500만 원을 청구하는 지급명령에서 종이 접수 시 인지대는 2,500원입니다. 당사자 2명의 송달료 예납액은 71,280원입니다(2027년 1월 e-Post 적용 기준 2명 × 6회 × 5,940원). 두 항목을 합하면 73,780원입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">비용: 신청 인지대는 소장 인지대의 1/10, 송달료는 별도 예납</blockquote>',
       },
       {
         title: '법원이 지급명령을 발령하면 채무자에게 송달됩니다',
@@ -125,7 +125,7 @@ export const spokesBatch16_11to15: SpokePage[] = [
       {
         title: '채무자가 이의를 제기하면 소송으로 전환됩니다',
         content:
-          '<p><strong style="color:#1e3a5f">이의신청이 들어오면 자동으로 소액소송(또는 민사소송)으로 넘어갑니다</strong></p>\n<p>채무자가 2주 이내에 <strong>이의신청</strong>을 하면 지급명령은 효력을 잃고, 사건이 <strong>소송절차</strong>로 자동 전환됩니다. 이때 추가 인지대(소송 인지대와 지급명령 인지대의 차액)를 보정해야 합니다.</p>\n<p>소송으로 전환되더라도 이미 제출한 증거가 그대로 사용되므로 <strong>처음부터 증거를 꼼꼼히 준비</strong>하는 것이 중요합니다. 보정 기간 내에 인지를 납부하지 않으면 신청서가 각하될 수 있으니 주의하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">이의 시: 소송 자동 전환 → 추가 인지대 보정 필요 | 증거는 그대로 유지</blockquote>',
+          '<p><strong style="color:#1e3a5f">이의신청이 들어오면 자동으로 소액소송(또는 민사소송)으로 넘어갑니다</strong></p>\n<p>채무자가 지급명령을 송달받은 날부터 2주 이내에 적법하게 이의신청을 하면 그 범위에서 소송으로 넘어갑니다. 이때 추가 인지대(소송 인지대와 지급명령 인지대의 차액)를 보정해야 합니다.</p>\n<p>소송으로 전환되더라도 이미 제출한 증거가 그대로 사용되므로 <strong>처음부터 증거를 꼼꼼히 준비</strong>하는 것이 중요합니다. 보정 기간 내에 인지를 납부하지 않으면 신청서가 각하될 수 있으니 주의하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">이의 시: 소송 자동 전환 → 추가 인지대 보정 필요 | 증거는 그대로 유지</blockquote>',
       },
       {
         title: '송달이 안 되면? 주소 보정과 공시송달을 활용하세요',
@@ -149,7 +149,7 @@ export const spokesBatch16_11to15: SpokePage[] = [
       },
       {
         question: '지급명령 신청 후 얼마나 걸리나요?',
-        answer: '접수 후 보통 <strong>1~2주</strong> 내에 발령되고, 송달 후 2주 동안 이의가 없으면 확정됩니다. 총 <strong>4~6주</strong>면 집행 가능합니다.',
+        answer: '법원 심사와 주소보정, 송달에 걸리는 시간은 사건마다 다릅니다. 채무자가 지급명령을 송달받은 날부터 2주 안에 이의하지 않으면 확정되므로 실제 송달일과 확정 여부를 확인하세요.',
       },
       {
         question: '차용증이 없어도 지급명령 신청이 가능한가요?',
@@ -157,11 +157,11 @@ export const spokesBatch16_11to15: SpokePage[] = [
       },
       {
         question: '이의신청 비율이 높은가요?',
-        answer: '실무적으로 지급명령의 약 <strong>30~40%</strong>에서 이의가 제기됩니다. 이의 가능성을 고려해 증거를 미리 충분히 준비하세요.',
+        answer: '이의 여부는 채무의 존재나 금액에 다툼이 있는지에 따라 달라집니다. 이의에 대비해 거래내역과 변제 약속을 미리 정리해 두세요.',
       },
       {
         question: '지급명령이 확정되면 바로 압류할 수 있나요?',
-        answer: '네. 확정증명원을 발급받아 <strong>집행문을 부여</strong>받으면 즉시 예금·급여 압류가 가능합니다.',
+        answer: '확정된 지급명령은 원칙적으로 집행문 없이 지급명령 정본으로 강제집행을 신청할 수 있습니다. 조건이 붙었거나 당사자의 승계가 있으면 집행문이 필요한지 확인하세요. 압류할 재산과 사건별 서류를 준비해야 합니다.',
       },
     ],
     cta: {
@@ -320,7 +320,7 @@ export const spokesBatch16_11to15: SpokePage[] = [
     faq: [
       {
         question: '자발적 퇴사 시 실업급여 금액은 달라지나요?',
-        answer: '수급자격이 인정되면 <strong>같은 산정 기준</strong>을 적용합니다. 2026년에 이직한 근로자는 원칙적으로 기초일액의 60%를 받으며 하루 상한액은 68,100원입니다. 하한액은 1일 소정근로시간이 8시간이면 66,048원입니다.',
+        answer: '수급자격이 인정되면 근로자에게 같은 산정 기준을 적용합니다. 구직급여는 원칙적으로 기초일액의 60%입니다. 2027년 이직자의 하루 상한은 약 70,570원이고 1일 소정근로시간이 8시간이면 하한은 68,480원입니다. 2026년 이직자의 하루 상한은 68,100원, 8시간 기준 하한은 66,048원입니다.',
       },
       {
         question: '회사가 이직확인서를 안 내주면?',

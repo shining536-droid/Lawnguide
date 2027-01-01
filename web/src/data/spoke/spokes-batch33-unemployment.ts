@@ -25,7 +25,7 @@ export const spokesBatch33Unemployment: SpokePage[] = [
         '실업급여가 얼마나 나오는지 막막하다면 산정 공식, 상한액·하한액, 피보험기간별 수급일수까지 한눈에 정리했습니다. 지금 확인하세요',
     },
     intro:
-      '<p>퇴사를 결심했는데, 실업급여가 정확히 얼마나 나오는지 몰라 불안합니다. 인터넷에 나오는 정보는 연도마다 달라서 헷갈리고, 내 경우에 적용되는 금액이 맞는 건지 확신이 서지 않습니다. 실업급여(구직급여)는 퇴직 전 평균임금의 60%를 기준으로 산정하되, 상한액과 하한액이 정해져 있어 실제 수령액은 사람마다 다릅니다. 산정 공식부터 2026년 기준 상·하한액까지 체계적으로 확인해보세요.</p>',
+      '<p>퇴사를 결심했는데, 실업급여가 정확히 얼마나 나오는지 몰라 불안합니다. 인터넷에 나오는 정보는 연도마다 달라서 헷갈리고, 내 경우에 적용되는 금액이 맞는 건지 확신이 서지 않습니다. 실업급여(구직급여)는 퇴직 전 평균임금의 60%를 기준으로 산정하되, 상한액과 하한액이 정해져 있어 실제 수령액은 사람마다 다릅니다. 산정 공식부터 2027년과 2026년 이직자의 상·하한액까지 체계적으로 확인해보세요.</p>',
     sections: [
       {
         title: '실업급여 산정 공식: 평균임금 × 60% × 소정급여일수',
@@ -33,9 +33,9 @@ export const spokesBatch33Unemployment: SpokePage[] = [
           '<p><strong style="color:#1e3a5f">구직급여 일액은 퇴직 전 3개월간 평균임금의 60%로 계산되며, 이 금액에 소정급여일수를 곱한 것이 총 수령액입니다.</strong></p>\n<ul>\n<li><strong>평균임금 산정</strong> — 퇴직 전 3개월간 지급받은 임금 총액을 그 기간의 총 일수(통상 89~92일)로 나눕니다. 기본급뿐 아니라 고정수당, 연장근로수당, 상여금(정기·고정) 등이 포함됩니다</li>\n<li><strong>구직급여 일액</strong> — 평균임금 × 60%가 1일 구직급여액입니다. 단, 이 금액이 상한액을 초과하면 상한액이 적용되고, 하한액 미만이면 하한액이 적용됩니다</li>\n<li><strong>총 수령액</strong> — 구직급여 일액 × 소정급여일수 = 총 실업급여 수령액입니다</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 평균임금에 비과세 항목(식대 20만 원 이하, 자가운전보조금 등)은 포함되지 않으므로, 급여명세서에서 과세 임금 합계를 기준으로 계산해야 합니다</blockquote>',
       },
       {
-        title: '2026년 기준 상한액·하한액과 적용 방법',
+        title: '2027년과 2026년 이직자의 상한·하한 비교',
         content:
-          '<p><strong style="color:#1e3a5f">2026년에 이직한 근로자의 구직급여는 하루 상한 68,100원이며, 하한액은 이직 당시 1일 소정근로시간에 따라 달라집니다.</strong></p>\n<ul>\n<li><strong>상한액 산정</strong> — 급여기초 임금일액 상한 113,500원의 60%는 68,100원입니다. 상한액을 30일간 지급받는 예시라면 68,100원 × 30일 = 2,043,000원입니다.</li>\n<li><strong>하한액 산정</strong> — 1일 소정근로시간이 8시간이면 2026년 최저시급 10,320원 × 8시간 × 80% = 66,048원입니다.</li>\n<li><strong>상한액과 하한액 차이</strong> — 1일 소정근로시간이 8시간인 경우 두 금액의 차이는 하루 2,052원입니다.</li>\n<li><strong>단시간 근로자</strong> — 이직 당시 1일 소정근로시간이 6시간이면 하한액은 10,320원 × 6시간 × 80% = 49,536원입니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 내 실업급여 예상 금액, AI가 계산해드립니다</strong></p>\n<p style="margin:0;font-size:0.95em">퇴직 전 급여 정보를 입력하면 예상 수령액과 수급일수를 바로 확인할 수 있습니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong>이직일과 1일 소정근로시간을 먼저 확인하세요.</strong></p><ul><li><strong>2027년 이직</strong> — 2027년 이직자의 하루 상한은 최저시급 10,700원 × 8시간 × 1.374 × 60%로 계산하면 약 70,570원입니다. 1일 소정근로시간이 8시간이면 하한은 10,700원 × 8시간 × 80% = 68,480원입니다. 단시간 근로자의 하한은 6시간이면 51,360원, 4시간이면 34,240원입니다.</li><li><strong>2026년 이직</strong> — 2026년 이직자의 하루 상한은 68,100원, 8시간 기준 하한은 66,048원입니다. 단시간 근로자의 하한은 6시간이면 49,536원, 4시간이면 33,024원입니다.</li></ul><p>예를 들어 2027년 이직자가 8시간 기준 하한으로 30일을 인정받으면 68,480원 × 30일 = 2,054,400원입니다. 상한은 산식에 따른 근삿값으로 표시했습니다. 지급 일액과 인정 일수는 고용센터에서 확인하세요.</p>',
       },
       {
         title: '피보험기간·나이별 소정급여일수 한눈에 보기',
@@ -94,6 +94,7 @@ export const spokesBatch33Unemployment: SpokePage[] = [
       link: '/chat?domain=unemployment',
     },
     sources: [
+      { label: '고용보험법 시행령 제68조 · 2027년 기초일액 상한 산식', url: 'https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=106146' },
       { label: '고용노동부 · 2026년 이직자의 구직급여 상한액과 소정근로시간별 하한액', url: 'https://1350.moel.go.kr/rtmview.do?id=1000324861' },
       { label: '고용보험법 제46조 · 구직급여일액', url: 'https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033120109' },
     ],

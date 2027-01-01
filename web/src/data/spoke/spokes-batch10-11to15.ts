@@ -21,29 +21,29 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
       {
         title: '소액소송이란 — 3,000만 원 이하 분쟁의 간이재판',
         content:
-          '<p><strong style="color:#1e3a5f">소액소송은 청구금액 3,000만 원 이하인 금전 분쟁에 사용하는 간이재판 절차입니다</strong></p>\n<p><strong>소액사건심판법 제2조·소액사건심판규칙 제1조의2</strong>에 따라 소를 제기할 때 청구금액이 3,000만 원을 넘지 않는 금전 청구 사건은 소액소송으로 진행할 수 있습니다. 일반 민사소송보다 절차가 간소화되어 있어 <strong>1회 변론으로 판결</strong>이 나오는 경우가 많고, 변호사 없이 본인이 직접 진행할 수 있습니다.</p>\n<p>소장은 관할 법원에 직접 제출하거나 <strong>전자소송(ecfs.scourt.go.kr)</strong>으로도 접수할 수 있습니다. 소장에는 청구 원인(돈을 빌려준 경위), 청구금액, 증거(차용증, 이체내역, 메시지) 등을 기재합니다. 인지대는 청구금액 1,000만 원 미만이면 청구금액의 <strong>0.5%</strong>(1,000만 원 이상~1억 원 미만은 0.45%+5,000원, 민사소송 등 인지법 제2조)이고, 송달료는 <strong>당사자 1인당 10회분</strong>을 미리 납부합니다(송달료규칙의 시행에 따른 업무처리요령 별표 1). 1회 송달료는 5,640원(2026년 우편요금 기준)이므로 원고·피고 각 1명인 일반 소액사건은 2명×5,640원×10회분 = <strong>112,800원</strong>입니다. 피고가 여러 명이면 당사자 수만큼 늘어납니다.</p>\n<p>피고가 다투지 않으면 <strong>첫 기일에 바로 판결</strong>이 선고됩니다. 피고가 답변서를 내고 다투더라도 증거가 명확하면 1~2회 기일 내 판결이 나옵니다. 판결 확정 후에는 <strong>강제집행</strong>(재산 압류, 급여 압류 등)이 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 3,000만 원 이하 | 1회 변론 가능 | 본인 소송 가능 | 판결 후 강제집행</blockquote>',
+          '<p><strong style="color:#1e3a5f">소액소송은 청구금액 3,000만 원 이하인 금전 분쟁에 사용하는 간이재판 절차입니다</strong></p>\n<p><strong>소액사건심판법 제2조·소액사건심판규칙 제1조의2</strong>에 따라 소를 제기할 때 청구금액이 3,000만 원을 넘지 않는 금전 청구 사건은 소액소송으로 진행할 수 있습니다. 일반 민사소송보다 절차가 간소화되어 있어 <strong>1회 변론으로 판결</strong>이 나오는 경우가 많고, 변호사 없이 본인이 직접 진행할 수 있습니다.</p>\n<p>소장은 관할 법원에 직접 제출하거나 <strong>전자소송(ecfs.scourt.go.kr)</strong>으로도 접수할 수 있습니다. 소장에는 청구 원인(돈을 빌려준 경위), 청구금액, 증거(차용증, 이체내역, 메시지) 등을 기재합니다. 인지대는 청구금액 1,000만 원 미만이면 청구금액의 <strong>0.5%</strong>(1,000만 원 이상~1억 원 미만은 0.45%+5,000원, 민사소송 등 인지법 제2조)이고, 송달료는 <strong>당사자 1인당 10회분</strong>을 미리 납부합니다(송달료규칙의 시행에 따른 업무처리요령 별표 1). 1회 송달료는 5,940원(2027년 1월 e-Post 적용 기준)이므로 원고·피고 각 1명인 일반 소액사건은 2명×5,940원×10회분 = <strong>118,800원</strong>입니다. 피고가 여러 명이면 당사자 수만큼 늘어납니다.</p>\n<p>법원은 되도록 첫 변론기일에 심리를 마치도록 하지만 추가 심리가 필요할 수도 있습니다. 판결 확정 후에는 <strong>강제집행</strong>(재산 압류, 급여 압류 등)이 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 3,000만 원 이하 | 1회 변론 가능 | 본인 소송 가능 | 판결 후 강제집행</blockquote>',
       },
       {
         title: '지급명령이란 — 상대방이 다투지 않으면 가장 빠른 방법',
         content:
-          '<p><strong style="color:#1e3a5f">지급명령은 법원이 심문 없이 채무자에게 돈을 갚으라고 명령하는 제도입니다</strong></p>\n<p><strong>민사소송법 제462조</strong>에 따라 금전 지급을 목적으로 하는 청구는 법원에 지급명령을 신청할 수 있습니다. 소송과 달리 <strong>법정에 출석할 필요가 없고</strong>, 서면만으로 절차가 진행됩니다. 신청 비용도 소송의 <strong>1/10 수준</strong>(인지대 기준)으로 매우 저렴합니다.</p>\n<p>법원은 신청서를 심사한 뒤 채무자에게 <strong>지급명령서</strong>를 송달합니다. 채무자가 지급명령을 받은 날로부터 <strong>2주 이내에 이의를 제기하지 않으면</strong> 지급명령이 확정되고, 확정된 지급명령은 판결과 동일한 효력을 가집니다. 즉 바로 <strong>강제집행</strong>에 들어갈 수 있습니다.</p>\n<p>문제는 채무자가 이의를 제기하면 사건이 자동으로 <strong>소송 절차로 전환</strong>된다는 점입니다. 이 경우 처음부터 소송을 낸 것보다 시간이 더 걸릴 수 있습니다. 또한 채무자에게 송달이 되지 않으면(주소 불명 등) 지급명령 자체가 불가능합니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 채권이 지급명령에 맞는지 소액소송에 맞는지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">청구금액·증거 종류·상대방이 다툴 가능성을 입력하면 두 절차 중 먼저 밟을 순서와 준비서류를 AI가 정리해드립니다.</p>\n<a href="/diagnosis/small-claims" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">소액소송·지급명령 선택 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 출석 불요 | 인지대 1/10 | 2주 내 이의 없으면 확정 | 이의 시 소송 전환</blockquote>',
+          '<p><strong style="color:#1e3a5f">지급명령은 법원이 심문 없이 채무자에게 돈을 갚으라고 명령하는 제도입니다</strong></p>\n<p><strong>민사소송법 제462조</strong>에 따라 금전 지급을 목적으로 하는 청구는 법원에 지급명령을 신청할 수 있습니다. 소송과 달리 <strong>법정에 출석할 필요가 없고</strong>, 서면만으로 절차가 진행됩니다. 종이 신청 인지대는 소장 인지대의 <strong>1/10</strong>을 기준으로 최소 1,000원이며 100원 미만은 버립니다. 송달료는 별도입니다.</p>\n<p>법원은 신청서를 심사한 뒤 채무자에게 <strong>지급명령서</strong>를 송달합니다. 채무자가 지급명령을 받은 날로부터 <strong>2주 이내에 이의를 제기하지 않으면</strong> 지급명령이 확정되고, 확정된 지급명령은 판결과 동일한 효력을 가집니다. 즉 바로 <strong>강제집행</strong>에 들어갈 수 있습니다.</p>\n<p>문제는 적법하게 이의한 범위에서 사건이 <strong>소송 절차로 전환</strong>된다는 점입니다. 이 경우 처음부터 소송을 낸 것보다 시간이 더 걸릴 수 있습니다. 지급명령은 국내에서 공시송달 외의 방법으로 송달할 수 있어야 합니다.</p>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>내 채권이 지급명령에 맞는지 소액소송에 맞는지, 지금 바로 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">질문에서 상황에 맞는 항목을 선택해 관련 절차와 준비서류를 확인해 보세요.</p>\n<a href="/diagnosis/small-claims" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">소액소송·지급명령 선택 점검하기 →</a>\n</div>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 출석 불요 | 인지대 1/10 | 2주 내 이의 없으면 확정 | 이의 시 소송 전환</blockquote>',
       },
       {
-        title: '항목별 비교 — 비용, 기간, 성공률, 강제집행',
+        title: '항목별 비교 — 비용, 기간, 강제집행',
         content:
-          '<p><strong style="color:#1e3a5f">비용은 지급명령이 압도적으로 저렴하고, 기간은 상대방의 대응에 따라 달라집니다</strong></p>\n<p><strong>비용 비교:</strong> 500만 원 청구(원고·피고 각 1인) 기준으로 소액소송은 인지대 25,000원 + 송달료 112,800원(2명×10회분×5,640원), 지급명령은 인지대 2,500원(소송의 1/10) + 송달료 67,680원(2명×6회분×5,640원)입니다. 지급명령이 <strong>약 6만 8천 원 저렴</strong>합니다(1회 송달료 5,640원은 2026년 기준이며 우편요금에 따라 바뀌므로 접수 전 전자소송 안내를 확인하세요).</p>\n<p><strong>기간 비교:</strong> 지급명령은 신청 후 송달까지 약 2~3주, 이의 없이 확정까지 약 <strong>4~6주</strong>면 끝납니다. 소액소송은 소장 접수 후 첫 기일까지 약 1~2개월, 판결 확정까지 약 <strong>2~4개월</strong>이 소요됩니다. 단, 지급명령에 이의가 제기되면 소송으로 전환되어 <strong>총 5~6개월 이상</strong> 걸릴 수 있습니다.</p>\n<p><strong>강제집행:</strong> 두 절차 모두 확정되면 동일하게 강제집행이 가능합니다. 채무자의 예금, 부동산, 급여 등을 <strong>압류</strong>할 수 있습니다. 실무적으로는 지급명령 확정 후 바로 강제집행에 착수하는 것이 가장 효율적입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">지급명령: 비용 저렴 + 4~6주 | 소액소송: 비용 보통 + 2~4개월 | 강제집행 효력은 동일</blockquote>',
+          '<p><strong style="color:#1e3a5f">같은 금액을 청구해도 인지대와 송달료를 따로 비교해야 합니다</strong></p>\n<p><strong>비용 비교:</strong> 500만 원 청구(종이 접수, 당사자 2명) 기준으로 소액소송은 인지대 25,000원 + 송달료 118,800원(2명×10회분×5,940원), 지급명령은 인지대 2,500원(소송의 1/10) + 송달료 71,280원(2명×6회분×5,940원)입니다. 지급명령이 <strong>70,020원 저렴</strong>합니다(1회 송달료 5,940원은 2027년 1월 e-Post 적용 기준이며 우편요금에 따라 바뀌므로 접수 전 전자소송 안내를 확인하세요).</p>\n<p><strong>기간 비교:</strong> 지급명령은 서면 심사와 송달에 걸리는 기간이 사건에 따라 다릅니다. 이의기간은 채무자가 지급명령을 송달받은 날부터 2주입니다. 적법한 이의가 있으면 그 범위에서 소송으로 넘어갑니다.</p>\n<p><strong>강제집행:</strong> 두 절차 모두 확정되면 동일하게 강제집행이 가능합니다. 채무자의 예금, 부동산, 급여 등을 <strong>압류</strong>할 수 있습니다. 실무적으로는 지급명령 확정 후 바로 강제집행에 착수하는 것이 가장 효율적입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">송달 가능성과 금액에 대한 다툼을 먼저 확인하세요.</blockquote>',
       },
       {
         title: '내 상황에 맞는 선택 기준',
         content:
-          '<p><strong style="color:#1e3a5f">상대방이 다툴 가능성이 낮으면 지급명령, 높으면 소액소송이 유리합니다</strong></p>\n<p><strong>지급명령이 유리한 경우:</strong> 차용증이 명확하고, 상대방도 빚을 인정하면서 단지 돈이 없어서 안 갚는 경우입니다. 이런 상황에서는 이의 제기 가능성이 낮아 지급명령으로 <strong>빠르고 저렴하게</strong> 해결할 수 있습니다. 금액이 크더라도(3,000만 원 초과) 지급명령은 금액 제한이 없어 활용 가능합니다.</p>\n<p><strong>소액소송이 유리한 경우:</strong> 상대방이 "돈을 빌린 적 없다", "이미 갚았다"며 다툴 가능성이 높은 경우입니다. 이때 지급명령을 신청하면 이의가 제기되어 소송으로 전환되므로 시간만 낭비됩니다. 처음부터 소액소송으로 가는 것이 효율적입니다.</p>\n<p><strong>주소를 모르는 경우:</strong> 상대방의 주소를 모르면 지급명령은 송달이 불가능하여 각하됩니다. 이 경우 소액소송에서 <strong>공시송달</strong>(민사소송법 제194조)을 활용하여 상대방 출석 없이도 판결을 받을 수 있습니다. 두 절차를 순차적으로 활용하는 전략도 있습니다. 먼저 지급명령을 신청하고, 이의가 제기되면 자동 전환된 소송에서 싸우는 방법입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">다툼 없으면 → 지급명령 | 다툼 예상되면 → 소액소송 | 주소 불명 → 소액소송(공시송달)</blockquote>',
+          '<p><strong style="color:#1e3a5f">상대방이 다툴 가능성이 낮으면 지급명령, 높으면 소액소송이 유리합니다</strong></p>\n<p><strong>지급명령이 유리한 경우:</strong> 차용증이 명확하고, 상대방도 빚을 인정하면서 단지 돈이 없어서 안 갚는 경우입니다. 이런 상황에서는 이의 제기 가능성이 낮아 지급명령으로 <strong>빠르고 저렴하게</strong> 해결할 수 있습니다. 금액이 크더라도(3,000만 원 초과) 지급명령은 금액 제한이 없어 활용 가능합니다.</p>\n<p><strong>소액소송이 유리한 경우:</strong> 상대방이 "돈을 빌린 적 없다", "이미 갚았다"며 다툴 가능성이 높은 경우입니다. 이때 지급명령을 신청하면 이의가 제기되어 소송으로 전환되므로 시간만 낭비됩니다. 처음부터 소액소송으로 가는 것이 효율적입니다.</p>\n<p><strong>주소를 모르는 경우:</strong> 법원이 주소보정을 명하면 기한 안에 주소를 보정하거나 소제기신청을 할 수 있습니다. 공시송달만 가능하거나 외국으로 송달해야 하면 법원이 직권으로 소송절차에 부칠 수도 있습니다. 소송에서는 민사소송법 제194조의 요건을 갖춰야 공시송달이 가능합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">다툼 없으면 → 지급명령 | 다툼 예상되면 → 소액소송 | 주소 불명 → 주소보정과 소송 이행 검토</blockquote>',
       },
     ],
     comparison: {
       title: '소액소송 vs 지급명령 핵심 비교',
       headers: ['항목', '소액소송', '지급명령'],
       rows: [
-        { label: '비용(500만 원·당사자 2인 기준)', values: ['약 137,800원', '약 70,180원'] },
+        { label: '비용(500만 원·종이 접수·2인·2027년 1월 e-Post 적용)', values: ['약 143,800원', '약 73,780원'] },
         { label: '소요 기간', values: ['2~4개월', '4~6주(이의 없을 시)'] },
         { label: '법정 출석', values: ['필요', '불필요'] },
         { label: '상대방 이의 시', values: ['정상 진행', '소송 전환'] },
@@ -91,7 +91,7 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
       {
         question: '판결이나 지급명령이 확정되었는데 상대방이 안 갚으면 어떻게 하나요?',
         answer:
-          '확정 판결이나 지급명령을 가지고 <strong>강제집행</strong>에 들어갈 수 있습니다. 채무자의 예금(채권압류 및 추심), 부동산(강제경매), 급여(급여채권 압류) 등을 대상으로 집행이 가능합니다. 집행을 위해서는 법원에 집행문 부여 신청을 하세요.',
+          '확정 판결이나 지급명령을 가지고 <strong>강제집행</strong>에 들어갈 수 있습니다. 채무자의 예금(채권압류 및 추심), 부동산(강제경매), 급여(급여채권 압류) 등을 대상으로 집행이 가능합니다. 확정된 지급명령은 원칙적으로 집행문 없이 지급명령 정본으로 강제집행을 신청할 수 있습니다. 조건이 붙었거나 당사자의 승계가 있으면 집행문이 필요한지 확인하세요.',
       },
       {
         question: '소액소송에서 변호사 없이 혼자 할 수 있나요?',
@@ -101,12 +101,12 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
       {
         question: '상대방 주소를 모르는데 지급명령 신청이 가능한가요?',
         answer:
-          '<strong>상대방 주소를 모르면 지급명령은 불가능합니다.</strong> 지급명령은 공시송달이 허용되지 않기 때문입니다. 이 경우 소액소송으로 진행하면서 공시송달(민사소송법 제194조)을 활용하는 것이 유일한 방법입니다.',
+          '지급명령에는 공시송달이 허용되지 않습니다. 법원이 주소보정을 명하면 기한 안에 주소를 보정하거나 소제기신청을 할 수 있습니다. 공시송달만 가능하거나 외국으로 송달해야 하면 법원이 직권으로 소송절차에 부칠 수도 있습니다.',
       },
       {
         question: '소액소송이나 지급명령의 시효는 얼마나 되나요?',
         answer:
-          '일반 금전채권의 소멸시효는 <strong>10년</strong>(민법 제162조), 상사채권은 <strong>5년</strong>(상법 제64조)입니다. 시효 완성 전에 지급명령이나 소송을 제기하면 시효가 중단됩니다. 확정 판결 후의 시효는 10년으로 갱신됩니다.',
+          '청구하는 채권의 종류와 변제기를 확인하세요. 개인 간 일반 대여금은 원칙적으로 10년, 상사채권은 원칙적으로 5년이지만 더 짧은 시효도 있습니다. 소송이 각하·기각되거나 취하된 경우에는 별도 검토가 필요합니다.',
       },
     ],
     cta: {
@@ -129,7 +129,8 @@ export const spokesBatch10Pages11to15: SpokePage[] = [
       { label: '민사소송법 제462조 지급명령의 요건 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민사소송법/제462조' },
       { label: '민사소송법 제470조 이의신청의 효력 — 송달 후 2주 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민사소송법/제470조' },
       { label: '민사집행법 제246조 압류금지채권 — 급여채권 2분의 1 (국가법령정보센터)', url: 'https://www.law.go.kr/법령/민사집행법/제246조' },
-      { label: '소액사건재판 — 인지액·송달료(1회 5,640원, 소액 10회분·지급명령 6회분) (법제처 찾기쉬운 생활법령정보, 2026-11-15 기준)', url: 'https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldSeq=239&csmfldClsfSeq=10&lang=ko' },
+      { label: '소액사건재판 — 인지액·송달료 예납 횟수 (법제처 찾기쉬운 생활법령정보, 2026-11-15 기준)', url: 'https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldSeq=239&csmfldClsfSeq=10&lang=ko' },
+      { label: '의정부지방법원 1회 송달료 기준금액 인상 안내 (2027. 1. 1.부터 e-Post 적용 5,940원)', url: 'https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?cbub_code=000214&gubun=41&pageIndex=1&searchOption=&searchWord=&seqnum=21727' },
     ],
     reviewedAt: '2026-11-30',
   },

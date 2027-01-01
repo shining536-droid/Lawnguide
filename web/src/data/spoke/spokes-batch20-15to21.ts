@@ -264,8 +264,8 @@ export const spokesBatch20_15to21: SpokePage[] = [
       headers: ['비교 항목', '소액소송', '지급명령'],
       rows: [
         { label: '대상 금액', values: ['3,000만원 이하', '금액 제한 없음'] },
-        { label: '인지대(500만원 기준)', values: ['약 25,000원', '약 12,500원(소송의 1/10)'] },
-        { label: '평균 소요 기간', values: ['1~3개월(변론기일 1회)', '2~4주(이의 없을 시)'] },
+        { label: '종이 인지대(500만 원 청구)', values: ['25,000원', '2,500원(소송의 1/10)'] },
+        { label: '송달 후 확인할 사항', values: ['이행권고결정 시 이의기간 2주', '지급명령 이의기간 2주'] },
         { label: '상대방 출석 필요', values: ['원칙적 출석(대리 가능)', '출석 불요(서면 심리)'] },
         { label: '상대방 이의 시', values: ['그대로 변론 진행', '소송으로 자동 이행'] },
         { label: '집행력(강제집행)', values: ['확정 판결 → 즉시 집행', '확정 후 즉시 집행'] },
@@ -276,17 +276,17 @@ export const spokesBatch20_15to21: SpokePage[] = [
       {
         title: '소액소송: 3,000만원 이하 분쟁을 신속하게 해결하는 방법',
         content:
-          '<p><strong style="color:#1e3a5f">소액사건심판법에 따라 소송 목적물의 값이 3,000만원 이하이면 소액소송으로 진행됩니다</strong></p>\n<p>소액소송은 <strong>변론기일 1회</strong>로 심리를 마치는 것이 원칙입니다. 일반 민사소송보다 훨씬 빠르고, 소장도 법원에 비치된 양식을 이용하면 비교적 쉽게 작성할 수 있습니다.</p>\n<p>장점은 <strong>상대방이 이의를 제기해도 그대로 변론이 진행</strong>된다는 것입니다. 반면 지급명령은 이의가 들어오면 소송으로 넘어가므로, 상대방이 다툴 가능성이 높다면 처음부터 소액소송을 선택하는 것이 시간을 절약합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">소액소송 핵심: 3,000만원 이하 → 변론 1회 → 상대방 이의에도 그대로 진행</blockquote>',
+          '<p><strong style="color:#1e3a5f">소를 제기할 때 소송목적의 값이 3,000만 원 이하이고 금전·대체물·유가증권의 일정 수량을 지급하라는 제1심 민사사건이 대상입니다.</strong></p>\n<p>소액소송은 되도록 <strong>한 번의 변론기일</strong>로 심리를 마칩니다. 일반 민사소송보다 훨씬 빠르고, 소장도 법원에 비치된 양식을 이용하면 비교적 쉽게 작성할 수 있습니다.</p>\n<p>장점은 <strong>상대방이 이의를 제기해도 그대로 변론이 진행</strong>된다는 것입니다. 반면 지급명령은 이의가 들어오면 소송으로 넘어가므로, 상대방이 다툴 가능성이 높다면 처음부터 소액소송을 선택하는 것이 시간을 절약합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">소액소송 핵심: 3,000만원 이하 → 첫 기일 준비 → 상대방 이의에도 그대로 진행</blockquote>',
       },
       {
         title: '지급명령: 상대방이 다투지 않을 때 가장 빠르고 저렴한 방법',
         content:
-          '<p><strong style="color:#1e3a5f">민사소송법 제462조에 따라 금전 지급을 명하는 재판으로, 인지대가 소송의 1/10에 불과합니다</strong></p>\n<p>지급명령의 최대 장점은 <strong>비용</strong>입니다. 인지대가 소송의 10분의 1이고, 변론 없이 서면 심리만으로 진행되므로 법원에 출석할 필요가 없습니다. 상대방에게 지급명령이 송달된 후 <strong>2주 이내에 이의가 없으면 확정</strong>됩니다.</p>\n<p>단점은 <strong>상대방이 이의를 신청하면 소송으로 자동 이행</strong>된다는 것입니다. 이때 채권자(신청인)가 소송으로의 이행에 따른 인지를 보정하지 않으면 지급명령신청서가 각하될 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">지급명령 핵심: 인지대 1/10 → 서면 심리 → 2주 이내 확정 → 이의 시 소송 이행</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 금전 분쟁 최적 해결 방법 진단받기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">민사소송법 제462조에 따라 금전 지급을 명하는 재판으로, 인지대가 소송의 1/10에 불과합니다</strong></p>\n<p>500만 원을 청구하면 당사자 2명의 송달료만 71,280원(2027년 1월 e-Post 적용 기준 2명 × 6회 × 5,940원)으로 종이 신청 인지대와 합쳐 73,780원을 예납합니다. 변론 없이 서면 심리만으로 진행되므로 법원에 출석할 필요가 없습니다. 상대방에게 지급명령이 송달된 후 <strong>2주 이내에 이의가 없으면 확정</strong>됩니다.</p>\n<p>단점은 <strong>상대방이 적법하게 이의한 범위에서 소송으로 이행</strong>된다는 것입니다. 이때 채권자(신청인)가 소송으로의 이행에 따른 인지를 보정하지 않으면 지급명령신청서가 각하될 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">지급명령 핵심: 인지대 1/10 → 서면 심리 → 송달 후 2주간 이의 없으면 확정 → 이의 시 소송 이행</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 금전 분쟁 최적 해결 방법 진단받기 &rarr;</a>\n</div>',
       },
       {
         title: '상황별 선택 가이드: 이렇게 고르세요',
         content:
-          '<p><strong style="color:#1e3a5f">핵심은 "상대방이 다툴 가능성"과 "금액 규모"입니다</strong></p>\n<ul>\n<li><strong>상대방이 채무를 인정하고 단지 돈이 없어 못 갚는 경우</strong> → <strong>지급명령</strong>이 유리 (빠르고 저렴)</li>\n<li><strong>상대방이 "빌린 적 없다"고 다툴 가능성이 있는 경우</strong> → <strong>소액소송</strong>이 유리 (이의에도 그대로 진행)</li>\n<li><strong>3,000만원 초과 금전 분쟁</strong> → 지급명령(금액 제한 없음) 또는 일반 민사소송</li>\n<li><strong>상대방 주소를 모르는 경우</strong> → 소액소송(공시송달 가능) / 지급명령(송달 불능 시 각하)</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">선택 기준: 다툼 여부 + 금액 + 상대방 주소 파악 여부로 판단</blockquote>',
+          '<p><strong style="color:#1e3a5f">핵심은 "상대방이 다툴 가능성"과 "금액 규모"입니다</strong></p>\n<ul>\n<li><strong>상대방이 채무를 인정하고 단지 돈이 없어 못 갚는 경우</strong> → <strong>지급명령</strong>이 유리 (빠르고 저렴)</li>\n<li><strong>상대방이 "빌린 적 없다"고 다툴 가능성이 있는 경우</strong> → <strong>소액소송</strong>이 유리 (이의에도 그대로 진행)</li>\n<li><strong>3,000만원 초과 금전 분쟁</strong> → 지급명령(금액 제한 없음) 또는 일반 민사소송</li>\n<li><strong>상대방 주소를 모르는 경우</strong> → 지급명령은 국내에서 공시송달 외의 방법으로 송달할 수 있어야 합니다. 법원이 주소보정을 명하면 기한 안에 주소를 보정하거나 소제기신청을 할 수 있습니다. 공시송달만 가능하거나 외국으로 송달해야 하면 법원이 직권으로 소송절차에 부칠 수도 있습니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">선택 기준: 다툼 여부 + 금액 + 상대방 주소 파악 여부로 판단</blockquote>',
       },
     ],
     cases: [
@@ -305,7 +305,7 @@ export const spokesBatch20_15to21: SpokePage[] = [
       },
       {
         question: '지급명령 확정 후 상대방이 돈을 안 주면 어떻게 하나요?',
-        answer: '확정된 지급명령은 <strong>확정 판결과 같은 효력</strong>이 있으므로, 상대방의 부동산·예금·급여 등에 <strong>강제집행</strong>(압류·추심)을 할 수 있습니다. 집행문을 부여받아 집행법원에 신청하세요.',
+        answer: '확정된 지급명령은 <strong>확정 판결과 같은 효력</strong>이 있으므로, 상대방의 부동산·예금·급여 등에 <strong>강제집행</strong>(압류·추심)을 할 수 있습니다. 확정된 지급명령은 원칙적으로 집행문 없이 지급명령 정본으로 강제집행을 신청할 수 있습니다. 조건이 붙었거나 당사자의 승계가 있으면 집행문이 필요한지 확인하세요.',
       },
       {
         question: '지급명령에 상대방이 이의하면 인지대를 추가로 내야 하나요?',
@@ -342,20 +342,20 @@ export const spokesBatch20_15to21: SpokePage[] = [
     ctaKeyword: '소액소송 필요 서류',
     type: '준비서류형',
     meta: {
-      title: '소액소송 소장 작성 시 필수 서류 8가지 목록 | 로앤가이드',
-      description: '소액소송 소장을 직접 작성하려는데 어떤 서류를 준비해야 할지 모르겠다면, 필수 서류 8가지와 작성 요령을 지금 확인하세요.',
+      title: '소액소송 소장 작성 전 확인할 서류와 비용 8가지 | 로앤가이드',
+      description: '소액소송 소장을 직접 작성하려는데 어떤 서류를 준비해야 할지 모르겠다면, 접수 서류와 비용, 증거 준비 요령을 지금 확인하세요.',
     },
-    intro: '<p>빌려준 돈을 받기 위해 소액소송을 결심했습니다. 법원 홈페이지에서 소장 양식을 다운받았는데, 어떤 서류를 첨부해야 하는지 막막합니다. 서류 하나를 빠뜨리면 보정 명령이 나오고, 기한을 놓치면 소장이 각하될 수 있습니다. 한 번에 정확히 제출하는 것이 핵심입니다.</p>',
+    intro: '<p>빌려준 돈을 받기 위해 소액소송을 결심했습니다. 법원 홈페이지에서 소장 양식을 다운받았는데, 어떤 서류를 첨부해야 하는지 막막합니다. 소장 기재에 빠진 부분이나 납부하지 않은 인지가 있으면 보정명령이 나올 수 있습니다. 한 번에 정확히 제출하는 것이 핵심입니다.</p>',
     sections: [
       {
-        title: '소장 작성 시 반드시 첨부해야 하는 필수 서류 8가지',
+        title: '소장부터 증거자료까지 확인할 항목 8가지',
         content:
-          '<p><strong style="color:#1e3a5f">민사소송법 제249조에 따라 소장에는 청구 취지, 청구 원인, 증거 방법을 기재하고 관련 서류를 첨부해야 합니다</strong></p>\n<ul>\n<li><strong>1. 소장 원본 + 부본</strong>: 원본 1부 + 피고 수만큼 부본 제출 (피고 1명이면 총 2부)</li>\n<li><strong>2. 인지(수입인지)</strong>: 소송 목적물 가액에 따른 인지대 (500만원 기준 약 25,000원)</li>\n<li><strong>3. 송달료 예납</strong>: 당사자 수 × 회수분 (보통 5~6회분, 법원 안내 참조)</li>\n<li><strong>4. 차용증 또는 계약서 사본</strong>: 금전소비대차 계약의 존재를 입증하는 핵심 서류</li>\n<li><strong>5. 계좌이체 확인서</strong>: 은행 앱 또는 인터넷뱅킹에서 출력한 송금 내역</li>\n<li><strong>6. 내용증명 사본</strong>: 채무 변제를 최고한 사실을 증명 (지연손해금 기산점)</li>\n<li><strong>7. 카카오톡·문자 대화 캡처</strong>: 금전 거래 사실, 변제 약속 등의 증거</li>\n<li><strong>8. 주민등록등본 또는 법인등기부등본</strong>: 원고·피고의 인적 사항 확인용</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">필수 8종: 소장 + 인지 + 송달료 + 차용증 + 이체내역 + 내용증명 + 대화캡처 + 등본</blockquote>',
+          '<p><strong style="color:#1e3a5f">소장에는 당사자와 법정대리인, 청구취지와 원인을 적습니다. 아래 4~8번은 사건에 따라 필요한 자료입니다.</strong></p>\n<ul>\n<li><strong>1. 소장 원본 + 부본</strong>: 소액사건을 종이로 접수할 때에는 소장 원본 1부와 피고 수에 1을 더한 수만큼의 부본을 준비하세요. 피고가 1명이면 총 3부입니다.</li>\n<li><strong>2. 인지(수입인지)</strong>: 소송 목적물 가액에 따른 인지대 (500만원 기준 약 25,000원)</li>\n<li><strong>3. 송달료 예납</strong>: 당사자 수 × 10회분 × 1회 송달료(소액사건)</li>\n<li><strong>4. 차용증 또는 계약서 사본</strong>: 금전소비대차 계약의 존재를 입증하는 핵심 서류</li>\n<li><strong>5. 계좌이체 확인서</strong>: 은행 앱 또는 인터넷뱅킹에서 출력한 송금 내역</li>\n<li><strong>6. 내용증명 사본</strong>: 채무 변제를 요구한 내용과 도달일 자료</li>\n<li><strong>7. 카카오톡·문자 대화 캡처</strong>: 금전 거래 사실, 변제 약속 등의 증거</li>\n<li><strong>8. 주민등록등본 또는 법인등기부등본</strong>: 원고·피고의 인적 사항 확인용</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">소장과 비용 확인 → 청구를 뒷받침할 자료 선별</blockquote>',
       },
       {
         title: '서류별 준비 요령과 흔한 실수',
         content:
-          '<p><strong style="color:#1e3a5f">서류 준비 시 가장 흔한 실수는 부본 누락과 증거 원본·사본 혼동입니다</strong></p>\n<p><strong>소장 부본 누락</strong>: 피고가 2명이면 소장 원본 1부 + 부본 2부 = 총 3부입니다. 부본이 부족하면 보정 명령이 나옵니다.</p>\n<p><strong>증거 서류는 사본으로 제출</strong>하되, 원본은 가능한 한 보관하세요. 법원이 원본 대조를 요구하면 변론기일에 가지고 가야 합니다.</p>\n<p><strong>인지대 계산 오류</strong>: 전자소송(ecourt.go.kr)으로 제출하면 인지대가 자동 계산되어 편리합니다. 종이 소장은 수입인지를 구매하여 소장에 첨부하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">실수 방지: 부본 수 확인 / 증거는 사본 제출·원본 보관 / 전자소송으로 인지대 자동 계산</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 소액소송 준비 상황 진단받기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">서류 준비 시 가장 흔한 실수는 부본 누락과 증거 원본·사본 혼동입니다</strong></p>\n<p><strong>소장 부본 누락</strong>: 소액사건 종이 접수에서 피고가 2명이면 소장 원본 1부와 부본 3부로 총 4부입니다. 부본이 부족하면 보정 명령이 나옵니다.</p>\n<p><strong>증거 서류는 사본으로 제출</strong>하되, 원본은 가능한 한 보관하세요. 법원이 원본 대조를 요구하면 변론기일에 가지고 가야 합니다.</p>\n<p><strong>인지대 계산 오류</strong>: 전자소송(ecfs.scourt.go.kr)으로 제출하면 인지대가 자동 계산되어 편리합니다. 종이 소장은 수입인지를 구매하여 소장에 첨부하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">실수 방지: 부본 수 확인 / 증거는 사본 제출·원본 보관 / 전자소송으로 인지대 자동 계산</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 소액소송 준비 상황 진단받기 &rarr;</a>\n</div>',
       },
       {
         title: '차용증이 없을 때 대체할 수 있는 증거 목록',
@@ -375,19 +375,19 @@ export const spokesBatch20_15to21: SpokePage[] = [
     faq: [
       {
         question: '전자소송으로 소장을 제출해도 되나요?',
-        answer: '네, <strong>전자소송(ecourt.go.kr)</strong>에서 소장 작성·제출이 가능합니다. 인지대가 자동 계산되고, 서류 부본도 시스템이 처리하므로 종이 소장보다 편리하고 실수가 적습니다.',
+        answer: '네, <strong>전자소송(ecfs.scourt.go.kr)</strong>에서 소장 작성·제출이 가능합니다. 인지대가 자동 계산되고, 서류 부본도 시스템이 처리하므로 종이 소장보다 편리하고 실수가 적습니다.',
       },
       {
         question: '소장을 잘못 작성하면 바로 각하되나요?',
-        answer: '<strong>즉시 각하되지는 않습니다</strong>. 법원은 먼저 보정 명령을 내리고 기한을 줍니다. 기한 내에 보정하면 문제없지만, 보정 기한을 넘기면 소장이 각하됩니다. 보정 명령을 받으면 즉시 대응하세요.',
+        answer: '소장 기재 사항이나 인지 납부에 흠이 있으면 법원이 보정 기간을 정합니다. 그 안에 보정하지 않으면 소장각하명령을 받게 됩니다(민사소송법 제254조).',
       },
       {
         question: '피고 주소를 모르면 소장을 낼 수 없나요?',
-        answer: '피고의 <strong>주민등록 주소를 알아야 합니다</strong>. 모르면 법원에 주소보정명령에 따라 주민등록 초본 열람을 신청하거나, 최후 수단으로 공시송달을 신청할 수 있습니다. 지급명령은 공시송달이 불가하므로 이 경우 소액소송이 유리합니다.',
+        answer: '소장에 상대방을 특정하고 서류를 송달할 주소를 적으세요. 주소보정명령을 받으면 필요한 자료와 기한을 확인하세요. 소송에서는 주소 등을 알 수 없는 사정을 소명해 공시송달을 신청할 수 있지만 지급명령에는 공시송달을 쓸 수 없습니다.',
       },
       {
         question: '인지대와 송달료는 합쳐서 얼마 정도 드나요?',
-        answer: '<strong>500만원 소액소송 기준</strong> 인지대 약 25,000원 + 송달료 약 50,000~60,000원으로 총 8~9만원 정도입니다. 승소하면 소송비용을 상대방에게 청구할 수 있습니다.',
+        answer: '500만 원을 청구하는 소액사건에서 종이 접수 시 인지대는 25,000원입니다. 당사자 2명의 송달료 예납액은 118,800원입니다(2027년 1월 e-Post 적용 기준 2명 × 10회 × 5,940원). 두 항목을 합하면 143,800원입니다. 접수할 때 법원이 안내하는 최신 금액을 확인하세요. 남은 송달료는 돌려받을 수 있습니다.',
       },
     ],
     cta: {
@@ -425,17 +425,17 @@ export const spokesBatch20_15to21: SpokePage[] = [
       {
         title: '실수 2: 청구 취지와 청구 원인이 불일치하는 경우',
         content:
-          '<p><strong style="color:#1e3a5f">청구 취지에 "500만원을 지급하라"고 적었는데, 청구 원인에는 300만원 대여 사실만 기재하면 모순입니다</strong></p>\n<p>청구 취지는 <strong>"피고는 원고에게 금 ○○원 및 이에 대하여 ○○년 ○월 ○일부터 다 갚는 날까지 연 ○%의 비율로 계산한 금원을 지급하라"</strong>의 형식으로 기재합니다.</p>\n<p>이 금액이 청구 원인에서 설명한 대여 원금 + 약정 이자와 일치해야 합니다. <strong>원금 500만원 + 약정 이자 50만원 = 550만원</strong>이라면 청구 취지도 550만원으로 맞추세요. 지연손해금은 별도로 "~부터 다 갚는 날까지 연 12%(소송촉진법)"로 기재합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">불일치 방지: 청구 취지 금액 = 청구 원인의 원금 + 이자 합계 → 지연손해금은 별도 기재</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 소장 작성 상태 진단받기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">청구 취지에 "500만원을 지급하라"고 적었는데, 청구 원인에는 300만원 대여 사실만 기재하면 모순입니다</strong></p>\n<p>청구 취지는 <strong>"피고는 원고에게 금 ○○원 및 이에 대하여 ○○년 ○월 ○일부터 다 갚는 날까지 연 ○%의 비율로 계산한 금원을 지급하라"</strong>의 형식으로 기재합니다.</p>\n<p>청구하는 원금과 이자, 지연손해금을 구분해 기간과 이율이 겹치지 않도록 적으세요. 소송촉진법상 연 12%의 지연손해금은 통상 소장 부본 등이 송달된 다음 날부터 적용합니다. 다만 채무자가 이행 의무나 범위를 다툴 타당한 이유가 인정되면 그 범위에서는 적용이 늦어질 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">청구취지와 청구원인의 원금 일치 확인 → 이자와 지연손해금 적용 기간 구분</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 소장 작성 상태 진단받기 &rarr;</a>\n</div>',
       },
       {
         title: '실수 3: 법적 근거(청구권 원인)를 누락한 경우',
         content:
-          '<p><strong style="color:#1e3a5f">"돈을 빌려줬으니 갚아라"만으로는 부족합니다 — 민법상 어떤 청구권에 기한 것인지 명시하세요</strong></p>\n<p>금전 대여라면 <strong>민법 제598조(금전소비대차)</strong>를, 물품 대금이라면 <strong>민법 제568조(매매대금)</strong>를, 손해배상이라면 <strong>민법 제750조(불법행위)</strong>를 근거로 기재합니다.</p>\n<p>법적 근거를 기재하지 않아도 법원이 직권으로 판단할 수 있지만, <strong>불필요한 보정 명령이나 각하 위험을 줄이려면 명시적으로 기재</strong>하는 것이 좋습니다. 특히 소액소송은 1회 변론으로 끝나므로 처음부터 정확하게 작성해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">청구권 종류: 대여금 반환(민법 598조) / 매매대금(민법 568조) / 불법행위(민법 750조)</blockquote>',
+          '<p><strong style="color:#1e3a5f">"돈을 빌려줬으니 갚아라"만으로는 부족합니다 — 민법상 어떤 청구권에 기한 것인지 명시하세요</strong></p>\n<p>금전 대여라면 <strong>민법 제598조(금전소비대차)</strong>를, 물품 대금이라면 <strong>민법 제568조(매매대금)</strong>를, 손해배상이라면 <strong>민법 제750조(불법행위)</strong>를 근거로 기재합니다.</p>\n<p>법적 근거를 기재하지 않아도 법원이 직권으로 판단할 수 있지만, <strong>불필요한 보정 명령이나 각하 위험을 줄이려면 명시적으로 기재</strong>하는 것이 좋습니다. 소액사건은 첫 변론기일에 심리가 끝날 수 있으므로 청구의 근거가 되는 사실을 미리 정리하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">청구권 종류: 대여금 반환(민법 598조) / 매매대금(민법 568조) / 불법행위(민법 750조)</blockquote>',
       },
       {
         title: '보정 명령을 받았을 때 대응 방법',
         content:
-          '<p><strong style="color:#1e3a5f">보정 명령 기한(보통 7~14일)을 가능한 한 지키세요 — 기한 도과 시 소장이 각하됩니다</strong></p>\n<p>보정 명령서에는 <strong>무엇을 보정해야 하는지</strong> 구체적으로 기재되어 있습니다. "청구 원인을 특정하라", "인지를 보정하라", "피고 주소를 보정하라" 등 사유별로 대응하세요.</p>\n<p>보정서는 <strong>"○○법원 ○○ 사건의 보정 명령에 따라 다음과 같이 보정합니다"</strong>로 시작하여, 누락·오류 부분을 수정한 내용을 기재합니다. 전자소송이면 온라인으로, 종이 소장이면 법원에 직접 접수하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">보정 대응: 기한 확인 → 보정 사유 파악 → 보정서 작성·제출 → 접수 확인</blockquote>',
+          '<p><strong style="color:#1e3a5f">법원이 정한 기한 안에 보정하세요. 소장 기재 사항이나 인지의 흠을 고치지 않으면 소장이 각하됩니다.</strong></p>\n<p>보정 명령서에는 <strong>무엇을 보정해야 하는지</strong> 구체적으로 기재되어 있습니다. "청구 원인을 특정하라", "인지를 보정하라", "피고 주소를 보정하라" 등 사유별로 대응하세요.</p>\n<p>보정서는 <strong>"○○법원 ○○ 사건의 보정 명령에 따라 다음과 같이 보정합니다"</strong>로 시작하여, 누락·오류 부분을 수정한 내용을 기재합니다. 전자소송이면 온라인으로, 종이 소장이면 법원에 직접 접수하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">보정 대응: 기한 확인 → 보정 사유 파악 → 보정서 작성·제출 → 접수 확인</blockquote>',
       },
     ],
     cases: [
@@ -454,7 +454,7 @@ export const spokesBatch20_15to21: SpokePage[] = [
       },
       {
         question: '보정 기한을 넘기면 어떻게 되나요?',
-        answer: '<strong>소장이 각하</strong>됩니다(민사소송법 제254조). 각하 결정에 대해 즉시항고할 수 있지만, 보정 기한 내에 대응하는 것이 훨씬 간단합니다. 기한 연장이 필요하면 법원에 기간 연장 신청을 하세요.',
+        answer: '민사소송법 제254조에 따른 소장 기재 사항이나 인지의 흠을 정해진 기간 안에 보정하지 않으면 소장각하명령을 받습니다. 이 명령에 대한 즉시항고는 고지된 날부터 1주 이내에 해야 합니다(제444조).',
       },
       {
         question: '소장 양식은 어디서 구할 수 있나요?',
@@ -495,17 +495,17 @@ export const spokesBatch20_15to21: SpokePage[] = [
       {
         title: '1단계: 내용증명으로 공식 변제 최고를 하세요',
         content:
-          '<p><strong style="color:#1e3a5f">내용증명은 "돈을 갚으라"는 공식적 의사를 법적으로 증명하는 우편입니다</strong></p>\n<p>내용증명은 <strong>우체국에서 발송</strong>할 수 있습니다. 수신인에게 "○○년 ○월 ○일까지 대여금 ○○원을 반환해주시기 바랍니다. 기한 내 미이행 시 법적 조치를 취하겠습니다"라고 작성하세요.</p>\n<p>내용증명의 효과는 ①<strong>지연손해금 기산점 확보</strong> ②<strong>소송 시 증거 활용</strong> ③<strong>심리적 압박 효과</strong>입니다. 비용은 우편 요금 포함 <strong>5,000~10,000원</strong> 수준이며, 가장 저렴하면서도 효과적인 첫 단계입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">내용증명 작성: 채무 사실 + 변제 기한 + 미이행 시 법적 조치 예고 → 우체국 발송</blockquote>',
+          '<p><strong style="color:#1e3a5f">내용증명은 "돈을 갚으라"는 공식적 의사를 법적으로 증명하는 우편입니다</strong></p>\n<p>내용증명은 <strong>우체국에서 발송</strong>할 수 있습니다. 수신인에게 "○○년 ○월 ○일까지 대여금 ○○원을 반환해주시기 바랍니다. 기한 내 미이행 시 법적 조치를 취하겠습니다"라고 작성하세요.</p>\n<p>배달증명 등으로 상대에게 도달한 날도 남기세요. 내용증명으로 독촉했다는 사실만으로 시효가 새로 시작되지는 않습니다. 최고로 시효중단 효과를 얻으려면 6개월 안에 재판상 청구 등 후속 조치를 해야 합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">내용증명 작성: 채무 사실 + 변제 기한 + 미이행 시 법적 조치 예고 → 우체국 발송</blockquote>',
       },
       {
         title: '2단계: 지급명령 또는 소액소송을 선택하세요',
         content:
-          '<p><strong style="color:#1e3a5f">내용증명에도 반응이 없으면 법원을 통한 절차로 넘어가야 합니다</strong></p>\n<p><strong>상대방이 채무를 인정하고 돈만 안 갚는 경우</strong> → 지급명령이 유리합니다. 인지대가 소송의 1/10이고 2~4주면 확정됩니다.</p>\n<p><strong>상대방이 "빌린 적 없다"고 다툴 경우</strong> → 소액소송(3,000만원 이하)으로 바로 가세요. 지급명령을 넣어도 이의하면 소송으로 넘어가므로 시간 낭비입니다.</p>\n<p>소장 작성이 어렵다면 <strong>대한법률구조공단(132)</strong>에서 무료 소장 작성 도움을 받을 수 있습니다. 전자소송(ecourt.go.kr)으로 접수하면 비용과 시간을 줄일 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">선택 기준: 다툼 없음 → 지급명령 / 다툼 예상 → 소액소송 / 3,000만원 초과 → 일반 소송</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 금전 분쟁 최적 해결법 진단받기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">내용증명에도 반응이 없으면 법원을 통한 절차로 넘어가야 합니다</strong></p>\n<p><strong>상대방이 채무를 인정하고 돈만 안 갚는 경우</strong> → 지급명령이 유리합니다. 신청 인지대는 소장 인지대의 1/10이며 송달료는 별도입니다. 채무자가 지급명령을 송달받은 날부터 2주 이내에 적법하게 이의신청을 하면 그 범위에서 소송으로 넘어갑니다.</p>\n<p><strong>상대방이 "빌린 적 없다"고 다툴 경우</strong> → 소액소송(3,000만원 이하)으로 바로 가세요. 지급명령을 넣어도 이의하면 소송으로 넘어가므로 시간 낭비입니다.</p>\n<p>소장 작성이 어렵다면 <strong>대한법률구조공단(132)</strong>에서 무료 소장 작성 도움을 받을 수 있습니다. 전자소송(ecfs.scourt.go.kr)으로 접수하면 비용과 시간을 줄일 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">선택 기준: 다툼 없음 → 지급명령 / 다툼 예상 → 소액소송 / 3,000만원 초과 → 일반 소송</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 금전 분쟁 최적 해결법 진단받기 &rarr;</a>\n</div>',
       },
       {
         title: '3단계: 판결(또는 확정된 지급명령)을 받으세요',
         content:
-          '<p><strong style="color:#1e3a5f">소액소송은 변론기일 1회로 종결이 원칙이며, 판결 선고까지 1~3개월이 소요됩니다</strong></p>\n<p>변론기일에 <strong>증거 서류 원본</strong>을 가지고 출석하세요. 판사가 원본 대조를 요청할 수 있습니다. 상대방이 출석하지 않으면 <strong>무변론 판결(원고 주장 그대로 인용)</strong>이 선고될 가능성이 높습니다.</p>\n<p>판결이 선고되면 <strong>2주간 항소 기간</strong>이 지나야 확정됩니다. 소액사건은 항소 이유가 제한적이므로(사실인정 오류, 법률 위반 등) 대부분 1심에서 확정됩니다. 확정 후 <strong>판결문 정본과 확정증명원</strong>을 발급받으세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">판결 후: 2주 항소 기간 → 확정 → 판결문 정본 + 확정증명원 발급</blockquote>',
+          '<p><strong style="color:#1e3a5f">첫 변론기일 전에 증거를 정리하고 판결서 송달일을 확인하세요</strong></p>\n<p>변론기일에 <strong>증거 서류 원본</strong>을 가지고 출석하세요. 판사가 원본 대조를 요청할 수 있습니다. 한쪽이 불출석해도 제출한 서면이나 송달 방법에 따라 재판 결과가 달라집니다. 기일 통지서를 받으면 참석 일정을 확인하고 불가피한 사정이 있다면 법원에 미리 알리세요.</p>\n<p>제1심 판결에 불복하면 판결서를 송달받은 날부터 2주 이내에 제1심 법원에 항소장을 제출하세요. 대법원 판례에 어긋나는 판단 등으로 상고 사유가 제한되는 단계는 제2심 판결 이후입니다. 확정 후 <strong>판결문 정본과 확정증명원</strong>을 발급받으세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">판결서 송달 후 2주 항소 기간 → 확정 → 판결문 정본 + 확정증명원 발급</blockquote>',
       },
       {
         title: '4단계: 강제집행으로 돈을 회수하세요',
@@ -533,15 +533,15 @@ export const spokesBatch20_15to21: SpokePage[] = [
       },
       {
         question: '소멸시효가 지나면 돈을 못 받나요?',
-        answer: '일반 민사채권의 소멸시효는 <strong>10년</strong>, 상사채권은 <strong>5년</strong>입니다. 시효가 완성되면 상대방이 시효 항변을 하면 청구가 인정되지 않습니다. 시효 완성 전에 내용증명 발송(최고)이나 소송 제기(시효 중단)를 해야 합니다.',
+        answer: '개인 간 일반 대여금 채권은 권리를 행사할 수 있는 때부터 원칙적으로 10년이고 상사채권은 원칙적으로 5년입니다. 채권에 따라 더 짧을 수 있습니다. 독촉만으로 시효가 다시 시작되지 않습니다. 최고로 시효중단 효과를 얻으려면 6개월 안에 재판상 청구 등 후속 조치를 해야 합니다.',
       },
       {
         question: '변호사 없이 강제집행 신청이 가능한가요?',
-        answer: '네, <strong>본인이 직접 가능</strong>합니다. 예금 압류·추심 명령은 법원에 "채권압류 및 추심명령 신청서"를 제출하면 됩니다. 전자소송으로도 가능합니다. 다만 상대방의 계좌 정보를 알아야 하며, 모르면 재산조회 신청이 필요합니다.',
+        answer: '네, <strong>본인이 직접 가능</strong>합니다. 예금 압류·추심 명령은 법원에 "채권압류 및 추심명령 신청서"를 제출하면 됩니다. 전자소송으로도 가능합니다. 압류할 채권과 은행을 특정할 자료를 준비하세요. 재산조회는 먼저 재산명시를 신청하고 별도 요건을 갖춘 경우에 가능합니다.',
       },
       {
         question: '내용증명 발송 비용은 얼마인가요?',
-        answer: '우체국에서 <strong>등기 발송 시 5,000~10,000원</strong> 정도입니다. 온라인 내용증명 서비스를 이용하면 더 간편하고, 비용도 비슷합니다. 가장 저렴하면서도 법적 효력 있는 첫 단계입니다.',
+        answer: '발송 방법과 문서 장수, 배달증명 이용 여부에 따라 달라집니다. 접수 전에 우체국에서 예상 요금을 확인하고 발송한 문서와 배달 결과를 보관하세요.',
       },
     ],
     cta: {

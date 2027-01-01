@@ -1,4 +1,6 @@
 /** 법적 판단 대신 답변에 맞는 확인 사항을 제시한다. 모르는 답변은 부정 응답으로 해석하지 않는다. */
+import annualRates from '@/data/annual-rates.json';
+
 type Facts = Record<string, string>;
 
 const housing = '주택 인도와 주민등록을 모두 갖춘 다음 날부터 대항력이 생기는 것이 원칙입니다. 우선변제를 위해 확정일자와 선순위 권리도 확인하세요.';
@@ -26,8 +28,14 @@ const deposit = '다른 약정이 없고 어느 쪽도 이행에 착수하기 �
 const direct = '사업주의 동의 없이 근로복지공단에 직접 신청할 수 있습니다. 사업주의 신고와 본인의 급여 신청은 별개입니다.';
 const reviewDeadline = '보험급여 결정이 있음을 안 날부터 90일 이내에 결정한 소속 기관을 거쳐 근로복지공단에 심사청구할 수 있습니다.';
 const appeal = reviewDeadline + ' 행정소송 기한도 별도로 확인하세요.';
+// 상담용 예시. 이직 연도와 근무형태가 불명확할 때 개인 수급액을 단정하지 않는다.
+const rate = annualRates['2027'];
+const estimate = Math.round(rate.hourly * 8 * rate.workerBaseFactor * 0.6 / 10) * 10;
+const dailyGuide = '2027년 이직한 일반 근로자의 구직급여는 하루 상한이 약 ' + estimate.toLocaleString('ko-KR')
+  + '원이고, 1일 소정근로시간이 8시간이면 하한은 ' + rate.floor8h.toLocaleString('ko-KR')
+  + '원입니다. 이직일과 근로시간에 따른 실제 금액은 고용센터에 확인하세요.';
 const days = '일반 근로자는 원칙적으로 이직 전 18개월 중 보수 지급의 기초가 된 피보험 단위기간이 합계 180일 이상인지 확인하세요. 유급휴일과 이전 직장 이력도 대조하세요.';
-const period = '구직급여는 원칙적으로 이직일 다음 날부터 12개월 안에만 지급됩니다. 늦게 신청하면 남은 급여일수를 다 받지 못할 수 있어 퇴직 후 바로 고용센터에 문의하세요.';
+const period = '구직급여 수급기간은 원칙적으로 이직일 다음 날부터 12개월입니다. 퇴직 후 지체 없이 실업을 신고하세요. 늦으면 지급일수가 줄 수 있으니 연장 사유가 있다면 고용센터에 바로 확인하세요.';
 const workplace = '직장 내 성희롱을 알게 된 사업주는 지체 없이 조사해야 합니다. 신고자나 피해근로자 등에 대한 불리한 처우는 금지됩니다.';
 const repeat = '횟수만으로 재범 가중 여부를 정할 수 없습니다. 대상 위반으로 벌금 이상 형이 확정된 날부터 10년 안에 다시 위반했는지 확인하세요.';
 const licence = '면허 처분은 형사사건과 별개입니다. 취소심판은 원칙적으로 처분을 안 날부터 90일, 처분일부터 180일입니다. 도로교통법상 처분을 다투는 소송은 원칙적으로 행정심판 재결을 먼저 거쳐야 합니다.';
@@ -166,7 +174,8 @@ export function followupChat(domain: string, role: string, sub: string, f: Facts
     case 'unemployment':
       return [sub === 'during-benefits' ? '실업인정일을 확인하고 일한 날짜와 소득 내역을 고용센터에 신고하세요.' : period,
         f['fc-u-v1'] === '자발적 퇴사' || sub === 'voluntary-quit' ? '불가피한 퇴직 경위와 이를 증명할 자료를 준비하고 고용센터에 정당한 이직 사유를 문의하세요.' : days,
-        f['fc-u-v3'] === '예' ? '이직확인서의 사유와 보수 지급 기초일수를 대조하세요.' : '고용24에서 이직확인서 처리 여부를 확인하세요.'];
+        f['fc-u-v3'] === '예' ? '이직확인서의 사유와 보수 지급 기초일수를 대조하세요.' : '고용24에서 이직확인서 처리 여부를 확인하세요.',
+        ...(sub === 'other' ? [dailyGuide] : [])];
     case 'sexual-harassment':
       if (role !== 'victim') return [f['company-investigation'] === '징계위원회 예정' ? '징계 사유와 소명 기한을 확인하세요.' : '통지받은 내용과 본인의 설명을 따로 정리하세요.', '신고자에게 직접 연락하지 말고 조사 담당자를 통해 자료를 제출하세요.'];
       return [workplace, f['company-report'] === '아직 안 함' ? '회사 신고 창구와 원하는 분리·보호 조치를 확인하세요.' : '신고 및 회사 조치 내역이 있다면 보관하고 1350에 상담하세요.',
@@ -260,7 +269,8 @@ export function followupStep(domain: string, a: Facts): string[] {
       return [benefit(a.benefit_type)];
     case 'unemployment':
       if (a.special_case && a.special_case !== '해당없음') return [];
-      return [a.application_timing === '아직퇴직전' ? '퇴직 전이라면 근로조건과 퇴직 사유를 확인할 자료를 보관하세요.' : period, days];
+      return [a.application_timing === '아직퇴직전' ? '퇴직 전이라면 근로조건과 퇴직 사유를 확인할 자료를 보관하세요.' : period, days,
+        ...(a.special_case === '해당없음' && a.application_timing !== '아직퇴직전' ? [dailyGuide] : [])];
     case 'sexual-harassment':
       return a.perspective === '피해' && a.harassment_type === '직장내'
         ? [workplace, ...(a.workplace_action === '불이익' ? ['신고 전후의 근무조건과 불이익이 발생한 날짜를 기록해 1350에 문의하세요.'] : [])] : [];

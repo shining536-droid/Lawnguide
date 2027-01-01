@@ -1,3 +1,4 @@
+import annualRates from '@/data/annual-rates.json';
 import { exploitation, followupChat, followupStep } from './diagnosis-followup';
 
 /** 두 화면이 함께 쓰는 주의사항. 조건이 확인된 경우에만 해당 절차를 설명한다. */
@@ -5,7 +6,9 @@ const schoolAppeal = '결정통지서를 받으면 처분일과 처분을 안 �
 const indecentAssault = '형법상 강제추행의 공소시효는 원칙적으로 10년입니다. 범행일과 피해자의 당시 나이, 시효 연장·배제 특례를 따로 확인하세요.';
 const insult = '모욕죄 고소기간은 원칙적으로 범인을 알게 된 날부터 6개월입니다. 실명 확인 전에도 작성자를 특정할 수 있었는지 확인하고 그 날짜를 따로 적으세요.';
 const wages = '정기임금의 소멸시효는 원칙적으로 각 지급일을 기준으로 3년입니다. 월별 지급일과 미지급액을 적고 시효가 임박했다면 즉시 법률상담을 받으세요.';
-const minimum = '일한 연도의 최저임금과 근로시간을 대조하세요. 2026년 최저임금은 시간당 10,320원입니다.';
+const minimum = '일한 연도별 시급과 최저임금에 포함되는 임금 항목을 대조하세요. ' +
+  Object.entries(annualRates).slice(-2).reverse()
+    .map(([year, rate]) => year + '년 시간당 ' + rate.hourly.toLocaleString('ko-KR') + '원').join(', ') + '입니다.';
 const seizure = '집행 서류와 사건번호를 준비하고 법원에 중지·금지명령을 신청할 수 있는지 바로 상담하세요. 신청만으로 집행이 멈추지는 않습니다.';
 const noIncome = '앞으로 계속 또는 반복해 받을 소득을 입증할 수 있는지 확인하고, 어렵다면 개인파산 등 다른 절차도 상담하세요.';
 const violence = '지금 위험하면 안전한 곳으로 이동해 112에 신고하세요. 여성긴급전화 1366에서 상담과 보호시설 연계를 받을 수 있습니다.';

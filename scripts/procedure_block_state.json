@@ -46,16 +46,25 @@
       "baseline_on": "2026-12-01"
     },
     "rehabilitation": {
-      "hash": "cfb8164b8ac1f817",
-      "baseline_on": "2026-12-01"
+      "hash": "287908b6bf682040",
+      "baseline_on": "2026-12-01",
+      "changed_on": "2027-01-01",
+      "prev_hash": "cfb8164b8ac1f817",
+      "note": "민법 제174조 최고 6개월 후속 조치와 시효중단 요건 정정"
     },
     "bankruptcy": {
-      "hash": "cfb8164b8ac1f817",
-      "baseline_on": "2026-12-01"
+      "hash": "287908b6bf682040",
+      "baseline_on": "2026-12-01",
+      "changed_on": "2027-01-01",
+      "prev_hash": "cfb8164b8ac1f817",
+      "note": "민법 제174조 최고 6개월 후속 조치와 시효중단 요건 정정"
     },
     "small-claims": {
-      "hash": "24b1bc6d076ab1a8",
-      "baseline_on": "2026-12-01"
+      "hash": "115042ff5f381d3e",
+      "baseline_on": "2026-12-01",
+      "changed_on": "2027-01-01",
+      "prev_hash": "24b1bc6d076ab1a8",
+      "note": "민법 제174조 최고 6개월 후속 조치와 시효중단 요건 정정"
     },
     "divorce": {
       "hash": "2ea7d02ec0ad7a22",

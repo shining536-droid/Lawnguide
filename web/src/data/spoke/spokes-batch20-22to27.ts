@@ -27,22 +27,22 @@ export const spokesBatch20_22to27: SpokePage[] = [
       {
         title: '1단계 — 소송 전 증거 수집과 내용증명 발송',
         content:
-          '<p><strong style="color:#1e3a5f">소장을 쓰기 전에 증거를 모으고, 상대방에게 내용증명을 보내는 것이 첫 번째 단계입니다</strong></p>\n<p>차용증, 계좌이체 내역, 카카오톡 대화 캡처 등 <strong>돈을 빌려줬다는 사실과 변제 약속</strong>을 증명할 자료를 빠짐없이 정리하세요. 증거가 부족하면 승소하더라도 집행이 어려워질 수 있습니다.</p>\n<p>증거 정리가 끝나면 내용증명을 발송합니다. 내용증명은 "언제까지 갚아라"는 <strong>최고(催告) 의사</strong>를 공식적으로 남기는 절차입니다. 우체국이나 전자내용증명(e-내용증명)으로 발송할 수 있으며, 수취 확인이 가능하므로 재판에서 "갚으라고 요구한 적 없다"는 상대 주장을 차단할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 증거 목록 작성 + 내용증명 발송 + 수취 확인서 보관</blockquote>',
+          '<p><strong style="color:#1e3a5f">먼저 증거를 정리하고 필요하면 내용증명으로 지급을 요청하세요</strong></p>\n<p>차용증, 계좌이체 내역, 카카오톡 대화 캡처 등 <strong>돈을 빌려줬다는 사실과 변제 약속</strong>을 증명할 자료를 빠짐없이 정리하세요. 증거가 부족하면 승소하더라도 집행이 어려워질 수 있습니다.</p>\n<p>내용증명은 소액소송의 필수 절차가 아닙니다. 내용증명은 "언제까지 갚아라"는 <strong>최고(催告) 의사</strong>를 공식적으로 남기는 절차입니다. 우체국이나 전자내용증명(e-내용증명)으로 발송할 수 있으며, 배달증명 등으로 실제 도달 여부도 확인하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 증거 목록 작성 + 내용증명 발송 + 수취 확인서 보관</blockquote>',
       },
       {
         title: '2단계 — 소장 작성과 관할 법원 확인',
         content:
-          '<p><strong style="color:#1e3a5f">소액사건심판법에 따라 소송 목적물 가액이 3,000만 원 이하인 사건은 소액사건으로 처리됩니다</strong></p>\n<p>소장에는 <strong>원고·피고 인적사항, 청구 취지, 청구 원인</strong>을 명확히 기재해야 합니다. 대한법률구조공단 홈페이지에서 양식을 다운받을 수 있고, 전자소송(ecfs.scourt.go.kr)을 이용하면 우편 없이 온라인으로 접수할 수 있습니다.</p>\n<p>관할 법원은 원칙적으로 <strong>피고 주소지 관할 지방법원</strong>입니다. 단, 계약서에 관할합의가 있다면 그 법원에 제출합니다. 인지액은 소송 목적물 가액에 따라 다르며, 300만 원 청구 시 약 15,000원 수준입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 소장 양식 다운 + 관할법원 확인 + 인지·송달료 납부</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/chat?domain=small-claims" style="color:#1565c0;font-weight:600">내 소액소송 준비 상황 AI로 점검받기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">소를 제기할 때 소송목적의 값이 3,000만 원 이하이고 금전·대체물·유가증권의 일정 수량을 지급하라는 제1심 민사사건이 대상입니다.</strong></p>\n<p>소장에는 <strong>원고·피고 인적사항, 청구 취지, 청구 원인</strong>을 명확히 기재해야 합니다. 대한법률구조공단 홈페이지에서 양식을 다운받을 수 있고, 전자소송(ecfs.scourt.go.kr)을 이용하면 우편 없이 온라인으로 접수할 수 있습니다.</p>\n<p>관할 법원은 원칙적으로 <strong>피고 주소지 관할 지방법원</strong>입니다. 단, 계약서에 관할합의가 있다면 그 법원에 제출합니다. 인지액은 소송 목적물 가액에 따라 다르며, 300만 원 청구 시 약 15,000원 수준입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 소장 양식 다운 + 관할법원 확인 + 인지·송달료 납부</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">지금 바로 확인하세요</strong><br/>\n<a href="/chat?domain=small-claims" style="color:#1565c0;font-weight:600">내 소액소송 준비 상황 AI로 점검받기 &rarr;</a>\n</div>',
       },
       {
         title: '3단계 — 변론 기일 출석과 진술 준비',
         content:
-          '<p><strong style="color:#1e3a5f">소액사건은 보통 1회 변론으로 종결되므로, 첫 기일 준비가 결과를 좌우합니다</strong></p>\n<p>법원에서 기일 통지서가 오면 가능한 한 출석하세요. 원고가 불출석하면 <strong>소 취하 간주</strong>될 수 있습니다. 변론 기일에는 증거 원본(차용증, 통장 사본 등)을 지참하고, 판사의 질문에 핵심만 간결하게 답변합니다.</p>\n<p>상대방이 답변서를 제출했다면 미리 읽고 <strong>반박 포인트를 메모</strong>해 두세요. "돈을 빌린 적 없다", "이미 갚았다" 등 예상 반론에 대한 재반박 증거를 한 세트로 준비하면 변론이 유리해집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 기일 출석 + 증거 원본 지참 + 상대 답변서 반박 준비</blockquote>',
+          '<p><strong style="color:#1e3a5f">소액사건은 보통 1회 변론으로 종결되므로, 첫 기일 준비가 결과를 좌우합니다</strong></p>\n<p>법원에서 기일 통지서가 오면 가능한 한 출석하세요. 한쪽이 불출석해도 재판이 진행될 수 있습니다. 변론 기일에는 증거 원본(차용증, 통장 사본 등)을 지참하고, 판사의 질문에 핵심만 간결하게 답변합니다.</p>\n<p>상대방이 답변서를 제출했다면 미리 읽고 <strong>반박 포인트를 메모</strong>해 두세요. "돈을 빌린 적 없다", "이미 갚았다" 등 예상 반론에 대한 재반박 증거를 한 세트로 준비하면 변론이 유리해집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 기일 출석 + 증거 원본 지참 + 상대 답변서 반박 준비</blockquote>',
       },
       {
         title: '4단계 — 판결 선고 후 확정과 강제집행 신청',
         content:
-          '<p><strong style="color:#1e3a5f">판결문을 받은 뒤 상대가 2주 이내 항소하지 않으면 판결이 확정됩니다</strong></p>\n<p>판결이 확정되면 법원에서 <strong>확정증명원</strong>을 발급받으세요. 상대가 자발적으로 갚지 않으면 강제집행 신청이 가능합니다. 강제집행은 상대의 <strong>예금, 급여, 부동산</strong> 등을 대상으로 할 수 있으며, 채권압류 및 추심명령이 가장 많이 활용됩니다.</p>\n<p>강제집행 신청 시에는 판결문 정본, 확정증명원, 송달증명원이 필요합니다. 상대의 재산을 모른다면 법원을 통해 <strong>재산명시신청</strong>이나 <strong>재산조회신청</strong>을 할 수 있습니다. 재산은닉 시 감치(구금) 제재도 가능하므로, 포기하지 말고 끝까지 절차를 밟으세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 확정증명원 발급 + 집행문 부여 + 채권압류 및 추심명령 신청</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">강제집행까지 한눈에</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 상황에 맞는 다음 단계 AI로 확인하기 &rarr;</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">제1심 판결에 불복하면 판결서를 송달받은 날부터 2주 이내에 제1심 법원에 항소장을 제출하세요. 대법원 판례에 어긋나는 판단 등으로 상고 사유가 제한되는 단계는 제2심 판결 이후입니다.</strong></p>\n<p>판결이 확정되면 법원에서 <strong>확정증명원</strong>을 발급받으세요. 상대가 자발적으로 갚지 않으면 강제집행 신청이 가능합니다. 강제집행은 상대의 <strong>예금, 급여, 부동산</strong> 등을 대상으로 할 수 있으며, 채권압류 및 추심명령이 가장 많이 활용됩니다.</p>\n<p>강제집행 신청 시에는 판결문 정본, 확정증명원, 송달증명원이 필요합니다. 재산을 모르면 먼저 재산명시 신청 요건을 살펴보세요. 재산명시를 신청한 뒤 제출된 재산목록으로 채권을 만족시키기 어려운 경우 등에 재산조회를 신청할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">체크: 확정증명원 발급 + 집행문 부여 + 채권압류 및 추심명령 신청</blockquote>\n<div style="margin-top:16px;padding:14px 18px;background:linear-gradient(135deg,#fff8e1,#fff3cd);border-left:4px solid #f9a825;border-radius:8px">\n<strong style="color:#e65100">강제집행까지 한눈에</strong><br/>\n<a href="/diagnosis/small-claims" style="color:#1565c0;font-weight:600">내 상황에 맞는 다음 단계 AI로 확인하기 &rarr;</a>\n</div>',
       },
     ],
     cases: [
@@ -58,12 +58,12 @@ export const spokesBatch20_22to27: SpokePage[] = [
       {
         question: '소액소송에 걸리는 기간은 보통 얼마나 되나요?',
         answer:
-          '소액사건은 <strong>평균 2~3개월</strong> 안에 판결이 나옵니다. 소장 접수 후 약 3~4주 뒤 첫 변론기일이 잡히고, 1회 변론으로 바로 선고되는 경우가 많습니다. 다만 상대가 답변서를 내거나 증인 신청을 하면 기일이 1~2회 추가될 수 있습니다.',
+          '첫 변론기일에 심리가 끝날 수도 있지만 주소보정, 증인신문, 서면 제출이 필요하면 더 길어질 수 있습니다. 법원이 통지한 기일을 확인하세요.',
       },
       {
         question: '소액소송 비용은 총 얼마나 드나요?',
         answer:
-          '인지액과 송달료를 합쳐 <strong>약 3만~7만 원</strong> 수준입니다. 300만 원 청구 시 인지액 약 15,000원, 송달료 약 10,000원 정도이며, 전자소송을 이용하면 인지액 10% 할인 혜택을 받을 수 있습니다.',
+          '300만 원을 청구하는 소액사건에서 종이 접수 시 인지대는 15,000원입니다. 당사자 2명의 송달료 예납액은 118,800원입니다(2027년 1월 e-Post 적용 기준 2명 × 10회 × 5,940원). 두 항목을 합하면 133,800원입니다. 전자소송 특례가 적용되면 인지대는 10% 줄어듭니다. 접수할 때 법원이 안내하는 최신 금액을 확인하세요. 남은 송달료는 돌려받을 수 있습니다.',
       },
       {
         question: '상대가 주소를 바꿔서 송달이 안 되면 어떻게 하나요?',
@@ -447,7 +447,7 @@ export const spokesBatch20_22to27: SpokePage[] = [
       {
         title: '구직급여 일액 계산 공식 — 퇴직 전 평균임금의 60%',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험법 제46조에 따라 구직급여 일액은 이직 전 평균임금의 60%입니다</strong></p>\n<p>계산 공식은 간단합니다.</p>\n<p><strong>구직급여 일액 = 이직 전 평균임금 × 60%</strong></p>\n<p>여기서 "이직 전 평균임금"은 퇴직 직전 <strong>3개월 간 총 급여(세전) ÷ 해당 일수</strong>로 계산됩니다. 예를 들어, 3개월 간 총 급여가 900만 원이고 해당 일수가 91일이면, 평균임금은 약 98,901원이고 상·하한 적용 전 60%는 약 59,341원입니다.</p>\n<p>2026년 이직자에게는 다음 기준을 적용합니다.</p>\n<ul>\n<li><strong>상한액</strong>: 1일 68,100원 (2026년 이직 기준)</li>\n<li><strong>하한액</strong>: 시간급 최저임금 10,320원 × 80% × 1일 소정근로시간 (8시간이면 66,048원)</li>\n</ul>\n<p>위 사례에서 1일 소정근로시간이 8시간이면 하한액을 적용해 <strong>하루 66,048원</strong>으로 계산합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">상한액과 하한액은 이직일을 기준으로 확인하세요.</blockquote>',
+          '<p><strong>고용보험법 제45조·제46조와 시행령 제68조에 따라 구직급여는 원칙적으로 기초일액의 60%에 상한과 하한을 적용합니다.</strong></p><p>2027년 이직자의 하루 상한은 최저시급 10,700원 × 8시간 × 1.374 × 60%로 계산하면 약 70,570원입니다. 1일 소정근로시간이 8시간이면 하한은 10,700원 × 8시간 × 80% = 68,480원입니다.</p><p>2026년 이직자의 하루 상한은 68,100원, 8시간 기준 하한은 66,048원입니다.</p><p>예를 들어 1일 소정근로시간이 8시간인 근로자의 기초일액이 98,901원이라면 60%는 약 59,341원입니다. 하한보다 적으므로 2027년 이직자는 하루 68,480원, 2026년 이직자는 하루 66,048원으로 계산합니다.</p>',
       },
       {
         title: '수급 기간표 — 나이와 가입 기간으로 확인하세요',
@@ -457,7 +457,7 @@ export const spokesBatch20_22to27: SpokePage[] = [
       {
         title: '월 수령액 예시 — 실제로 통장에 얼마가 들어오나',
         content:
-          '<p><strong style="color:#1e3a5f">지급액은 구직급여 일액에 실업으로 인정된 일수를 곱해 계산합니다</strong></p>\n<p>2026년 이직자의 하루 상한액을 적용한 예시입니다.</p>\n<ul>\n<li>14일 인정 시 68,100원 × 14일 = <strong>953,400원</strong></li>\n<li>28일 인정 시 68,100원 × 28일 = <strong>1,906,800원</strong></li>\n</ul>\n<p>하루 소정근로시간이 8시간인 경우 하한액으로 계산하면 다음과 같습니다.</p>\n<ul>\n<li>28일 인정 시 66,048원 × 28일 = <strong>1,849,344원</strong></li>\n</ul>\n<p><strong>취업으로 인정되는 날</strong>은 지급 대상에서 빠집니다. 일한 날짜와 시간, 소득을 신고하고 지정된 실업인정일에 재취업 활동 내역을 제출하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">위 금액은 14일 또는 28일을 인정받았다고 가정한 예시입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">지급액은 구직급여 일액에 실업으로 인정된 일수를 곱해 계산합니다</strong></p>\n<p>2027년 이직자의 8시간 하한액을 적용하면 14일은 68,480원 × 14일 = 958,720원, 28일은 68,480원 × 28일 = 1,917,440원입니다.</p><p>아래는 2026년 이직자의 하루 상한액을 적용한 예시입니다.</p>\n<ul>\n<li>14일 인정 시 68,100원 × 14일 = <strong>953,400원</strong></li>\n<li>28일 인정 시 68,100원 × 28일 = <strong>1,906,800원</strong></li>\n</ul>\n<p>2026년 이직자의 하루 소정근로시간이 8시간인 경우 하한액으로 계산하면 다음과 같습니다.</p>\n<ul>\n<li>28일 인정 시 66,048원 × 28일 = <strong>1,849,344원</strong></li>\n</ul>\n<p><strong>취업으로 인정되는 날</strong>은 지급 대상에서 빠집니다. 일한 날짜와 시간, 소득을 신고하고 지정된 실업인정일에 재취업 활동 내역을 제출하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">위 금액은 14일 또는 28일을 인정받았다고 가정한 예시입니다.</blockquote>',
       },
       {
         title: '총 수령액 시뮬레이션 — 수급 일수별 최대 금액',

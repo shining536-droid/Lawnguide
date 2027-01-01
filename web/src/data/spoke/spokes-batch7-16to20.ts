@@ -246,12 +246,12 @@ export const spokesBatch7Pages16to20: SpokePage[] = [
       {
         title: '소액사건심판이란 무엇인가요?',
         content:
-          '<p><strong style="color:#1e3a5f">3,000만원 이하 금전 청구 사건을 신속·간이하게 처리하는 법원 절차입니다</strong></p>\n<p><strong>소액사건심판법</strong>에 따라 소송 목적 가액이 <strong>3,000만원 이하</strong>인 금전·유가증권·동산 청구 사건은 소액사건심판으로 처리됩니다. 일반 민사소송보다 <strong>절차가 간소</strong>하고 신속하게 진행됩니다.</p>\n<p>소장을 접수하면 보통 <strong>1~2회 변론기일</strong>에 판결이 납니다. 변호사 없이 본인이 직접 진행할 수 있으며, 인지대(소송 비용)도 저렴합니다. 500만원 청구 시 인지대는 약 <strong>2만~3만원</strong> 수준입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">소액소송: 3,000만원 이하 | 간소한 절차 | 본인 직접 신청 가능 | 인지대 저렴</blockquote>',
+          '<p><strong style="color:#1e3a5f">3,000만원 이하 금전 청구 사건을 신속·간이하게 처리하는 법원 절차입니다</strong></p>\n<p><strong>소액사건심판법</strong>에 따라 소송 목적 가액이 <strong>3,000만원 이하</strong>인 금전·대체물·유가증권의 일정 수량을 청구하는 제1심 민사사건은 소액사건심판으로 처리됩니다. 일반 민사소송보다 <strong>절차가 간소</strong>하고 신속하게 진행됩니다.</p>\n<p>소장을 접수하면 보통 <strong>1~2회 변론기일</strong>에 판결이 납니다. 변호사 없이 본인이 직접 진행할 수 있으며, 500만 원 청구 시 종이 소장 인지대는 25,000원입니다. 송달료는 따로 예납합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">소액소송: 3,000만원 이하 | 간소한 절차 | 본인 직접 신청 가능 | 인지대 저렴</blockquote>',
       },
       {
         title: '소액소송 전 지급명령을 먼저 시도하세요',
         content:
-          '<p><strong style="color:#1e3a5f">지급명령은 더 빠르고 간단한 서면 독촉 절차입니다</strong></p>\n<p>소액소송 전에 <strong>지급명령(독촉 절차)</strong>을 먼저 시도하는 것이 효율적입니다. 지급명령은 법원에 신청서를 제출하면 <strong>심문 없이 2주 내</strong>에 명령이 발령됩니다. 채무자가 2주 내에 이의를 제기하지 않으면 확정 판결과 동일한 효력이 발생합니다.</p>\n<p>채무자가 이의를 제기하면 자동으로 소액소송으로 전환됩니다. 지급명령 신청 인지대는 소액소송의 <strong>절반 수준</strong>입니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">지급명령: 2주 내 발령 | 이의 없으면 즉시 강제집행 가능 | 인지대 저렴 | 이의 시 소액소송 전환</blockquote>',
+          '<p><strong style="color:#1e3a5f">지급명령은 더 빠르고 간단한 서면 독촉 절차입니다</strong></p>\n<p>채무자가 청구 금액을 다투지 않고 국내에서 공시송달 외의 방법으로 송달할 수 있다면 지급명령을 검토하세요. 신청 인지대는 소장 인지대의 10분의 1이며 송달료는 별도입니다.</p>\n<p>채무자가 지급명령을 송달받은 날부터 2주 이내에 적법하게 이의신청을 하면 그 범위에서 소송으로 넘어갑니다. 기간 안에 이의하지 않으면 지급명령이 확정되어 강제집행을 신청할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">지급명령 송달일 확인 → 2주 이의기간 → 확정 또는 소송 이행</blockquote>',
       },
       {
         title: '소액소송 신청 방법과 필요 서류',
@@ -261,7 +261,7 @@ export const spokesBatch7Pages16to20: SpokePage[] = [
       {
         title: '판결 후 강제집행으로 돈을 받는 방법',
         content:
-          '<p><strong style="color:#1e3a5f">판결이 확정되면 채무자의 통장·부동산·차량에 강제집행이 가능합니다</strong></p>\n<p>소액소송 승소 판결이 확정되면 <strong>채무자의 재산에 강제집행</strong>을 신청할 수 있습니다. ①<strong>통장 압류</strong>(금융기관 조회 후 압류 신청), ②<strong>부동산 경매 신청</strong>, ③<strong>차량·급여 압류</strong>가 가능합니다. 채무자의 재산을 파악하지 못한 경우 법원에 <strong>재산명시 신청</strong>을 하면 채무자가 재산 목록을 제출해야 합니다.</p>\n<p>연체 이자는 소송 제기일부터 <strong>연 12%(법정이율)</strong>가 가산됩니다. 강제집행 비용은 최종적으로 채무자가 부담합니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">집행: 통장·부동산·차량·급여 압류 | 재산명시 신청 가능 | 연체이자 연 12%</blockquote>',
+          '<p><strong style="color:#1e3a5f">판결이 확정되면 채무자의 통장·부동산·차량에 강제집행이 가능합니다</strong></p>\n<p>소액소송 승소 판결이 확정되면 <strong>채무자의 재산에 강제집행</strong>을 신청할 수 있습니다. ①<strong>통장 압류</strong>(금융기관 조회 후 압류 신청), ②<strong>부동산 경매 신청</strong>, ③<strong>차량·급여 압류</strong>가 가능합니다. 채무자의 재산을 파악하지 못한 경우 법원에 <strong>재산명시 신청</strong>을 하면 채무자가 재산 목록을 제출해야 합니다.</p>\n<p>소송촉진법상 연 12%의 지연손해금은 통상 소장 부본 등이 송달된 다음 날부터 적용합니다. 다만 채무자가 이행 의무나 범위를 다툴 타당한 이유가 인정되면 그 범위에서는 적용이 늦어질 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">집행: 통장·부동산·차량·급여 압류 | 재산명시 신청 가능 | 지연손해금 적용 기간 확인</blockquote>',
       },
     ],
     cases: [
@@ -289,7 +289,7 @@ export const spokesBatch7Pages16to20: SpokePage[] = [
       {
         question: '소액소송 인지대는 얼마인가요?',
         answer:
-          '500만원 청구 기준 약 <strong>2만~3만원</strong> 수준입니다. 소송가액에 따라 달라집니다.',
+          '500만 원을 청구하는 소액사건에서 종이 접수 시 인지대는 25,000원입니다. 당사자 2명의 송달료 예납액은 118,800원입니다(2027년 1월 e-Post 적용 기준 2명 × 10회 × 5,940원). 두 항목을 합하면 143,800원입니다. 접수할 때 법원이 안내하는 최신 금액을 확인하세요. 남은 송달료는 돌려받을 수 있습니다.',
       },
       {
         question: '채무자의 주소를 모를 때 어떻게 하나요?',
@@ -304,7 +304,7 @@ export const spokesBatch7Pages16to20: SpokePage[] = [
       {
         question: '시효가 지나면 소송을 못 하나요?',
         answer:
-          '일반 금전 채권의 소멸시효는 <strong>10년</strong>입니다. 마지막 독촉일 또는 채무 승인 시점부터 다시 진행됩니다.',
+          '개인 간 일반 대여금 채권은 권리를 행사할 수 있는 때부터 원칙적으로 10년이고 상사채권은 원칙적으로 5년입니다. 채권에 따라 더 짧을 수 있습니다. 독촉만으로 시효가 다시 시작되지 않습니다. 최고로 시효중단 효과를 얻으려면 6개월 안에 재판상 청구 등 후속 조치를 해야 합니다. 완성된 시효를 상대방이 주장하면 청구가 기각될 수 있으니 변제기와 채무 승인 자료를 확인하세요.',
       },
       {
         question: '재판에 채무자가 출석하지 않으면 어떻게 되나요?',

@@ -27,27 +27,27 @@ export const spokesBatch17_31to35: SpokePage[] = [
       {
         title: '첫째, 지급명령 신청서를 작성하고 법원에 제출하세요',
         content:
-          '<p><strong style="color:#1e3a5f">신청서에는 청구 원인과 금액을 명확히 기재해야 합니다</strong></p>\n<p>지급명령 신청서는 채무자의 <strong>주소지 관할 법원</strong>에 제출합니다. 신청서에는 채권자·채무자 인적사항, <strong>청구금액</strong>, 청구 원인(차용증, 계약서, 이체내역 등)을 기재합니다. 민사소송법 제462조에 따라 금전 기타 대체물의 지급을 목적으로 하는 청구에 대해 신청할 수 있습니다.</p>\n<p>전자소송(ecfs.scourt.go.kr)으로도 신청 가능하며, 수수료는 소장 인지액의 <strong>10분의 1</strong> 수준입니다. 예를 들어 청구금액 500만원 기준 인지액은 약 <strong>2,500원</strong>입니다. 증거서류를 첨부할 필요 없이 청구 원인만 소명하면 됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비물: 신청서 + 채무자 주소 + 청구 원인 자료 | 수수료: 소송의 1/10 수준</blockquote>',
+          '<p><strong style="color:#1e3a5f">신청서에는 청구 원인과 금액을 명확히 기재해야 합니다</strong></p>\n<p>지급명령 신청서는 채무자의 <strong>주소지 관할 법원</strong>에 제출합니다. 신청서에는 채권자·채무자 인적사항, <strong>청구금액</strong>, 청구 원인(차용증, 계약서, 이체내역 등)을 기재합니다. 민사소송법 제462조에 따라 금전 기타 대체물의 지급을 목적으로 하는 청구에 대해 신청할 수 있습니다.</p>\n<p>종이로 신청하면 500만 원 청구 기준 인지대는 2,500원입니다. 전자소송포털(ecfs.scourt.go.kr)에서 제출하면 해당하는 감액과 송달료가 반영된 납부액을 확인할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">준비물: 신청서 + 채무자 주소 + 청구 원인 자료 | 신청 인지대는 소장 인지대의 1/10, 송달료 별도</blockquote>',
       },
       {
         title: '둘째, 법원이 서면 심사 후 지급명령을 발령합니다',
         content:
-          '<p><strong style="color:#1e3a5f">별도의 재판 없이 서류만으로 심사합니다</strong></p>\n<p>법원은 신청서를 접수한 후 <strong>서면 심사</strong>만으로 지급명령 발령 여부를 결정합니다. 변론 기일이 없으므로 법원에 출석할 필요가 없습니다. 보통 접수 후 <strong>3~7일</strong> 이내에 지급명령이 발령됩니다.</p>\n<p>다만 청구 원인이 불명확하거나 관할이 잘못된 경우 <strong>보정 명령</strong>이 나올 수 있습니다. 보정 기간까지 합치면 최대 2주 정도 걸릴 수 있으니 신청서를 꼼꼼히 작성하세요.</p>\n<p style="margin-top:12px;padding:12px 16px;background:linear-gradient(135deg,#fff8e1,#fff3c4);border-left:4px solid #f9a825;border-radius:6px;font-weight:600;color:#1e3a5f">지금 내 상황에서 지급명령이 적합한지 확인해보세요 → <a href="/diagnosis/small-claims" style="color:#1e3a5f;text-decoration:underline">무료 진단하기</a></p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">소요 기간: 접수 후 3~7일 | 출석 불요 | 서면 심사만으로 발령</blockquote>',
+          '<p><strong style="color:#1e3a5f">별도의 재판 없이 서류만으로 심사합니다</strong></p>\n<p>법원은 신청서를 접수한 후 <strong>서면 심사</strong>만으로 지급명령 발령 여부를 결정합니다. 변론 기일이 없으므로 법원에 출석할 필요가 없습니다. 법원과 사건에 따라 심사 기간은 달라집니다.</p>\n<p>기재 사항을 보완하라는 보정명령을 받으면 명령에 적힌 기한 안에 대응하세요.</p>\n<p style="margin-top:12px;padding:12px 16px;background:linear-gradient(135deg,#fff8e1,#fff3c4);border-left:4px solid #f9a825;border-radius:6px;font-weight:600;color:#1e3a5f">지금 내 상황에서 지급명령이 적합한지 확인해보세요 → <a href="/diagnosis/small-claims" style="color:#1e3a5f;text-decoration:underline">무료 진단하기</a></p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">보정기한 확인 | 출석 불요 | 서면 심사만으로 발령</blockquote>',
       },
       {
         title: '셋째, 채무자에게 지급명령이 송달됩니다',
         content:
-          '<p><strong style="color:#1e3a5f">송달이 실패하면 지급명령 절차가 중단될 수 있습니다</strong></p>\n<p>법원은 발령된 지급명령을 채무자에게 <strong>특별송달</strong>로 보냅니다. 채무자가 주소지에서 정상적으로 수령하면 송달이 완료됩니다. 송달까지 보통 <strong>1~2주</strong>가 소요됩니다.</p>\n<p>문제는 채무자가 <strong>주소 불명</strong>이거나 송달을 회피하는 경우입니다. 민사소송법 제466조에 따라 송달이 불가능하면 지급명령 신청은 <strong>각하</strong>됩니다. 이 경우 소액소송이나 민사소송으로 전환해야 합니다. 채무자 주소를 정확히 확인한 후 신청하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 송달 실패 = 지급명령 각하 | 채무자 주소 사전 확인 필수</blockquote>',
+          '<p><strong style="color:#1e3a5f">송달이 실패하면 지급명령 절차가 중단될 수 있습니다</strong></p>\n<p>법원은 발령된 지급명령을 채무자에게 <strong>특별송달</strong>로 보냅니다. 채무자가 주소지에서 정상적으로 수령하면 송달이 완료됩니다. 송달까지 보통 <strong>1~2주</strong>가 소요됩니다.</p>\n<p>문제는 채무자가 <strong>주소 불명</strong>이거나 송달을 회피하는 경우입니다. 법원이 주소보정을 명하면 기한 안에 주소를 보정하거나 소제기신청을 할 수 있습니다. 공시송달만 가능하거나 외국으로 송달해야 하면 법원이 직권으로 소송절차에 부칠 수도 있습니다.(민사소송법 제466조)</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 송달 실패 시 주소보정 기한 확인 | 채무자 주소 사전 확인 필수</blockquote>',
       },
       {
         title: '넷째, 채무자의 이의신청 기간 2주를 기다려야 합니다',
         content:
-          '<p><strong style="color:#1e3a5f">채무자가 이의를 신청하면 소송으로 전환됩니다</strong></p>\n<p>채무자는 지급명령을 송달받은 날로부터 <strong>2주 이내</strong>에 이의신청을 할 수 있습니다(민사소송법 제470조). 이의신청이 있으면 지급명령은 효력을 잃고 <strong>통상의 민사소송</strong>으로 이행됩니다.</p>\n<p>반대로 채무자가 2주 이내에 이의신청을 하지 않으면 지급명령이 <strong>확정</strong>됩니다. 확정된 지급명령은 확정판결과 동일한 효력을 가집니다. 통계적으로 지급명령의 약 <strong>60~70%</strong>가 이의 없이 확정됩니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">이의신청 기간: 송달 후 2주 | 이의 없으면 확정 | 이의 시 소송 전환</blockquote>',
+          '<p><strong style="color:#1e3a5f">채무자가 이의를 신청하면 소송으로 전환됩니다</strong></p>\n<p>채무자는 지급명령을 송달받은 날로부터 <strong>2주 이내</strong>에 이의신청을 할 수 있습니다(민사소송법 제470조). 적법한 이의신청이 있으면 그 범위에서 지급명령은 효력을 잃고 <strong>통상의 민사소송</strong>으로 이행됩니다.</p>\n<p>반대로 채무자가 2주 이내에 이의신청을 하지 않으면 지급명령이 <strong>확정</strong>됩니다. 확정된 지급명령은 확정판결과 동일한 효력을 가집니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">이의신청 기간: 송달 후 2주 | 이의 없으면 확정 | 이의 시 소송 전환</blockquote>',
       },
       {
         title: '다섯째, 확정 후 강제집행으로 채권을 회수하세요',
         content:
-          '<p><strong style="color:#1e3a5f">확정된 지급명령으로 채무자의 재산을 압류할 수 있습니다</strong></p>\n<p>지급명령이 확정되면 법원에서 <strong>집행문</strong>을 부여받아 강제집행을 신청할 수 있습니다. 채무자의 <strong>예금, 급여, 부동산</strong> 등에 대해 압류 및 추심 명령을 받을 수 있습니다.</p>\n<p>전체 절차(신청~확정)는 순조롭게 진행될 경우 약 <strong>4~6주</strong>면 완료됩니다. 소액소송(2~3개월)이나 일반 민사소송(6개월~1년)에 비해 훨씬 빠릅니다. 다만 채무자의 재산이 없으면 강제집행이 실효성이 없을 수 있으니, 사전에 <strong>재산 조회</strong>를 해두면 좋습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">전체 소요: 약 4~6주 | 확정 후 예금·급여·부동산 압류 가능</blockquote>',
+          '<p><strong style="color:#1e3a5f">확정된 지급명령으로 채무자의 재산을 압류할 수 있습니다</strong></p>\n<p>확정된 지급명령은 원칙적으로 집행문 없이 지급명령 정본으로 강제집행을 신청할 수 있습니다. 조건이 붙었거나 당사자의 승계가 있으면 집행문이 필요한지 확인하세요.</p>\n<p>예금이나 급여에 대해서는 압류가 허용되는 범위에서 채권압류 및 추심명령을 신청할 수 있습니다. 채무자의 재산이 부족하면 실제 회수가 어려울 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">법원에서 확정 여부 확인 → 지급명령 정본 준비 → 대상 재산에 맞는 집행 신청</blockquote>',
       },
     ],
     cases: [
@@ -62,19 +62,19 @@ export const spokesBatch17_31to35: SpokePage[] = [
     faq: [
       {
         question: '지급명령 신청 비용은 얼마인가요?',
-        answer: '소송 인지액의 <strong>10분의 1</strong>만 납부하면 됩니다. 청구금액 500만원 기준 약 2,500원이며, 송달료(약 5,000~10,000원)를 포함해도 <strong>2만원 이하</strong>로 가능합니다.',
+        answer: '500만 원을 청구하는 지급명령에서 종이 접수 시 인지대는 2,500원입니다. 당사자 2명의 송달료 예납액은 71,280원입니다(2027년 1월 e-Post 적용 기준 2명 × 6회 × 5,940원). 두 항목을 합하면 73,780원입니다. 신청 인지대만 소장 인지대의 10분의 1입니다. 접수할 때 법원이 안내하는 최신 금액을 확인하세요. 남은 송달료는 돌려받을 수 있습니다.',
       },
       {
         question: '채무자가 이의신청하면 어떻게 되나요?',
-        answer: '지급명령은 효력을 잃고 <strong>통상의 민사소송</strong>으로 자동 전환됩니다. 이 경우 추가 인지액을 납부하고 소송을 진행해야 합니다.',
+        answer: '채무자가 지급명령을 송달받은 날부터 2주 이내에 적법하게 이의신청을 하면 그 범위에서 소송으로 넘어갑니다. 채권자는 법원이 정한 기간 안에 소장 인지대와 신청 인지대의 차액을 보정하세요.',
       },
       {
         question: '지급명령은 어떤 채권에 신청할 수 있나요?',
-        answer: '<strong>금전 기타 대체물의 지급</strong>을 목적으로 하는 청구에 한합니다. 물건 인도나 부동산 명도 등은 지급명령 대상이 아닙니다.',
+        answer: '금전·대체물·유가증권의 일정 수량을 지급하라는 청구를 대상으로 합니다. 특정 물건의 인도나 건물 명도는 해당하지 않습니다.',
       },
       {
         question: '채무자 주소를 모르면 지급명령을 신청할 수 없나요?',
-        answer: '원칙적으로 채무자 주소가 필요합니다. 주소를 모르면 <strong>주민등록 초본 발급</strong>(법원 사실조회 신청)으로 확인할 수 있습니다. 공시송달은 지급명령에서 허용되지 않습니다.',
+        answer: '국내에서 공시송달 외의 방법으로 송달할 수 있어야 합니다. 법원이 주소보정을 명하면 기한 안에 주소를 보정하거나 소제기신청을 할 수 있습니다. 공시송달만 가능하거나 외국으로 송달해야 하면 법원이 직권으로 소송절차에 부칠 수도 있습니다.',
       },
       {
         question: '지급명령과 소액소송 중 어떤 것이 유리한가요?',
@@ -120,12 +120,12 @@ export const spokesBatch17_31to35: SpokePage[] = [
       {
         title: '셋째, 소장을 작성하고 접수하세요',
         content:
-          '<p><strong style="color:#1e3a5f">소장에는 청구 원인과 금액을 구체적으로 적어야 합니다</strong></p>\n<p>소장에 기재할 핵심은 ①원고·피고 인적사항, ②<strong>청구 취지</strong>("피고는 원고에게 OO만원을 지급하라"), ③<strong>청구 원인</strong>(거래 경위, 송금 사실, 미이행 사실)입니다. 대한법률구조공단 홈페이지에서 <strong>소장 양식</strong>을 다운받을 수 있습니다.</p>\n<p>인지대는 청구금액 100만원 기준 약 <strong>5,000원</strong>, 송달료는 약 <strong>5,000~10,000원</strong>입니다. 전자소송으로 접수하면 인지대 <strong>10% 할인</strong>도 받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">비용: 100만원 청구 시 인지대 약 5,000원 + 송달료 | 전자소송 시 할인</blockquote>',
+          '<p><strong style="color:#1e3a5f">소장에는 청구 원인과 금액을 구체적으로 적어야 합니다</strong></p>\n<p>소장에 기재할 핵심은 ①원고·피고 인적사항, ②<strong>청구 취지</strong>("피고는 원고에게 OO만원을 지급하라"), ③<strong>청구 원인</strong>(거래 경위, 송금 사실, 미이행 사실)입니다. 대한법률구조공단 홈페이지에서 <strong>소장 양식</strong>을 다운받을 수 있습니다.</p>\n<p>100만 원을 청구하는 소액사건에서 종이 접수 시 인지대는 5,000원입니다. 당사자 2명의 송달료 예납액은 118,800원입니다(2027년 1월 e-Post 적용 기준 2명 × 10회 × 5,940원). 전자소송으로 접수하면 인지대 <strong>10% 할인</strong>도 받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">비용: 100만원 청구 시 인지대 약 5,000원 + 송달료 | 전자소송 시 할인</blockquote>',
       },
       {
         title: '넷째, 변론기일에 출석하여 주장을 하세요',
         content:
-          '<p><strong style="color:#1e3a5f">소액소송은 1회 변론으로 판결이 나오는 것이 원칙입니다</strong></p>\n<p>소액사건심판법 제7조에 따라 소액소송은 <strong>1회 변론</strong>으로 심리를 마치는 것이 원칙입니다. 변론기일에 출석하여 준비한 증거를 제출하고, 피해 사실을 간결하게 진술하세요.</p>\n<p>피고가 출석하지 않으면 <strong>무변론 판결</strong>로 원고 승소 판결이 나올 수 있습니다. 피고가 출석하더라도 증거가 충분하면 <strong>즉시 판결</strong>을 선고합니다. 접수 후 판결까지 보통 <strong>1~2개월</strong>이 걸립니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">절차: 1회 변론 원칙 | 피고 불출석 시 무변론 판결 가능 | 소요: 1~2개월</blockquote>',
+          '<p><strong style="color:#1e3a5f">소액소송은 1회 변론으로 판결이 나오는 것이 원칙입니다</strong></p>\n<p>소액사건심판법 제7조에 따라 소액소송은 <strong>1회 변론</strong>으로 심리를 마치는 것이 원칙입니다. 변론기일에 출석하여 준비한 증거를 제출하고, 피해 사실을 간결하게 진술하세요.</p>\n<p>한쪽이 불출석해도 제출한 서면이나 송달 방법에 따라 재판 결과가 달라집니다. 기일 통지서를 받으면 참석 일정을 확인하고 불가피한 사정이 있다면 법원에 미리 알리세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">통지된 기일 확인 → 거래 기록과 피해 자료 제출 → 추가 기일 확인</blockquote>',
       },
       {
         title: '다섯째, 판결 후 강제집행으로 돈을 돌려받으세요',
@@ -153,7 +153,7 @@ export const spokesBatch17_31to35: SpokePage[] = [
       },
       {
         question: '사기 금액이 10만원인데 소송할 가치가 있나요?',
-        answer: '소액소송 비용(인지대+송달료)은 <strong>1~2만원</strong> 수준이므로 10만원 청구도 경제적으로 의미가 있습니다. 다만 강제집행 비용도 고려하세요.',
+        answer: '10만 원 청구라면 종이 소장 인지대는 최저액 1,000원입니다. 당사자 2명의 송달료 예납액만 118,800원(2027년 1월 e-Post 적용 기준 2명 × 10회 × 5,940원)이므로 예납할 돈과 회수 가능성을 함께 따져 보세요. 접수할 때 법원이 안내하는 최신 금액을 확인하세요. 남은 송달료는 돌려받을 수 있습니다.',
       },
       {
         question: '형사 고소하면 민사 소송은 안 해도 되나요?',

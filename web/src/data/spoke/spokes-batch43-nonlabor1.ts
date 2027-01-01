@@ -49,7 +49,7 @@ export const spokesBatch43Nonlabor1: SpokePage[] = [
       {
         title: '회수 전략 — 민사 vs 합의',
         content:
-          '<p><strong style="color:#1e3a5f">소액이면 민사 소송보다 합의 종용이 현실적, 10만 원 이하는 소액심판으로 3주 내 집행권원 확보.</strong></p>\n<ul>\n<li><strong>3만 원대 피해</strong> — 지급명령(인지대 1,000원), 이의 없으면 14일 후 확정.</li>\n<li><strong>10만 원대 피해</strong> — 소액심판(3,000만 원 이하), 1회 변론으로 판결.</li>\n<li><strong>피의자 합의 제안</strong> — 원금 + 위자 20~30% 표준, 처벌불원서 작성 조건.</li>\n<li><strong>피의자 재산 추적</strong> — 형사 수사 진행 시 계좌 압수수색으로 숨긴 재산 발견.</li>\n<li><strong>배상명령 신청</strong> — 형사 재판 1심 변론 종결 전, 인지대 없이 판결문으로 강제집행.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: "돈만 돌려주면 취하"는 구두 약속 금지, 가능한 한 합의서 작성 후 입금 확인.</blockquote>',
+          '<p><strong style="color:#1e3a5f">소액이라도 접수 비용과 실제로 돌려받을 가능성을 함께 따져 보세요.</strong></p>\n<ul>\n<li><strong>지급명령</strong> — 3만 원 청구 시 종이 신청 인지대는 최저액 1,000원입니다. 당사자 두 명의 송달료만 71,280원(2027년 1월 e-Post 적용 기준 2명 × 6회 × 5,940원)이므로 접수 비용이 피해액보다 클 수 있습니다.</li>\n<li><strong>소액사건</strong> — 법원이 송달할 주소와 청구할 금액을 확인한 뒤 거래 내역과 대화를 정리하세요.</li>\n<li><strong>합의 제안</strong> — 지급액과 지급일, 합의 범위를 확인하고 실제 입금 내역을 남기세요.</li>\n<li><strong>배상명령 신청</strong> — 대상 사건이면 형사재판 제1심 또는 제2심 공판의 변론이 끝날 때까지 사건이 계속된 법원에 신청할 수 있습니다. 신청 인지는 면제됩니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: "돈만 돌려주면 취하"는 구두 약속 금지, 가능한 한 합의서 작성 후 입금 확인.</blockquote>',
       },
     ],
     cases: [
@@ -797,7 +797,7 @@ export const spokesBatch43Nonlabor1: SpokePage[] = [
       {
         title: '청구 절차 — 보험·민사',
         content:
-          '<p><strong style="color:#1e3a5f">운전자 대물배상 또는 견주 책임보험·민사 소송 경로.</strong></p>\n<ul>\n<li><strong>운전자 대물배상</strong> — 반려동물도 "물건"이므로 대물 처리 가능.</li>\n<li><strong>견주 책임보험</strong> — 애견 보험·일상배상책임보험 가입 시 보상.</li>\n<li><strong>운전자 민사 청구</strong> — 차량 수리비는 견주 과실 시 별도 청구.</li>\n<li><strong>소액심판</strong> — 3천만 원 이하 소액은 1회 변론 판결.</li>\n<li><strong>지급명령</strong> — 이의 없으면 14일 후 확정, 인지대 저렴.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 운전자 형사 처벌은 원칙 없음, 단 동물학대 고의 있으면 동물보호법 위반.</blockquote>',
+          '<p><strong style="color:#1e3a5f">운전자 대물배상 또는 견주 책임보험·민사 소송 경로.</strong></p>\n<ul>\n<li><strong>운전자 대물배상</strong> — 반려동물도 "물건"이므로 대물 처리 가능.</li>\n<li><strong>견주 책임보험</strong> — 애견 보험·일상배상책임보험 가입 시 보상.</li>\n<li><strong>운전자 민사 청구</strong> — 차량 수리비는 견주 과실 시 별도 청구.</li>\n<li><strong>소액심판</strong> — 3,000만 원 이하 제1심 금전 청구는 원칙적으로 소액사건입니다.</li>\n<li><strong>지급명령</strong> — 지급명령의 이의기간은 채무자가 송달받은 날부터 2주입니다. 법원 심사나 송달에 걸리는 기간은 사건마다 다릅니다.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 운전자 형사 처벌은 원칙 없음, 단 동물학대 고의 있으면 동물보호법 위반.</blockquote>',
       },
     ],
     cases: [

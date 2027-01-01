@@ -33,7 +33,7 @@ export const wagePages: SpokePage[] = [
       {
         title: '지급 불이행 시 형사처벌과 추가 구제 절차',
         content:
-          '<p><strong style="color:#1e3a5f">임금체불은 형사범죄입니다</strong></p>\n<p>근로기준법 제107조 제1항에 따라 임금체불은 <strong>5년 이하 징역 또는 5,000만원 이하 벌금</strong>에 해당할 소지가 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금). 사업주가 지급 지시에도 불구하고 지급하지 않으면 형사처벌이 진행됩니다.</p>\n<p>사업주가 지급 능력이 없는 경우 <strong>대지급금 제도</strong>(근로복지공단)를 통해 최대 1,000만원까지 국가가 대신 지급하는 것도 검토하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 형사처벌(근로기준법 제107조 제1항, 5년/5,000만원) | 대지급금(최대 1,000만원) 제도 활용</blockquote>',
+          '<p><strong style="color:#1e3a5f">임금체불은 형사범죄입니다</strong></p>\n<p>근로기준법 제107조 제1항에 따라 임금체불은 <strong>5년 이하 징역 또는 5,000만원 이하 벌금</strong>에 해당할 소지가 있습니다(2026. 10. 8. 시행 개정법; 그 전 행위는 구 제109조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금). 사업주가 지급 지시에도 불구하고 지급하지 않으면 형사처벌이 진행됩니다.</p>\n<p>사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다. 도산대지급금은 연령에 따라 상한이 다릅니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 형사처벌(근로기준법 제107조 제1항, 5년/5,000만원) | 대지급금 유형별 한도 확인</blockquote>',
       },
     ],
     cases: [
@@ -134,7 +134,7 @@ export const wagePages: SpokePage[] = [
       {
         title: '그래도 안 주면 민사소송과 강제집행을 하세요',
         content:
-          '<p><strong style="color:#1e3a5f">소액소송이나 지급명령으로 빠르게 판결을 받을 수 있습니다</strong></p>\n<p>밀린 급여가 <strong>3,000만원 이하</strong>면 소액소송이 가능합니다. 지급명령을 신청하면 비용이 소송의 1/10입니다. 확정 후 <strong>예금 압류</strong> 등 강제집행으로 받아낼 수 있습니다.</p>\n<p>사업주에게 지급 능력이 없으면 <strong>대지급금 제도</strong>(근로복지공단)를 활용하세요. 퇴직 전 3개월분 임금과 퇴직금을 최대 1,000만원까지 지급받을 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 소액소송/지급명령 → 강제집행 | 대지급금(최대 1,000만원)</blockquote>',
+          '<p><strong style="color:#1e3a5f">소액소송이나 지급명령으로 빠르게 판결을 받을 수 있습니다</strong></p>\n<p>밀린 급여가 <strong>3,000만원 이하</strong>면 소액소송이 가능합니다. 지급명령 신청 인지대는 소장 인지대의 1/10을 기준으로 하며 송달료는 별도입니다. 확정 후 <strong>예금 압류</strong> 등 강제집행으로 받아낼 수 있습니다.</p>\n<p>사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다. 도산대지급금은 연령에 따라 상한이 다릅니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 소액소송/지급명령 → 강제집행 | 대지급금 유형별 한도 확인</blockquote>',
       },
     ],
     cases: [
@@ -235,7 +235,7 @@ export const wagePages: SpokePage[] = [
       {
         title: '사업주가 못 준다면 대지급금 제도와 소송을 검토하세요',
         content:
-          '<p><strong style="color:#1e3a5f">국가가 대신 지급하는 대지급금 제도를 활용하세요</strong></p>\n<p>사업주에게 지급 능력이 없거나 폐업한 경우, <strong>대지급금 제도</strong>(근로복지공단)를 활용하세요. 퇴직 전 <strong>3개월분 임금</strong>과 퇴직금, 휴업수당을 합산하여 최대 <strong>1,000만원</strong>까지 국가가 대신 지급합니다.</p>\n<p>대지급금 외에도 <strong>소액소송</strong>(3,000만원 이하)이나 <strong>지급명령</strong>을 통해 법원의 판결을 받을 수 있습니다. 지급명령은 인지대가 소송의 10분의 1 수준이며, 확정 후 예금 압류 등 <strong>강제집행</strong>이 가능합니다. 퇴직금이 밀린 경우에도 동일한 절차로 함께 청구하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 대지급금(최대 1,000만원) | 소액소송/지급명령 → 강제집행</blockquote>',
+          '<p><strong style="color:#1e3a5f">국가가 대신 지급하는 대지급금 제도를 활용하세요</strong></p>\n<p>사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다. 퇴직자는 최종 3개월분 임금·휴업수당·출산전후휴가 급여와 최종 3년분 퇴직급여 등 중 실제로 받지 못한 금액이 대상입니다.</p>\n<p>대지급금 외에도 <strong>소액소송</strong>(3,000만원 이하)이나 <strong>지급명령</strong>을 통해 법원의 판결을 받을 수 있습니다. 지급명령은 인지대가 소송의 10분의 1 수준이며, 확정 후 예금 압류 등 <strong>강제집행</strong>이 가능합니다. 퇴직금이 밀린 경우에도 동일한 절차로 함께 청구하세요.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">구제: 대지급금 유형별 한도 확인 | 소액소송/지급명령 → 강제집행</blockquote>',
       },
     ],
     cases: [
@@ -321,7 +321,7 @@ export const wagePages: SpokePage[] = [
       {
         title: '내 급여가 최저임금에 미달하는지 확인하세요',
         content:
-          '<p><strong style="color:#1e3a5f">시급으로 환산하여 최저임금과 비교하세요</strong></p>\n<p><strong>2025년 최저임금은 시급 10,030원</strong>입니다(월급 기준 주 40시간 근무 시 약 <strong>2,096,270원</strong>). 월급제인 경우 월급을 월 소정근로시간(209시간)으로 나누어 시급을 계산합니다.</p>\n<p>최저임금 산입 범위에 포함되지 않는 항목이 있습니다. <strong>매월 지급되는 상여금의 일부</strong>와 <strong>복리후생비의 일부</strong>는 최저임금에 포함되지만, 연장·야간·휴일근로수당, 연차수당은 포함되지 않습니다. 고용노동부 <strong>최저임금 모의계산기</strong>(최저임금위원회 홈페이지)를 활용하면 쉽게 확인할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">확인: 2025년 최저시급 10,030원 | 월 209시간 기준 약 2,096,270원</blockquote>',
+          '<p><strong>임금을 시급으로 환산해 근로한 연도의 최저시급과 비교하세요.</strong></p><p>2027년 근로분은 시급 10,700원, 2026년 근로분은 시급 10,320원으로 비교합니다. 주 40시간에 유급 주휴 8시간을 포함한 월 209시간 기준으로 2027년에는 2,236,300원, 2026년에는 2,156,880원입니다.</p><p>매월 지급되는 상여금과 현금으로 지급하는 복리후생비는 임금 성격이 있으면 2024년부터 전액 산입합니다. 현물과 실비 변상금, 연장·야간·휴일근로수당은 제외합니다. 산입되는 월 임금을 근무 조건에 맞는 월 적용기준 시간 수로 나누세요.</p>',
       },
       {
         title: '수습 기간이라도 최저임금의 90% 이상 지급해야 합니다',
@@ -336,7 +336,7 @@ export const wagePages: SpokePage[] = [
       {
         title: '차액을 청구하고 지급명령으로 확실하게 받으세요',
         content:
-          '<p><strong style="color:#1e3a5f">최저임금과의 차액은 소급하여 청구할 수 있습니다</strong></p>\n<p>최저임금 미달 기간 동안의 <strong>차액</strong>을 소급하여 청구할 수 있습니다. 예를 들어 시급 9,000원을 받았다면 최저시급 10,030원과의 차액 <strong>1,030원 × 근로시간</strong>을 월별로 계산하여 청구합니다. 임금채권의 소멸시효는 <strong>3년</strong>이므로 최대 3년치까지 소급 청구가 가능합니다.</p>\n<p>사업주가 차액 지급에 응하지 않으면 <strong>지급명령</strong>을 신청하세요. 지급명령은 인지대가 소송의 10분의 1 수준이며, 사업주가 2주 내 이의하지 않으면 확정판결과 동일한 효력이 생깁니다. 확정 후 <strong>예금 압류</strong> 등 강제집행으로 받아낼 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">청구: 차액(최저임금 - 실지급액) × 근로시간 | 소멸시효 3년 | 지급명령 활용</blockquote>',
+          '<p><strong style="color:#1e3a5f">최저임금과의 차액은 소급하여 청구할 수 있습니다</strong></p>\n<p>최저임금 미달 기간 동안의 <strong>차액</strong>을 소급하여 청구할 수 있습니다. 예를 들어 2027년 일반 최저시급이 적용되고 시급으로 9,000원을 받았다면 차액은 시간당 1,700원입니다. 2025년 같은 조건이면 최저시급 10,030원과의 차액은 시간당 1,030원입니다. 임금채권의 소멸시효는 <strong>3년</strong>이므로 최대 3년치까지 소급 청구가 가능합니다.</p>\n<p>사업주가 차액 지급에 응하지 않으면 <strong>지급명령</strong>을 신청하세요. 지급명령은 인지대가 소송의 10분의 1 수준이며, 사업주가 2주 내 이의하지 않으면 확정판결과 동일한 효력이 생깁니다. 확정 후 <strong>예금 압류</strong> 등 강제집행으로 받아낼 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">청구: 차액(최저임금 - 실지급액) × 근로시간 | 소멸시효 3년 | 지급명령 활용</blockquote>',
       },
     ],
     cases: [
@@ -483,7 +483,7 @@ export const wagePages: SpokePage[] = [
       {
         question: '사업주가 돈이 없다고 하면 어떻게 하나요?',
         answer:
-          '사업주의 부동산·예금 등 재산에 대해 <strong>가압류</strong>를 신청하여 재산 처분을 막을 수 있습니다. 사업주가 도산(부도·폐업)한 경우에는 근로복지공단에 <strong>체불임금 대지급금</strong>을 신청하면 최대 1,000만 원까지 국가가 대신 지급해줍니다.',
+          '사업주 재산 처분이 걱정되면 가압류를 검토하세요. 사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다. 도산대지급금은 파산선고·회생절차개시결정·도산등사실인정일부터 2년 이내 관할 지방고용노동관서에 청구합니다.',
       },
       {
         question: '임금체불 신고에 시효가 있나요?',

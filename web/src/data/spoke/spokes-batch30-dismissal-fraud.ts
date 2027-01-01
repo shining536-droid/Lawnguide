@@ -264,7 +264,7 @@ export const spokesBatch30DismissalFraud: SpokePage[] = [
       {
         title: '폐업 시 임금·퇴직금 확보 방법',
         content:
-          '<p><strong style="color:#1e3a5f">사용자가 돈이 없다고 해도 대지급금·우선변제 등으로 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>대지급금 제도</strong> — 사업주가 도산(파산·회생)하면 고용노동부에서 최종 3개월 임금, 최종 3년 퇴직금, 휴업수당을 대신 지급합니다. 임금채권보장법에 따라 신청하세요.</li>\n<li><strong>간이대지급금</strong> — 도산 인정까지 시간이 걸리면, 사업주 소재불명 등의 사유로 간이대지급금을 먼저 신청할 수 있습니다(최대 1,000만원).</li>\n<li><strong>임금채권 우선변제</strong> — 사업주의 재산에 대해 임금채권은 세금·담보권보다 우선하여 변제받습니다(최종 3개월분 임금, 최종 3년분 퇴직금).</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>폐업으로 밀린 임금, AI가 확보 방법을 즉시 안내합니다</strong></p>\n<p style="margin:0;font-size:0.95em">미지급 금액과 상황을 입력하면 대지급금 신청부터 우선변제까지 무료로 확인하세요.</p>\n<a href="/chat?domain=dismissal" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">사용자가 돈이 없다고 해도 대지급금·우선변제 등으로 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>도산대지급금</strong> — 도산대지급금은 파산선고·회생절차개시결정·도산등사실인정일부터 2년 이내 관할 지방고용노동관서에 청구합니다. 퇴직 당시 연령과 체불 항목에 따라 상한이 다릅니다.</li>\n<li><strong>간이대지급금</strong> — 사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다.</li>\n<li><strong>임금채권 우선변제</strong> — 사업주의 재산에 대해 임금채권은 세금·담보권보다 우선하여 변제받습니다(최종 3개월분 임금, 최종 3년분 퇴직금).</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>폐업으로 밀린 임금, AI가 확보 방법을 즉시 안내합니다</strong></p>\n<p style="margin:0;font-size:0.95em">미지급 금액과 상황을 입력하면 대지급금 신청부터 우선변제까지 무료로 확인하세요.</p>\n<a href="/chat?domain=dismissal" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '폐업 해고 후 즉시 해야 할 5가지',
@@ -285,7 +285,7 @@ export const spokesBatch30DismissalFraud: SpokePage[] = [
       {
         question: '사장이 잠적했는데 밀린 임금을 받을 수 있나요?',
         answer:
-          '<p>사업주 소재불명이 확인되면 간이대지급금(최대 1,000만원)을 고용노동부에 신청할 수 있습니다. 고용노동청에 진정 후 소재불명 확인서를 받으세요.</p>',
+          '<p>사업주와 연락이 끊겼다는 이유만으로 지급되지는 않습니다. 사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다.</p>',
       },
       {
         question: '대지급금은 얼마까지 받을 수 있나요?',

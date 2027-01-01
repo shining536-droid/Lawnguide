@@ -116,7 +116,7 @@ export const spokesBatch39Labor: SpokePage[] = [
       {
         title: '개별연장급여 — 소정급여일수 소진 후 추가',
         content:
-          '<p><strong style="color:#1e3a5f">소정급여일수를 다 받고도 취업이 어려우면 "개별연장급여"를 추가로 받을 수 있습니다.</strong></p>\n<ul>\n<li><strong>법적 근거</strong> — 고용보험법 제51조, 재취업이 어렵다고 인정되는 경우 심사 후 지급.</li>\n<li><strong>지원 기간</strong> — 최대 60일 추가 지급, 원래 지급액의 70% 수준.</li>\n<li><strong>대상</strong> — 장애·고령·부양가족 다수·취약계층 등 구체적 취약 사유 필요.</li>\n<li><strong>절차</strong> — 고용센터 담당자와 상담 후 심사 청구.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 장애인·취약계층 특례 가능성을 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p>고용보험법 제52조와 시행령 제73조에 따른 개별연장급여는 구직급여일수 종료일까지 관할 고용센터에 신청해야 합니다.</p><p>장애만으로 자동 연장되지 않습니다. 직업소개에 3회 이상 응하고도 미취업한 상태인지, 법정 부양가족이 있는지, 급여기초 임금일액과 재산 기준 등을 심사합니다. 지급 기간은 최대 60일입니다. 일액은 원래 구직급여일액의 70%로 계산하되, 그 금액이 본인의 최저구직급여일액보다 적으면 최저구직급여일액을 적용합니다.</p>',
       },
       {
         title: '취업촉진수당 — 조기재취업·직업능력개발수당',
@@ -295,7 +295,7 @@ export const spokesBatch39Labor: SpokePage[] = [
       {
         title: '평균임금 산정 — 여러 직장 통합',
         content:
-          '<p><strong style="color:#1e3a5f">복수 직장 수급자는 평균임금 산정 방식이 통합 적용됩니다.</strong></p>\n<ul>\n<li><strong>통합 산정</strong> — 최종 이직일 기준 3개월 평균임금에 각 직장 임금 합산.</li>\n<li><strong>월 상한·하한</strong> — 일 상한 66,000원, 하한 최저임금의 80% 적용.</li>\n<li><strong>임금명세서 확보</strong> — 직장별 3개월치 급여명세서 필수.</li>\n<li><strong>미가입 기간</strong> — 고용보험 미가입 기간은 평균임금 기준에서 제외.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 복수 직장 수급은 평균임금 산정이 복잡하니 고용센터 담당자에게 상세 계산을 요청하세요.</blockquote>',
+          '<p>복수 직장의 급여를 모두 더하기 전에 사업장별 피보험자격, 근무 기간과 이직일을 확인하세요. 사업장별 이직확인서와 급여명세서를 준비해 고용센터에 기초일액 산정 기준을 문의하세요.</p><p>2027년 이직자의 하루 상한은 약 70,570원이고 1일 소정근로시간이 8시간이면 하한은 68,480원입니다. 2026년 이직자의 하루 상한은 68,100원, 8시간 기준 하한은 66,048원입니다.</p>',
       },
       {
         title: '실무 대응 — 신청 순서와 주의점',

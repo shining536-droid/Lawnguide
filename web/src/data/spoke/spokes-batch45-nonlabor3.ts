@@ -398,7 +398,7 @@ export const spokesBatch45Nonlabor3: SpokePage[] = [
       {
         title: '강제집행 카드 — 합의 불이행 대비',
         content:
-          '<p><strong style="color:#1e3a5f">분할 약속을 어길 때 즉시 집행할 수 있는 권원을 확보해야 합니다.</strong></p>\n<ul>\n<li><strong>공정증서</strong> — 공증사무소에서 "강제집행 인낙" 문구 포함 공증 시 즉시 집행권원.</li>\n<li><strong>지급명령</strong> — 합의서·임대차계약서·등기부 첨부, 2~4주 내 결정.</li>\n<li><strong>가압류</strong> — 임대인 다른 부동산·예금에 가압류, 자금 이탈 차단.</li>\n<li><strong>경매 신청</strong> — 임차권등기로 우선변제권 확보 후 임대인 부동산 경매 신청.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 합의서만 있고 공정증서가 없으면 별도 소송이 필요해 시간이 더 걸립니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">분할 약속을 어길 때 즉시 집행할 수 있는 권원을 확보해야 합니다.</strong></p>\n<ul>\n<li><strong>공정증서</strong> — 공증사무소에서 "강제집행 인낙" 문구 포함 공증 시 즉시 집행권원.</li>\n<li><strong>지급명령</strong> — 합의서·임대차계약서 등 자료를 준비하세요. 지급명령의 이의기간은 채무자가 송달받은 날부터 2주입니다. 법원 심사나 송달에 걸리는 기간은 사건마다 다릅니다.</li>\n<li><strong>가압류</strong> — 임대인 다른 부동산·예금에 가압류, 자금 이탈 차단.</li>\n<li><strong>경매 신청</strong> — 임차권등기로 우선변제권 확보 후 임대인 부동산 경매 신청.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 합의서만 있고 공정증서가 없으면 별도 소송이 필요해 시간이 더 걸립니다.</blockquote>',
       },
     ],
     cases: [
