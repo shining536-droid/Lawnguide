@@ -45,7 +45,7 @@ export const spokesBatch47Traffic: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 주차장 사고 처리 흐름',
         content:
-          '<p><strong style="color:#1e3a5f">보험사·관리자·법원 단계별로 진행 흐름을 정리해두면 놓치는 포인트가 줄어듭니다.</strong></p>\n<ol>\n<li><strong>1단계 — 현장 보존 (사고 당일)</strong> — 사진·CCTV 요청·목격자 연락처 확보.</li>\n<li><strong>2단계 — 보험사 접수 (3일 내)</strong> — 자차보험 또는 대물배상 접수, 과실 비율 협의 시작.</li>\n<li><strong>3단계 — 관리자 협의 (2주 내)</strong> — 관리 결함 근거 제시 후 손해배상 청구 내용증명.</li>\n<li><strong>4단계 — 분쟁조정 (1~2개월)</strong> — 합의 불성립 시 손해보험협회 분쟁조정위원회 신청(무료) 또는 소액심판.</li>\n<li><strong>5단계 — 소송 (필요 시)</strong> — 청구액 2,000만 원 이하면 소액심판, 이상이면 민사소송.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 주차장 사고 처리, 상황별로 점검해보세요</strong></p>\n<a href="/chat?domain=traffic-accident" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">교통사고 합의 전 체크리스트, AI로 정리하기 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">보험사·관리자·법원 단계별로 진행 흐름을 정리해두면 놓치는 포인트가 줄어듭니다.</strong></p>\n<ol>\n<li><strong>1단계 — 현장 보존 (사고 당일)</strong> — 사진·CCTV 요청·목격자 연락처 확보.</li>\n<li><strong>2단계 — 보험사 접수 (3일 내)</strong> — 자차보험 또는 대물배상 접수, 과실 비율 협의 시작.</li>\n<li><strong>3단계 — 관리자 협의 (2주 내)</strong> — 관리 결함 근거 제시 후 손해배상 청구 내용증명.</li>\n<li><strong>4단계 — 분쟁조정 (1~2개월)</strong> — 합의 불성립 시 손해보험협회 분쟁조정위원회 신청(무료) 또는 소액심판.</li>\n<li><strong>5단계 — 소송 (필요 시)</strong> — 손해배상 청구 소가가 3,000만 원 이하인 제1심 금전 청구는 원칙적으로 소액사건.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 주차장 사고 처리, 상황별로 점검해보세요</strong></p>\n<a href="/chat?domain=traffic-accident" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">교통사고 합의 전 체크리스트, AI로 정리하기 →</a>\n</div>',
       },
     ],
     cases: [
@@ -123,7 +123,7 @@ export const spokesBatch47Traffic: SpokePage[] = [
       {
         title: '과실 협의 결렬 시 — 분쟁 조정·소송 절차',
         content:
-          '<p><strong style="color:#1e3a5f">보험사 간 과실 협의가 안 되면 손해보험협회 분쟁조정을 거쳐 소송으로 진행합니다.</strong></p>\n<ol>\n<li><strong>손해보험협회 분쟁조정 (무료, 2~3개월)</strong> — 양 보험사 과실 비율 합의 안 될 때 1차 조정.</li>\n<li><strong>금융감독원 분쟁조정 (무료)</strong> — 보험사 처리에 불만 있으면 금감원(1332)에 분쟁조정 신청 가능.</li>\n<li><strong>민사소송</strong> — 조정 불성립 시 관할 지방법원 민사소송. 청구액 2,000만 원 이하면 소액심판 절차 활용.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 교통사고 손해배상 청구 소멸시효는 3년입니다. 협의가 길어지더라도 시효 관리가 필요합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">보험사 간 과실 협의가 안 되면 손해보험협회 분쟁조정을 거쳐 소송으로 진행합니다.</strong></p>\n<ol>\n<li><strong>손해보험협회 분쟁조정 (무료, 2~3개월)</strong> — 양 보험사 과실 비율 합의 안 될 때 1차 조정.</li>\n<li><strong>금융감독원 분쟁조정 (무료)</strong> — 보험사 처리에 불만 있으면 금감원(1332)에 분쟁조정 신청 가능.</li>\n<li><strong>민사소송</strong> — 조정 불성립 시 관할 지방법원 민사소송. 소가 3,000만 원 이하의 제1심 금전 청구는 원칙적으로 소액사건.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 교통사고 손해배상 청구 소멸시효는 3년입니다. 협의가 길어지더라도 시효 관리가 필요합니다.</blockquote>',
       },
       {
         title: '📌 이렇게 진행됩니다 — 긴급차량 관련 사고 처리 흐름',

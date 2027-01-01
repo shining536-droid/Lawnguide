@@ -404,9 +404,9 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
     ],
     sections: [
       {
-        title: '2026년 최저임금과 위반 판단 기준',
+        title: '2027년 최저임금과 근무 연도별 위반 판단 기준',
         content:
-          '<p><strong style="color:#1e3a5f">2026년 최저임금은 시급 10,320원입니다.</strong></p>\n<p>고용노동부 고시 제2025-47호에 따른 금액입니다. 근무한 연도에 적용되는 최저임금보다 낮게 정한 임금은 그 부분이 무효이고, 해당 최저임금을 지급해야 합니다.</p>\n<ul>\n<li><strong>수습 감액</strong> — 1년 이상 근로계약을 맺고 수습을 시작한 날부터 3개월 이내에는 최저임금의 90%를 적용할 수 있습니다. 고용노동부가 고시한 단순노무 직종은 감액할 수 없습니다.</li>\n<li><strong>월급제 환산</strong> — 주 40시간 근무에 유급 주휴 8시간을 포함하는 경우 월 기준시간은 209시간입니다. 2026년 월 환산액은 10,320원 × 209시간 = 2,156,880원입니다. 근무 조건이 다르면 기준시간도 달라집니다.</li>\n<li><strong>포함 항목</strong> — 매월 1회 이상 정기적으로 현금으로 지급하는 임금 성격의 식대·교통비는 2024년부터 전액 포함합니다. 현물이나 실비 변상금, 연장근로수당 등은 제외합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 최저임금 위반은 3년 이하 징역 또는 2,000만원 이하 벌금의 형사처벌 대상입니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">2027년 최저임금은 시급 10,700원입니다.</strong></p>\n<p>고용노동부 고시 제2026-60호에 따른 금액입니다. 2026년에 일한 임금을 2027년에 받더라도 그 근로분에는 2026년 최저시급 10,320원을 적용합니다. 근무한 연도에 적용되는 최저임금보다 낮게 정한 임금은 그 부분이 무효이고, 해당 최저임금을 지급해야 합니다.</p>\n<ul>\n<li><strong>수습 감액</strong> — 1년 이상 근로계약을 맺고 수습을 시작한 날부터 3개월 이내에는 최저임금의 90%를 적용할 수 있습니다. 고용노동부가 고시한 단순노무 직종은 감액할 수 없습니다.</li>\n<li><strong>월급제 환산</strong> — 주 40시간 근무에 유급 주휴 8시간을 포함하는 경우 월 기준시간은 209시간입니다. 2027년에는 10,700원 × 209시간 = 2,236,300원, 2026년에는 10,320원 × 209시간 = 2,156,880원입니다. 근무 조건이 다르면 기준시간도 달라집니다.</li>\n<li><strong>포함 항목</strong> — 매월 1회 이상 정기적으로 현금으로 지급하는 임금 성격의 식대·교통비는 2024년부터 전액 포함합니다. 현물이나 실비 변상금, 연장근로수당 등은 제외합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 최저임금 위반은 3년 이하 징역 또는 2,000만원 이하 벌금의 형사처벌 대상입니다.</blockquote>',
       },
       {
         title: '차액 계산과 청구 방법',
@@ -452,6 +452,7 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
     ],
     cta: { text: '최저임금 위반 차액 계산 AI로 즉시 확인하기', link: '/chat?domain=wage' },
     sources: [
+      { label: '고용노동부 고시 제2026-60호 · 2027년 적용 최저임금', url: 'https://www.law.go.kr/LSW/flDownload.do?flSeq=167847381' },
       { label: '고용노동부 고시 제2025-47호 · 2026년 적용 최저임금', url: 'https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4657' },
       { label: '고용노동부 노동포털 · 최저임금제도', url: 'https://labor.moel.go.kr/minwonSysInfo/minwagesys.do' },
     ],
@@ -575,7 +576,7 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
       {
         title: '퇴사 후 임금 미지급 대처 절차',
         content:
-          '<p><strong style="color:#1e3a5f">내용증명 → 노동부 진정 → 소송 순서로 대응하세요.</strong></p>\n<ol>\n<li><strong>내용증명 발송</strong> — 사업주에게 미지급 임금과 퇴직금의 지급을 요구하는 내용증명을 보냅니다. 법적 효력보다는 심리적 압박과 증거 확보 목적입니다.</li>\n<li><strong>고용노동부 진정</strong> — 내용증명 후에도 미지급이면 관할 고용노동부에 진정을 제기합니다.</li>\n<li><strong>대지급금 청구</strong> — 사업주가 파산하거나 지급 능력이 없으면 근로복지공단에 간이대지급금(최대 1,000만원)을 청구합니다.</li>\n<li><strong>민사소송</strong> — 3,000만원 이하는 소액사건심판으로 빠르게 처리할 수 있습니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>미지급 임금+지연이자 총액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">미지급 금액과 퇴직일을 입력하면 지연이자 포함 총 청구액을 무료로 계산합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">내용증명 → 노동부 진정 → 소송 순서로 대응하세요.</strong></p>\n<ol>\n<li><strong>내용증명 발송</strong> — 사업주에게 미지급 임금과 퇴직금의 지급을 요구하는 내용증명을 보냅니다. 법적 효력보다는 심리적 압박과 증거 확보 목적입니다.</li>\n<li><strong>고용노동부 진정</strong> — 내용증명 후에도 미지급이면 관할 고용노동부에 진정을 제기합니다.</li>\n<li><strong>대지급금</strong> — 사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다.</li>\n<li><strong>민사소송</strong> — 3,000만원 이하는 소액사건심판으로 빠르게 처리할 수 있습니다.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>미지급 임금+지연이자 총액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">미지급 금액과 퇴직일을 입력하면 지연이자 포함 총 청구액을 무료로 계산합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '증거 확보 체크리스트',
@@ -643,28 +644,28 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
         '회사가 부도나서 임금과 퇴직금을 못 받았다면, 정부가 대신 지급하는 대지급금 청구 방법을 지금 확인하세요.',
     },
     intro:
-      '<p>회사가 갑자기 부도가 났습니다. 3개월치 급여와 퇴직금을 받지 못했는데, 사장님은 연락이 되지 않습니다. 이런 경우 근로복지공단에 대지급금(대지급금)을 청구하면 정부가 사업주 대신 임금을 지급합니다.</p>',
+      '<p>회사가 부도났고 임금과 퇴직금이 밀렸습니다. 회사가 법원에서 파산선고를 받았는지, 체불을 입증할 자료가 있는지부터 확인하세요.</p>',
     timelineSteps: [
       '1단계: 사실관계 확인(도산·도산등 사실인정)',
       '2단계: 대지급금 신청서 작성',
-      '3단계: 근로복지공단에 제출',
-      '4단계: 심사 후 지급(최대 1,000만원)',
+      '3단계: 대지급금 유형에 따라 접수처에 제출',
+      '4단계: 지급 요건과 항목별 한도 심사 후 지급',
     ],
     sections: [
       {
         title: '대지급금 제도란',
         content:
-          '<p><strong style="color:#1e3a5f">임금채권보장법에 따라 사업주가 지급하지 못하는 임금을 정부가 대신 지급하는 제도입니다.</strong></p>\n<p>대지급금은 도산대지급금과 간이대지급금으로 나뉩니다.</p>\n<ul>\n<li><strong>도산대지급금</strong> — 사업주의 파산·회생·도산 등이 확정된 경우 최종 3개월 임금 + 최종 3년 퇴직금 + 최종 3개월 휴업수당(각 한도 적용)을 지급합니다.</li>\n<li><strong>간이대지급금</strong> — 재판·근로감독관 확인을 받은 경우 최대 1,000만원까지 지급합니다. 도산 절차 없이도 청구 가능합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 사업주가 파산해도 대지급금으로 미지급 임금을 받을 수 있습니다. 신청 기한은 도산등사실인정일로부터 2년입니다.</blockquote>',
+          '<p>임금채권보장법은 일정 요건을 충족할 때 국가가 사업주를 대신해 체불액의 일부를 지급하도록 합니다. 퇴직자는 최종 3개월분 임금·휴업수당·출산전후휴가 급여와 최종 3년분 퇴직급여 등 중 실제로 받지 못한 금액이 대상입니다.</p><p>사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 산재보험 적용 대상 사업으로 퇴직일까지 6개월 이상 사업을 운영했는지 등도 심사합니다.</p>',
       },
       {
         title: '대지급금 신청 방법',
         content:
-          '<p><strong style="color:#1e3a5f">근로복지공단에 대지급금 신청서를 제출합니다.</strong></p>\n<ul>\n<li><strong>사실인정 신청</strong> — 사업주 도산이 확인되면 고용노동부에 "도산등사실인정" 신청을 먼저 합니다.</li>\n<li><strong>대지급금 신청</strong> — 사실인정을 받은 후 근로복지공단에 대지급금 신청서, 근로계약서, 급여 증빙 등을 제출합니다.</li>\n<li><strong>간이대지급금</strong> — 판결문, 확정된 지급명령, 근로감독관의 체불임금 확인서 중 하나가 있으면 바로 신청 가능합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>대지급금 청구 가능 금액, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">미지급 기간과 급여를 입력하면 대지급금 예상액을 무료로 계산합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p>근로계약서·급여명세서·통장 입금 내역과 퇴직일을 확인할 수 있는 자료를 준비하세요.</p><ul><li><strong>간이대지급금, 확인서 이용</strong> 퇴직일 다음 날부터 1년 이내 진정 등을 제기하고, 체불임금등·사업주확인서 최초 발급일부터 6개월 이내 근로복지공단에 청구합니다.</li><li><strong>간이대지급금, 판결 등 이용</strong> 퇴직일 다음 날부터 2년 이내 소송 등을 제기하고, 판결 등 확정일부터 1년 이내 근로복지공단에 청구합니다.</li><li>도산대지급금은 파산선고·회생절차개시결정·도산등사실인정일부터 2년 이내 관할 지방고용노동관서에 청구합니다.</li></ul><p>상시 300명 이하 사업장 등 요건을 충족하면 퇴직일 다음 날부터 1년 이내에 관할 지방고용노동관서에 도산등사실인정을 신청할 수 있습니다.</p>',
       },
       {
         title: '대지급금 한도와 주의사항',
         content:
-          '<p><strong style="color:#1e3a5f">대지급금에는 나이별 한도가 있습니다.</strong></p>\n<ul>\n<li><strong>30세 미만</strong> — 월 220만원 한도(임금), 220만원 한도(퇴직금)</li>\n<li><strong>30세~40세 미만</strong> — 월 310만원 한도(임금), 310만원 한도(퇴직금)</li>\n<li><strong>40세 이상</strong> — 월 350만원 한도(임금), 350만원 한도(퇴직금)</li>\n<li><strong>간이대지급금</strong> — 임금·퇴직금·휴업수당 합산 최대 1,000만원</li>\n</ul>',
+          '<ul><li>퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다.</li><li>도산대지급금의 임금 1개월분과 퇴직급여 1년분 상한은 각각 퇴직 당시 30세 미만 220만 원, 30~39세 310만 원, 40~49세 350만 원, 50~59세 330만 원, 60세 이상 230만 원입니다. 휴업수당 등은 상한이 다릅니다.</li><li>관할 관서의 확인과 근로복지공단의 지급 절차를 거칩니다. 먼저 받은 간이대지급금과 겹치는 부분은 제외합니다.</li></ul><p><a href="https://labor.moel.go.kr/minwonSysInfo/wagesolway.do">고용노동부 대지급금 요건 및 상한표</a> · <a href="https://www.law.go.kr/법령/임금채권보장법시행령/제9조">임금채권보장법 시행령 제9조</a></p>',
       },
     ],
     cases: [
@@ -673,24 +674,24 @@ export const spokesBatch29RetirementWage: SpokePage[] = [
         summary:
           '대법원 2013다36347(대법원, 2014.10.27 선고)에서 법원은 근로자들이 회사를 상대로 퇴직금 지급을 구한 사안에서, 원천징수의무자인 회사의 납부의무가 성립한 뒤 실제로 원천세액을 납부했다면 지급할 퇴직소득에서 그 정당한 세액을 공제할 수 있다고 판시했습니다. 임금·퇴직금 채권의 실제 지급액을 정할 때 원천징수 관계가 함께 고려된다는 취지입니다. 사업주가 파산해 임금을 받지 못한 경우에도 임금채권의 범위와 지급 경로를 정확히 확인해 대지급금(대지급금) 신청 등 회수 절차를 검토해볼 수 있습니다.',
         takeaway:
-          '사업주 파산 시 임금채권은 우선변제 대상이 될 수 있고, 대지급금(대지급금)으로 먼저 지급받은 뒤 나머지는 파산 절차에서 배당을 검토해볼 수 있음. 임금·퇴직금 채권 내역을 정리해두는 것이 좋습니다.',
+          '사업주 파산 시 임금채권은 우선변제 대상이 될 수 있고, 대지급금으로 먼저 지급받은 뒤 나머지는 파산 절차에서 배당을 검토해볼 수 있음. 임금·퇴직금 채권 내역을 정리해두는 것이 좋습니다.',
       },
     ],
     faq: [
       {
         question: '사업주가 야반도주해도 대지급금을 받을 수 있나요?',
         answer:
-          '<p>사업주가 소재불명이면 고용노동부에 도산등사실인정을 신청할 수 있습니다. 인정되면 도산대지급금을 청구할 수 있습니다.</p>',
+          '<p>연락 두절만으로는 도산이 인정되지 않습니다. 상시 300명 이하 사업장 등 요건을 충족하면 퇴직일 다음 날부터 1년 이내에 관할 지방고용노동관서에 도산등사실인정을 신청할 수 있습니다.</p>',
       },
       {
         question: '대지급금을 받으면 사업주에게 다시 청구할 수 있나요?',
         answer:
-          '<p>대지급금을 지급한 근로복지공단이 사업주에게 구상권을 행사합니다. 근로자 본인이 추가 청구할 필요는 없습니다.</p>',
+          '<p>대지급금으로 받은 금액은 다시 받을 수 없습니다. 남은 임금·퇴직급여는 실제 사용자를 상대로 청구할 수 있습니다. 법인이 고용한 경우 대표자가 당연히 개인 책임을 지는 것은 아닙니다.</p>',
       },
       {
         question: '대지급금 신청에서 지급까지 얼마나 걸리나요?',
         answer:
-          '<p>간이대지급금은 신청 후 통상 14일 이내에 지급됩니다. 도산대지급금은 도산등사실인정 절차가 선행되므로 1~2개월 정도 소요될 수 있습니다.</p>',
+          '<p>체불 조사나 사실상 도산 인정이 필요한지에 따라 달라집니다. 관할 지방고용노동관서와 근로복지공단에 접수번호로 심사 진행 상황을 확인하세요.</p>',
       },
       {
         question: '실업급여와 대지급금을 동시에 받을 수 있나요?',

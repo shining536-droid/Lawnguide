@@ -519,30 +519,30 @@ export const spokesBatch30Unemployment: SpokePage[] = [
     meta: {
       title: '개별연장급여 신청 자격 4가지와 절차 정리 | 로앤가이드',
       description:
-        '구직급여가 끝났는데 재취업이 안 되고 생활이 어렵다면, 개별연장급여로 60일 더 받을 수 있는 조건을 지금 확인하세요.',
+        '구직급여일수가 끝나기 전에 개별연장급여 신청 요건과 기한, 지급액을 확인하세요.',
     },
     intro:
-      '<p>실업급여 수급기간이 끝났는데 아직 일자리를 찾지 못했습니다. 저축도 바닥나고 부양가족이 있어 당장 생활이 어렵습니다. 이런 상황에서 개별연장급여라는 제도가 있다는 것을 알게 되었습니다. 고용보험법 제52조에 따라 재취업이 곤란하고 생활이 어려운 수급자는 최대 60일간 급여를 연장받을 수 있습니다.</p>',
+      '구직급여를 다 받기 전인데 취업이 어렵고 생계가 걱정된다면 마지막 급여일을 먼저 확인하세요. 고용보험법 제52조와 시행령 제73조에 따른 개별연장급여는 구직급여일수 종료일까지 관할 고용센터에 신청해야 합니다.',
     sections: [
       {
         title: '개별연장급여 수급 자격 4가지',
         content:
-          '<p><strong style="color:#1e3a5f">고용보험법 제52조에 따라 아래 4가지 요건을 모두 충족해야 개별연장급여를 받을 수 있습니다.</strong></p>\n<ol>\n<li><strong>구직급여 수급자격자</strong> — 구직급여를 수급 중이거나 수급이 종료된 자여야 합니다. 수급자격이 없던 사람은 대상이 아닙니다.</li>\n<li><strong>취업이 특히 곤란한 경우</strong> — 연령, 경력, 장애 등으로 재취업이 객관적으로 어려운 상황이어야 합니다. 고용센터가 구직활동 노력과 취업 가능성을 종합 판단합니다.</li>\n<li><strong>생활 곤란</strong> — 가구 소득·재산이 일정 기준 이하여야 합니다. 구체적 기준은 고용노동부 고시로 정합니다.</li>\n<li><strong>부양가족 존재</strong> — 배우자, 미성년 자녀, 65세 이상 부모 등 부양가족이 있는 경우 우선 대상입니다.</li>\n</ol>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 개별연장급여는 취업이 곤란하고 생활이 어려운 수급자를 위한 안전망입니다. 소득·재산 기준을 충족하는지 고용센터에서 확인하세요.</blockquote>',
+          '<p>고용센터에서 다음 요건을 확인합니다.</p><ol><li>실업 신고일부터 구직급여 지급이 끝날 때까지 직업소개에 3회 이상 응했으나 취업하지 못했는지 확인합니다. 고용센터가 실시하는 심층상담과 집단상담 참여도 포함합니다.</li><li>18세 미만·65세 이상인 가족이나 소득이 없는 배우자 등 법령이 정한 부양가족이 있는지 확인합니다.</li><li>급여기초 임금일액이 고시 기준 이하인지 확인합니다.</li><li>본인과 배우자의 합산 재산이 고시 기준 이하인지 확인합니다.</li></ol>',
       },
       {
         title: '개별연장급여 신청 절차와 필요 서류',
         content:
-          '<p><strong style="color:#1e3a5f">구직급여 수급기간이 끝나기 30일 전부터 신청이 가능합니다.</strong></p>\n<ul>\n<li><strong>신청 장소</strong> — 관할 고용센터에 방문하여 신청합니다. 온라인 신청은 현재 제한적입니다.</li>\n<li><strong>소득·재산 증명서류</strong> — 건강보험 자격확인서, 소득금액증명원, 재산세 과세증명서 등을 제출합니다.</li>\n<li><strong>부양가족 증명</strong> — 가족관계증명서, 주민등록등본 등으로 부양가족을 증명합니다.</li>\n<li><strong>구직활동 증빙</strong> — 그동안의 구직활동 내역(입사지원 기록, 면접 참석 확인 등)을 제출합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>개별연장급여 수급 자격, AI가 소득·재산 기준을 반영하여 분석합니다</strong></p>\n<p style="margin:0;font-size:0.95em">가구 소득과 부양가족 정보를 입력하면 개별연장급여 해당 여부를 무료로 확인하세요.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong>고용보험법 제52조와 시행령 제73조에 따른 개별연장급여는 구직급여일수 종료일까지 관할 고용센터에 신청해야 합니다.</strong></p><p>관할 고용센터에 직업소개 이력, 가족관계·부양 요건, 재산과 임금 자료에 필요한 서류를 먼저 확인하고 개별연장급여 신청서를 제출하세요.</p>',
       },
       {
         title: '개별연장급여 지급액과 기간',
         content:
-          '<p><strong style="color:#1e3a5f">개별연장급여는 기존 구직급여 일액의 70%를 최대 60일간 지급합니다.</strong></p>\n<ul>\n<li><strong>지급액</strong> — 기존 구직급여 일액의 70%입니다. 예를 들어 구직급여가 하루 66,000원이면 개별연장급여는 하루 46,200원입니다.</li>\n<li><strong>지급 기간</strong> — 최대 60일입니다. 60일 이전에 재취업하면 남은 기간의 급여는 지급되지 않습니다.</li>\n<li><strong>실업인정</strong> — 개별연장급여 수급 중에도 1~4주 간격으로 실업인정을 받아야 합니다. 구직활동 의무가 계속됩니다.</li>\n</ul>',
+          '<p>개별연장급여는 최대 60일간 지급되며 반복 수급 등에 따라 기간이 짧을 수 있습니다. 일액은 원래 구직급여일액의 70%로 계산하되, 그 금액이 본인의 최저구직급여일액보다 적으면 최저구직급여일액을 적용합니다.</p><p>2027년 이직자의 1일 소정근로시간이 8시간이라면 하한은 68,480원입니다. 예를 들어 기존 구직급여일액 70,000원의 70%는 49,000원이므로 이 경우 68,480원을 적용합니다(고용보험법 제54조).</p>',
       },
       {
         title: '개별연장급여 신청 시 주의할 점',
         content:
-          '<p><strong style="color:#1e3a5f">소득·재산 기준을 초과하면 즉시 수급이 중단되니, 변동 사항을 빠짐없이 신고하세요.</strong></p>\n<ul>\n<li><strong>소득 변동 신고</strong> — 가구 구성원의 소득이 변동되면 즉시 고용센터에 신고해야 합니다. 미신고 시 부정수급으로 처리될 수 있습니다.</li>\n<li><strong>구직활동 지속</strong> — 개별연장급여 수급 중에도 적극적인 구직활동을 해야 합니다. 구직활동이 부족하면 급여가 중단됩니다.</li>\n<li><strong>다른 연장급여와 중복 불가</strong> — 훈련연장급여, 특별연장급여와 중복 수급은 불가합니다. 본인에게 유리한 제도를 선택하세요.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 개별연장급여 수급 중 아르바이트 소득이 발생하면 가능한 한 신고하세요. 미신고 시 급여 전액 반환 + 추가징수 대상입니다.</blockquote>',
+          '<p>직업소개에 응한 기록과 부양가족 증빙을 챙기세요. 취업이나 가족·재산 상황에 변동이 있으면 관할 고용센터에 알리고 실업인정일을 확인하세요.</p>',
       },
     ],
     cases: [
@@ -558,7 +558,7 @@ export const spokesBatch30Unemployment: SpokePage[] = [
       {
         question: '1인 가구도 개별연장급여를 받을 수 있나요?',
         answer:
-          '<p>부양가족이 없는 1인 가구도 소득·재산 기준을 충족하고 취업이 곤란한 사정이 인정되면 수급이 가능합니다. 다만 부양가족이 있는 경우보다 심사 기준이 엄격할 수 있습니다.</p>',
+          '가구원 수보다 법에서 정한 부양가족이 있는지가 중요합니다. 해당 부양가족이 전혀 없다면 원칙적으로 이 요건을 충족하지 못합니다.',
       },
       {
         question: '개별연장급여와 긴급복지지원을 동시에 받을 수 있나요?',
@@ -573,7 +573,7 @@ export const spokesBatch30Unemployment: SpokePage[] = [
       {
         question: '개별연장급여 신청이 거부되면 이의신청할 수 있나요?',
         answer:
-          '<p>네, 고용보험심사관에게 60일 이내에 심사청구를 할 수 있습니다. 소득·재산 산정에 오류가 있다면 증빙서류를 첨부하여 이의를 제기하세요.</p>',
+          '고용보험법 제87조에 따른 심사청구는 대상 확인 또는 처분이 있음을 안 날부터 90일 이내에, 재심사청구는 심사 결정을 안 날부터 90일 이내에 제기합니다. 거부 사유와 증빙자료를 대조하세요.',
       },
       {
         question: '개별연장급여 60일이 끝나면 추가 지원을 받을 수 있나요?',
@@ -782,7 +782,7 @@ export const spokesBatch30Unemployment: SpokePage[] = [
       {
         title: '반환 명령을 받았을 때 대응 방법',
         content:
-          '<p><strong style="color:#1e3a5f">반환 명령에 불복하려면 60일 이내에 고용보험심사관에게 심사청구를 제기하세요.</strong></p>\n<ul>\n<li><strong>처분 내용 확인</strong> — 반환 명령서에 기재된 사유, 금액, 산정 근거를 꼼꼼히 확인합니다. 산정 오류가 있을 수 있습니다.</li>\n<li><strong>심사청구</strong> — 처분에 불복하면 처분을 안 날부터 90일 이내에 고용보험심사관에게 심사청구를 제기합니다.</li>\n<li><strong>재심사청구</strong> — 심사 결과에도 불복하면 재결서 정본을 받은 날부터 90일 이내에 고용보험심사위원회에 재심사청구를 합니다.</li>\n<li><strong>행정소송</strong> — 재심사에서도 기각되면 행정법원에 처분 취소소송을 제기할 수 있습니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>실업급여 감액·반환 통보를 받았다면, AI가 대응 방법을 즉시 안내합니다</strong></p>\n<p style="margin:0;font-size:0.95em">감액 사유와 금액을 입력하면 이의신청 가능 여부와 절차를 무료로 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">반환 명령에 불복하려면 처분이 있음을 안 날부터 90일 이내에 고용보험심사관에게 심사청구를 제기하세요.</strong></p>\n<ul>\n<li><strong>처분 내용 확인</strong> — 반환 명령서에 기재된 사유, 금액, 산정 근거를 꼼꼼히 확인합니다. 산정 오류가 있을 수 있습니다.</li>\n<li><strong>심사청구</strong> — 처분에 불복하면 처분을 안 날부터 90일 이내에 고용보험심사관에게 심사청구를 제기합니다.</li>\n<li><strong>재심사청구</strong> — 심사 결과에도 불복하면 심사 결정을 안 날부터 90일 이내에 고용보험심사위원회에 재심사청구를 합니다.</li>\n<li><strong>행정소송</strong> — 재심사에서도 기각되면 행정법원에 처분 취소소송을 제기할 수 있습니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>실업급여 감액·반환 통보를 받았다면, AI가 대응 방법을 즉시 안내합니다</strong></p>\n<p style="margin:0;font-size:0.95em">감액 사유와 금액을 입력하면 이의신청 가능 여부와 절차를 무료로 분석해드립니다.</p>\n<a href="/chat?domain=unemployment" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '감액과 부정수급의 차이',

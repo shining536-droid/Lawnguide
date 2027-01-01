@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       DOMAIN_LASTMOD[d.id] ?? SITE_LASTMOD,
       questionGroups.some(g => g.domain === d.id) ? questionDate : '',
       updatedGuideLinks.has(d.id) ? '2026-12-17' : '',
-      d.id === 'wage' || d.id === 'unemployment' ? '2026-12-30' : '',
+      ['jeonse-fraud', 'retirement', 'small-claims', 'traffic-accident', 'unemployment', 'wage'].includes(d.id) ? '2027-01-01' : '',
     ].sort().pop(),
     changeFrequency: 'weekly' as const,
     priority: 0.7,

@@ -425,7 +425,7 @@ export const spokesBatch84Labor: SpokePage[] = [
       { label: '프리랜서 임금체불 근로자성 인정', href: '/guide/wage/wage-freelancer-worker-status-claim' },
       { label: '야간근로수당 포괄임금 미산입 청구 판단', href: '/guide/wage/wage-night-work-allowance-comprehensive-salary-unpaid-claim-track' },
       { label: '연차 미사용수당 미지급 청구 판단', href: '/guide/wage/wage-annual-leave-allowance-unused-unpaid-claim-track' },
-      { label: '임금체불 지연이자 14.6%', href: '/guide/wage/unpaid-wage-delay-interest-calculation' },
+      { label: '임금체불 지연이자 연 20%', href: '/guide/wage/unpaid-wage-delay-interest-calculation' },
       { label: '임금체불 진정 절차', href: '/guide/wage/unpaid-wage-report-procedure-timeline' },
     ],
   },

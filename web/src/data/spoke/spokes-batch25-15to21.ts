@@ -121,12 +121,12 @@ export const spokesBatch25_15to21: SpokePage[] = [
       {
         title: '노동청 진정과 민사청구, 핵심 차이 3가지',
         content:
-          '<p><strong style="color:#1e3a5f">같은 퇴직금 미지급 문제라도 노동청 진정과 민사소송은 성격이 완전히 다릅니다. 각각의 장단점을 이해하고 전략을 세워야 합니다</strong></p>\n<ul>\n<li><strong>노동청 진정(행정 구제)</strong> — 비용이 무료이고, 접수 후 약 3~4주 내에 근로감독관이 조사를 시작합니다. 사용자에게 시정 지시를 하고, 불이행 시 형사고발(근로자퇴직급여 보장법 제43조, 5년 이하 징역 또는 5천만원 이하 벌금; 2026. 9. 18. 시행 개정법, 그 전 행위는 구 제44조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금)로 압박합니다. 단, 강제로 돈을 받아주는 절차가 아닙니다</li>\n<li><strong>민사소송(사법 구제)</strong> — 법원에 소장을 제출하여 판결로 강제 집행까지 가능합니다. 소액사건(3천만원 이하)은 1회 변론으로 끝나는 경우도 있습니다. 다만 인지대·송달료 등 비용이 발생하고 판결까지 2~6개월 소요됩니다</li>\n<li><strong>지급명령(간이 절차)</strong> — 상대방이 다투지 않을 것으로 예상되면 지급명령 신청이 가장 빠릅니다. 비용이 소송의 1/10 수준이고, 상대방이 2주 이내에 이의하지 않으면 확정 판결과 같은 효력이 발생합니다</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 노동청 = 무료 + 형사 압박 / 민사 = 강제집행 가능 / 지급명령 = 빠르고 저렴</blockquote>',
+          '<p><strong style="color:#1e3a5f">같은 퇴직금 미지급 문제라도 노동청 진정과 민사소송은 성격이 완전히 다릅니다. 각각의 장단점을 이해하고 전략을 세워야 합니다</strong></p>\n<ul>\n<li><strong>노동청 진정(행정 구제)</strong> — 비용이 무료이고, 접수 후 약 3~4주 내에 근로감독관이 조사를 시작합니다. 사용자에게 시정 지시를 하고, 불이행 시 형사고발(근로자퇴직급여 보장법 제43조, 5년 이하 징역 또는 5천만원 이하 벌금; 2026. 9. 18. 시행 개정법, 그 전 행위는 구 제44조에 따라 3년 이하 징역 또는 3,000만원 이하 벌금)로 압박합니다. 단, 강제로 돈을 받아주는 절차가 아닙니다</li>\n<li><strong>민사소송(사법 구제)</strong> — 법원에 소장을 제출하여 판결로 강제 집행까지 가능합니다. 소액사건(3천만원 이하)은 1회 변론으로 끝나는 경우도 있습니다. 다만 인지대·송달료 등 비용이 발생하고 판결까지 2~6개월 소요됩니다</li>\n<li><strong>지급명령(간이 절차)</strong> — 상대방이 다투지 않을 것으로 예상되면 지급명령 신청을 검토하세요. 인지대는 소장 인지대의 1/10이고 송달료는 별도입니다. 상대방이 지급명령을 송달받은 날부터 2주 이내에 이의하지 않으면 확정 판결과 같은 효력이 발생합니다</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 노동청 = 무료 + 형사 압박 / 민사 = 강제집행 가능 / 지급명령 = 빠르고 저렴</blockquote>',
       },
       {
         title: '상황별 최적 순서 전략',
         content:
-          '<p><strong style="color:#1e3a5f">퇴직금 미지급의 원인에 따라 최적의 대응 순서가 달라집니다. 아래 3가지 유형 중 본인 상황에 맞는 전략을 선택하세요</strong></p>\n<ul>\n<li><strong>유형 1: 회사가 돈이 있는데 안 주는 경우</strong> — 노동청 진정을 먼저 접수하세요. 근로감독관의 시정 지시만으로도 80% 이상이 해결됩니다. 형사처벌 압박이 가장 효과적인 유형입니다</li>\n<li><strong>유형 2: 퇴직금 금액에 다툼이 있는 경우</strong> — 노동청은 금액 산정 분쟁을 해결해주지 않습니다. 이 경우 민사소송이나 노동위원회 체불임금 확인 절차를 먼저 진행하세요. 평균임금 산정 기준에 대해 법원의 판단을 받아야 합니다</li>\n<li><strong>유형 3: 회사가 폐업했거나 재산이 없는 경우</strong> — 노동청 진정과 동시에 「임금채권보장법」에 따른 체불 사업주 확인원을 발급받아 대한민국 정부에 대지급금을 신청하세요. 최대 1천만원까지 정부가 대신 지급합니다</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 상황에 맞는 최적 대응 순서를 분석해드립니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">퇴직금 미지급의 원인에 따라 최적의 대응 순서가 달라집니다. 아래 3가지 유형 중 본인 상황에 맞는 전략을 선택하세요</strong></p>\n<ul>\n<li><strong>유형 1: 회사가 돈이 있는데 안 주는 경우</strong> — 노동청 진정을 먼저 접수하세요. 근로감독관의 시정 지시만으로도 80% 이상이 해결됩니다. 형사처벌 압박이 가장 효과적인 유형입니다</li>\n<li><strong>유형 2: 퇴직금 금액에 다툼이 있는 경우</strong> — 노동청은 금액 산정 분쟁을 해결해주지 않습니다. 이 경우 민사소송이나 노동위원회 체불임금 확인 절차를 먼저 진행하세요. 평균임금 산정 기준에 대해 법원의 판단을 받아야 합니다</li>\n<li><strong>유형 3: 회사가 폐업했거나 재산이 없는 경우</strong> — 사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다. 도산대지급금은 파산선고·회생절차개시결정·도산등사실인정일부터 2년 이내 관할 지방고용노동관서에 청구합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 상황에 맞는 최적 대응 순서를 분석해드립니다.</p>\n<a href="/chat?domain=retirement" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '노동청 진정과 민사소송 병행 시 주의사항',
@@ -157,12 +157,12 @@ export const spokesBatch25_15to21: SpokePage[] = [
       {
         question: '소액사건 소송을 직접 할 수 있나요?',
         answer:
-          '<strong>3천만원 이하의 퇴직금 청구는 소액사건으로 변호사 없이도 가능합니다.</strong> 대한법률구조공단(132)에서 무료 법률 상담과 소장 작성 도움을 받을 수 있고, 소송 비용도 인지대와 송달료 합산 약 3~5만원 수준입니다.',
+          '<strong>3천만원 이하의 퇴직금 청구는 소액사건으로 변호사 없이도 가능합니다.</strong> 대한법률구조공단(132)에서 무료 법률 상담과 소장 작성 지원 여부를 확인하세요. 500만 원을 청구하는 소액사건에서 종이 접수 시 인지대는 25,000원입니다. 당사자 2명의 송달료 예납액은 118,800원입니다(2027년 1월 e-Post 적용 기준 2명 × 10회 × 5,940원). 두 항목을 합하면 143,800원입니다.',
       },
       {
         question: '체불 사업주 확인원은 어디서 발급받나요?',
         answer:
-          '<strong>노동청 진정 후 근로감독관에게 발급을 요청합니다.</strong> 체불 사실이 확인되면 근로감독관이 "체불 사업주 확인원"을 발급해주고, 이를 근로복지공단에 제출하면 대지급금(최대 1천만원)을 신청할 수 있습니다.',
+          '체불이 확인되면 근로감독관에게 체불임금등·사업주확인서 발급을 요청합니다. 간이대지급금은 확인서 최초 발급일부터 6개월 이내에 근로복지공단에 청구하세요. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다.',
       },
       {
         question: '퇴직금 소멸시효 3년은 언제부터 계산되나요?',

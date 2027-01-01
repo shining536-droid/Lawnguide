@@ -222,17 +222,11 @@ def load_policy():
         return json.load(open(POLICY, encoding='utf8'))
     return {'max_added': 200, 'max_meta_changes': 20, 'max_lastmod_changes': 50, 'max_key_core_changes': 30, 'max_sitemap_shrink_pct': 1.0, 'approvals': []}
 
-def approved(policy, rule, path, today, batch=None):
+def approved(policy, rule, path, today):
     for a in policy.get('approvals', []):
         if rule not in a.get('rules', []):
             continue
         if a.get('until') and today > a['until']:
-            continue
-        if 'exact_lastmod' in a:
-            # Match the full release as a unit. Never fall through to prefix matching.
-            if (rule == 'LASTMOD_MASS' and batch and a.get('until')
-                    and path in batch and batch == a['exact_lastmod']):
-                return a['id']
             continue
         pref = a.get('url_prefix', ['*'])
         if '*' in pref or any(path.startswith(x) for x in pref) or path == '(global)':
@@ -242,10 +236,9 @@ def approved(policy, rule, path, today, batch=None):
 def compare(base, cur, policy=None):
     policy = policy or load_policy()
     today = cur['meta'].get('kst_date') or kst_today()
-    batch = None
     F = []   # (severity, rule, path, detail)
     def add(sev, rule, path, detail=''):
-        ap = approved(policy, rule, path, today, batch)
+        ap = approved(policy, rule, path, today)
         F.append({'sev': 'approved' if ap else sev, 'rule': rule, 'path': path, 'detail': detail, 'approval': ap})
     bs, cs = base['sitemap'], cur['sitemap']
     removed = sorted(set(bs) - set(cs)); added = sorted(set(cs) - set(bs))
@@ -309,9 +302,6 @@ def compare(base, cur, policy=None):
     for p, ch in meta_changes:
         add('FAIL' if len(meta_changes) > policy['max_meta_changes'] else 'WARN', 'META_CHANGED', p, ','.join(ch))
     if len(lastmod_changes) > policy['max_lastmod_changes']:
-        if not (added or removed or lm_without or content_without):
-            batch = {p: [bs[p], cs[p], bp[p].get('core'), cp[p].get('core')]
-                     for p in lastmod_changes}
         for p in lastmod_changes:
             add('FAIL', 'LASTMOD_MASS', p, '%s → %s' % (bs[p], cs[p]))
     for p in lm_without:

@@ -1,0 +1,13 @@
+{
+  "2025": { "hourly": 10030, "monthly209": 2096270, "floor8h": 64192, "workerCap": 66000 },
+  "2026": { "hourly": 10320, "monthly209": 2156880, "floor8h": 66048, "workerCap": 68100 },
+  "2027": {
+    "hourly": 10700, "monthly209": 2236300, "floor8h": 68480,
+    "workerBaseFactor": 1.374,
+    "sources": [
+      "https://www.law.go.kr/LSW/flDownload.do?flSeq=167847381",
+      "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=106146",
+      "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033120109"
+    ]
+  }
+}

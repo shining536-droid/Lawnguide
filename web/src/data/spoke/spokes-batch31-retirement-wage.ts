@@ -570,12 +570,12 @@ export const spokesBatch31RetirementWage: SpokePage[] = [
       {
         title: '포괄임금의 최저임금 미달 판단 방법',
         content:
-          '<p><strong style="color:#1e3a5f">포괄임금을 소정근로시간으로 나눈 "비교대상 시급"이 최저임금 미만이면 위반입니다.</strong></p>\n<ul>\n<li><strong>비교대상 시급 산정</strong> — (포괄임금 월액 - 최저임금 산입 제외 항목) ÷ 소정근로시간(월 209시간 기준)으로 계산합니다.</li>\n<li><strong>산입 제외 항목</strong> — 매월 지급하지 않는 상여금(2025년 기준: 월 환산액의 5% 초과분 제외), 복리후생비(월 환산액의 1% 초과분 제외)는 비교 대상에서 빠집니다.</li>\n<li><strong>초과근로수당 제외</strong> — 포괄임금에 포함된 연장·야간·휴일근로수당은 최저임금 비교 시 제외합니다. 기본급만으로 최저임금 이상이어야 합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 2026년 최저임금은 시급 10,030원(월 209시간 기준 약 2,096,270원)입니다. 기본급이 이에 미치지 않으면 차액을 청구할 수 있습니다.</blockquote>',
+          '<p><strong>2027년 최저임금은 시급 10,700원입니다.</strong></p><p>주 40시간에 유급 주휴 8시간을 포함한 월 209시간 기준으로 2027년에는 2,236,300원, 2026년에는 2,156,880원입니다.</p><p>최저임금에 산입할 수 있는 월 임금을 월 적용기준 시간 수로 나눠 비교합니다. 매월 지급되는 임금 성격의 상여금과 현금성 복리후생비는 2024년부터 전액 산입합니다. 현물과 실비 변상금, 연장·야간·휴일근로수당은 제외하세요.</p>',
       },
       {
         title: '최저임금 미달 시 포괄임금계약의 효력',
         content:
-          '<p><strong style="color:#1e3a5f">최저임금에 미달하는 포괄임금계약은 그 부분에 한하여 무효이며, 최저임금법이 적용됩니다.</strong></p>\n<ul>\n<li><strong>부분 무효</strong> — 포괄임금 전체가 무효가 아니라, 최저임금에 미달하는 부분만 무효입니다. 미달 차액이 발생합니다.</li>\n<li><strong>소급 청구 가능</strong> — 과거 3년간의 미달 차액을 소급하여 청구할 수 있습니다(소멸시효 3년).</li>\n<li><strong>지연이자 14.6%</strong> — 퇴직 후 14일이 지나도 차액을 지급하지 않으면 연 20%의 지연이자가 추가됩니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>포괄임금 최저임금 미달 여부, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">월급, 근로시간, 계약 조건을 입력하면 최저임금 미달 금액을 무료로 산정합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">최저임금에 미달하는 포괄임금계약은 그 부분에 한하여 무효이며, 최저임금법이 적용됩니다.</strong></p>\n<ul>\n<li><strong>부분 무효</strong> — 포괄임금 전체가 무효가 아니라, 최저임금에 미달하는 부분만 무효입니다. 미달 차액이 발생합니다.</li>\n<li><strong>소급 청구 가능</strong> — 과거 3년간의 미달 차액을 소급하여 청구할 수 있습니다(소멸시효 3년).</li>\n<li><strong>지연이자 연 20%</strong> — 재직 중 정기 임금도 2025년 10월 23일 이후 지연이자 지급 사유가 발생하면 정기 지급일 다음 날부터 실제 지급일까지 원칙적으로 연 20%가 적용됩니다. 퇴직 시 정산할 임금과 일시금 퇴직급여는 지급 사유 발생일부터 14일이 지난 다음 날부터 계산합니다. 재직 중 이미 이자가 발생한 임금은 퇴직해도 기산일이 바뀌지 않습니다. 천재·사변이나 근로기준법 시행령 제18조의 사유로 지급이 지연되면 그 사유가 있는 기간은 제외합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>포괄임금 최저임금 미달 여부, AI가 즉시 계산합니다</strong></p>\n<p style="margin:0;font-size:0.95em">월급, 근로시간, 계약 조건을 입력하면 최저임금 미달 금액을 무료로 산정합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '차액 청구 절차와 증거',
@@ -719,12 +719,12 @@ export const spokesBatch31RetirementWage: SpokePage[] = [
       {
         title: '소액 임금체불 회수를 위한 4가지 방법',
         content:
-          '<p><strong style="color:#1e3a5f">금액이 작을수록 비용이 적게 드는 방법을 선택하세요.</strong></p>\n<ul>\n<li><strong>1. 고용노동부 진정</strong> — 무료입니다. 관할 노동지청에 진정을 제기하면 근로감독관이 사업주를 출석시켜 조사합니다. 대부분의 소액 체불은 이 단계에서 해결됩니다.</li>\n<li><strong>2. 지급명령 신청</strong> — 인지대 수천원만 드는 간편한 법원 절차입니다. 사업주가 이의를 제기하지 않으면 확정판결과 같은 효력이 생깁니다.</li>\n<li><strong>3. 소액사건 심판</strong> — 청구금액 3,000만원 이하의 소액사건은 1회 변론으로 즉시 판결할 수 있습니다. 변호사 없이 본인이 직접 진행 가능합니다.</li>\n<li><strong>4. 간이 대지급금</strong> — 사업주가 폐업하거나 지급능력이 없으면 최대 1,000만원까지 국가가 대신 지급합니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 소액이라고 포기하지 마세요. 노동부 진정은 무료이고, 지급명령은 인지대 수천원이면 됩니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">금액이 작을수록 비용이 적게 드는 방법을 선택하세요.</strong></p>\n<ul>\n<li><strong>1. 고용노동부 진정</strong> — 무료입니다. 관할 노동지청에 진정을 제기하면 근로감독관이 사업주를 출석시켜 조사합니다. 대부분의 소액 체불은 이 단계에서 해결됩니다.</li>\n<li><strong>2. 지급명령 신청</strong> — 인지대 수천원만 드는 간편한 법원 절차입니다. 사업주가 이의를 제기하지 않으면 확정판결과 같은 효력이 생깁니다.</li>\n<li><strong>3. 소액사건 심판</strong> — 청구금액 3,000만원 이하의 소액사건은 1회 변론으로 즉시 판결할 수 있습니다. 변호사 없이 본인이 직접 진행 가능합니다.</li>\n<li><strong>4. 간이대지급금</strong> — 사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다.</li>\n</ul>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 소액이라고 포기하지 마세요. 노동부 진정은 무료이고, 지급명령은 인지대 수천원이면 됩니다.</blockquote>',
       },
       {
         title: '지급명령과 소액사건의 비교',
         content:
-          '<p><strong style="color:#1e3a5f">사업주가 체불 사실 자체를 부인하지 않으면 지급명령이 가장 빠르고 저렴합니다.</strong></p>\n<ul>\n<li><strong>지급명령</strong> — 법원에 서면으로만 신청하며, 기각되지 않는 한 법관이 바로 지급명령을 발부합니다. 사업주가 2주 내 이의를 제기하면 소액사건으로 전환됩니다.</li>\n<li><strong>소액사건</strong> — 법정에 출석하여 1회 변론 후 바로 판결받습니다. 증거가 명확하면 당일 선고도 가능합니다.</li>\n<li><strong>비용 비교</strong> — 지급명령: 인지대 약 5,000~10,000원 / 소액사건: 인지대 약 10,000~50,000원(청구 금액에 따라 다름)</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>소액 임금체불 최적 회수 방법, AI가 즉시 안내합니다</strong></p>\n<p style="margin:0;font-size:0.95em">체불 금액, 사업주 상황, 증거를 입력하면 가장 효과적인 방법을 무료로 추천합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">체불액에 다툼이 있는지 살펴 지급명령과 소송 중 어떤 절차가 적합한지 검토하세요.</strong></p>\n<ul>\n<li><strong>지급명령</strong> — 채무자가 지급명령을 송달받은 날부터 2주 이내에 적법하게 이의신청을 하면 그 범위에서 소송으로 넘어갑니다.</li>\n<li><strong>소액사건</strong> — 소가 3,000만 원 이하의 제1심 임금 청구는 소액사건입니다. 첫 기일에 심리를 마칠 수 있도록 증거를 준비하세요.</li>\n<li><strong>비용 비교</strong> — 500만 원을 종이로 청구하면 인지대는 지급명령 2,500원, 소액사건 25,000원입니다. 송달료는 각각 당사자 한 명당 6회분과 10회분을 따로 예납합니다.</li>\n</ul>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>소액 임금체불 최적 회수 방법, AI가 즉시 안내합니다</strong></p>\n<p style="margin:0;font-size:0.95em">체불 금액, 사업주 상황, 증거를 입력하면 가장 효과적인 방법을 무료로 추천합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '강제집행으로 실제 회수하기',
@@ -750,7 +750,7 @@ export const spokesBatch31RetirementWage: SpokePage[] = [
       {
         question: '사업주에게 재산이 없으면 어떻게 하나요?',
         answer:
-          '<p>사업주에게 재산이 없으면 대지급금(간이 대지급금)을 신청하세요. 노동부 체불 확인 후 근로복지공단에서 최대 1,000만원까지 대신 지급합니다.</p>',
+          '<p>사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다. 도산대지급금은 파산선고·회생절차개시결정·도산등사실인정일부터 2년 이내 관할 지방고용노동관서에 청구합니다.</p>',
       },
       {
         question: '아르바이트생도 지급명령을 신청할 수 있나요?',

@@ -334,7 +334,7 @@ export const spokesBatch40Labor1: SpokePage[] = [
       {
         title: '신청 순서 — 노동청 진정 + 실업급여 병행',
         content:
-          '<p><strong style="color:#1e3a5f">체불 임금은 받으면서 실업급여도 받는 "투트랙" 전략이 정답입니다.</strong></p>\n<ul>\n<li><strong>1단계 — 노동청 진정</strong> — 관할 노동지청에 임금체불 진정 접수.</li>\n<li><strong>2단계 — 체불금품확인원 발급</strong> — 노동청 조사 후 발급받아 보관.</li>\n<li><strong>3단계 — 간이대지급금 신청</strong> — 최대 1,000만원까지 국가가 대신 지급.</li>\n<li><strong>4단계 — 실업급여 신청</strong> — 고용센터에 체불금품확인원·진정 접수증 제출.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 체불금품확인원 한 장으로 실업급여·간이대지급금·민사소송 모두 활용 가능합니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">체불 임금은 받으면서 실업급여도 받는 "투트랙" 전략이 정답입니다.</strong></p>\n<ul>\n<li><strong>1단계 — 노동청 진정</strong> — 관할 노동지청에 임금체불 진정 접수.</li>\n<li><strong>2단계 — 체불금품확인원 발급</strong> — 노동청 조사 후 발급받아 보관.</li>\n<li><strong>3단계 — 간이대지급금 신청</strong> — 사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다.</li>\n<li><strong>4단계 — 실업급여 신청</strong> — 고용센터에 체불금품확인원·진정 접수증 제출.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 확인서로 간이대지급금을 청구한다면 최초 발급일부터 6개월 이내에 청구하세요.</blockquote>',
       },
       {
         title: '실무 체크리스트 — 체불 감지 시 즉시 대응',
@@ -737,7 +737,7 @@ export const spokesBatch40Labor1: SpokePage[] = [
       link: '/chat?domain=wage',
     },
     internalLinks: [
-      { label: '임금체불 지연이자 14.6%', href: '/guide/wage/unpaid-wage-delay-interest-calculation' },
+      { label: '임금체불 지연이자 연 20%', href: '/guide/wage/unpaid-wage-delay-interest-calculation' },
       { label: '야간근로 50% 가산수당', href: '/guide/wage/wage-night-work-50-percent-extra' },
       { label: '성과급 통상임금 편입 범위', href: '/guide/wage/wage-performance-bonus-ordinary-wage-scope' },
       { label: '연차수당 못 받았을 때 대응 방법', href: '/guide/wage/annual-leave-pay-unpaid-response' },

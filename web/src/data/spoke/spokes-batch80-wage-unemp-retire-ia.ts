@@ -24,7 +24,7 @@ export const spokesBatch80WageUnempRetireIa: SpokePage[] = [
     meta: {
       title: '임금체불 진정·간이대지급금 — 5단계 청구 절차 | 로앤가이드',
       description:
-        '몇 달째 임금이 밀렸는데 회사는 영업을 계속해 어디서부터 시작할지 막막하시다면 노동청 진정·체불확인서·간이대지급금 최대 1천만원 청구 5단계 절차를 지금 확인하세요.',
+        '영업 중인 회사에서 임금이 밀렸을 때 노동청 진정부터 간이대지급금 청구까지 5단계 절차와 퇴직자·재직자별 한도를 확인하세요.',
     },
     intro:
       '<p>"입사 때 약속한 월급이 몇 달째 밀렸는데도 회사는 멀쩡히 영업을 계속하는 사업장에 다니는 근로자입니다. 사장님은 \'곧 자금이 돈다\'며 미루기만 하고, 정작 들어와야 할 기본급과 연장수당은 명세서에만 찍힐 뿐 통장에는 들어오지 않았어요. 퇴사를 해야 받는지, 노동청에 신고하면 회사와 더 틀어지는 건 아닌지, 또 회사가 버티면 정부가 대신 주는 제도가 있다던데 어떤 순서로 챙겨야 하는지 막막한 상태예요." 근로기준법 제43조는 임금을 매월 1회 이상 정해진 날에 전액 지급하도록 정하고, 임금채권보장법은 사업주가 임금을 지급하지 못할 때 국가가 일정 한도의 체불 임금을 대신 지급(간이대지급금)하는 제도를 두는 영역입니다. 사업장이 영업 중이어도 체불 사실이 확인되면 진정·체불확인서를 거쳐 간이대지급금 청구가 검토되는 트랙입니다. ① 체불액 정리 ② 노동청 진정 ③ 체불확인서 ④ 간이대지급금 청구 ⑤ 민사·후속 5중 트랙을 정리해볼 수 있습니다. 대응은 ① 정리 ② 진정 ③ 확인서 ④ 청구 ⑤ 후속 5단계입니다.</p>',
@@ -37,12 +37,12 @@ export const spokesBatch80WageUnempRetireIa: SpokePage[] = [
       {
         title: '📌 이렇게 진행됩니다 — 임금체불 진정·간이대지급금 5단계',
         content:
-          '<p><strong>A. 고용노동부·근로복지공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 체불 자료 확보 (즉시)</strong> — 근로계약서·임금명세서·통장 입금 내역으로 체불 항목·기간 정리.</li>\n<li><strong>2단계 — 노동청 진정 접수 (수시)</strong> — 관할 지방고용노동청에 임금체불 진정서 제출(고용노동부 1350 안내).</li>\n<li><strong>3단계 — 근로감독관 조사·확인서 발급 (보통 약 25일 내외)</strong> — 출석 조사 후 체불 임금등·사업주 확인서 발급.</li>\n<li><strong>4단계 — 간이대지급금 청구 (확인서 발급일로부터 기한 내)</strong> — 근로복지공단에 일정 한도 내 청구·심사.</li>\n<li><strong>5단계 — 민사 청구 또는 형사 (시효 3년 내)</strong> — 잔액은 소액·민사 청구, 미정산 지속 시 형사 진정 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 임금체불 대응 순서, AI로 바로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">임금체불 진정 간이대지급금 청구 절차 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
+          '<p><strong>A. 고용노동부·근로복지공단 안내 절차 흐름입니다.</strong></p>\n<ol>\n<li><strong>1단계 — 체불 자료 확보 (즉시)</strong> — 근로계약서·임금명세서·통장 입금 내역으로 체불 항목·기간 정리.</li>\n<li><strong>2단계 — 노동청 진정 접수 (수시)</strong> — 관할 지방고용노동청에 임금체불 진정서 제출(고용노동부 1350 안내).</li>\n<li><strong>3단계 — 근로감독관 조사·확인서 발급 (보통 약 25일 내외)</strong> — 출석 조사 후 체불 임금등·사업주 확인서 발급.</li>\n<li><strong>4단계 — 간이대지급금 청구 (확인서 최초 발급일부터 6개월 이내)</strong> — 근로복지공단에 일정 한도 내 청구·심사.</li>\n<li><strong>5단계 — 민사 청구 또는 형사 (임금채권의 민사 소멸시효는 원칙적으로 3년)</strong> — 잔액은 소액·민사 청구, 미정산 지속 시 형사 진정 검토.</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 임금체불 대응 순서, AI로 바로 정리하기</strong></p>\n<p style="margin:0;font-size:0.95em">임금체불 진정 간이대지급금 청구 절차 트랙을 AI가 안내합니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">AI로 정리하기 →</a>\n</div>',
       },
       {
         title: '📋 준비서류 체크리스트 — 7가지',
         content:
-          '<p><strong style="color:#1e3a5f">A. 체불입증·진정·청구 갈래입니다.</strong></p>\n<ul>\n<li><strong>근로계약서 (약정 임금·소정근로시간)</strong></li>\n<li><strong>임금명세서 (미지급 항목·기간)</strong></li>\n<li><strong>통장 입금 내역 (실제 미지급 확인)</strong></li>\n<li><strong>출퇴근 기록·근무표 (연장근로 입증)</strong></li>\n<li><strong>임금체불 진정서 (고용노동부 양식)</strong></li>\n<li><strong>체불 임금등·사업주 확인서</strong></li>\n<li><strong>간이대지급금 청구서 (근로복지공단 양식)</strong></li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 간이대지급금은 체불 임금등·사업주 확인서가 있어야 청구가 진행되므로, 진정 단계에서 체불 항목·금액·기간이 명확히 잡히도록 명세서와 입금 내역을 함께 제출하는 것이 좋습니다.</blockquote>',
+          '<p><strong style="color:#1e3a5f">A. 체불입증·진정·청구 갈래입니다.</strong></p>\n<ul>\n<li><strong>근로계약서 (약정 임금·소정근로시간)</strong></li>\n<li><strong>임금명세서 (미지급 항목·기간)</strong></li>\n<li><strong>통장 입금 내역 (실제 미지급 확인)</strong></li>\n<li><strong>출퇴근 기록·근무표 (연장근로 입증)</strong></li>\n<li><strong>임금체불 진정서 (고용노동부 양식)</strong></li>\n<li><strong>체불 임금등·사업주 확인서</strong></li>\n<li><strong>간이대지급금 청구서 (근로복지공단 양식)</strong></li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 확정판결 등 대신 체불임금등·사업주확인서로 청구하려면, 진정 단계에서 체불 항목·금액·기간이 명확히 잡히도록 명세서와 입금 내역을 함께 제출하는 것이 좋습니다.</blockquote>',
       },
       {
         title: '⚠️ 다툼 포인트 + 🏛️ 신청·상담 경로',
@@ -62,17 +62,17 @@ export const spokesBatch80WageUnempRetireIa: SpokePage[] = [
       {
         question: '회사가 영업 중인데도 간이대지급금을 받나요?',
         answer:
-          '<strong>도산이 아니어도 체불이 확인되면 일정 한도 내 청구를 검토해볼 수 있는 영역입니다.</strong> 체불확인서 발급이 핵심.',
+          '사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 산재보험 적용 대상 사업으로 퇴직일까지 6개월 이상 사업을 운영했는지 등도 심사합니다.',
       },
       {
         question: '퇴사를 해야만 진정을 넣을 수 있나요?',
         answer:
-          '<strong>재직 중에도 임금체불 진정을 제기해볼 수 있는 영역입니다.</strong> 미지급 항목·기간 정리가 먼저.',
+          '재직자는 시급이 최저임금의 110% 미만인 등 별도 요건을 충족하면 임금 등 최대 700만 원까지 간이대지급금을 청구할 수 있습니다. 마지막 체불 발생일 다음 날부터 진정 등은 1년 이내, 소송 등은 2년 이내에 제기합니다.',
       },
       {
         question: '간이대지급금은 얼마까지 받나요?',
         answer:
-          '<strong>정부가 정한 한도 내에서 지급되고 초과분은 별도 청구하는 영역입니다.</strong> 한도·요건은 근로복지공단 1588-0075로 확인.',
+          '퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다. 재직자는 시급이 최저임금의 110% 미만인 등 별도 요건을 충족하면 임금 등 최대 700만 원까지 간이대지급금을 청구할 수 있습니다.',
       },
       {
         question: '진정하면 회사가 보복하지 않을까요?',

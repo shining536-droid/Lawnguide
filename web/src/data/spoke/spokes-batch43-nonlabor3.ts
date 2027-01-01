@@ -40,7 +40,7 @@ export const spokesBatch43Nonlabor3: SpokePage[] = [
       {
         title: '임대인이 반환 미루면 — 단계별 대응',
         content:
-          '<p><strong style="color:#1e3a5f">전환 합의 후 30일이 지나도 반환되지 않으면 법적 절차로 전환하세요.</strong></p>\n<ol>\n<li><strong>1단계 — 내용증명</strong> — 반환 기일·금액·지연이자·소송 예고 명시, 7일 기한.</li>\n<li><strong>2단계 — 지급명령</strong> — 전자소송 신청, 2~4주 내 결정, 비용 인지대의 1/10.</li>\n<li><strong>3단계 — 보증금 반환소송</strong> — 이의 제기 시 민사소송 전환, 평균 4~8개월.</li>\n<li><strong>4단계 — 강제집행</strong> — 승소 후 임대인 통장·부동산 압류, 추심.</li>\n<li><strong>병행 수단</strong> — 임차권등기명령으로 대항력·우선변제권 유지하며 이사 가능.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 임차권등기가 완료되면 이사 후에도 대항력이 유지되므로, 새 집 이사 계획이 있다면 등기부터 챙기세요.</blockquote>',
+          '<p><strong style="color:#1e3a5f">전환 합의 후 30일이 지나도 반환되지 않으면 법적 절차로 전환하세요.</strong></p>\n<ol>\n<li><strong>1단계 — 내용증명</strong> — 반환 기일·금액·지연이자·소송 예고 명시, 7일 기한.</li>\n<li><strong>2단계 — 지급명령</strong> — 지급명령의 이의기간은 채무자가 송달받은 날부터 2주입니다. 법원 심사나 송달에 걸리는 기간은 사건마다 다릅니다. 인지대는 소장 인지대의 1/10을 기준으로 계산하고 송달료는 별도로 예납합니다.</li>\n<li><strong>3단계 — 보증금 반환소송</strong> — 이의 제기 시 민사소송 전환, 평균 4~8개월.</li>\n<li><strong>4단계 — 강제집행</strong> — 승소 후 임대인 통장·부동산 압류, 추심.</li>\n<li><strong>병행 수단</strong> — 임차권등기명령으로 대항력·우선변제권 유지하며 이사 가능.</li>\n</ol>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">팁: 임차권등기가 완료되면 이사 후에도 대항력이 유지되므로, 새 집 이사 계획이 있다면 등기부터 챙기세요.</blockquote>',
       },
       {
         title: '연체차임 상계 쟁점 — 보증금에서 공제되나',
@@ -137,7 +137,7 @@ export const spokesBatch43Nonlabor3: SpokePage[] = [
       {
         title: '새 집주인이 보증금 반환 거부하면 — 대응',
         content:
-          '<p><strong style="color:#1e3a5f">"이전 집주인한테 받으라"는 주장은 법적 근거 없는 위법한 거절입니다.</strong></p>\n<ul>\n<li><strong>내용증명 발송</strong> — 주임법 제3조 제4항 인용, 7일 기한 반환 요구.</li>\n<li><strong>지급명령 신청</strong> — 2~4주 내 결정, 인지대 절감.</li>\n<li><strong>보증금 반환소송</strong> — 승소 시 연 12% 지연이자(소송촉진법).</li>\n<li><strong>임차권등기명령</strong> — 이사 가도 대항력·우선변제권 유지.</li>\n<li><strong>HUG 보증보험</strong> — 가입자라면 보험으로 먼저 수령, HUG가 새 집주인에게 구상.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 새 집주인이 실거주 목적 갱신 거절 주장 시 실제 입주 여부를 2년간 모니터링할 수 있습니다. 허위면 손해배상 청구.</blockquote>',
+          '<p><strong style="color:#1e3a5f">"이전 집주인한테 받으라"는 주장은 법적 근거 없는 위법한 거절입니다.</strong></p>\n<ul>\n<li><strong>내용증명 발송</strong> — 주임법 제3조 제4항 인용, 7일 기한 반환 요구.</li>\n<li><strong>지급명령 신청</strong> — 지급명령의 이의기간은 채무자가 송달받은 날부터 2주입니다. 법원 심사나 송달에 걸리는 기간은 사건마다 다릅니다.</li>\n<li><strong>보증금 반환소송</strong> — 주택 인도나 이행제공 등 지체가 시작된 시점을 먼저 확인하세요. 소송촉진법상 연 12%의 지연손해금은 통상 소장 부본 등이 송달된 다음 날부터 적용합니다. 다만 채무자가 이행 의무나 범위를 다툴 타당한 이유가 인정되면 그 범위에서는 적용이 늦어질 수 있습니다.</li>\n<li><strong>임차권등기명령</strong> — 이사하기 전에 임차권등기 완료 여부를 확인하세요.</li>\n<li><strong>HUG 보증보험</strong> — 가입자라면 보험으로 먼저 수령, HUG가 새 집주인에게 구상.</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 새 집주인이 실거주 목적 갱신 거절 주장 시 실제 입주 여부를 2년간 모니터링할 수 있습니다. 허위면 손해배상 청구.</blockquote>',
       },
     ],
     cases: [

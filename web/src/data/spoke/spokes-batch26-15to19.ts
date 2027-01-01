@@ -35,7 +35,7 @@ export const spokesBatch26_15to19: SpokePage[] = [
       {
         title: '내 임금이 최저임금 이상인지 직접 계산하는 방법',
         content:
-          '<p><strong style="color:#1e3a5f">주휴수당 포함 여부를 따질 때는 비교대상 임금과 소정근로시간 기준을 정확히 알아야 합니다.</strong></p>\n<p>2026년 최저임금은 시급 10,320원입니다. 주 40시간 근무에 유급 주휴 8시간을 포함하면 월 환산 기준시간은 209시간입니다. 최저임금법상 비교대상 임금에서 제외되는 항목은 연장·야간·휴일 가산수당, 1개월 초과 주기로 지급되는 상여금, 통화 이외 현물 지급분 등입니다.</p>\n<ol>\n<li>급여명세서에서 기본급과 주휴수당 항목을 확인합니다</li>\n<li>세전 임금에서 연장근로수당 등 제외 항목을 뺍니다. 매월 정기적으로 현금 지급하는 임금 성격의 식대는 2024년부터 전액 산입합니다</li>\n<li>위 근무 조건이라면 비교 대상 월 임금을 209시간으로 나눕니다</li>\n<li>2026년에는 환산 시급이 10,320원 이상인지 확인합니다</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 주휴수당·최저임금 위반 여부를 분석해드립니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong style="color:#1e3a5f">주휴수당 포함 여부를 따질 때는 비교대상 임금과 소정근로시간 기준을 정확히 알아야 합니다.</strong></p>\n<p>2027년 근로분은 시급 10,700원, 2026년 근로분은 시급 10,320원으로 비교합니다. 주 40시간 근무에 유급 주휴 8시간을 포함하면 월 환산 기준시간은 209시간입니다. 최저임금법상 비교대상 임금에서 제외되는 항목은 연장·야간·휴일 가산수당, 1개월 초과 주기로 지급되는 상여금, 통화 이외 현물 지급분 등입니다.</p>\n<ol>\n<li>급여명세서에서 기본급과 주휴수당 항목을 확인합니다</li>\n<li>세전 임금에서 연장근로수당 등 제외 항목을 뺍니다. 매월 정기적으로 현금 지급하는 임금 성격의 식대는 2024년부터 전액 산입합니다</li>\n<li>위 근무 조건이라면 비교 대상 월 임금을 209시간으로 나눕니다</li>\n<li>2027년 근로분의 환산 시급이 10,700원 이상인지 확인합니다</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 주휴수당·최저임금 위반 여부를 분석해드립니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
       },
       {
         title: '최저임금 위반 또는 주휴수당 미지급 시 구제 절차',
@@ -329,12 +329,12 @@ export const spokesBatch26_15to19: SpokePage[] = [
       {
         title: '재단채권 청구와 대지급금 제도 활용 4단계',
         content:
-          '<p><strong style="color:#1e3a5f">파산·폐업 사업주로부터 밀린 임금을 받는 방법은 두 가지가 있습니다: 파산 재단에서 받거나, 국가(대지급금)가 대신 지급받는 방법입니다.</strong></p>\n<ol>\n<li><strong>체불 임금 확인</strong> — 고용노동청에 임금체불 확인서를 발급받습니다. 대지급금 신청과 재단채권 신고 모두 이 확인서가 필요합니다</li>\n<li><strong>파산 법원에 재단채권 신고</strong> — 사업주 파산 절차가 진행 중이라면 파산관재인에게 재단채권 신고를 합니다. 법원 공고를 통해 신고 기간을 확인하세요</li>\n<li><strong>대지급금 신청</strong> — 파산선고 또는 폐업 확인 후 근로복지공단에 대지급금을 신청합니다. 퇴직일로부터 2년 이내에 신청해야 합니다</li>\n<li><strong>대지급금 수령</strong> — 일반 대지급금은 최종 3개월 임금 + 3년분 퇴직금을 기준으로 지급되며, 상한액이 있습니다</li>\n</ol>\n<div style="margin:24px 0;padding:20px;background:linear-gradient(135deg,#fef9e7,#fdf2d5);border-left:5px solid #f4c430;border-radius:8px">\n<p style="margin:0 0 8px;font-size:1.05em"><strong>💬 AI 법률 상담으로 빠르게 확인하세요</strong></p>\n<p style="margin:0;font-size:0.95em">변호사 상담 전, AI가 파산·폐업 사업주 임금 청구 방법을 분석해드립니다.</p>\n<a href="/chat?domain=wage" style="display:inline-block;margin-top:12px;padding:10px 24px;background:#f4c430;color:#1a1a1a;border-radius:6px;text-decoration:none;font-weight:bold">무료 AI 상담 시작 →</a>\n</div>',
+          '<p><strong>파산관재인에게 임금·퇴직금 채권과 지급 일정을 확인하세요.</strong> 파산 절차와 별도로 대지급금 청구 기한도 챙겨야 합니다.</p><ol><li>법원의 파산선고·회생절차개시결정 여부를 확인합니다. 폐업이나 파산 신청만으로는 부족합니다.</li><li>상시 300명 이하 사업장 등 요건을 충족하면 퇴직일 다음 날부터 1년 이내에 관할 지방고용노동관서에 도산등사실인정을 신청할 수 있습니다.</li><li>도산대지급금은 파산선고·회생절차개시결정·도산등사실인정일부터 2년 이내 관할 지방고용노동관서에 청구합니다.</li><li>관할 관서의 확인과 근로복지공단의 지급 절차를 거칩니다. 먼저 받은 간이대지급금과 겹치는 부분은 제외합니다.</li></ol>',
       },
       {
         title: '대지급금 신청 요건과 지급 금액',
         content:
-          '<p><strong style="color:#1e3a5f">대지급금 제도는 사업주의 도산으로 임금을 받지 못한 근로자를 국가가 보호하는 제도입니다.</strong></p>\n<p>근로자퇴직급여보장법 및 임금채권보장법에 따라 근로복지공단이 대지급금을 지급합니다.</p>\n<ul>\n<li><strong>신청 요건</strong> — 사업주가 파산 선고, 회생 절차 개시, 또는 도산 사실 인정(소규모 사업장 폐업)이 있어야 합니다</li>\n<li><strong>지급 범위</strong> — 최종 3개월 임금, 최종 3년간 퇴직금, 최종 3개월 휴업수당</li>\n<li><strong>지급 상한</strong> — 월 최대 700만 원(2026년 기준) 내에서 지급합니다</li>\n<li><strong>신청 기한</strong> — 퇴직일로부터 2년, 도산 등 사실 인정일로부터 1년 이내에 신청해야 합니다</li>\n</ul>\n<blockquote style="border-left:4px solid #ddd;padding:8px 12px;color:#555">주의: 대지급금은 전액 지급이 아닌 상한액 이내의 지급이므로, 초과분은 파산 재단 채권 배당으로 별도 청구해야 합니다.</blockquote>',
+          '<p>퇴직자는 최종 3개월분 임금·휴업수당·출산전후휴가 급여와 최종 3년분 퇴직급여 등 중 실제로 받지 못한 금액이 대상입니다.</p><ul><li><strong>간이대지급금</strong> 퇴직자 간이대지급금은 임금 등과 퇴직급여 등 각 700만 원, 합계 1,000만 원이 상한입니다.</li><li><strong>도산대지급금</strong> 도산대지급금의 임금 1개월분과 퇴직급여 1년분 상한은 각각 퇴직 당시 30세 미만 220만 원, 30~39세 310만 원, 40~49세 350만 원, 50~59세 330만 원, 60세 이상 230만 원입니다. 휴업수당 등은 상한이 다릅니다.</li></ul><p>사업주가 도산하지 않아도 체불임금등·사업주확인서나 확정판결 등으로 근로복지공단에 간이대지급금을 청구할 수 있습니다. 퇴직자 간이대지급금은 산재보험 적용 대상 사업으로 퇴직일까지 6개월 이상 사업을 운영했는지 등도 심사합니다.</p><ul><li><strong>간이대지급금, 확인서 이용</strong> 퇴직일 다음 날부터 1년 이내 진정 등을 제기하고, 체불임금등·사업주확인서 최초 발급일부터 6개월 이내 근로복지공단에 청구합니다.</li><li><strong>간이대지급금, 판결 등 이용</strong> 퇴직일 다음 날부터 2년 이내 소송 등을 제기하고, 판결 등 확정일부터 1년 이내 근로복지공단에 청구합니다.</li><li>도산대지급금은 파산선고·회생절차개시결정·도산등사실인정일부터 2년 이내 관할 지방고용노동관서에 청구합니다.</li></ul><p><a href="https://labor.moel.go.kr/minwonSysInfo/wagesolway.do">고용노동부 대지급금 요건 및 상한표</a> · <a href="https://www.law.go.kr/법령/임금채권보장법시행령/제9조">임금채권보장법 시행령 제9조</a></p>',
       },
     ],
     cases: [
@@ -350,12 +350,12 @@ export const spokesBatch26_15to19: SpokePage[] = [
       {
         question: '사업주가 파산이 아닌 단순 폐업을 한 경우에도 대지급금을 받을 수 있나요?',
         answer:
-          '<strong>사업주가 법원의 파산 선고 없이 폐업한 경우에도 "도산 사실 인정" 절차를 통해 대지급금을 받을 수 있습니다.</strong> 근로복지공단이 소규모 사업장(상시 근로자 300명 이하)의 도산 사실을 인정하면 대지급금 지급이 가능합니다.',
+          '<strong>폐업만으로 도산이 인정되지는 않습니다.</strong> 상시 300명 이하 사업장 등 요건을 충족하면 퇴직일 다음 날부터 1년 이내에 관할 지방고용노동관서에 도산등사실인정을 신청할 수 있습니다.',
       },
       {
         question: '대지급금 신청 기한을 놓쳤는데 다른 방법이 있나요?',
         answer:
-          '<strong>대지급금 신청 기한(퇴직일로부터 2년)이 지났다면 민사소송으로 청구해야 합니다.</strong> 임금채권 소멸시효(3년) 이내라면 파산 재단 채권 배당 절차나 민사 소액소송을 활용하세요.',
+          '도산대지급금과 간이대지급금의 청구 기한은 다릅니다. 도산대지급금은 파산선고·회생절차개시결정·도산등사실인정일부터 2년 이내 관할 지방고용노동관서에 청구합니다. 각 임금·퇴직금의 소멸시효와 파산 절차상 청구 가능 여부도 확인하세요.',
       },
       {
         question: '파산관재인에게 재단채권 신고를 하지 않으면 어떻게 되나요?',
@@ -365,7 +365,7 @@ export const spokesBatch26_15to19: SpokePage[] = [
       {
         question: '파산 절차 중인데 재직하고 있어도 대지급금을 받을 수 있나요?',
         answer:
-          '<strong>대지급금은 퇴직(또는 이직) 후에 신청할 수 있습니다.</strong> 재직 중이라면 파산 법원에 재단채권을 신고하고, 퇴직 후 대지급금 절차를 별도로 진행하세요.',
+          '재직자는 시급이 최저임금의 110% 미만인 등 별도 요건을 충족하면 임금 등 최대 700만 원까지 간이대지급금을 청구할 수 있습니다. 마지막 체불 발생일 다음 날부터 진정 등은 1년 이내, 소송 등은 2년 이내에 제기해야 합니다.',
       },
       {
         question: '대표이사가 재산을 빼돌린 것 같은데 어떻게 하나요?',

@@ -1408,7 +1408,7 @@ export const fraudPages: SpokePage[] = [
       {
         title: '한국소비자원 피해구제와 민사 청구를 병행하세요',
         content:
-          '<p><strong style="color:#1e3a5f">1372 소비자상담센터에 전화 한 통이면 피해구제 절차가 시작됩니다</strong></p>\n<p><strong>한국소비자원(☎1372)</strong>에 피해구제를 신청하면 판매자에게 합의 권고 → 조정 → 중재 순서로 진행됩니다. 통신판매업자는 전자상거래법 제12조에 따라 <strong>통신판매업 신고</strong> 의무가 있으므로, 공정거래위원회 "사업자정보 통합조회(ftc.go.kr)"에서 미신고 업체인지 확인하세요. 미신고 자체가 <strong>500만원 이하 과태료</strong> 대상이며, 사기 입증의 보강 증거가 됩니다.</p>\n<p>판매자가 조정에 불응하면 <strong>전자소송(ecfs.scourt.go.kr)</strong>으로 지급명령을 신청하세요. 인지대 <strong>소액(피해금액의 0.5%)</strong>으로 가능하며, 판매자가 2주 내 이의신청하지 않으면 확정판결과 동일한 효력이 생깁니다. 판매자 주소를 모를 경우 PG사(이니시스, KG모빌리언스, 나이스페이 등)에 <strong>가맹점 정보 제공 요청서</strong>를 보내면 판매자 사업자등록번호와 대표자명을 확보할 수 있습니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 1372 피해구제 → 조정 불응 시 → 전자소송 지급명령(인지대 0.5%) → PG사로 판매자 특정</blockquote>',
+          '<p><strong style="color:#1e3a5f">먼저 거래 자료를 확보하고 1372 소비자상담센터에 문의하세요.</strong></p>\n<p>상담 후 해결되지 않으면 주문서와 결제 내역을 첨부해 한국소비자원에 피해구제를 신청할 수 있습니다. 합의가 되지 않으면 소비자분쟁조정위원회 조정이나 소송을 검토하세요.</p>\n<p>판매자가 청구액을 다투지 않고 국내에서 공시송달 외의 방법으로 서류를 받을 수 있다면 지급명령도 검토할 수 있습니다. 종이 신청 인지대는 소장 인지대의 1/10을 기준으로 최소 1,000원입니다. 송달료는 별도로 예납합니다. 지급명령의 이의기간은 채무자가 송달받은 날부터 2주입니다. 법원 심사나 송달에 걸리는 기간은 사건마다 다릅니다.</p>\n<blockquote style="margin-top:8px;padding:8px 12px;background:#f7f7f7;border-radius:6px;font-size:0.9em;color:#555">핵심: 주문·결제 자료 확보 → 1372 상담 → 피해구제·조정 또는 법원 절차 검토</blockquote>',
       },
     ],
     cases: [
